@@ -307,13 +307,13 @@
       {
        "en": [
         "Consideration paid",
-        "XX",
-        ""
+        "",
+        "XX"
        ],
        "ms": [
         "Balasan dibayar",
-        "XX",
-        ""
+        "",
+        "XX"
        ]
       },
       {
@@ -449,6 +449,12 @@
        ]
       }
      ],
+     "s": "10"
+    },
+    {
+     "k": "tip",
+     "en": "**Correction to slide 10:** the slide puts “Consideration paid” in the first RM column. Put it in the **second** column, as here, so that the second column adds up to the acquisition price. First column: the separate items only.",
+     "ms": "**Pembetulan slaid 10:** slaid meletakkan “Consideration paid” di lajur RM pertama. Letak di lajur **kedua**, seperti di sini, supaya lajur kedua berjumlah kepada harga pemerolehan. Lajur pertama: butiran berasingan sahaja.",
      "s": "10"
     },
     {
@@ -1439,8 +1445,8 @@
    "blocks": [
     {
      "k": "note",
-     "en": "From Example_RPGT.pdf (6 questions). The lecturer gives answers for Q1, Q3, Q4(b) and Q6; Q2, Q4(a) and Q5 are mine. I recomputed every answer. Q3 and Q4 Seha agree with the sheet. I corrected three: **Q4 Supardi** and **Q4 CCSB** (recoveries added instead of deducted) and **Q6 Azzahra** (acquisition price). The sheet’s own figure is shown each time, so confirm with your lecturer before the test.",
-     "ms": "Daripada Example_RPGT.pdf (6 soalan). Pensyarah beri jawapan untuk Q1, Q3, Q4(b) dan Q6; Q2, Q4(a) dan Q5 jawapan saya. Saya kira semula setiap jawapan. Q3 dan Q4 Seha sepadan dengan lembaran. Saya betulkan tiga: **Q4 Supardi** dan **Q4 CCSB** (perolehan semula ditambah, sepatutnya ditolak) dan **Q6 Azzahra** (harga pemerolehan). Angka lembaran ditunjukkan setiap kali, jadi sahkan dengan pensyarah sebelum ujian."
+     "en": "From Example_RPGT.pdf (6 questions). The lecturer gives answers for Q1, Q3, Q4(b) and Q6; Q2, Q4(a) and Q5 are mine. I recomputed every answer. Q3 and Q4 Seha agree with the sheet. I corrected three: **Q4 Supardi** and **Q4 CCSB** (recoveries added instead of deducted; for Supardi the furniture too) and **Q6 Azzahra** (acquisition price). The sheet’s own figure is shown each time, so confirm with your lecturer before the test.",
+     "ms": "Daripada Example_RPGT.pdf (6 soalan). Pensyarah beri jawapan untuk Q1, Q3, Q4(b) dan Q6; Q2, Q4(a) dan Q5 jawapan saya. Saya kira semula setiap jawapan. Q3 dan Q4 Seha sepadan dengan lembaran. Saya betulkan tiga: **Q4 Supardi** dan **Q4 CCSB** (perolehan semula ditambah, sepatutnya ditolak; bagi Supardi perabot juga) dan **Q6 Azzahra** (harga pemerolehan). Angka lembaran ditunjukkan setiap kali, jadi sahkan dengan pensyarah sebelum ujian."
     },
     {
      "k": "coach",
@@ -1611,13 +1617,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -1967,13 +1973,13 @@
       {
        "en": [
         "Consideration paid / deemed (1/3/2023)",
-        "100,000",
-        ""
+        "",
+        "100,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (1/3/2023)",
-        "100,000",
-        ""
+        "",
+        "100,000"
        ]
       },
       {
@@ -2357,13 +2363,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -2713,13 +2719,13 @@
       {
        "en": [
         "Consideration paid / deemed (1/5/2022)",
-        "500,000",
-        ""
+        "",
+        "500,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (1/5/2022)",
-        "500,000",
-        ""
+        "",
+        "500,000"
        ]
       },
       {
@@ -3086,13 +3092,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -3462,13 +3468,13 @@
       {
        "en": [
         "Consideration paid / deemed (18/7/2022)",
-        "330,000",
-        ""
+        "",
+        "330,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (18/7/2022)",
-        "330,000",
-        ""
+        "",
+        "330,000"
        ]
       },
       {
@@ -3737,8 +3743,8 @@
     },
     {
      "k": "note",
-     "en": "Agrees with the sheet (its working line shows 33,520; the figure used, 33,352, is right). Interest of RM69,000: ignored, not allowed since 1 January 2010. The RM300 fee is for filing the return, not for making the sale; the lecturer allows it, so I follow, but confirm.",
-     "ms": "Sepadan dengan lembaran (baris kerjanya tertulis 33,520; angka yang diguna, 33,352, betul). Faedah RM69,000: diabaikan, tidak dibenarkan sejak 1 Januari 2010. Yuran RM300 adalah untuk menghantar borang nyata, bukan untuk membuat jualan; pensyarah membenarkannya, jadi saya ikut, tetapi sahkan."
+     "en": "Agrees with the sheet (its working line shows 33,520; the figure used, 33,352, is right). Interest of RM69,000: ignored, not allowed since 1 January 2010. The RM300 tax agent fee is deducted, as in the sheet. Strictly it is a fee for filing the return, not for making the sale, so this is a grey area; the question’s figures come out as an exact 298,000 only when it is deducted, so deducting it is the intended answer.",
+     "ms": "Sepadan dengan lembaran (baris kerjanya tertulis 33,520; angka yang diguna, 33,352, betul). Faedah RM69,000: diabaikan, tidak dibenarkan sejak 1 Januari 2010. Yuran ejen cukai RM300 ditolak, seperti dalam lembaran. Sebenarnya ia yuran menghantar borang nyata, bukan untuk membuat jualan, jadi ini kawasan kelabu; angka soalan menjadi tepat 298,000 hanya apabila ia ditolak, jadi itulah jawapan yang dimaksudkan."
     },
     {
      "k": "h",
@@ -4016,13 +4022,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -4372,13 +4378,13 @@
       {
        "en": [
         "Consideration paid / deemed (3/1/2022)",
-        "500,000",
-        ""
+        "",
+        "500,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (3/1/2022)",
-        "500,000",
-        ""
+        "",
+        "500,000"
        ]
       },
       {
@@ -4503,12 +4509,12 @@
       },
       {
        "en": [
-        "• Furniture and fittings",
-        "(10,000)"
+        "• Furniture and fittings (not allowed)",
+        "Nil"
        ],
        "ms": [
-        "• Perabot dan kelengkapan",
-        "(10,000)"
+        "• Perabot dan kelengkapan (tidak dibenarkan)",
+        "Nil"
        ]
       },
       {
@@ -4523,12 +4529,12 @@
       },
       {
        "en": [
-        "Disposal price (DP)\n(2,100,000 − 1,200 − 19,000 − 10,000)",
-        "2,069,800"
+        "Disposal price (DP)\n(2,100,000 − 1,200 − 19,000)",
+        "2,079,800"
        ],
        "ms": [
-        "Harga pelupusan (DP)\n(2,100,000 − 1,200 − 19,000 − 10,000)",
-        "2,069,800"
+        "Harga pelupusan (DP)\n(2,100,000 − 1,200 − 19,000)",
+        "2,079,800"
        ]
       }
      ]
@@ -4554,11 +4560,11 @@
       {
        "en": [
         "Disposal price",
-        "2,069,800"
+        "2,079,800"
        ],
        "ms": [
         "Harga pelupusan",
-        "2,069,800"
+        "2,079,800"
        ]
       },
       {
@@ -4573,50 +4579,50 @@
       },
       {
        "en": [
-        "Chargeable gain\n(2,069,800 − 482,500)",
-        "1,587,300"
+        "Chargeable gain\n(2,079,800 − 482,500)",
+        "1,597,300"
        ],
        "ms": [
-        "Keuntungan bercukai\n(2,069,800 − 482,500)",
-        "1,587,300"
+        "Keuntungan bercukai\n(2,079,800 − 482,500)",
+        "1,597,300"
        ]
       },
       {
        "en": [
-        "Less: exemption (10,000 or 10% × 1,587,300 = 158,730, higher)",
-        "(158,730)"
+        "Less: exemption (10,000 or 10% × 1,597,300 = 159,730, higher)",
+        "(159,730)"
        ],
        "ms": [
-        "Tolak: pengecualian (10,000 atau 10% × 1,587,300 = 158,730, yang lebih tinggi)",
-        "(158,730)"
+        "Tolak: pengecualian (10,000 atau 10% × 1,597,300 = 159,730, yang lebih tinggi)",
+        "(159,730)"
        ]
       },
       {
        "en": [
-        "Chargeable gain subject to tax\n(1,587,300 − 158,730)",
-        "1,428,570"
+        "Chargeable gain subject to tax\n(1,597,300 − 159,730)",
+        "1,437,570"
        ],
        "ms": [
-        "Keuntungan tertakluk kepada cukai\n(1,587,300 − 158,730)",
-        "1,428,570"
+        "Keuntungan tertakluk kepada cukai\n(1,597,300 − 159,730)",
+        "1,437,570"
        ]
       },
       {
        "en": [
-        "RPGT at 30% (4th year)\n(1,428,570 × 30%)",
-        "428,571"
+        "RPGT at 30% (4th year)\n(1,437,570 × 30%)",
+        "431,271"
        ],
        "ms": [
-        "RPGT pada 30% (tahun ke-4)\n(1,428,570 × 30%)",
-        "428,571"
+        "RPGT pada 30% (tahun ke-4)\n(1,437,570 × 30%)",
+        "431,271"
        ]
       }
      ]
     },
     {
      "k": "note",
-     "en": "**Differs from the sheet: RM419,121.** The sheet adds 17,500 to get AP 517,500, but 5,500 − 23,000 = **(17,500)**, so AP is 482,500. The correct RPGT is RM428,571.<br>Furniture: I followed the lecturer in deducting it, but loose furniture is not attached to the land (slide 5), so it is doubtful. Without it RPGT is RM431,271. Confirm.",
-     "ms": "**Berbeza dengan lembaran: RM419,121.** Lembaran menambah 17,500 untuk mendapat AP 517,500, tetapi 5,500 − 23,000 = **(17,500)**, jadi AP ialah 482,500. RPGT yang betul ialah RM428,571.<br>Perabot: saya ikut pensyarah menolaknya, tetapi perabot yang boleh dialih tidak tercantum pada tanah (slaid 5), jadi ia boleh dipertikai. Tanpanya RPGT ialah RM431,271. Sahkan."
+     "en": "**Differs from the sheet: RM419,121.** Two corrections. (1) The sheet adds 17,500 to get AP 517,500, but 5,500 − 23,000 = **(17,500)**, so AP is 482,500. (2) The sheet deducts furniture RM10,000. Loose furniture is not part of the real property (slide 5) and does not enhance the building itself, so it is **not a permitted expense**. The correct RPGT is RM431,271.<br>In the exam, write the furniture line with ‘Nil’ so that the marker sees you considered it.",
+     "ms": "**Berbeza dengan lembaran: RM419,121.** Dua pembetulan. (1) Lembaran menambah 17,500 untuk mendapat AP 517,500, tetapi 5,500 − 23,000 = **(17,500)**, jadi AP ialah 482,500. (2) Lembaran menolak perabot RM10,000. Perabot yang boleh dialih bukan sebahagian daripada harta tanah (slaid 5) dan tidak menambah nilai bangunan itu sendiri, jadi ia **bukan perbelanjaan dibenarkan**. RPGT yang betul ialah RM431,271.<br>Dalam exam, tulis baris perabot dengan ‘Nil’ supaya pemeriksa nampak anda sudah mempertimbangkannya."
     },
     {
      "k": "h",
@@ -4653,13 +4659,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -5009,13 +5015,13 @@
       {
        "en": [
         "Consideration paid / deemed (16/9/2025)",
-        "2,100,000",
-        ""
+        "",
+        "2,100,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (16/9/2025)",
-        "2,100,000",
-        ""
+        "",
+        "2,100,000"
        ]
       },
       {
@@ -5258,13 +5264,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -5594,13 +5600,13 @@
       {
        "en": [
         "Consideration paid / deemed (7/12/2025)",
-        "2,200,000",
-        ""
+        "",
+        "2,200,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (7/12/2025)",
-        "2,200,000",
-        ""
+        "",
+        "2,200,000"
        ]
       },
       {
@@ -5939,13 +5945,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -6295,13 +6301,13 @@
       {
        "en": [
         "Consideration paid / deemed (21/9/2021)",
-        "540,000",
-        ""
+        "",
+        "540,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (21/9/2021)",
-        "540,000",
-        ""
+        "",
+        "540,000"
        ]
       },
       {
@@ -6971,13 +6977,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -7327,13 +7333,13 @@
       {
        "en": [
         "Consideration paid / deemed (30/3/2023)",
-        "1,300,000",
-        ""
+        "",
+        "1,300,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (30/3/2023)",
-        "1,300,000",
-        ""
+        "",
+        "1,300,000"
        ]
       },
       {
@@ -7559,13 +7565,13 @@
         {
          "en": [
           "Consideration paid",
-          "XX",
-          ""
+          "",
+          "XX"
          ],
          "ms": [
           "Balasan dibayar",
-          "XX",
-          ""
+          "",
+          "XX"
          ]
         },
         {
@@ -7895,13 +7901,13 @@
       {
        "en": [
         "Consideration paid / deemed (14/3/2026)",
-        "2,800,000",
-        ""
+        "",
+        "2,800,000"
        ],
        "ms": [
         "Balasan dibayar / disifatkan (14/3/2026)",
-        "2,800,000",
-        ""
+        "",
+        "2,800,000"
        ]
       },
       {
@@ -8178,12 +8184,12 @@
       {
        "en": [
         "Q4 Supardi",
-        "428,571",
+        "431,271",
         "419,121"
        ],
        "ms": [
         "Q4 Supardi",
-        "428,571",
+        "431,271",
         "419,121"
        ]
       },
