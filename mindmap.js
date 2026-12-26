@@ -81,6 +81,12 @@ function branch(title, blocks, extra) {
   return Object.assign({ title, leaves: shown, more: list.length - shown.length, blocks, open: hidden || list.length > shown.length || shown.some(l => l.cut) || !!title.cut }, extra);
 }
 
+/* ---- slide numbers. "Slides 1, 3–9" (section ref), "(slide 24)" (heading) or a block's "s": "24" / ["2","3"] per list item */
+function nums(list) { const o = new Set(); for (const m of String(list).matchAll(/(\d+)(?:\s*[–-]\s*(\d+))?/g)) for (let i = +m[1]; i <= +(m[2] || m[1]) && i < 1000; i++) o.add(i); return [...o]; }
+function slides(text) { const o = []; for (const m of String(text || '').matchAll(/\bslides?\s+(\d[\d\s,–-]*)/gi)) o.push(...nums(m[1])); return uniq(o); }
+const uniq = (a) => [...new Set(a)].sort((x, y) => x - y);
+const range = (a) => { const o = []; uniq(a).forEach(n => { const l = o[o.length - 1]; if (l && l[1] === n - 1) l[1] = n; else o.push([n, n]); }); return o.map(x => x[0] === x[1] ? x[0] : x[0] + '–' + x[1]).join(', '); };
+const ofBlock = (b) => uniq([...(b.s ? nums([].concat(b.s).join(', ')) : []), ...(b.k === 'h' || b.k === 'h2' ? slides(b.en) : [])]);
 const N = { key: { en: 'Key idea', ms: 'Idea utama' }, pts: { en: 'Key points', ms: 'Perkara penting' }, step: { en: 'Step by step', ms: 'Langkah demi langkah' }, ex: { en: 'Example', ms: 'Contoh' }, calc: { en: 'Working', ms: 'Kiraan' } };
 function build(s) {
   const groups = [], stickies = []; let cur = { title: null, blocks: [] };
@@ -94,7 +100,7 @@ function build(s) {
   groups.push(cur);
   const headed = groups.some(g => g.title), branches = [];
   groups.forEach(g => {
-    if (g.title) { if (g.blocks.length) branches.push(branch(both(g.title, x => clip(x, 90)), g.blocks)); return; }
+    if (g.title) { if (g.blocks.length) branches.push(branch(both(g.title, x => clip(x, 90)), g.blocks, { slides: uniq([g.title, ...g.blocks].flatMap(ofBlock)) })); return; }
     const uls = g.blocks.filter(b => b.k === 'ul').reduce((a, b) => a + b.en.length, 0);
     let lead = null; // a paragraph ending with ":" names the list or table after it
     g.blocks.forEach((b, i) => {
@@ -103,12 +109,12 @@ function build(s) {
       const L = lead; lead = null;
       const name = L ? both({ en: L.en, ms: L.ms }, x => clip(x.replace(/:\s*(\*\*)?$/, '$1'), 90)) : null;
       const bl = L ? [L, b] : [b];
-      const mk = (t, ex) => { const r = branch(name || t, [b], ex); r.generic = !name && Object.values(N).includes(t); r.blocks = bl; branches.push(r); };
+      const mk = (t, ex) => { const r = branch(name || t, [b], ex); r.generic = !name && Object.values(N).includes(t); r.blocks = bl; r.slides = uniq(bl.flatMap(ofBlock)); branches.push(r); };
       if (b.k === 'ul' && !name && !headed && uls <= 10) {
         b.en.forEach((_, j) => {
-          const o = at(b, j), ke = keyed(o.en), km = keyed(o.ms), one = [{ k: 'ul', en: [o.en], ms: [o.ms] }];
-          if (ke && km) { const r = both({ en: ke[1], ms: km[1] }, x => clip(x, 170)); branches.push({ title: { en: ke[0], ms: km[0] }, leaves: r.en ? [r] : [], more: 0, blocks: one, open: r.cut }); }
-          else { const t = both(o, x => clip(x, 150)); branches.push({ title: t, leaves: [], more: 0, blocks: one, open: t.cut, say: true }); }
+          const o = at(b, j), ke = keyed(o.en), km = keyed(o.ms), one = [{ k: 'ul', en: [o.en], ms: [o.ms] }], sl = nums((Array.isArray(b.s) ? b.s[j] : b.s) || '');
+          if (ke && km) { const r = both({ en: ke[1], ms: km[1] }, x => clip(x, 170)); branches.push({ title: { en: ke[0], ms: km[0] }, leaves: r.en ? [r] : [], more: 0, blocks: one, open: r.cut, slides: sl }); }
+          else { const t = both(o, x => clip(x, 150)); branches.push({ title: t, leaves: [], more: 0, blocks: one, open: t.cut, say: true, slides: sl }); }
         });
       } else if (b.k === 'ul') mk(N.pts);
       else if (b.k === 'p') mk(N.key, { icon: '💡' });
@@ -124,7 +130,7 @@ function build(s) {
 }
 const chapterModel = (c) => ({ stickies: [], branches: c.sections.map(s => {
   const br = build(s).branches, lv = br.slice(0, 4).map(b => both(b.generic && b.leaves[0] ? b.leaves[0] : b.title, x => clip(x, 90)));
-  return { title: s.title, icon: s.icon, leaves: lv, more: Math.max(0, br.length - 4), id: s.id };
+  return { title: s.title, icon: s.icon, leaves: lv, more: Math.max(0, br.length - 4), id: s.id, slides: slides(s.ref) };
 }) });
 
 /* ---- view */
@@ -142,7 +148,7 @@ function node(b, i, h) {
   const btn = b.id ? `<span class="bm-go">${h.T('Open', 'Buka')} →</span>` : b.open ? `<button type="button" class="bm-go" data-bm="${i}" aria-expanded="false">＋ ${b.more ? b.more + ' ' + h.T('more', 'lagi') + ' · ' : ''}${h.T('Full note', 'Nota penuh')}</button>` : '';
   return `<${tag} class="bm-n${b.say ? ' say' : ''}" ${b.id ? `href="#/notes/${encodeURIComponent(b.id)}"` : ''} style="--h:${HUES[i % HUES.length]};order:${i}" data-i="${i}">
     <span class="bm-s"><svg viewBox="0 0 64 64" aria-hidden="true">${SHAPES[i % SHAPES.length]}</svg><i>${b.icon}</i></span>
-    <div class="bm-t"><b>${txt(b.title, h)}</b>${b.done ? '<em>✓</em>' : ''}</div>
+    <div class="bm-t"><b>${txt(b.title, h)}</b>${b.done ? '<em>✓</em>' : ''}${b.slides && b.slides.length ? `<span class="sl">🎞️ ${h.T('Slide', 'Slaid')} ${range(b.slides)}</span>` : ''}</div>
     ${b.leaves.length ? `<ul class="bm-v">${b.leaves.map(l => `<li${l.n ? ` data-n="${l.n}"` : ''}><span>${txt(l, h)}</span></li>`).join('')}</ul>` : ''}
     ${btn}<div class="bm-d" hidden></div></${tag}>`;
 }
@@ -182,6 +188,6 @@ function mount(root, m, h) {
   draw(root);
   if (window.ResizeObserver) new ResizeObserver(() => draw(root)).observe(root.querySelector('.bm'));
 }
-const MM = { build, chapterModel, html, mount, iconFor };
+const MM = { slides, range, ofBlock, build, chapterModel, html, mount, iconFor };
 if (typeof module !== 'undefined') module.exports = MM; else window.MM = MM;
 })();

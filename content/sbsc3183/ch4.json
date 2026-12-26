@@ -43,7 +43,8 @@
     {
      "k": "p",
      "en": "Real Property Gains Tax (RPGT, CKHT in Malay) is a tax on the **gain from disposing of a chargeable asset**. It is governed by the **Real Property Gains Tax Act 1976** (RPGT Act), not the Income Tax Act.",
-     "ms": "Cukai Keuntungan Harta Tanah (CKHT, RPGT dalam Inggeris) ialah cukai ke atas **keuntungan daripada pelupusan aset bercukai**. Ia dikawal oleh **Akta Cukai Keuntungan Harta Tanah 1976** (ACKHT 1976), bukan Akta Cukai Pendapatan."
+     "ms": "Cukai Keuntungan Harta Tanah (CKHT, RPGT dalam Inggeris) ialah cukai ke atas **keuntungan daripada pelupusan aset bercukai**. Ia dikawal oleh **Akta Cukai Keuntungan Harta Tanah 1976** (ACKHT 1976), bukan Akta Cukai Pendapatan.",
+     "s": "2"
     },
     {
      "k": "ul",
@@ -56,6 +57,11 @@
       "Aset bercukai: harta tanah di Malaysia, dan syer dalam syarikat harta tanah (RPC)",
       "Residen dan bukan residen cukai sama-sama dikenakan; status residen tidak menentukan apa-apa di sini",
       "Harta tanah = tanah yang terletak di Malaysia, atau apa-apa kepentingan, opsyen atau hak ke atas tanah itu"
+     ],
+     "s": [
+      "2",
+      "3",
+      "4"
      ]
     },
     {
@@ -99,7 +105,8 @@
     {
      "k": "p",
      "en": "RPGT = (disposal price − acquisition price − exemption − allowable loss) × RPGT rate.",
-     "ms": "RPGT = (harga pelupusan − harga pemerolehan − pengecualian − kerugian dibenarkan) × kadar RPGT."
+     "ms": "RPGT = (harga pelupusan − harga pemerolehan − pengecualian − kerugian dibenarkan) × kadar RPGT.",
+     "s": "6"
     },
     {
      "k": "flow",
@@ -205,12 +212,14 @@
         "XX"
        ]
       }
-     ]
+     ],
+     "s": "19"
     },
     {
      "k": "h",
      "en": "Gain or loss (s7)",
-     "ms": "Untung atau rugi (s7)"
+     "ms": "Untung atau rugi (s7)",
+     "s": "14"
     },
     {
      "k": "table",
@@ -260,12 +269,14 @@
     {
      "k": "note",
      "en": "Allowable losses not yet used are carried forward **indefinitely** against later chargeable gains, **except** losses on RPC shares (slide 18).",
-     "ms": "Kerugian dibenarkan yang belum diguna dibawa ke hadapan **tanpa had masa** untuk ditolak daripada keuntungan bercukai kemudian, **kecuali** kerugian atas syer RPC (slaid 18)."
+     "ms": "Kerugian dibenarkan yang belum diguna dibawa ke hadapan **tanpa had masa** untuk ditolak daripada keuntungan bercukai kemudian, **kecuali** kerugian atas syer RPC (slaid 18).",
+     "s": "18"
     },
     {
      "k": "tip",
      "en": "The exemption is for **individuals only**. A company never deducts it. Compare both amounts every time: the RM10,000 wins when the gain is below RM100,000.",
-     "ms": "Pengecualian untuk **individu sahaja**. Syarikat tidak boleh menolaknya. Banding kedua-dua jumlah setiap kali: RM10,000 lebih tinggi apabila keuntungan di bawah RM100,000."
+     "ms": "Pengecualian untuk **individu sahaja**. Syarikat tidak boleh menolaknya. Banding kedua-dua jumlah setiap kali: RM10,000 lebih tinggi apabila keuntungan di bawah RM100,000.",
+     "s": "19"
     }
    ]
   },
@@ -331,7 +342,8 @@
         "XX"
        ]
       }
-     ]
+     ],
+     "s": "10"
     },
     {
      "k": "ul",
@@ -344,6 +356,11 @@
       "Kos sampingan: yuran, komisen atau saraan juruukur, penilai, akauntan atau peguam; kos pindah milik seperti duti setem; iklan mencari penjual",
       "Faedah pinjaman pembelian hanya dikira sebelum 1 Januari 2010. Sekarang: abaikan",
       "Perolehan semula ialah wang yang diterima **semasa memiliki aset**: insurans, pampasan kerosakan, dan deposit yang anda simpan apabila bakal pembeli menarik diri"
+     ],
+     "s": [
+      "11",
+      "10",
+      "12"
      ]
     },
     {
@@ -425,7 +442,8 @@
         "XX"
        ]
       }
-     ]
+     ],
+     "s": "7"
     },
     {
      "k": "table",
@@ -470,7 +488,8 @@
         "Contoh: komisen ejen, yuran penilaian"
        ]
       }
-     ]
+     ],
+     "s": "8–9"
     },
     {
      "k": "tip",
@@ -499,7 +518,8 @@
       "Ada perjanjian bertulis: **tarikh perjanjian** (perjanjian jual beli), bukan tarikh bayaran",
       "Tiada perjanjian: tarikh pelupusan selesai, iaitu yang **lebih awal** antara (a) pindah hak milik oleh pelupus dan (b) penerimaan balasan penuh",
       "Tarikh pemerolehan pembeli sama dengan tarikh pelupusan penjual"
-     ]
+     ],
+     "s": "13"
     },
     {
      "k": "h",
@@ -605,7 +625,8 @@
         "10%"
        ]
       }
-     ]
+     ],
+     "s": "21"
     },
     {
      "k": "ul",
@@ -618,6 +639,11 @@
       "Sebelum 2022, satu-satunya beza ialah Bahagian I, tahun ke-6 dan seterusnya: 5%, kini 0% (slaid 20)",
       "Bahagian II meliputi syarikat diperbadankan di Malaysia, pemegang amanah dan pertubuhan",
       "Bahagian III juga meliputi syarikat yang **tidak** diperbadankan di Malaysia, dan wasi si mati yang bukan warganegara atau PR"
+     ],
+     "s": [
+      "20",
+      "22",
+      "22"
      ]
     },
     {
@@ -699,7 +725,8 @@
     {
      "k": "h",
      "en": "Gifts: donor and recipient (Schedule 2, para 12)",
-     "ms": "Hadiah: pemberi dan penerima (Jadual 2, perenggan 12)"
+     "ms": "Hadiah: pemberi dan penerima (Jadual 2, perenggan 12)",
+     "s": "16"
     },
     {
      "k": "table",
@@ -757,7 +784,8 @@
     {
      "k": "note",
      "en": "Two points to keep apart. (1) In the worked answers the recipient’s holding period starts on the **date of the gift**. (2) Slide 15 says ‘sale’ between family members, while slide 26 and para 12 say ‘gift’. Use no gain, no loss for a gift; if a question gives an actual sale between parent and child, check with your lecturer.",
-     "ms": "Dua perkara perlu dibezakan. (1) Dalam jawapan contoh, tempoh pegangan penerima bermula pada **tarikh hadiah**. (2) Slaid 15 menyebut ‘jualan’ antara ahli keluarga, manakala slaid 26 dan perenggan 12 menyebut ‘hadiah’. Guna tiada untung tiada rugi untuk hadiah; jika soalan memberi jualan sebenar antara ibu bapa dan anak, semak dengan pensyarah."
+     "ms": "Dua perkara perlu dibezakan. (1) Dalam jawapan contoh, tempoh pegangan penerima bermula pada **tarikh hadiah**. (2) Slaid 15 menyebut ‘jualan’ antara ahli keluarga, manakala slaid 26 dan perenggan 12 menyebut ‘hadiah’. Guna tiada untung tiada rugi untuk hadiah; jika soalan memberi jualan sebenar antara ibu bapa dan anak, semak dengan pensyarah.",
+     "s": "15, 26"
     },
     {
      "k": "h",
@@ -802,12 +830,14 @@
       "Hantar **Borang CKHT 2A dalam 60 hari** selepas tarikh pemerolehan, satu borang bagi setiap pemeroleh",
       "Wajib melalui **e-CKHT di MyTax**; borang kertas dianggap tidak dihantar",
       "Pegang simpan sebahagian balasan wang dan bayar kepada KPHDN **dalam 60 hari** selepas tarikh pelupusan (s21B)"
-     ]
+     ],
+     "s": "22"
     },
     {
      "k": "h",
      "en": "How much to withhold (s21B)",
-     "ms": "Berapa perlu dipegang simpan (s21B)"
+     "ms": "Berapa perlu dipegang simpan (s21B)",
+     "s": "22"
     },
     {
      "k": "table",
@@ -976,7 +1006,8 @@
     {
      "k": "h",
      "en": "Deadlines",
-     "ms": "Tarikh akhir"
+     "ms": "Tarikh akhir",
+     "s": "23"
     },
     {
      "k": "table",

@@ -252,3 +252,17 @@ a.bm-n:hover { transform: translateY(-2px); }
 .dark .bm-d { background: #0f172a; }
 .dark .bm-p { background: #f7e27a; }
 .dark .bm-p.note { background: #bfdbfe; }
+
+/* ---------- Slide numbers */
+.sl { display: inline-block; margin: .3rem .4rem .1rem 0; padding: .12rem .6rem; border-radius: 999px; font-size: .74rem; font-weight: 700; line-height: 1.5; background: #1e293b; color: #fff; white-space: nowrap; }
+.bm-t .sl { display: table; }
+.dark .sl { background: #e2e8f0; color: #0f172a; }
+.sf { margin: .75rem 0; padding: .7rem .9rem; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px #e2e8f0; }
+.dark .sf { background: #0f172a; box-shadow: 0 0 0 1px #1e293b; }
+.sf summary { cursor: pointer; font-weight: 700; }
+.sf-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: .4rem; margin: .75rem 0 .5rem; }
+.sf-g > * { height: 40px; display: grid; place-items: center; border-radius: 10px; font-size: .9rem; font-weight: 700; }
+.sf-g button { border: 0; cursor: pointer; background: hsl(var(--h) 75% 86%); color: hsl(var(--h) 75% 22%); }
+.sf-g button.on { background: hsl(var(--h) 75% 30%); color: #fff; }
+.sf-g span { color: #94a3b8; background: rgba(148, 163, 184, .13); font-weight: 500; }
+.bm-n.hit { box-shadow: 0 0 0 5px hsl(var(--h) 80% 55% / .45); }

@@ -481,15 +481,46 @@ function renderBlock(b) {
 /* Brainstorm (mind map) or full text; the choice is remembered. See mindmap.js. */
 const mmH = (c) => ({ lang: S.lang, md, renderBlock, T, accent: accent(c.subj) });
 const nvSeg = () => `<div class="seg my-3" role="group" aria-label="${T('Note style', 'Gaya nota')}"><button data-nv="map" class="${S.nv === 'full' ? '' : 'on'}">🧠 Brainstorm</button><button data-nv="full" class="${S.nv === 'full' ? 'on' : ''}">📖 ${T('Full notes', 'Nota penuh')}</button></div>`;
+/* Find a note by slide number: every slide of the deck is a chip that leads to its section (and box, when known). */
+const slideChip = (a) => a.length ? `<span class="sl">🎞️ ${T('Slide', 'Slaid')} ${MM.range(a)}</span>` : '';
+function slideFinder(c) {
+  const at = {}; const add = (n, x) => { (at[n] = at[n] || []).push(x); };
+  c.sections.forEach((s, si) => {
+    const seen = new Set();
+    MM.build(s).branches.forEach((b, bi) => b.slides.forEach(n => { seen.add(n); add(n, { s, si, bi, t: b.title }); }));
+    MM.slides(s.ref).forEach(n => { if (!seen.has(n)) add(n, { s, si }); });
+  });
+  // the section whose own slide range holds the number comes first (and gives the colour)
+  Object.keys(at).forEach(n => at[n].sort((x, y) => MM.slides(y.s.ref).includes(+n) - MM.slides(x.s.ref).includes(+n)));
+  const max = Math.max(0, ...Object.keys(at).map(Number));
+  const miss = c.sections.filter(s => !MM.slides(s.ref).length).length;
+  if (!max) return { html: `<p class="muted text-sm my-3">🎞️ ${T('No slide numbers recorded for this chapter yet.', 'Nombor slaid belum direkod untuk chapter ini.')}</p>`, wire() {} };
+  return {
+    html: `<details class="sf" ${S.sf ? 'open' : ''}><summary>🎞️ ${T('Find by slide number', 'Cari ikut nombor slaid')}</summary>
+      <div class="sf-g">${Array.from({ length: max }, (_, i) => i + 1).map(n => at[n] ? `<button type="button" data-sl="${n}" style="--h:${at[n][0].si * 47 % 360}">${n}</button>` : `<span>${n}</span>`).join('')}</div>
+      <p class="muted text-xs">${T('Same colour = same section. Grey = no note recorded for that slide.', 'Warna sama = seksyen sama. Kelabu = tiada nota direkod untuk slaid itu.')}${miss ? ' ' + T(`${miss} section(s) have no slide number.`, `${miss} seksyen tiada nombor slaid.`) : ''}</p>
+      <div id="sfr" class="list"></div></details>`,
+    wire(v) {
+      const d = v.querySelector('.sf'); d.ontoggle = () => { S.sf = d.open; save(); };
+      d.querySelectorAll('[data-sl]').forEach(b => { b.onclick = () => {
+        d.querySelectorAll('.on').forEach(x => x.classList.remove('on')); b.classList.add('on');
+        const nm = (o) => md(S.lang === 'ms' ? o.ms : o.en);
+        $('#sfr').innerHTML = at[b.dataset.sl].map(x => `<a class="item" href="#/notes/${encodeURIComponent(x.s.id)}${x.t ? '/' + x.bi : ''}"><span class="ico">${x.s.icon}</span><span class="grow"><b>${nm(x.t || x.s.title)}</b><small class="muted">${T('Slide', 'Slaid')} ${b.dataset.sl} · ${x.si + 1}. ${nm(x.s.title)}</small></span><span>→</span></a>`).join('');
+        $('#sfr').scrollIntoView({ block: 'nearest' });
+      }; });
+    }
+  };
+}
 const wireNv = (v) => v.querySelectorAll('[data-nv]').forEach(b => { b.onclick = () => { S.nv = b.dataset.nv; save(); render(); }; });
 routes.notes = function (v, a) {
   const c = curCh(), map = S.nv !== 'full';
   if (!a[0]) {
-    v.innerHTML = `<h1>${u('notes')}</h1><p class="muted">${esc(c.subj.code)}${c.standard ? ' · ' + esc(c.standard) : ''} · ${S.lang === 'en' ? 'tap a section' : 'pilih seksyen'}</p>${nvSeg()}
+    const sf = slideFinder(c);
+    v.innerHTML = `<h1>${u('notes')}</h1><p class="muted">${esc(c.subj.code)}${c.standard ? ' · ' + esc(c.standard) : ''} · ${S.lang === 'en' ? 'tap a section' : 'pilih seksyen'}</p>${nvSeg()}${sf.html}
     ${map ? '<div id="mm"></div>' : ''}
     <div class="list ${map ? 'hidden' : ''}">${c.sections.map((s, i) => `<a class="item" href="#/notes/${encodeURIComponent(s.id)}"><span class="ico">${s.icon}</span><span class="grow"><b>${i + 1}. ${esc(S.lang === 'ms' ? s.title.ms : s.title.en)}</b>${S.lang === 'dual' ? `<small class="muted">${esc(s.title.ms)}</small>` : ''}${s.ref ? `<small class="muted">${esc(s.ref)}</small>` : ''}</span><span class="tick">${S.read[s.id] ? '✓' : ''}</span></a>`).join('')}</div>
     <input class="search" id="ns" type="search" placeholder="${S.lang === 'en' ? 'Search notes…' : 'Cari nota…'}"><div id="nres"></div>`;
-    wireNv(v);
+    wireNv(v); sf.wire(v);
     if (map) {
       const m = MM.chapterModel(c); m.branches.forEach(b => { b.done = S.read[b.id]; });
       $('#mm').innerHTML = MM.html(m, { icon: '🧠', title: c.title }, mmH(c)); MM.mount($('#mm'), m, mmH(c));
@@ -504,11 +535,11 @@ routes.notes = function (v, a) {
   const i = c.sections.findIndex(s => s.id === a[0]); const s = c.sections[i]; if (!s) return go('/notes');
   const prev = c.sections[i - 1], next = c.sections[i + 1];
   v.innerHTML = `<a class="back" href="#/notes">← ${u('notes')}</a>
-  <div class="eyebrow">${i + 1} / ${c.sections.length}${s.ref ? ' · ' + esc(s.ref) : ''}</div>
+  <div class="eyebrow">${i + 1} / ${c.sections.length}${s.ref ? ' · ' + esc(s.ref) : ''}</div>${slideChip(MM.slides(s.ref))}
   <h1>${s.icon} ${B(s.title, 'span')}</h1>
   ${s.big ? `<div class="big">${B(s.big)}</div>` : ''}
   ${nvSeg()}
-  ${map ? '<div id="mm"></div>' : s.blocks.map(renderBlock).join('')}
+  ${map ? '<div id="mm"></div>' : s.blocks.map(b => (b.s ? slideChip(MM.ofBlock(b)) : '') + renderBlock(b)).join('')}
   <div class="actions">
     <button class="btn ${S.read[s.id] ? 'ghost' : ''}" id="rd">${S.read[s.id] ? '✓ ' + u('read') : u('mark')}</button>
     <a class="btn ghost" href="#/quiz/run/${encodeURIComponent(s.id)}">${u('quiz')} →</a>
@@ -516,6 +547,7 @@ routes.notes = function (v, a) {
   <div class="pager">${prev ? `<a href="#/notes/${encodeURIComponent(prev.id)}">← ${esc(prev.title.en)}</a>` : '<span></span>'}${next ? `<a href="#/notes/${encodeURIComponent(next.id)}">${esc(next.title.en)} →</a>` : '<span></span>'}</div>`;
   wireNv(v);
   if (map) { const m = MM.build(s); $('#mm').innerHTML = MM.html(m, s, mmH(c)); MM.mount($('#mm'), m, mmH(c)); }
+  if (map && a[1]) setTimeout(() => { const n = v.querySelector(`.bm-n[data-i="${+a[1]}"]`); if (n) { n.scrollIntoView({ block: 'center' }); n.classList.add('hit'); } }, 60);
   $('#rd').onclick = () => { S.read[s.id] = !S.read[s.id]; if (S.read[s.id]) bump(1); save(); render(); };
 };
 
