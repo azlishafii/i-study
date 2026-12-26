@@ -49,14 +49,43 @@
      "ms": "(a) Sugeh Sdn Bhd: bilakah perdagangan bermula?"
     },
     {
+     "k": "plan",
+     "en": "One date, with the reason",
+     "ms": "Satu tarikh, dengan sebab",
+     "req": {
+      "en": "Explain when Sugeh Sdn Bhd will be regarded as having commenced trading.",
+      "ms": "Explain when Sugeh Sdn Bhd will be regarded as having commenced trading."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "Explain when",
+        "ms": "Explain when"
+       },
+       "en": "A date plus the reason",
+       "ms": "Tarikh berserta sebab"
+      }
+     ],
+     "list": {
+      "en": [
+       "Commencement = first business activity, not preparation",
+       "Manufacturer: raw materials received, machinery in place"
+      ],
+      "ms": [
+       "Mula = aktiviti perniagaan pertama, bukan persediaan",
+       "Pengilang: bahan mentah diterima, mesin sedia"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Sugeh Sdn Bhd (SSB), a ==1|newly formed== Malaysian tax resident company, closes accounts annually on 31 December. SSB acquired a piece of land to construct a factory building for the ==2|manufacture of refrigeration products==. Relevant details are provided below:<br>18 February 2023: Date of incorporation<br>26 May 2023: ==3|Land acquired==<br>11 August 2023: Agreement signed for construction of factory building<br>24 October 2024: Construction of factory building was ==4|completed and ready for use==<br>1 December 2024: ==5|First batch of raw materials received==<br>12 January 2025: ==6|First sale of products==",
      "ms": "**Soalan**<br>Sugeh Sdn Bhd (SSB), a ==1|newly formed== Malaysian tax resident company, closes accounts annually on 31 December. SSB acquired a piece of land to construct a factory building for the ==2|manufacture of refrigeration products==. Relevant details are provided below:<br>18 February 2023: Date of incorporation<br>26 May 2023: ==3|Land acquired==<br>11 August 2023: Agreement signed for construction of factory building<br>24 October 2024: Construction of factory building was ==4|completed and ready for use==<br>1 December 2024: ==5|First batch of raw materials received==<br>12 January 2025: ==6|First sale of products=="
     },
     {
      "k": "ex",
-     "en": "**Required**<br>==7|Explain when== Sugeh Sdn Bhd will be regarded as having commenced trading.",
-     "ms": "**Diperlukan**<br>==7|Explain when== Sugeh Sdn Bhd will be regarded as having commenced trading."
+     "en": "**Required**<br>Explain when Sugeh Sdn Bhd will be regarded as having commenced trading.",
+     "ms": "**Diperlukan**<br>Explain when Sugeh Sdn Bhd will be regarded as having commenced trading."
     },
     {
      "k": "coach",
@@ -108,14 +137,6 @@
        },
        "en": "Too late: trading had already begun",
        "ms": "Terlalu lewat: perniagaan sudah bermula"
-      },
-      {
-       "q": {
-        "en": "Explain when",
-        "ms": "Explain when"
-       },
-       "en": "A date plus the reason",
-       "ms": "Tarikh berserta sebab"
       }
      ],
      "steps": {
@@ -271,14 +292,45 @@
      "ms": "(b) Lazat Sdn Bhd: tempoh asas"
     },
     {
+     "k": "plan",
+     "en": "A basis period for every YA from 2020 to 2025",
+     "ms": "Tempoh asas bagi setiap YA dari 2020 hingga 2025",
+     "req": {
+      "en": "Determine the basis period for all the relevant years of assessment until year of assessment 2025.",
+      "ms": "Determine the basis period for all the relevant years of assessment until year of assessment 2025."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "all the relevant years",
+        "ms": "all the relevant years"
+       },
+       "en": "From YA2020 to YA2025, with none skipped",
+       "ms": "Dari YA2020 hingga YA2025, tanpa tertinggal"
+      }
+     ],
+     "list": {
+      "en": [
+       "First accounts rule",
+       "Two accounts in one YA: combine with the next",
+       "Failure year: divide by two"
+      ],
+      "ms": [
+       "Peraturan akaun pertama",
+       "Dua akaun dalam satu YA: gabung dengan berikutnya",
+       "Tahun gagal: bahagi dua"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Lazat Sdn. Bhd. ==1|commenced business on 1 July 2020== and prepare its ==2|first set of accounts to 31 March 2021==. The company decided to change its accounting period to end on 31 December annually. Later, after the appointment of the new Chairman and Board of Directors in 2024, the company again change its accounting period to 31 October annually. The following information pertaining to the accounting periods:<br>Year of assessment 2021: 1/7/2020 – 31/3/2021<br>Year of assessment 2022: 1/4/2021 – 31/3/2022<br>==3|Year of assessment 2022: 1/4/2022 – 31/12/2022==<br>Year of assessment 2023: 1/1/2023 – 31/12/2023<br>Year of assessment 2025: ==4|1/1/2024 – 31/10/2025==",
      "ms": "**Soalan**<br>Lazat Sdn. Bhd. ==1|commenced business on 1 July 2020== and prepare its ==2|first set of accounts to 31 March 2021==. The company decided to change its accounting period to end on 31 December annually. Later, after the appointment of the new Chairman and Board of Directors in 2024, the company again change its accounting period to 31 October annually. The following information pertaining to the accounting periods:<br>Year of assessment 2021: 1/7/2020 – 31/3/2021<br>Year of assessment 2022: 1/4/2021 – 31/3/2022<br>==3|Year of assessment 2022: 1/4/2022 – 31/12/2022==<br>Year of assessment 2023: 1/1/2023 – 31/12/2023<br>Year of assessment 2025: ==4|1/1/2024 – 31/10/2025=="
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Determine the basis period for ==5|all the relevant years== of assessment until year of assessment 2025.",
-     "ms": "**Diperlukan**<br>Determine the basis period for ==5|all the relevant years== of assessment until year of assessment 2025."
+     "en": "**Required**<br>Determine the basis period for all the relevant years of assessment until year of assessment 2025.",
+     "ms": "**Diperlukan**<br>Determine the basis period for all the relevant years of assessment until year of assessment 2025."
     },
     {
      "k": "coach",
@@ -314,14 +366,6 @@
        },
        "en": "22 months and nothing closes in 2024: failure year",
        "ms": "22 bulan dan tiada akaun tutup pada 2024: tahun gagal"
-      },
-      {
-       "q": {
-        "en": "all the relevant years",
-        "ms": "all the relevant years"
-       },
-       "en": "From YA2020 to YA2025, with none skipped",
-       "ms": "Dari YA2020 hingga YA2025, tanpa tertinggal"
       }
      ],
      "steps": {
@@ -476,14 +520,47 @@
      "ms": "Glory Sdn Bhd (YA2025): perbelanjaan layak dan IBA"
     },
     {
+     "k": "plan",
+     "en": "First the QBE, then IA and AA for one year",
+     "ms": "Mula-mula QBE, kemudian IA dan AA bagi satu tahun",
+     "req": {
+      "en": "Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)",
+      "ms": "Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)"
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "7 marks",
+        "ms": "7 marks"
+       },
+       "en": "About seven ticks: five cost items, then IA and AA",
+       "ms": "Kira-kira tujuh tanda: lima item kos, kemudian IA dan AA"
+      }
+     ],
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Glory Sdn Bhd (GSB), a Malaysian tax resident manufacturing company, constructed its second factory building and a warehouse, as part of its expansion plans during the year of assessment 2025. GSB closes its accounts annually on 31 December. Details of the costs incurred in relation to the buildings which were ==1|completed and put into business use== by GSB during the year, are as follows:<br>Land: RM560,000<br>==2|Stamp duty on land acquired==: RM10,000<br>==3|Demolition of an existing car showroom== building on the land: RM410,000<br>Cost of construction of the factory building: RM6,300,000<br>Cost of construction of the warehouse ==4|within the company’s curtilage==: RM360,000 (Note: The warehouse is ==5|20% of the total area== constructed)",
      "ms": "**Soalan**<br>Glory Sdn Bhd (GSB), a Malaysian tax resident manufacturing company, constructed its second factory building and a warehouse, as part of its expansion plans during the year of assessment 2025. GSB closes its accounts annually on 31 December. Details of the costs incurred in relation to the buildings which were ==1|completed and put into business use== by GSB during the year, are as follows:<br>Land: RM560,000<br>==2|Stamp duty on land acquired==: RM10,000<br>==3|Demolition of an existing car showroom== building on the land: RM410,000<br>Cost of construction of the factory building: RM6,300,000<br>Cost of construction of the warehouse ==4|within the company’s curtilage==: RM360,000 (Note: The warehouse is ==5|20% of the total area== constructed)"
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (==6|7 marks==)",
-     "ms": "**Diperlukan**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (==6|7 marks==)"
+     "en": "**Required**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)",
+     "ms": "**Diperlukan**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)"
     },
     {
      "k": "coach",
@@ -527,14 +604,6 @@
        },
        "en": "A trap: the 10% rule is for non-industrial parts only",
        "ms": "Perangkap: peraturan 10% hanya untuk bahagian bukan industri"
-      },
-      {
-       "q": {
-        "en": "7 marks",
-        "ms": "7 marks"
-       },
-       "en": "About seven ticks: five cost items, then IA and AA",
-       "ms": "Kira-kira tujuh tanda: lima item kos, kemudian IA dan AA"
       }
      ],
      "steps": {
@@ -802,14 +871,55 @@
      "ms": "Choco Farm: pejabat estet RM120,000"
     },
     {
+     "k": "plan",
+     "en": "Four YAs × two companies, in two versions",
+     "ms": "Empat YA × dua syarikat, dalam dua versi",
+     "req": {
+      "en": "Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)",
+      "ms": "Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)"
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "each of the years of assessment 2024 to 2027 by both",
+        "ms": "each of the years of assessment 2024 to 2027 by both"
+       },
+       "en": "Four YAs × two companies: do not skip the buyer",
+       "ms": "Empat YA × dua syarikat: jangan tinggalkan pembeli"
+      },
+      {
+       "q": {
+        "en": "made no election",
+        "ms": "made no election"
+       },
+       "en": "Two versions of the seller’s answer",
+       "ms": "Dua versi jawapan penjual"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Choco Farm Sdn. Bhd. operates an agriculture business producing cocoa and makes up its accounts to ==1|31 December each year==. In June 2024, Choco Farm constructed an ==2|estate office building for RM120,000== and it was ==3|used during the basis period for the year of assessment 2024==. ==4|On 31 March 2026==, Choco Farm disposed of the estate office to Sweet Farm Sdn. Bhd. for ==5|RM88,000==.",
      "ms": "**Soalan**<br>Choco Farm Sdn. Bhd. operates an agriculture business producing cocoa and makes up its accounts to ==1|31 December each year==. In June 2024, Choco Farm constructed an ==2|estate office building for RM120,000== and it was ==3|used during the basis period for the year of assessment 2024==. ==4|On 31 March 2026==, Choco Farm disposed of the estate office to Sweet Farm Sdn. Bhd. for ==5|RM88,000==."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in ==6|each of the years of assessment 2024 to 2027 by both== Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) ==7|made no election== under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)",
-     "ms": "**Diperlukan**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in ==6|each of the years of assessment 2024 to 2027 by both== Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) ==7|made no election== under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)"
+     "en": "**Required**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)",
+     "ms": "**Diperlukan**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)"
     },
     {
      "k": "coach",
@@ -853,22 +963,6 @@
        },
        "en": "Ignore the price",
        "ms": "Abaikan harga"
-      },
-      {
-       "q": {
-        "en": "each of the years of assessment 2024 to 2027 by both",
-        "ms": "each of the years of assessment 2024 to 2027 by both"
-       },
-       "en": "Four YAs × two companies: do not skip the buyer",
-       "ms": "Empat YA × dua syarikat: jangan tinggalkan pembeli"
-      },
-      {
-       "q": {
-        "en": "made no election",
-        "ms": "made no election"
-       },
-       "en": "Two versions of the seller’s answer",
-       "ms": "Dua versi jawapan penjual"
       }
      ],
      "steps": {

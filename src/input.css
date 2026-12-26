@@ -282,3 +282,30 @@ mark.hl sup { margin-left: .15em; font-size: .68em; font-weight: 800; color: #9a
 .coach .co-a li::before { content: '✓'; background: #6d28d9; }
 .coach small { display: block; opacity: .75; font-size: .84em; }
 .coach .co-c mark { font-weight: 700; margin-right: .3rem; }
+
+/* Step 1 green = the question; step 2 yellow = the case; step 3 = the answer */
+mark.hl.ask { background: #86efac; } mark.hl.ask sup { color: #14532d; }
+.coach.plan { border-color: #22c55e; background: #f3fdf6; }
+.coach.s3 { border-color: #a78bfa; background: #faf8ff; }
+.dark .coach.plan { background: #0d1c13; border-color: #15803d; }
+.dark .coach.s3 { background: #171327; border-color: #6d28d9; }
+.st { display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; margin-right: .3rem; border-radius: 9px; color: #fff; background: #15803d; }
+.st2 { background: #a16207; } .st3 { background: #6d28d9; }
+.ask-q { margin: 0 0 .5rem; padding: .7rem .9rem; border-radius: 12px; background: #fff; line-height: 1.65; }
+.dark .ask-q { background: #0f172a; }
+.coach .co-q li::before { content: attr(data-l); background: #15803d; }
+.coach .co-l li::before { content: '–'; background: none; color: #15803d; width: .8rem; }
+.dark .coach .co-l li::before { color: #86efac; }
+.coach .co-l li { padding: .2rem 0; }
+.coach .want { margin: .7rem 0 0; }
+.flow3 { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .7rem; margin-bottom: 1rem; font-weight: 700; }
+.flow3 i { font-style: normal; opacity: .5; }
+.ans.short { min-height: 6rem; }
+.coach details > summary { cursor: pointer; font-weight: 700; padding: .5rem 0; }
+.tap { cursor: pointer; }
+.tap.picked, .tap.picked > td, .tap.picked > th { background: #fde047 !important; color: #1c1917 !important; }
+.tap.picked * { color: #1c1917 !important; }
+#art li, #art li::before { counter-increment: none; }
+#art ul > li, #art ol > li { display: list-item; list-style: disc; margin-left: 1.2rem; }
+#art li::before { content: none; }
+.coach .picks li { padding: .2rem 0; } .coach .picks li::before { content: none; }

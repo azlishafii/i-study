@@ -304,6 +304,21 @@
      "ms": "A. Perbezaan sementara boleh dicukai → DTL"
     },
     {
+     "k": "plan",
+     "en": "Deferred tax and current tax",
+     "ms": "Cukai tertunda dan cukai semasa",
+     "list": {
+      "en": [
+       "CA − tax base = temporary difference",
+       "Asset with CA above TB: DTL"
+      ],
+      "ms": [
+       "CA − asas cukai = perbezaan sementara",
+       "Aset dengan CA melebihi TB: DTL"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "A machine costs RM100,000. ==1|Accounting depreciation is RM20,000== a year. Capital allowances (tax depreciation) ==2|in year 1 are RM40,000==. ==3|Profit before tax is RM200,000==, with ==4|no other differences==.",
      "ms": "Mesin kos RM100,000. ==1|Susut nilai perakaunan RM20,000== setahun. Elaun modal (susut nilai cukai) ==2|tahun 1 ialah RM40,000==. ==3|Untung sebelum cukai RM200,000==, ==4|tiada perbezaan lain==."
@@ -470,6 +485,19 @@
      "ms": "B. Perbezaan sementara boleh ditolak → DTA"
     },
     {
+     "k": "plan",
+     "en": "The deferred tax on a provision",
+     "ms": "Cukai tertunda atas peruntukan",
+     "list": {
+      "en": [
+       "Liability with CA above TB: DTA"
+      ],
+      "ms": [
+       "Liabiliti dengan CA melebihi TB: DTA"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "A ==1|RM50,000 warranty provision== is expensed this year but is tax-deductible ==2|only when paid==.",
      "ms": "==1|Peruntukan waranti RM50,000== dibelanjakan tahun ini tetapi boleh ditolak cukai ==2|hanya apabila dibayar==."
@@ -620,6 +648,19 @@
      "ms": "Tambahan: di Malaysia, kerugian perniagaan tidak digunakan biasanya dibawa ke hadapan (bukan ke belakang), tertakluk kepada had masa dalam Akta Cukai Pendapatan. Semak had semasa dengan pensyarah."
     },
     {
+     "k": "plan",
+     "en": "The DTA on a tax loss",
+     "ms": "DTA atas kerugian cukai",
+     "list": {
+      "en": [
+       "Loss × rate, if profit is probable"
+      ],
+      "ms": [
+       "Kerugian × kadar, jika untung berkemungkinan"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "Practice (own numbers): ==1|tax loss RM100,000==; rate 24%; ==2|future profits are probable==.",
      "ms": "Latihan (nombor sendiri): ==1|kerugian cukai RM100,000==; kadar 24%; ==2|untung masa depan berkemungkinan besar==."
@@ -707,6 +748,19 @@
       "**Cukai:** pemisahan mewujudkan **perbezaan sementara** antara **amaun dibawa komponen liabiliti** dan **asas cukai**nya: ini ada kesan cukai tertunda.",
       "**Asas cukai liabiliti = Amaun dibawa − Amaun boleh ditolak masa depan + Amaun boleh dicukai masa depan.**"
      ]
+    },
+    {
+     "k": "plan",
+     "en": "The DTL, and where it is charged",
+     "ms": "DTL, dan ke mana ia dicaj",
+     "list": {
+      "en": [
+       "Equity component: tax goes to equity"
+      ],
+      "ms": [
+       "Komponen ekuiti: cukai ke ekuiti"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -846,6 +900,19 @@
      ]
     },
     {
+     "k": "plan",
+     "en": "The change in the DTL and its journal",
+     "ms": "Perubahan DTL dan jurnalnya",
+     "list": {
+      "en": [
+       "New balance = difference × new rate"
+      ],
+      "ms": [
+       "Baki baharu = perbezaan × kadar baharu"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "Practice (own numbers): DTL RM4,800 (==1|temporary difference RM20,000== at 24%). The ==2|enacted rate falls to 22%==.",
      "ms": "Latihan (nombor sendiri): DTL RM4,800 (==1|perbezaan sementara RM20,000== pada 24%). ==2|Kadar dikuatkuasakan jatuh kepada 22%==."
@@ -915,6 +982,19 @@
       "**Jumlah amaun boleh dicukai masa depan × kadar cukai masa depan** = baki **liabiliti cukai tertunda**.",
       "**Jumlah amaun boleh ditolak masa depan × kadar cukai masa depan** = baki **aset cukai tertunda**."
      ]
+    },
+    {
+     "k": "plan",
+     "en": "DTL, DTA, and the net figure",
+     "ms": "DTL, DTA, dan angka bersih",
+     "list": {
+      "en": [
+       "Taxable → DTL, deductible → DTA"
+      ],
+      "ms": [
+       "Boleh dicukai → DTL, boleh ditolak → DTA"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -1050,6 +1130,19 @@
       "Iktiraf cukai tertunda atas **untung dalam kumpulan belum direalisasi**: atas beza antara **amaun dibawa** inventori (selepas menghapus untung) dan **asas cukai**nya (kos kepada syarikat pembeli).",
       "**Kerumitan:** syarikat kumpulan mungkin membayar cukai pada **kadar berbeza**; kadar dan asas cukai mesti konsisten (guna kadar pembeli)."
      ]
+    },
+    {
+     "k": "plan",
+     "en": "The deferred tax on unrealised profit",
+     "ms": "Cukai tertunda atas untung belum direalisasi",
+     "list": {
+      "en": [
+       "Use the buyer’s tax rate"
+      ],
+      "ms": [
+       "Guna kadar cukai pembeli"
+      ]
+     }
     },
     {
      "k": "ex",

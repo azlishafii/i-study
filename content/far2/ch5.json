@@ -323,9 +323,32 @@
    "ref": "Slides 10–12",
    "blocks": [
     {
+     "k": "plan",
+     "en": "In scope or not, for each activity, with reasons",
+     "ms": "Dalam skop atau tidak, bagi setiap aktiviti, dengan sebab",
+     "keys": [
+      {
+       "q": {
+        "en": "Explain whether",
+        "ms": "Terangkan sama ada"
+       },
+       "en": "Judge each activity separately",
+       "ms": "Nilai setiap aktiviti secara berasingan"
+      }
+     ],
+     "list": {
+      "en": [
+       "MFRS 141 up to harvest, then MFRS 102"
+      ],
+      "ms": [
+       "MFRS 141 hingga tuaian, kemudian MFRS 102"
+      ]
+     }
+    },
+    {
      "k": "ex",
-     "en": "Denai Agro Farm ==1|raises 2,000 sheep== in Kuala Selangor, ==2|slaughters them== at its abattoirs and ==3|sells the carcasses== to local markets. ==4|Explain whether== the activities are within the scope of MFRS 141.",
-     "ms": "Denai Agro Farm ==1|membela 2,000 biri-biri== di Kuala Selangor, ==2|menyembelihnya== di rumah sembelih sendiri dan ==3|jual bangkai== ke pasar tempatan. ==4|Terangkan sama ada== aktiviti ini dalam skop MFRS 141."
+     "en": "Denai Agro Farm ==1|raises 2,000 sheep== in Kuala Selangor, ==2|slaughters them== at its abattoirs and ==3|sells the carcasses== to local markets. Explain whether the activities are within the scope of MFRS 141.",
+     "ms": "Denai Agro Farm ==1|membela 2,000 biri-biri== di Kuala Selangor, ==2|menyembelihnya== di rumah sembelih sendiri dan ==3|jual bangkai== ke pasar tempatan. Terangkan sama ada aktiviti ini dalam skop MFRS 141."
     },
     {
      "k": "coach",
@@ -353,14 +376,6 @@
        },
        "en": "Agricultural produce, then MFRS 102",
        "ms": "Hasil pertanian, kemudian MFRS 102"
-      },
-      {
-       "q": {
-        "en": "Explain whether",
-        "ms": "Terangkan sama ada"
-       },
-       "en": "Judge each activity separately",
-       "ms": "Nilai setiap aktiviti secara berasingan"
       }
      ],
      "steps": {
@@ -657,6 +672,21 @@
      "k": "note",
      "en": "Numbers below are invented for practice (the slides give none). Try the same numbers in the Calculator tool.",
      "ms": "Nombor di bawah direka untuk latihan (slide tiada nombor). Cuba nombor sama dalam alat Kalkulator."
+    },
+    {
+     "k": "plan",
+     "en": "Three measurements and their journals",
+     "ms": "Tiga pengukuran dan jurnalnya",
+     "list": {
+      "en": [
+       "FVLCTS = fair value − costs to sell",
+       "Every change to P/L"
+      ],
+      "ms": [
+       "FVLCTS = nilai saksama − kos menjual",
+       "Setiap perubahan ke P/L"
+      ]
+     }
     },
     {
      "k": "ex",

@@ -35,7 +35,9 @@ In the question text (or a table cell) write a clue as `==1|first set of account
 
 `{"k":"coach","clues":[{"q":{"en":"the clue","ms":"..."},"en":"what it means","ms":"..."}],"steps":{"en":[],"ms":[]},"score":{"en":[],"ms":[]}}`
 
-`steps` = how to answer, `score` = how to get full marks. Without `clues` the block is a general reading guide.
+Put a `plan` block *before* the question, so that the requirement is read first (step 1): `{"k":"plan","en":"what the question wants","ms":"...","req":{"en":"the Required text","ms":"..."},"keys":[{"q":{},"en":"","ms":""}],"list":{"en":["short recall list"],"ms":[]}}`. Command words (define, explain, compute…) in `req` and in essay questions are found and explained by `ask.js`; `keys` adds other green phrases.
+
+`steps` = how to answer, `score` = how to get full marks. `"gen":1` makes it the general guide at the top of a set.
 
 ### Slide numbers
 

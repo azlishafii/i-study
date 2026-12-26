@@ -243,9 +243,34 @@
    "ref": "Slides 7–9 (textbook Example 1.5)",
    "blocks": [
     {
+     "k": "plan",
+     "en": "One figure: the cost to capitalise",
+     "ms": "Satu angka: kos untuk dipermodalkan",
+     "keys": [
+      {
+       "q": {
+        "en": "Determine the cost to capitalise",
+        "ms": "Tentukan kos untuk dikapitalkan"
+       },
+       "en": "One final figure is needed",
+       "ms": "Satu angka akhir diperlukan"
+      }
+     ],
+     "list": {
+      "en": [
+       "In: direct costs, technical overheads, borrowing cost",
+       "Out: admin overheads, abnormal waste, internal profit"
+      ],
+      "ms": [
+       "Masuk: kos langsung, overhed teknikal, kos pinjaman",
+       "Keluar: overhed pentadbiran, pembaziran luar biasa, untung dalaman"
+      ]
+     }
+    },
+    {
      "k": "ex",
-     "en": "A storage company built a small building. Costs: contractors RM300,000; direct materials and labour RM50,000; technical overheads RM12,000; ==1|general admin overheads RM8,000==; ==2|interest on construction financing RM3,000== (total RM373,000). The company bought RM50,000 of materials but ==3|only RM48,000 was used==; a disease disrupted foreign labour ==4|costing a further RM15,000==. ==5|Determine the cost to capitalise==.",
-     "ms": "Syarikat penyimpanan membina sebuah bangunan kecil. Kos: kontraktor RM300,000; bahan dan buruh langsung RM50,000; overhed teknikal RM12,000; ==1|overhed pentadbiran am RM8,000==; ==2|faedah pembiayaan pembinaan RM3,000== (jumlah RM373,000). Syarikat beli bahan RM50,000 tetapi ==3|hanya RM48,000 digunakan==; penyakit mengganggu buruh asing dengan ==4|kos tambahan RM15,000==. ==5|Tentukan kos untuk dikapitalkan==."
+     "en": "A storage company built a small building. Costs: contractors RM300,000; direct materials and labour RM50,000; technical overheads RM12,000; ==1|general admin overheads RM8,000==; ==2|interest on construction financing RM3,000== (total RM373,000). The company bought RM50,000 of materials but ==3|only RM48,000 was used==; a disease disrupted foreign labour ==4|costing a further RM15,000==. Determine the cost to capitalise.",
+     "ms": "Syarikat penyimpanan membina sebuah bangunan kecil. Kos: kontraktor RM300,000; bahan dan buruh langsung RM50,000; overhed teknikal RM12,000; ==1|overhed pentadbiran am RM8,000==; ==2|faedah pembiayaan pembinaan RM3,000== (jumlah RM373,000). Syarikat beli bahan RM50,000 tetapi ==3|hanya RM48,000 digunakan==; penyakit mengganggu buruh asing dengan ==4|kos tambahan RM15,000==. Tentukan kos untuk dikapitalkan."
     },
     {
      "k": "coach",
@@ -281,14 +306,6 @@
        },
        "en": "Abnormal inefficiency: take out",
        "ms": "Ketidakcekapan luar biasa: keluarkan"
-      },
-      {
-       "q": {
-        "en": "Determine the cost to capitalise",
-        "ms": "Tentukan kos untuk dikapitalkan"
-       },
-       "en": "One final figure is needed",
-       "ms": "Satu angka akhir diperlukan"
       }
      ],
      "steps": {
@@ -430,6 +447,23 @@
       "Kadar pengkapitalan (untuk pinjaman am: kadar purata wajaran) **tidak boleh menyebabkan faedah dikapitalkan melebihi faedah sebenar**.",
       "Tujuan: jangan lebihkan aset atau kurangkan liabiliti (berhemat)."
      ]
+    },
+    {
+     "k": "plan",
+     "en": "Interest capitalised, for two years",
+     "ms": "Faedah dipermodalkan, bagi dua tahun",
+     "list": {
+      "en": [
+       "Start and stop dates",
+       "Weighted-average spending",
+       "Specific loan first, then the average rate"
+      ],
+      "ms": [
+       "Tarikh mula dan tamat",
+       "Belanja purata berwajaran",
+       "Pinjaman khusus dahulu, kemudian kadar purata"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -604,6 +638,21 @@
       "Kos aset yang diperoleh melalui pertukaran = **nilai saksama aset yang diserahkan**, kecuali nilai saksama aset yang diterima lebih jelas.",
       "**Pertimbangan** diperlukan (cth sama ada pertukaran mempunyai substansi komersial)."
      ]
+    },
+    {
+     "k": "plan",
+     "en": "A yes/no with a reason, a cost, and a journal",
+     "ms": "Ya/tidak dengan sebab, satu kos, dan satu jurnal",
+     "list": {
+      "en": [
+       "Commercial substance = cash flows change",
+       "New cost = fair value given up + cash paid"
+      ],
+      "ms": [
+       "Substansi komersial = aliran tunai berubah",
+       "Kos baharu = nilai saksama diserah + tunai dibayar"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -797,6 +846,21 @@
      ]
     },
     {
+     "k": "plan",
+     "en": "A journal, then a carrying value",
+     "ms": "Satu jurnal, kemudian nilai dibawa",
+     "list": {
+      "en": [
+       "Cost − depreciation − impairment",
+       "Cost model: loss to P/L"
+      ],
+      "ms": [
+       "Kos − susut nilai − rosot nilai",
+       "Model kos: kerugian ke P/L"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "Example 1.8: Suave Manufacturing uses the ==1|cost model==. A plant (original cost RM200,000, ==2|accumulated depreciation RM70,000==) has an ==3|impairment loss of RM50,000==. (a) Journal entry. (b) Carrying value after impairment.",
      "ms": "Contoh 1.8: Suave Manufacturing guna ==1|model kos==. Sebuah loji (kos asal RM200,000, ==2|susut nilai terkumpul RM70,000==) ada ==3|kerugian rosot nilai RM50,000==. (a) Jurnal. (b) Nilai dibawa selepas rosot nilai."
@@ -964,6 +1028,21 @@
      "k": "note",
      "en": "Extra (para 39–40): a downward revaluation is set against any existing surplus for that same asset first; the excess goes to profit or loss. A later upward revaluation first reverses a previous P/L loss, then goes to OCI.",
      "ms": "Tambahan (para 39–40): penilaian semula ke bawah ditolak daripada lebihan sedia ada bagi aset yang sama dahulu; lebihan melebihi itu ke untung atau rugi. Penilaian semula ke atas kemudian membalikkan rugi P/L terdahulu dahulu, baki ke OCI."
+    },
+    {
+     "k": "plan",
+     "en": "The surplus and its journal",
+     "ms": "Surplus dan jurnalnya",
+     "list": {
+      "en": [
+       "Fair value − carrying amount",
+       "Upward: OCI"
+      ],
+      "ms": [
+       "Nilai saksama − amaun dibawa",
+       "Naik: OCI"
+      ]
+     }
     },
     {
      "k": "ex",

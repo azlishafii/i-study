@@ -731,6 +731,7 @@
     },
     {
      "k": "coach",
+     "gen": 1,
      "steps": {
       "en": [
        "Mark the **year end** and the date the building was **first used**: together they give the first YA",
@@ -764,6 +765,39 @@
      "k": "h",
      "en": "Q1: Eco Bhd (corrected basis periods)",
      "ms": "Q1: Eco Bhd (tempoh asas dibetulkan)"
+    },
+    {
+     "k": "plan",
+     "en": "IBA for each YA up to 2026, with workings",
+     "ms": "IBA bagi setiap YA hingga 2026, dengan kiraan",
+     "req": {
+      "en": "Compute the industrial building allowances for all relevant years of assessment up to the year of assessment 2026 (Show all relevant workings).",
+      "ms": "Compute the industrial building allowances for all relevant years of assessment up to the year of assessment 2026 (Show all relevant workings)."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "up to the year of assessment 2026",
+        "ms": "up to the year of assessment 2026"
+       },
+       "en": "Two YAs: 2025 and 2026. Stop there",
+       "ms": "Dua YA: 2025 dan 2026. Berhenti di situ"
+      }
+     ],
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -887,8 +921,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Compute the industrial building allowances for all relevant years of assessment ==7|up to the year of assessment 2026== (Show all relevant workings).",
-     "ms": "**Diperlukan**<br>Compute the industrial building allowances for all relevant years of assessment ==7|up to the year of assessment 2026== (Show all relevant workings)."
+     "en": "**Required**<br>Compute the industrial building allowances for all relevant years of assessment up to the year of assessment 2026 (Show all relevant workings).",
+     "ms": "**Diperlukan**<br>Compute the industrial building allowances for all relevant years of assessment up to the year of assessment 2026 (Show all relevant workings)."
     },
     {
      "k": "coach",
@@ -940,14 +974,6 @@
        },
        "en": "20% is non-industrial, above 10%: only 80% qualifies",
        "ms": "20% bukan industri, melebihi 10%: hanya 80% layak"
-      },
-      {
-       "q": {
-        "en": "up to the year of assessment 2026",
-        "ms": "up to the year of assessment 2026"
-       },
-       "en": "Two YAs: 2025 and 2026. Stop there",
-       "ms": "Dua YA: 2025 dan 2026. Berhenti di situ"
       }
      ],
      "steps": {
@@ -996,14 +1022,43 @@
      "ms": "Q2: Mega Sdn Bhd (hasil atau modal)"
     },
     {
+     "k": "plan",
+     "en": "For each of four items: revenue or capital, **and** why",
+     "ms": "Bagi setiap empat item: hasil atau modal, **dan** kenapa",
+     "req": {
+      "en": "State, with reasons, whether the expenditure in (a) to (d) above are revenue or capital in nature.",
+      "ms": "State, with reasons, whether the expenditure in (a) to (d) above are revenue or capital in nature."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "State, with reasons",
+        "ms": "State, with reasons"
+       },
+       "en": "Nature + reason, for four items",
+       "ms": "Jenis + sebab, bagi empat item"
+      }
+     ],
+     "list": {
+      "en": [
+       "Revenue: repair, restores, replaces a part",
+       "Capital: improves, new, replaces the whole"
+      ],
+      "ms": [
+       "Hasil: baiki, pulihkan, ganti sebahagian",
+       "Modal: menambah baik, baharu, ganti keseluruhan"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Mega Sdn Bhd (MSB) owns an ==1|office building== which is used to carry out its business for more than 10 years. For the year of assessment (YA) 2025, MSB carried out the following work to ==2|maintain the building in good condition==:<br>(a) ==3|Replaced broken floor tiles== on every floor of the building<br>(b) Replaced the old zinc roof of the building with a ==4|new improved roof with cooling effects==<br>(c) Replaced old electrical wirings and installed new wirings in one of the floors of the building ==5|for safety reasons==<br>(d) Replaced ==6|faulty parts== of a generator to continue using the asset",
      "ms": "**Soalan**<br>Mega Sdn Bhd (MSB) owns an ==1|office building== which is used to carry out its business for more than 10 years. For the year of assessment (YA) 2025, MSB carried out the following work to ==2|maintain the building in good condition==:<br>(a) ==3|Replaced broken floor tiles== on every floor of the building<br>(b) Replaced the old zinc roof of the building with a ==4|new improved roof with cooling effects==<br>(c) Replaced old electrical wirings and installed new wirings in one of the floors of the building ==5|for safety reasons==<br>(d) Replaced ==6|faulty parts== of a generator to continue using the asset"
     },
     {
      "k": "ex",
-     "en": "**Required**<br>==7|State, with reasons==, whether the expenditure in (a) to (d) above are revenue or capital in nature.",
-     "ms": "**Diperlukan**<br>==7|State, with reasons==, whether the expenditure in (a) to (d) above are revenue or capital in nature."
+     "en": "**Required**<br>State, with reasons, whether the expenditure in (a) to (d) above are revenue or capital in nature.",
+     "ms": "**Diperlukan**<br>State, with reasons, whether the expenditure in (a) to (d) above are revenue or capital in nature."
     },
     {
      "k": "coach",
@@ -1055,14 +1110,6 @@
        },
        "en": "Part of an asset, not the whole: revenue",
        "ms": "Sebahagian aset, bukan keseluruhan: hasil"
-      },
-      {
-       "q": {
-        "en": "State, with reasons",
-        "ms": "State, with reasons"
-       },
-       "en": "Nature + reason, for four items",
-       "ms": "Jenis + sebab, bagi empat item"
       }
      ],
      "steps": {
@@ -1162,6 +1209,31 @@
      "k": "h",
      "en": "Q3: NusaVera Sdn Bhd (YA2026)",
      "ms": "Q3: NusaVera Sdn Bhd (YA2026)"
+    },
+    {
+     "k": "plan",
+     "en": "One year only: the allowances for YA2026",
+     "ms": "Satu tahun sahaja: elaun bagi YA2026",
+     "req": {
+      "en": "Calculate the relevant industrial building allowances / charges for the year of assessment 2026.",
+      "ms": "Calculate the relevant industrial building allowances / charges for the year of assessment 2026."
+     },
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE",
+       "75% rule for site preparation"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE",
+       "Peraturan 75% bagi penyediaan tapak"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -1367,6 +1439,29 @@
      "k": "h",
      "en": "Q4: Sunrise Bhd and Hikari Sdn Bhd",
      "ms": "Q4: Sunrise Bhd dan Hikari Sdn Bhd"
+    },
+    {
+     "k": "plan",
+     "en": "Numbers for **two** companies, then one short description",
+     "ms": "Angka bagi **dua** syarikat, kemudian satu huraian pendek",
+     "req": {
+      "en": "(i) Calculate the Industrial Building Allowances and Balancing Adjustments for both companies for all the relevant years of assessment up to Year of Assessment 2026.<br>(ii) Describe the building that store raw materials or finished goods, that qualify as an industrial building (within the same curtilage).",
+      "ms": "(i) Calculate the Industrial Building Allowances and Balancing Adjustments for both companies for all the relevant years of assessment up to Year of Assessment 2026.<br>(ii) Describe the building that store raw materials or finished goods, that qualify as an industrial building (within the same curtilage)."
+     },
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -1607,6 +1702,41 @@
      "ms": "Q5: Uni Spa Sdn Bhd (USSB)"
     },
     {
+     "k": "plan",
+     "en": "Allowances for USSB, then one definition",
+     "ms": "Elaun bagi USSB, kemudian satu definisi",
+     "req": {
+      "en": "(i) Calculate the industrial building allowances, balancing allowances / charges (if any) for all relevant years of assessment for USSB.<br>(ii) Explain the meaning of ‘within the same curtilage’ in the context of industrial building.",
+      "ms": "(i) Calculate the industrial building allowances, balancing allowances / charges (if any) for all relevant years of assessment for USSB.<br>(ii) Explain the meaning of ‘within the same curtilage’ in the context of industrial building."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "Explain the meaning",
+        "ms": "Explain the meaning"
+       },
+       "en": "Part (ii) is pure recall: learn the sentence",
+       "ms": "Bahagian (ii) hafalan semata: ingat ayatnya"
+      }
+     ],
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE",
+       "Rented out: the owner must also be the operator"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE",
+       "Disewakan: pemilik mesti juga pengendali"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Uni Spa Sdn. Bhd. (USSB) has been in operation for 5 years. Due to high demand, USSB decided to construct a factory to manufacture its own cosmetic products. In February 2025, USSB purchased a land where an ==1|existing industrial building has been previously located==. The total costs involved were RM3.5million. The factory was completed and ==2|put into operation on 1 June 2025==. USSB closes its accounts on 31 December annually. The breakdown of the total cost of the factory is shown below (RM):",
      "ms": "**Soalan**<br>Uni Spa Sdn. Bhd. (USSB) has been in operation for 5 years. Due to high demand, USSB decided to construct a factory to manufacture its own cosmetic products. In February 2025, USSB purchased a land where an ==1|existing industrial building has been previously located==. The total costs involved were RM3.5million. The factory was completed and ==2|put into operation on 1 June 2025==. USSB closes its accounts on 31 December annually. The breakdown of the total cost of the factory is shown below (RM):"
@@ -1713,8 +1843,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(i) Calculate the industrial building allowances, balancing allowances / charges (if any) for all relevant years of assessment for USSB.<br>(ii) ==9|Explain the meaning== of ‘within the same curtilage’ in the context of industrial building.",
-     "ms": "**Diperlukan**<br>(i) Calculate the industrial building allowances, balancing allowances / charges (if any) for all relevant years of assessment for USSB.<br>(ii) ==9|Explain the meaning== of ‘within the same curtilage’ in the context of industrial building."
+     "en": "**Required**<br>(i) Calculate the industrial building allowances, balancing allowances / charges (if any) for all relevant years of assessment for USSB.<br>(ii) Explain the meaning of ‘within the same curtilage’ in the context of industrial building.",
+     "ms": "**Diperlukan**<br>(i) Calculate the industrial building allowances, balancing allowances / charges (if any) for all relevant years of assessment for USSB.<br>(ii) Explain the meaning of ‘within the same curtilage’ in the context of industrial building."
     },
     {
      "k": "coach",
@@ -1782,14 +1912,6 @@
        },
        "en": "The owner is not the operator: no IBA",
        "ms": "Pemilik bukan pengendali: tiada IBA"
-      },
-      {
-       "q": {
-        "en": "Explain the meaning",
-        "ms": "Explain the meaning"
-       },
-       "en": "Part (ii) is pure recall: learn the sentence",
-       "ms": "Bahagian (ii) hafalan semata: ingat ayatnya"
       }
      ],
      "steps": {
@@ -1836,6 +1958,29 @@
      "k": "h",
      "en": "Q6: Cempedak Bhd and Nangka Bhd",
      "ms": "Q6: Cempedak Bhd dan Nangka Bhd"
+    },
+    {
+     "k": "plan",
+     "en": "Allowances **and** charge, for seller and buyer",
+     "ms": "Elaun **dan** caj, bagi penjual dan pembeli",
+     "req": {
+      "en": "Compute the industrial building allowances and balancing charges (if any) for both companies for all the relevant years of assessment up to the year of assessment 2026.",
+      "ms": "Compute the industrial building allowances and balancing charges (if any) for both companies for all the relevant years of assessment up to the year of assessment 2026."
+     },
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -1946,6 +2091,29 @@
      "k": "h",
      "en": "Q7: Remedy Private Hospital and Care Maternity Home",
      "ms": "Q7: Remedy Private Hospital dan Care Maternity Home"
+    },
+    {
+     "k": "plan",
+     "en": "First the QBE, then the allowances for both companies",
+     "ms": "Mula-mula QBE, kemudian elaun bagi kedua-dua syarikat",
+     "req": {
+      "en": "Determine the qualifying building expenditure and compute the relevant allowances should both Remedy Private Hospital Sdn Bhd and Care Maternity Home Sdn Bhd claim until year of assessment 2026.",
+      "ms": "Determine the qualifying building expenditure and compute the relevant allowances should both Remedy Private Hospital Sdn Bhd and Care Maternity Home Sdn Bhd claim until year of assessment 2026."
+     },
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -2127,6 +2295,31 @@
      "k": "h",
      "en": "Q8: Dingin Sdn Bhd",
      "ms": "Q8: Dingin Sdn Bhd"
+    },
+    {
+     "k": "plan",
+     "en": "(a) allowances for YA2025; (b) two statutory incomes for YA2026",
+     "ms": "(a) elaun bagi YA2025; (b) dua pendapatan berkanun bagi YA2026",
+     "req": {
+      "en": "(a) Calculate the capital allowances and industrial building allowances which Dingin Sdn. Bhd. can claim for the year of assessment 2025, and<br>(b) Determine the statutory income for both the air-conditioner business and the electric fan business in the year of assessment 2026.",
+      "ms": "(a) Calculate the capital allowances and industrial building allowances which Dingin Sdn. Bhd. can claim for the year of assessment 2025, and<br>(b) Determine the statutory income for both the air-conditioner business and the electric fan business in the year of assessment 2026."
+     },
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE",
+       "Statutory income = adjusted income − allowances ± balancing adjustment"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE",
+       "Pendapatan berkanun = pendapatan terlaras − elaun ± pelarasan imbangan"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -2421,14 +2614,47 @@
      "ms": "Q9: Sustain Me Manufacturing Industries (SMMI)"
     },
     {
+     "k": "plan",
+     "en": "(a) allowances and charge; (b) eligible or not, with a short reason",
+     "ms": "(a) elaun dan caj; (b) layak atau tidak, dengan sebab pendek",
+     "req": {
+      "en": "(a) Calculate the Industrial Building Allowances / Charges (if any) for all relevant years of assessment for SMMI.<br>(b) Explain briefly whether AESB is eligible to claim for IBA.",
+      "ms": "(a) Calculate the Industrial Building Allowances / Charges (if any) for all relevant years of assessment for SMMI.<br>(b) Explain briefly whether AESB is eligible to claim for IBA."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "Explain briefly whether",
+        "ms": "Explain briefly whether"
+       },
+       "en": "Yes or no first, then the reason",
+       "ms": "Ya atau tidak dahulu, kemudian sebab"
+      }
+     ],
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Sustain Me Manufacturing Industries Sdn. Bhd. (SMMI) with ==1|year ending 30 June annually==, is a company manufacturing wide range of health products, acquired a ==2|piece of land in Bukit Skudai for RM5million== in January 2024.<br>SMMI subsequently constructed a building consist of factory together with office at a cost of RM2,850,000. The total built up area of this building was 275,000 sq ft of which the sales / administration office ==3|occupied 41,250 sq ft==. The whole building was completed and ==4|brought into use in April 2025==. The whole building was ==5|sold for RM3,500,000 in May 2026== to SwiftMove (a freight forwarding company involved in the transportation of goods) which used the whole building as a workshop to service and repair the company’s lorries.<br>In June 2026, SMMI purchased a three storey building in Bukit Perdana for RM3million and ==6|rented it out to Aurora Education Sdn. Bhd.== (AESB). AESB use the building as an educational institution accredited by the Ministry of Education.",
      "ms": "**Soalan**<br>Sustain Me Manufacturing Industries Sdn. Bhd. (SMMI) with ==1|year ending 30 June annually==, is a company manufacturing wide range of health products, acquired a ==2|piece of land in Bukit Skudai for RM5million== in January 2024.<br>SMMI subsequently constructed a building consist of factory together with office at a cost of RM2,850,000. The total built up area of this building was 275,000 sq ft of which the sales / administration office ==3|occupied 41,250 sq ft==. The whole building was completed and ==4|brought into use in April 2025==. The whole building was ==5|sold for RM3,500,000 in May 2026== to SwiftMove (a freight forwarding company involved in the transportation of goods) which used the whole building as a workshop to service and repair the company’s lorries.<br>In June 2026, SMMI purchased a three storey building in Bukit Perdana for RM3million and ==6|rented it out to Aurora Education Sdn. Bhd.== (AESB). AESB use the building as an educational institution accredited by the Ministry of Education."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(a) Calculate the Industrial Building Allowances / Charges (if any) for all relevant years of assessment for SMMI.<br>(b) ==7|Explain briefly whether== AESB is eligible to claim for IBA.",
-     "ms": "**Diperlukan**<br>(a) Calculate the Industrial Building Allowances / Charges (if any) for all relevant years of assessment for SMMI.<br>(b) ==7|Explain briefly whether== AESB is eligible to claim for IBA."
+     "en": "**Required**<br>(a) Calculate the Industrial Building Allowances / Charges (if any) for all relevant years of assessment for SMMI.<br>(b) Explain briefly whether AESB is eligible to claim for IBA.",
+     "ms": "**Diperlukan**<br>(a) Calculate the Industrial Building Allowances / Charges (if any) for all relevant years of assessment for SMMI.<br>(b) Explain briefly whether AESB is eligible to claim for IBA."
     },
     {
      "k": "coach",
@@ -2480,14 +2706,6 @@
        },
        "en": "Owner is not the operator: no IBA for SMMI",
        "ms": "Pemilik bukan pengendali: tiada IBA untuk SMMI"
-      },
-      {
-       "q": {
-        "en": "Explain briefly whether",
-        "ms": "Explain briefly whether"
-       },
-       "en": "Yes or no first, then the reason",
-       "ms": "Ya atau tidak dahulu, kemudian sebab"
       }
      ],
      "steps": {
@@ -2529,6 +2747,29 @@
      "k": "h",
      "en": "Q10: Glory Sdn Bhd (YA2026)",
      "ms": "Q10: Glory Sdn Bhd (YA2026)"
+    },
+    {
+     "k": "plan",
+     "en": "First the QBE, then IA and AA for one year",
+     "ms": "Mula-mula QBE, kemudian IA dan AA bagi satu tahun",
+     "req": {
+      "en": "Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2026.",
+      "ms": "Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2026."
+     },
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -2702,14 +2943,47 @@
      "ms": "Glory Sdn Bhd (YA2025): perbelanjaan layak dan IBA"
     },
     {
+     "k": "plan",
+     "en": "First the QBE, then IA and AA for one year",
+     "ms": "Mula-mula QBE, kemudian IA dan AA bagi satu tahun",
+     "req": {
+      "en": "Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)",
+      "ms": "Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)"
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "7 marks",
+        "ms": "7 marks"
+       },
+       "en": "About seven ticks: five cost items, then IA and AA",
+       "ms": "Kira-kira tujuh tanda: lima item kos, kemudian IA dan AA"
+      }
+     ],
+     "list": {
+      "en": [
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Glory Sdn Bhd (GSB), a Malaysian tax resident manufacturing company, constructed its second factory building and a warehouse, as part of its expansion plans during the year of assessment 2025. GSB closes its accounts annually on 31 December. Details of the costs incurred in relation to the buildings which were ==1|completed and put into business use== by GSB during the year, are as follows:<br>Land: RM560,000<br>==2|Stamp duty on land acquired==: RM10,000<br>==3|Demolition of an existing car showroom== building on the land: RM410,000<br>Cost of construction of the factory building: RM6,300,000<br>Cost of construction of the warehouse ==4|within the company’s curtilage==: RM360,000 (Note: The warehouse is ==5|20% of the total area== constructed)",
      "ms": "**Soalan**<br>Glory Sdn Bhd (GSB), a Malaysian tax resident manufacturing company, constructed its second factory building and a warehouse, as part of its expansion plans during the year of assessment 2025. GSB closes its accounts annually on 31 December. Details of the costs incurred in relation to the buildings which were ==1|completed and put into business use== by GSB during the year, are as follows:<br>Land: RM560,000<br>==2|Stamp duty on land acquired==: RM10,000<br>==3|Demolition of an existing car showroom== building on the land: RM410,000<br>Cost of construction of the factory building: RM6,300,000<br>Cost of construction of the warehouse ==4|within the company’s curtilage==: RM360,000 (Note: The warehouse is ==5|20% of the total area== constructed)"
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (==6|7 marks==)",
-     "ms": "**Diperlukan**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (==6|7 marks==)"
+     "en": "**Required**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)",
+     "ms": "**Diperlukan**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)"
     },
     {
      "k": "coach",
@@ -2753,14 +3027,6 @@
        },
        "en": "A trap: the 10% rule is for non-industrial parts only",
        "ms": "Perangkap: peraturan 10% hanya untuk bahagian bukan industri"
-      },
-      {
-       "q": {
-        "en": "7 marks",
-        "ms": "7 marks"
-       },
-       "en": "About seven ticks: five cost items, then IA and AA",
-       "ms": "Kira-kira tujuh tanda: lima item kos, kemudian IA dan AA"
       }
      ],
      "steps": {

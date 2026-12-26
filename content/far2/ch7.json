@@ -276,6 +276,21 @@
      "ms": "Nombor direka untuk latihan."
     },
     {
+     "k": "plan",
+     "en": "The liability, the ROU asset, and the yearly table",
+     "ms": "Liabiliti, aset ROU, dan jadual tahunan",
+     "list": {
+      "en": [
+       "Liability = PV of payments",
+       "Interest + depreciation each year"
+      ],
+      "ms": [
+       "Liabiliti = PV bayaran",
+       "Faedah + susut nilai setiap tahun"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "A lessee signs a ==1|3-year lease== starting 1 January 20x1. Annual payment RM10,000 ==2|at each year-end==. Interest rate ==3|implicit in the lease 8%==. Straight-line depreciation over the lease term, no residual value, ==4|no other costs==.",
      "ms": "Lessee tandatangan ==1|pajakan 3 tahun== bermula 1 Januari 20x1. Bayaran tahunan RM10,000 ==2|pada setiap hujung tahun==. Kadar faedah ==3|tersirat 8%==. Susut nilai garis lurus sepanjang tempoh pajakan, tiada nilai sisa, ==4|tiada kos lain==."
@@ -808,6 +823,19 @@
      ]
     },
     {
+     "k": "plan",
+     "en": "Selling profit and the receivable",
+     "ms": "Untung jualan dan penghutang",
+     "list": {
+      "en": [
+       "Revenue = lower of fair value and PV"
+      ],
+      "ms": [
+       "Hasil = lebih rendah antara nilai saksama dan PV"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "Practice (own numbers): ==1|fair value RM100,000==; ==2|PV of lease payments RM95,000==; asset cost RM80,000; PV of ==3|unguaranteed residual value RM5,000==.",
      "ms": "Latihan (nombor sendiri): ==1|nilai saksama RM100,000==; ==2|PV bayaran pajakan RM95,000==; kos aset RM80,000; PV ==3|nilai sisa tidak dijamin RM5,000==."
@@ -918,6 +946,19 @@
        ]
       }
      ]
+    },
+    {
+     "k": "plan",
+     "en": "The ROU asset and the gain allowed",
+     "ms": "Aset ROU dan untung yang dibenarkan",
+     "list": {
+      "en": [
+       "Only the gain on the rights transferred"
+      ],
+      "ms": [
+       "Hanya untung atas hak yang dipindahkan"
+      ]
+     }
     },
     {
      "k": "ex",

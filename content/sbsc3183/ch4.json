@@ -1298,6 +1298,7 @@
     },
     {
      "k": "coach",
+     "gen": 1,
      "steps": {
       "en": [
        "Identify the **disposer**: citizen or PR, company, or foreigner. This picks the rate table",
@@ -1333,9 +1334,42 @@
      "ms": "Q1: Ali"
     },
     {
+     "k": "plan",
+     "en": "Two figures: the net gain, then the RPGT",
+     "ms": "Dua angka: untung bersih, kemudian RPGT",
+     "req": {
+      "en": "Determine the net chargeable gain (if any) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land.",
+      "ms": "Determine the net chargeable gain (if any) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "if any",
+        "ms": "if any"
+       },
+       "en": "Work it out fully before you decide",
+       "ms": "Kira sepenuhnya sebelum membuat keputusan"
+      }
+     ],
+     "list": {
+      "en": [
+       "AP = price + buying costs − money received",
+       "DP = price − improvements − selling costs",
+       "Exemption: RM10,000 or 10%, higher, individuals only",
+       "Rate: who is the disposer, and which year"
+      ],
+      "ms": [
+       "AP = harga + kos beli − wang diterima",
+       "DP = harga − penambahbaikan − kos jual",
+       "Pengecualian: RM10,000 atau 10%, mana lebih tinggi, individu sahaja",
+       "Kadar: siapa pelupus, dan tahun ke berapa"
+      ]
+     }
+    },
+    {
      "k": "ex",
-     "en": "**Question**<br>Ali acquired a land at cost RM100,000 ==1|on 1 March 2023==. He paid the following cost in the purchased of the land: (1) ==2|Stamp duty RM6,000==. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and ==3|forfeited a deposit of RM10,000== from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 ==4|on 1 June 2026==. He incurred ==5|advertising cost== in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (==6|if any==) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land.",
-     "ms": "**Question**<br>Ali acquired a land at cost RM100,000 ==1|on 1 March 2023==. He paid the following cost in the purchased of the land: (1) ==2|Stamp duty RM6,000==. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and ==3|forfeited a deposit of RM10,000== from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 ==4|on 1 June 2026==. He incurred ==5|advertising cost== in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (==6|if any==) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land."
+     "en": "**Question**<br>Ali acquired a land at cost RM100,000 ==1|on 1 March 2023==. He paid the following cost in the purchased of the land: (1) ==2|Stamp duty RM6,000==. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and ==3|forfeited a deposit of RM10,000== from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 ==4|on 1 June 2026==. He incurred ==5|advertising cost== in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (if any) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land.",
+     "ms": "**Question**<br>Ali acquired a land at cost RM100,000 ==1|on 1 March 2023==. He paid the following cost in the purchased of the land: (1) ==2|Stamp duty RM6,000==. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and ==3|forfeited a deposit of RM10,000== from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 ==4|on 1 June 2026==. He incurred ==5|advertising cost== in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (if any) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land."
     },
     {
      "k": "coach",
@@ -1379,14 +1413,6 @@
        },
        "en": "Selling cost: deduct from DP",
        "ms": "Kos jual: tolak daripada DP"
-      },
-      {
-       "q": {
-        "en": "if any",
-        "ms": "if any"
-       },
-       "en": "Work it out fully before you decide",
-       "ms": "Kira sepenuhnya sebelum membuat keputusan"
       }
      ],
      "steps": {
@@ -1635,9 +1661,44 @@
      "ms": "Q2: Mr B dan anak (hadiah selepas 5 tahun)"
     },
     {
+     "k": "plan",
+     "en": "RPGT of the son only",
+     "ms": "RPGT anak sahaja",
+     "req": {
+      "en": "Calculate the RPGT payable by the son.",
+      "ms": "Calculate the RPGT payable by the son."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "payable by the son",
+        "ms": "payable by the son"
+       },
+       "en": "Only the son, but add one line about the father",
+       "ms": "Anak sahaja, tetapi tambah satu baris tentang bapa"
+      }
+     ],
+     "list": {
+      "en": [
+       "Gift within 5 years: donor’s cost. After 5 years: market value",
+       "AP = price + buying costs − money received",
+       "DP = price − improvements − selling costs",
+       "Exemption: RM10,000 or 10%, higher, individuals only",
+       "Rate: who is the disposer, and which year"
+      ],
+      "ms": [
+       "Hadiah dalam 5 tahun: kos pemberi. Selepas 5 tahun: nilai pasaran",
+       "AP = harga + kos beli − wang diterima",
+       "DP = harga − penambahbaikan − kos jual",
+       "Pengecualian: RM10,000 atau 10%, mana lebih tinggi, individu sahaja",
+       "Kadar: siapa pelupus, dan tahun ke berapa"
+      ]
+     }
+    },
+    {
      "k": "ex",
-     "en": "**Question**<br>Mr B, ==1|a Malaysian citizen==, acquired a piece of land ==2|on 1 April 2017== for RM200,000. ==3|On 1 May 2022, he gifted the land to his son==. The ==4|market value on that date was RM500,000==. ==5|On 1 July 2026==, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT ==6|payable by the son==.",
-     "ms": "**Question**<br>Mr B, ==1|a Malaysian citizen==, acquired a piece of land ==2|on 1 April 2017== for RM200,000. ==3|On 1 May 2022, he gifted the land to his son==. The ==4|market value on that date was RM500,000==. ==5|On 1 July 2026==, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT ==6|payable by the son==."
+     "en": "**Question**<br>Mr B, ==1|a Malaysian citizen==, acquired a piece of land ==2|on 1 April 2017== for RM200,000. ==3|On 1 May 2022, he gifted the land to his son==. The ==4|market value on that date was RM500,000==. ==5|On 1 July 2026==, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT payable by the son.",
+     "ms": "**Question**<br>Mr B, ==1|a Malaysian citizen==, acquired a piece of land ==2|on 1 April 2017== for RM200,000. ==3|On 1 May 2022, he gifted the land to his son==. The ==4|market value on that date was RM500,000==. ==5|On 1 July 2026==, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT payable by the son."
     },
     {
      "k": "coach",
@@ -1681,14 +1742,6 @@
        },
        "en": "Count from the gift date: the 5th year, 15%",
        "ms": "Kira dari tarikh hadiah: tahun ke-5, 15%"
-      },
-      {
-       "q": {
-        "en": "payable by the son",
-        "ms": "payable by the son"
-       },
-       "en": "Only the son, but add one line about the father",
-       "ms": "Anak sahaja, tetapi tambah satu baris tentang bapa"
       }
      ],
      "steps": {
@@ -1900,9 +1953,44 @@
      "ms": "Q3: Anusha"
     },
     {
+     "k": "plan",
+     "en": "(a) one date with a reason; (b) the RPGT",
+     "ms": "(a) satu tarikh dengan sebab; (b) RPGT",
+     "req": {
+      "en": "(a) State, with reasons, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha.",
+      "ms": "(a) State, with reasons, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "State, with reasons",
+        "ms": "State, with reasons"
+       },
+       "en": "Date + reason",
+       "ms": "Tarikh + sebab"
+      }
+     ],
+     "list": {
+      "en": [
+       "Date rule: the agreement date",
+       "AP = price + buying costs − money received",
+       "DP = price − improvements − selling costs",
+       "Exemption: RM10,000 or 10%, higher, individuals only",
+       "Rate: who is the disposer, and which year"
+      ],
+      "ms": [
+       "Peraturan tarikh: tarikh perjanjian",
+       "AP = harga + kos beli − wang diterima",
+       "DP = harga − penambahbaikan − kos jual",
+       "Pengecualian: RM10,000 atau 10%, mana lebih tinggi, individu sahaja",
+       "Kadar: siapa pelupus, dan tahun ke berapa"
+      ]
+     }
+    },
+    {
      "k": "ex",
-     "en": "**Question**<br>Anusha, a Malaysian citizen, entered into a ==1|sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022== to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on ==2|25 October 2022== and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total ==3|interest expense of RM69,000== for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to ==4|defend her title== to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received ==5|compensation of RM8,000== for damages to the property from a third party and also an ==6|insurance amount of RM2,000== relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement ==7|on 10 August 2026==. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an ==8|allowable loss of RM2,168==.<br>**Required:** (a) ==9|State, with reasons==, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha.",
-     "ms": "**Question**<br>Anusha, a Malaysian citizen, entered into a ==1|sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022== to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on ==2|25 October 2022== and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total ==3|interest expense of RM69,000== for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to ==4|defend her title== to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received ==5|compensation of RM8,000== for damages to the property from a third party and also an ==6|insurance amount of RM2,000== relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement ==7|on 10 August 2026==. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an ==8|allowable loss of RM2,168==.<br>**Required:** (a) ==9|State, with reasons==, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha."
+     "en": "**Question**<br>Anusha, a Malaysian citizen, entered into a ==1|sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022== to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on ==2|25 October 2022== and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total ==3|interest expense of RM69,000== for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to ==4|defend her title== to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received ==5|compensation of RM8,000== for damages to the property from a third party and also an ==6|insurance amount of RM2,000== relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement ==7|on 10 August 2026==. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an ==8|allowable loss of RM2,168==.<br>**Required:** (a) State, with reasons, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha.",
+     "ms": "**Question**<br>Anusha, a Malaysian citizen, entered into a ==1|sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022== to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on ==2|25 October 2022== and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total ==3|interest expense of RM69,000== for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to ==4|defend her title== to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received ==5|compensation of RM8,000== for damages to the property from a third party and also an ==6|insurance amount of RM2,000== relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement ==7|on 10 August 2026==. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an ==8|allowable loss of RM2,168==.<br>**Required:** (a) State, with reasons, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha."
     },
     {
      "k": "coach",
@@ -1970,14 +2058,6 @@
        },
        "en": "Deduct **after** the exemption",
        "ms": "Tolak **selepas** pengecualian"
-      },
-      {
-       "q": {
-        "en": "State, with reasons",
-        "ms": "State, with reasons"
-       },
-       "en": "Date + reason",
-       "ms": "Tarikh + sebab"
       }
      ],
      "steps": {
@@ -2264,13 +2344,14 @@
      "ms": "Q4(a): Hadiah daripada ibu bapa kepada anak (teori)"
     },
     {
-     "k": "ex",
-     "en": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a ==1|gift from a parent to a child==.<br>(ii) What are the ==2|conditions that need to be satisfied== that would result in no gain or loss position for the donor?<br>(iii) State ==3|which provision== of the RPGT Act governs the treatment of gift.",
-     "ms": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a ==1|gift from a parent to a child==.<br>(ii) What are the ==2|conditions that need to be satisfied== that would result in no gain or loss position for the donor?<br>(iii) State ==3|which provision== of the RPGT Act governs the treatment of gift."
-    },
-    {
-     "k": "coach",
-     "clues": [
+     "k": "plan",
+     "en": "Three theory answers: treatment, conditions, provision",
+     "ms": "Tiga jawapan teori: layanan, syarat, peruntukan",
+     "req": {
+      "en": "(i) What is RPGT treatment if a real property is disposed of as a gift from a parent to a child.<br>(ii) What are the conditions that need to be satisfied that would result in no gain or loss position for the donor?<br>(iii) State which provision of the RPGT Act governs the treatment of gift.",
+      "ms": "(i) What is RPGT treatment if a real property is disposed of as a gift from a parent to a child.<br>(ii) What are the conditions that need to be satisfied that would result in no gain or loss position for the donor?<br>(iii) State which provision of the RPGT Act governs the treatment of gift."
+     },
+     "keys": [
       {
        "q": {
         "en": "gift from a parent to a child",
@@ -2296,6 +2377,26 @@
        "ms": "Mahu perenggan **dan** Jadual"
       }
      ],
+     "list": {
+      "en": [
+       "Donor: no gain, no loss",
+       "Gift + relationship + citizen donor",
+       "Paragraph 12, Schedule 2"
+      ],
+      "ms": [
+       "Pemberi: tiada untung, tiada rugi",
+       "Hadiah + hubungan + pemberi warganegara",
+       "Perenggan 12, Jadual 2"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a gift from a parent to a child.<br>(ii) What are the conditions that need to be satisfied that would result in no gain or loss position for the donor?<br>(iii) State which provision of the RPGT Act governs the treatment of gift.",
+     "ms": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a gift from a parent to a child.<br>(ii) What are the conditions that need to be satisfied that would result in no gain or loss position for the donor?<br>(iii) State which provision of the RPGT Act governs the treatment of gift."
+    },
+    {
+     "k": "coach",
      "steps": {
       "en": [
        "(i) Donor: no gain, no loss. Then the child’s AP, within and after 5 years",
@@ -2336,6 +2437,31 @@
      "k": "h",
      "en": "Q4(b): Supardi, Seha and Cerdik Ceria Sdn. Bhd.",
      "ms": "Q4(b): Supardi, Seha dan Cerdik Ceria Sdn. Bhd."
+    },
+    {
+     "k": "plan",
+     "en": "RPGT for **three** disposers, one after another",
+     "ms": "RPGT bagi **tiga** pelupus, satu demi satu",
+     "req": {
+      "en": "Calculate the real property gains tax (RPGT) payable by: (i) Supardi (ii) Seha (iii) Cerdik Ceria Sdn. Bhd.",
+      "ms": "Calculate the real property gains tax (RPGT) payable by: (i) Supardi (ii) Seha (iii) Cerdik Ceria Sdn. Bhd."
+     },
+     "list": {
+      "en": [
+       "Gift between spouses needs a citizen donor",
+       "AP = price + buying costs − money received",
+       "DP = price − improvements − selling costs",
+       "Exemption: RM10,000 or 10%, higher, individuals only",
+       "Rate: who is the disposer, and which year"
+      ],
+      "ms": [
+       "Hadiah antara pasangan perlukan pemberi warganegara",
+       "AP = harga + kos beli − wang diterima",
+       "DP = harga − penambahbaikan − kos jual",
+       "Pengecualian: RM10,000 atau 10%, mana lebih tinggi, individu sahaja",
+       "Kadar: siapa pelupus, dan tahun ke berapa"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -3064,6 +3190,29 @@
      "ms": "Q5: Khairul Amin"
     },
     {
+     "k": "plan",
+     "en": "One figure: RPGT",
+     "ms": "Satu angka: RPGT",
+     "req": {
+      "en": "Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd.",
+      "ms": "Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd."
+     },
+     "list": {
+      "en": [
+       "AP = price + buying costs − money received",
+       "DP = price − improvements − selling costs",
+       "Exemption: RM10,000 or 10%, higher, individuals only",
+       "Rate: who is the disposer, and which year"
+      ],
+      "ms": [
+       "AP = harga + kos beli − wang diterima",
+       "DP = harga − penambahbaikan − kos jual",
+       "Pengecualian: RM10,000 atau 10%, mana lebih tinggi, individu sahaja",
+       "Kadar: siapa pelupus, dan tahun ke berapa"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>==1|On 21 September 2021==, Khairul Amin acquired his ==2|second residential property==, an apartment for RM540,000, incurring a stamp duty of RM10,000.<br>Khairul Amin then ==3|renovated the apartment==, costing him RM70,000. Following a dispute with the seller of the apartment, he incurred legal fees of RM14,000 to ==4|defend his legal title== to the apartment.<br>In September 2025, Khairul Amin received an offer to sell the apartment to Khairy, who paid him a deposit of RM3,000. However, due to a lack of loan facility, Khairy decided not to pursue the acquisition, and ==5|the deposit was forfeited==.<br>==6|On 5 July 2026==, Khairul Amin signed a sale and purchase agreement to dispose of the apartment to Dedaun Biru Sdn Bhd for RM720,000. The ==7|valuation fee and brokerage fee== for the sale were RM15,000 and RM20,000 respectively.<br>**Required:** Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd.",
      "ms": "**Question**<br>==1|On 21 September 2021==, Khairul Amin acquired his ==2|second residential property==, an apartment for RM540,000, incurring a stamp duty of RM10,000.<br>Khairul Amin then ==3|renovated the apartment==, costing him RM70,000. Following a dispute with the seller of the apartment, he incurred legal fees of RM14,000 to ==4|defend his legal title== to the apartment.<br>In September 2025, Khairul Amin received an offer to sell the apartment to Khairy, who paid him a deposit of RM3,000. However, due to a lack of loan facility, Khairy decided not to pursue the acquisition, and ==5|the deposit was forfeited==.<br>==6|On 5 July 2026==, Khairul Amin signed a sale and purchase agreement to dispose of the apartment to Dedaun Biru Sdn Bhd for RM720,000. The ==7|valuation fee and brokerage fee== for the sale were RM15,000 and RM20,000 respectively.<br>**Required:** Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd."
@@ -3380,6 +3529,33 @@
      "k": "h",
      "en": "Q6: Aila, Azzahra and Untaian Bhd.",
      "ms": "Q6: Aila, Azzahra dan Untaian Bhd."
+    },
+    {
+     "k": "plan",
+     "en": "RPGT for **three** persons; some may be Nil",
+     "ms": "RPGT bagi **tiga** pihak; ada yang mungkin Nil",
+     "req": {
+      "en": "With reference to the Real Property Gains Tax Act 1976, calculate the Real Property Gains Tax of: (a) Aila; (b) Azzahra; and (c) Untaian Bhd.",
+      "ms": "With reference to the Real Property Gains Tax Act 1976, calculate the Real Property Gains Tax of: (a) Aila; (b) Azzahra; and (c) Untaian Bhd."
+     },
+     "list": {
+      "en": [
+       "Inherited land: the date and value of the transfer",
+       "Gift within or after 5 years",
+       "AP = price + buying costs − money received",
+       "DP = price − improvements − selling costs",
+       "Exemption: RM10,000 or 10%, higher, individuals only",
+       "Rate: who is the disposer, and which year"
+      ],
+      "ms": [
+       "Tanah pusaka: tarikh dan nilai pindah milik",
+       "Hadiah dalam atau selepas 5 tahun",
+       "AP = harga + kos beli − wang diterima",
+       "DP = harga − penambahbaikan − kos jual",
+       "Pengecualian: RM10,000 atau 10%, mana lebih tinggi, individu sahaja",
+       "Kadar: siapa pelupus, dan tahun ke berapa"
+      ]
+     }
     },
     {
      "k": "ex",

@@ -756,6 +756,7 @@
     },
     {
      "k": "coach",
+     "gen": 1,
      "steps": {
       "en": [
        "Read **Required** first, so you know what to hunt for",
@@ -789,14 +790,45 @@
      "ms": "Latihan 1: Teraju Dagang Sdn Bhd"
     },
     {
+     "k": "plan",
+     "en": "A table: one basis period and one reason for each YA, 2022 to 2026",
+     "ms": "Jadual: satu tempoh asas dan satu sebab bagi setiap YA, 2022 hingga 2026",
+     "req": {
+      "en": "State the basis period for each year of assessment up to year assessment of 2026.",
+      "ms": "State the basis period for each year of assessment up to year assessment of 2026."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "up to year assessment of 2026",
+        "ms": "up to year assessment of 2026"
+       },
+       "en": "Your table must run from YA2022 to YA2026",
+       "ms": "Jadual mesti dari YA2022 hingga YA2026"
+      }
+     ],
+     "list": {
+      "en": [
+       "First accounts ending in the 2nd year: 1st YA has none",
+       "Normal year: 12 months",
+       "Change of year end: any failure year?"
+      ],
+      "ms": [
+       "Akaun pertama berakhir pada tahun ke-2: YA pertama tiada",
+       "Tahun normal: 12 bulan",
+       "Tukar akhir tahun: ada tahun gagal?"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Teraju Dagang Sdn. Bhd. ==1|commenced business on 1 April 2022== and prepared its ==2|first set of accounts to 30 June 2023== and to that date for subsequent years. On 1 September 2023, the company decided to ==3|change its accounting year end== to 31 March 2023 (as printed in the sheet). Accounts are prepared as follows:<br>==4|01/07/2023 to 31/03/2024==<br>01/04/2024 to 31/03/2025<br>01/04/2025 to 31/03/2026",
      "ms": "**Soalan**<br>Teraju Dagang Sdn. Bhd. ==1|commenced business on 1 April 2022== and prepared its ==2|first set of accounts to 30 June 2023== and to that date for subsequent years. On 1 September 2023, the company decided to ==3|change its accounting year end== to 31 March 2023 (as printed in the sheet). Accounts are prepared as follows:<br>==4|01/07/2023 to 31/03/2024==<br>01/04/2024 to 31/03/2025<br>01/04/2025 to 31/03/2026"
     },
     {
      "k": "ex",
-     "en": "**Required**<br>State the basis period for each year of assessment ==5|up to year assessment of 2026==.",
-     "ms": "**Diperlukan**<br>State the basis period for each year of assessment ==5|up to year assessment of 2026==."
+     "en": "**Required**<br>State the basis period for each year of assessment up to year assessment of 2026.",
+     "ms": "**Diperlukan**<br>State the basis period for each year of assessment up to year assessment of 2026."
     },
     {
      "k": "coach",
@@ -832,14 +864,6 @@
        },
        "en": "Only 9 months, but it closes in 2024 and nothing else does",
        "ms": "Hanya 9 bulan, tetapi tutup pada 2024 dan tiada akaun lain tutup pada 2024"
-      },
-      {
-       "q": {
-        "en": "up to year assessment of 2026",
-        "ms": "up to year assessment of 2026"
-       },
-       "en": "Your table must run from YA2022 to YA2026",
-       "ms": "Jadual mesti dari YA2022 hingga YA2026"
       }
      ],
      "steps": {
@@ -960,44 +984,14 @@
      "ms": "Latihan 2: FunTastic Sdn Bhd"
     },
     {
-     "k": "ex",
-     "en": "**Question**<br>FunTastic Sdn. Bhd. first ==1|commenced business operations on 1 April 2022== and ==2|closes its accounts on 30 June 2023== and subsequently on 30 June annually.",
-     "ms": "**Soalan**<br>FunTastic Sdn. Bhd. first ==1|commenced business operations on 1 April 2022== and ==2|closes its accounts on 30 June 2023== and subsequently on 30 June annually."
-    },
-    {
-     "k": "ex",
-     "en": "**Required**<br>(i) State the basis periods for the years of assessment 2022, 2023 and 2024.<br>(ii) State the ==3|last date== FunTastic Sdn. Bhd. must furnish its first estimate of tax payable to the Inland Revenue Board (IRB) for the year of assessment 2022.<br>(iii) Determine the due date for the ==4|first instalment payment== to the IRB for the year of assessment 2022.<br>(iv) The ==5|due dates for the submission of tax returns== for the years of assessment 2022, 2023 and 2024.",
-     "ms": "**Diperlukan**<br>(i) State the basis periods for the years of assessment 2022, 2023 and 2024.<br>(ii) State the ==3|last date== FunTastic Sdn. Bhd. must furnish its first estimate of tax payable to the Inland Revenue Board (IRB) for the year of assessment 2022.<br>(iii) Determine the due date for the ==4|first instalment payment== to the IRB for the year of assessment 2022.<br>(iv) The ==5|due dates for the submission of tax returns== for the years of assessment 2022, 2023 and 2024."
-    },
-    {
-     "k": "p",
-     "en": "FunTastic Sdn. Bhd. changes its accounting date and now closes its accounts on 30 September annually. The accounts are prepared as follows:<br>==6|1 July 2024 to 30 September 2025==<br>1 October 2025 to 30 September 2026",
-     "ms": "FunTastic Sdn. Bhd. changes its accounting date and now closes its accounts on 30 September annually. The accounts are prepared as follows:<br>==6|1 July 2024 to 30 September 2025==<br>1 October 2025 to 30 September 2026"
-    },
-    {
-     "k": "ex",
-     "en": "**Required**<br>(i) State the basis periods for the years of assessment 2025 and 2026.<br>(ii) ==7|Explain TWO implications== if a company fails to furnish the Form CP204B in accordance to Section 107C.",
-     "ms": "**Diperlukan**<br>(i) State the basis periods for the years of assessment 2025 and 2026.<br>(ii) ==7|Explain TWO implications== if a company fails to furnish the Form CP204B in accordance to Section 107C."
-    },
-    {
-     "k": "coach",
-     "clues": [
-      {
-       "q": {
-        "en": "commenced business operations on 1 April 2022",
-        "ms": "commenced business operations on 1 April 2022"
-       },
-       "en": "Used twice: the start of the basis period, and the date from which the CP204 deadlines are counted",
-       "ms": "Diguna dua kali: mula tempoh asas, dan tarikh untuk mengira tarikh akhir CP204"
-      },
-      {
-       "q": {
-        "en": "closes its accounts on 30 June 2023",
-        "ms": "closes its accounts on 30 June 2023"
-       },
-       "en": "First accounts of 15 months, ending in the 2nd year: YA2022 has none",
-       "ms": "Akaun pertama 15 bulan, berakhir pada tahun ke-2: YA2022 tiada"
-      },
+     "k": "plan",
+     "en": "Basis periods, three kinds of dates, then two consequences",
+     "ms": "Tempoh asas, tiga jenis tarikh, kemudian dua akibat",
+     "req": {
+      "en": "(i) State the basis periods for the years of assessment 2022, 2023 and 2024.<br>(ii) State the last date FunTastic Sdn. Bhd. must furnish its first estimate of tax payable to the Inland Revenue Board (IRB) for the year of assessment 2022.<br>(iii) Determine the due date for the first instalment payment to the IRB for the year of assessment 2022.<br>(iv) The due dates for the submission of tax returns for the years of assessment 2022, 2023 and 2024.<br>(i) State the basis periods for the years of assessment 2025 and 2026.<br>(ii) Explain TWO implications if a company fails to furnish the Form CP204B in accordance to Section 107C.",
+      "ms": "(i) State the basis periods for the years of assessment 2022, 2023 and 2024.<br>(ii) State the last date FunTastic Sdn. Bhd. must furnish its first estimate of tax payable to the Inland Revenue Board (IRB) for the year of assessment 2022.<br>(iii) Determine the due date for the first instalment payment to the IRB for the year of assessment 2022.<br>(iv) The due dates for the submission of tax returns for the years of assessment 2022, 2023 and 2024.<br>(i) State the basis periods for the years of assessment 2025 and 2026.<br>(ii) Explain TWO implications if a company fails to furnish the Form CP204B in accordance to Section 107C."
+     },
+     "keys": [
       {
        "q": {
         "en": "last date",
@@ -1024,19 +1018,74 @@
       },
       {
        "q": {
-        "en": "1 July 2024 to 30 September 2025",
-        "ms": "1 July 2024 to 30 September 2025"
-       },
-       "en": "15 months, but it ends in the very next year, so there is no failure year",
-       "ms": "15 bulan, tetapi berakhir pada tahun berikutnya, jadi tiada tahun gagal"
-      },
-      {
-       "q": {
         "en": "Explain TWO implications",
         "ms": "Explain TWO implications"
        },
        "en": "Two points, each explained. A third earns nothing extra",
        "ms": "Dua perkara, setiap satu diterangkan. Perkara ketiga tidak menambah markah"
+      }
+     ],
+     "list": {
+      "en": [
+       "New company CP204: 3 months after commencement",
+       "First instalment: 6th month, on the 15th",
+       "Tax return: 7 months after the period ends",
+       "No CP204B: two increases of 10%"
+      ],
+      "ms": [
+       "CP204 syarikat baharu: 3 bulan selepas mula",
+       "Ansuran pertama: bulan ke-6, pada 15 hb",
+       "Borang cukai: 7 bulan selepas tempoh berakhir",
+       "Tiada CP204B: dua kenaikan 10%"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>FunTastic Sdn. Bhd. first ==1|commenced business operations on 1 April 2022== and ==2|closes its accounts on 30 June 2023== and subsequently on 30 June annually.",
+     "ms": "**Soalan**<br>FunTastic Sdn. Bhd. first ==1|commenced business operations on 1 April 2022== and ==2|closes its accounts on 30 June 2023== and subsequently on 30 June annually."
+    },
+    {
+     "k": "ex",
+     "en": "**Required**<br>(i) State the basis periods for the years of assessment 2022, 2023 and 2024.<br>(ii) State the last date FunTastic Sdn. Bhd. must furnish its first estimate of tax payable to the Inland Revenue Board (IRB) for the year of assessment 2022.<br>(iii) Determine the due date for the first instalment payment to the IRB for the year of assessment 2022.<br>(iv) The due dates for the submission of tax returns for the years of assessment 2022, 2023 and 2024.",
+     "ms": "**Diperlukan**<br>(i) State the basis periods for the years of assessment 2022, 2023 and 2024.<br>(ii) State the last date FunTastic Sdn. Bhd. must furnish its first estimate of tax payable to the Inland Revenue Board (IRB) for the year of assessment 2022.<br>(iii) Determine the due date for the first instalment payment to the IRB for the year of assessment 2022.<br>(iv) The due dates for the submission of tax returns for the years of assessment 2022, 2023 and 2024."
+    },
+    {
+     "k": "p",
+     "en": "FunTastic Sdn. Bhd. changes its accounting date and now closes its accounts on 30 September annually. The accounts are prepared as follows:<br>==3|1 July 2024 to 30 September 2025==<br>1 October 2025 to 30 September 2026",
+     "ms": "FunTastic Sdn. Bhd. changes its accounting date and now closes its accounts on 30 September annually. The accounts are prepared as follows:<br>==3|1 July 2024 to 30 September 2025==<br>1 October 2025 to 30 September 2026"
+    },
+    {
+     "k": "ex",
+     "en": "**Required**<br>(i) State the basis periods for the years of assessment 2025 and 2026.<br>(ii) Explain TWO implications if a company fails to furnish the Form CP204B in accordance to Section 107C.",
+     "ms": "**Diperlukan**<br>(i) State the basis periods for the years of assessment 2025 and 2026.<br>(ii) Explain TWO implications if a company fails to furnish the Form CP204B in accordance to Section 107C."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "commenced business operations on 1 April 2022",
+        "ms": "commenced business operations on 1 April 2022"
+       },
+       "en": "Used twice: the start of the basis period, and the date from which the CP204 deadlines are counted",
+       "ms": "Diguna dua kali: mula tempoh asas, dan tarikh untuk mengira tarikh akhir CP204"
+      },
+      {
+       "q": {
+        "en": "closes its accounts on 30 June 2023",
+        "ms": "closes its accounts on 30 June 2023"
+       },
+       "en": "First accounts of 15 months, ending in the 2nd year: YA2022 has none",
+       "ms": "Akaun pertama 15 bulan, berakhir pada tahun ke-2: YA2022 tiada"
+      },
+      {
+       "q": {
+        "en": "1 July 2024 to 30 September 2025",
+        "ms": "1 July 2024 to 30 September 2025"
+       },
+       "en": "15 months, but it ends in the very next year, so there is no failure year",
+       "ms": "15 bulan, tetapi berakhir pada tahun berikutnya, jadi tiada tahun gagal"
       }
      ],
      "steps": {
@@ -1195,14 +1244,49 @@
      "ms": "Latihan 3: Kakak Sdn Bhd (YA2026)"
     },
     {
+     "k": "plan",
+     "en": "Five short answers, each with a date or amount **and** its rule",
+     "ms": "Lima jawapan pendek, setiap satu ada tarikh atau amaun **dan** peraturannya",
+     "req": {
+      "en": "In respect of Kakak Sdn Bhd for the year of assessment 2026:<br>(i) State and explain the due date for submission of its tax return.<br>(ii) State and explain the date by which it should furnish its initial tax estimate.<br>(iii) State and explain the minimum amount of estimate it must furnish.<br>(iv) State when the tax estimate may be revised.<br>(v) State, with reasons, the due dates for the first and last tax instalments to be paid.",
+      "ms": "In respect of Kakak Sdn Bhd for the year of assessment 2026:<br>(i) State and explain the due date for submission of its tax return.<br>(ii) State and explain the date by which it should furnish its initial tax estimate.<br>(iii) State and explain the minimum amount of estimate it must furnish.<br>(iv) State when the tax estimate may be revised.<br>(v) State, with reasons, the due dates for the first and last tax instalments to be paid."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "State and explain",
+        "ms": "State and explain"
+       },
+       "en": "Date **and** rule are both needed",
+       "ms": "Tarikh **dan** peraturan, kedua-duanya perlu"
+      }
+     ],
+     "list": {
+      "en": [
+       "Return: 7 months",
+       "Estimate: 30 days before the period starts",
+       "Minimum: 85% of last year’s estimate",
+       "Revision: 6th, 9th, 11th month",
+       "Instalments: from the 2nd month, on the 15th"
+      ],
+      "ms": [
+       "Borang: 7 bulan",
+       "Anggaran: 30 hari sebelum tempoh bermula",
+       "Minimum: 85% anggaran tahun lepas",
+       "Pindaan: bulan ke-6, ke-9, ke-11",
+       "Ansuran: dari bulan ke-2, pada 15 hb"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Kakak Sdn Bhd (KSB), a tax resident, ==1|has been in operations for many years== and ==2|closes its accounts on 31 May annually==. KSB’s ==3|tax estimate for the year of assessment 2025 was RM120,000== and the ==4|final tax payable for the year was RM150,000==.",
      "ms": "**Soalan**<br>Kakak Sdn Bhd (KSB), a tax resident, ==1|has been in operations for many years== and ==2|closes its accounts on 31 May annually==. KSB’s ==3|tax estimate for the year of assessment 2025 was RM120,000== and the ==4|final tax payable for the year was RM150,000==."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>In respect of Kakak Sdn Bhd for the year of assessment 2026:<br>(i) ==5|State and explain== the due date for submission of its tax return.<br>(ii) State and explain the date by which it should furnish its initial tax estimate.<br>(iii) State and explain the minimum amount of estimate it must furnish.<br>(iv) State when the tax estimate may be revised.<br>(v) State, with reasons, the due dates for the first and last tax instalments to be paid.",
-     "ms": "**Diperlukan**<br>In respect of Kakak Sdn Bhd for the year of assessment 2026:<br>(i) ==5|State and explain== the due date for submission of its tax return.<br>(ii) State and explain the date by which it should furnish its initial tax estimate.<br>(iii) State and explain the minimum amount of estimate it must furnish.<br>(iv) State when the tax estimate may be revised.<br>(v) State, with reasons, the due dates for the first and last tax instalments to be paid."
+     "en": "**Required**<br>In respect of Kakak Sdn Bhd for the year of assessment 2026:<br>(i) State and explain the due date for submission of its tax return.<br>(ii) State and explain the date by which it should furnish its initial tax estimate.<br>(iii) State and explain the minimum amount of estimate it must furnish.<br>(iv) State when the tax estimate may be revised.<br>(v) State, with reasons, the due dates for the first and last tax instalments to be paid.",
+     "ms": "**Diperlukan**<br>In respect of Kakak Sdn Bhd for the year of assessment 2026:<br>(i) State and explain the due date for submission of its tax return.<br>(ii) State and explain the date by which it should furnish its initial tax estimate.<br>(iii) State and explain the minimum amount of estimate it must furnish.<br>(iv) State when the tax estimate may be revised.<br>(v) State, with reasons, the due dates for the first and last tax instalments to be paid."
     },
     {
      "k": "coach",
@@ -1238,14 +1322,6 @@
        },
        "en": "A trap: the 85% rule does not use the final tax",
        "ms": "Perangkap: peraturan 85% tidak guna cukai akhir"
-      },
-      {
-       "q": {
-        "en": "State and explain",
-        "ms": "State and explain"
-       },
-       "en": "Date **and** rule are both needed",
-       "ms": "Tarikh **dan** peraturan, kedua-duanya perlu"
       }
      ],
      "steps": {
@@ -1361,14 +1437,45 @@
      "ms": "Latihan 4: Square Bhd (YA2026)"
     },
     {
+     "k": "plan",
+     "en": "Two totals: tax with the under-estimate penalty, then with late payment",
+     "ms": "Dua jumlah: cukai dengan penalti terkurang anggar, kemudian dengan lewat bayar",
+     "req": {
+      "en": "(i) Determine the amount of tax and penalty due to the IRB based on the above facts.<br>(ii) Determine the amount of tax and penalties due to the IRB if SB fails to settle the amount due within one month.",
+      "ms": "(i) Determine the amount of tax and penalty due to the IRB based on the above facts.<br>(ii) Determine the amount of tax and penalties due to the IRB if SB fails to settle the amount due within one month."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "fails to settle the amount due within one month",
+        "ms": "fails to settle the amount due within one month"
+       },
+       "en": "Signals a second, late-payment penalty",
+       "ms": "Petanda penalti kedua, iaitu lewat bayar"
+      }
+     ],
+     "list": {
+      "en": [
+       "10% on the excess over the 30% margin",
+       "Use the latest estimate",
+       "10% late-payment penalty"
+      ],
+      "ms": [
+       "10% atas lebihan daripada margin 30%",
+       "Guna anggaran terkini",
+       "Penalti lewat bayar 10%"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Square Bhd (SB) initially submits the Estimate of Tax Payable Form (CP204 form) for YA 2026 with ==1|estimates of tax payable of RM880,000==. Due to the economic slowdown, the company ==2|revised its tax payable estimates to RM600,000== in the ==3|sixth month== and subsequently obtained approval from the IRB. It was subsequently found that the ==4|actual SB tax payable is RM890,000==.",
      "ms": "**Soalan**<br>Square Bhd (SB) initially submits the Estimate of Tax Payable Form (CP204 form) for YA 2026 with ==1|estimates of tax payable of RM880,000==. Due to the economic slowdown, the company ==2|revised its tax payable estimates to RM600,000== in the ==3|sixth month== and subsequently obtained approval from the IRB. It was subsequently found that the ==4|actual SB tax payable is RM890,000==."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(i) Determine the amount of tax and penalty due to the IRB based on the above facts.<br>(ii) Determine the amount of tax and penalties due to the IRB if SB ==5|fails to settle the amount due within one month==.",
-     "ms": "**Diperlukan**<br>(i) Determine the amount of tax and penalty due to the IRB based on the above facts.<br>(ii) Determine the amount of tax and penalties due to the IRB if SB ==5|fails to settle the amount due within one month==."
+     "en": "**Required**<br>(i) Determine the amount of tax and penalty due to the IRB based on the above facts.<br>(ii) Determine the amount of tax and penalties due to the IRB if SB fails to settle the amount due within one month.",
+     "ms": "**Diperlukan**<br>(i) Determine the amount of tax and penalty due to the IRB based on the above facts.<br>(ii) Determine the amount of tax and penalties due to the IRB if SB fails to settle the amount due within one month."
     },
     {
      "k": "coach",
@@ -1404,14 +1511,6 @@
        },
        "en": "30% is taken on this figure",
        "ms": "30% dikira atas angka ini"
-      },
-      {
-       "q": {
-        "en": "fails to settle the amount due within one month",
-        "ms": "fails to settle the amount due within one month"
-       },
-       "en": "Signals a second, late-payment penalty",
-       "ms": "Petanda penalti kedua, iaitu lewat bayar"
       }
      ],
      "steps": {
@@ -1472,14 +1571,51 @@
      "ms": "Latihan 5: BRP Sdn Bhd"
     },
     {
+     "k": "plan",
+     "en": "The failure year, four basis periods, and reasons",
+     "ms": "Tahun gagal, empat tempoh asas, dan sebab",
+     "req": {
+      "en": "Determine the failure year and the basis period for the year of assessment 2023, 2024, 2025, and 2026. Explain your reason(s).",
+      "ms": "Determine the failure year and the basis period for the year of assessment 2023, 2024, 2025, and 2026. Explain your reason(s)."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "Determine the failure year",
+        "ms": "Determine the failure year"
+       },
+       "en": "The year in which no accounts close: 2024. Name it",
+       "ms": "Tahun yang tiada akaun ditutup: 2024. Sebut namanya"
+      },
+      {
+       "q": {
+        "en": "Explain your reason(s)",
+        "ms": "Explain your reason(s)"
+       },
+       "en": "A table without reasons is only half an answer",
+       "ms": "Jadual tanpa sebab hanya separuh jawapan"
+      }
+     ],
+     "list": {
+      "en": [
+       "Failure year = no accounts close in it",
+       "Total months ÷ 2, extra half to the first"
+      ],
+      "ms": [
+       "Tahun gagal = tiada akaun ditutup pada tahun itu",
+       "Jumlah bulan ÷ 2, setengah lebih kepada yang pertama"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>BRP Sdn Bhd ==1|normally closes its account on 31 December== each year. However, in the accounting period 2024, the company changed its account to ==2|close on 31 March 2025==.",
      "ms": "**Soalan**<br>BRP Sdn Bhd ==1|normally closes its account on 31 December== each year. However, in the accounting period 2024, the company changed its account to ==2|close on 31 March 2025==."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>==3|Determine the failure year== and the basis period for the year of assessment 2023, 2024, 2025, and 2026. ==4|Explain your reason(s)==.",
-     "ms": "**Diperlukan**<br>==3|Determine the failure year== and the basis period for the year of assessment 2023, 2024, 2025, and 2026. ==4|Explain your reason(s)==."
+     "en": "**Required**<br>Determine the failure year and the basis period for the year of assessment 2023, 2024, 2025, and 2026. Explain your reason(s).",
+     "ms": "**Diperlukan**<br>Determine the failure year and the basis period for the year of assessment 2023, 2024, 2025, and 2026. Explain your reason(s)."
     },
     {
      "k": "coach",
@@ -1499,22 +1635,6 @@
        },
        "en": "1.1.2024 to 31.3.2025 = 15 months, and nothing closes in 2024",
        "ms": "1.1.2024 hingga 31.3.2025 = 15 bulan, dan tiada akaun tutup pada 2024"
-      },
-      {
-       "q": {
-        "en": "Determine the failure year",
-        "ms": "Determine the failure year"
-       },
-       "en": "The year in which no accounts close: 2024. Name it",
-       "ms": "Tahun yang tiada akaun ditutup: 2024. Sebut namanya"
-      },
-      {
-       "q": {
-        "en": "Explain your reason(s)",
-        "ms": "Explain your reason(s)"
-       },
-       "en": "A table without reasons is only half an answer",
-       "ms": "Jadual tanpa sebab hanya separuh jawapan"
       }
      ],
      "steps": {
@@ -1623,13 +1743,14 @@
      "ms": "Kerja rumah: tiada CP204, CP204A atau CP204B"
     },
     {
-     "k": "ex",
-     "en": "**Question**<br>==1|Discuss the legal implications== for a taxpayer who ==2|does not furnish Forms CP204, CP204A, and CP204B== and ==3|fails to substantiate== that the tax estimate is substantially accurate compared to the actual tax assessed.",
-     "ms": "**Soalan**<br>==1|Discuss the legal implications== for a taxpayer who ==2|does not furnish Forms CP204, CP204A, and CP204B== and ==3|fails to substantiate== that the tax estimate is substantially accurate compared to the actual tax assessed."
-    },
-    {
-     "k": "coach",
-     "clues": [
+     "k": "plan",
+     "en": "Legal consequences in sentences, one paragraph per form",
+     "ms": "Akibat undang-undang dalam ayat, satu perenggan bagi setiap borang",
+     "req": {
+      "en": "Discuss the legal implications for a taxpayer who does not furnish Forms CP204, CP204A, and CP204B and fails to substantiate that the tax estimate is substantially accurate compared to the actual tax assessed.",
+      "ms": "Discuss the legal implications for a taxpayer who does not furnish Forms CP204, CP204A, and CP204B and fails to substantiate that the tax estimate is substantially accurate compared to the actual tax assessed."
+     },
+     "keys": [
       {
        "q": {
         "en": "Discuss the legal implications",
@@ -1655,6 +1776,28 @@
        "ms": "Merujuk kepada ujian 30% terkurang anggar"
       }
      ],
+     "list": {
+      "en": [
+       "CP205 notice, s107C(8)",
+       "Unpaid instalment 10%, s107C(9)",
+       "Under-estimate over 30%, s107C(10)",
+       "Prosecution, s120"
+      ],
+      "ms": [
+       "Notis CP205, s107C(8)",
+       "Ansuran tidak dibayar 10%, s107C(9)",
+       "Terkurang anggar melebihi 30%, s107C(10)",
+       "Pendakwaan, s120"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Discuss the legal implications for a taxpayer who does not furnish Forms CP204, CP204A, and CP204B and fails to substantiate that the tax estimate is substantially accurate compared to the actual tax assessed.",
+     "ms": "**Soalan**<br>Discuss the legal implications for a taxpayer who does not furnish Forms CP204, CP204A, and CP204B and fails to substantiate that the tax estimate is substantially accurate compared to the actual tax assessed."
+    },
+    {
+     "k": "coach",
      "steps": {
       "en": [
        "One paragraph for each form",
@@ -1713,14 +1856,43 @@
      "ms": "(a) Sugeh Sdn Bhd: bilakah perdagangan bermula?"
     },
     {
+     "k": "plan",
+     "en": "One date, with the reason",
+     "ms": "Satu tarikh, dengan sebab",
+     "req": {
+      "en": "Explain when Sugeh Sdn Bhd will be regarded as having commenced trading.",
+      "ms": "Explain when Sugeh Sdn Bhd will be regarded as having commenced trading."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "Explain when",
+        "ms": "Explain when"
+       },
+       "en": "A date plus the reason",
+       "ms": "Tarikh berserta sebab"
+      }
+     ],
+     "list": {
+      "en": [
+       "Commencement = first business activity, not preparation",
+       "Manufacturer: raw materials received, machinery in place"
+      ],
+      "ms": [
+       "Mula = aktiviti perniagaan pertama, bukan persediaan",
+       "Pengilang: bahan mentah diterima, mesin sedia"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Sugeh Sdn Bhd (SSB), a ==1|newly formed== Malaysian tax resident company, closes accounts annually on 31 December. SSB acquired a piece of land to construct a factory building for the ==2|manufacture of refrigeration products==. Relevant details are provided below:<br>18 February 2023: Date of incorporation<br>26 May 2023: ==3|Land acquired==<br>11 August 2023: Agreement signed for construction of factory building<br>24 October 2024: Construction of factory building was ==4|completed and ready for use==<br>1 December 2024: ==5|First batch of raw materials received==<br>12 January 2025: ==6|First sale of products==",
      "ms": "**Soalan**<br>Sugeh Sdn Bhd (SSB), a ==1|newly formed== Malaysian tax resident company, closes accounts annually on 31 December. SSB acquired a piece of land to construct a factory building for the ==2|manufacture of refrigeration products==. Relevant details are provided below:<br>18 February 2023: Date of incorporation<br>26 May 2023: ==3|Land acquired==<br>11 August 2023: Agreement signed for construction of factory building<br>24 October 2024: Construction of factory building was ==4|completed and ready for use==<br>1 December 2024: ==5|First batch of raw materials received==<br>12 January 2025: ==6|First sale of products=="
     },
     {
      "k": "ex",
-     "en": "**Required**<br>==7|Explain when== Sugeh Sdn Bhd will be regarded as having commenced trading.",
-     "ms": "**Diperlukan**<br>==7|Explain when== Sugeh Sdn Bhd will be regarded as having commenced trading."
+     "en": "**Required**<br>Explain when Sugeh Sdn Bhd will be regarded as having commenced trading.",
+     "ms": "**Diperlukan**<br>Explain when Sugeh Sdn Bhd will be regarded as having commenced trading."
     },
     {
      "k": "coach",
@@ -1772,14 +1944,6 @@
        },
        "en": "Too late: trading had already begun",
        "ms": "Terlalu lewat: perniagaan sudah bermula"
-      },
-      {
-       "q": {
-        "en": "Explain when",
-        "ms": "Explain when"
-       },
-       "en": "A date plus the reason",
-       "ms": "Tarikh berserta sebab"
       }
      ],
      "steps": {
@@ -1924,14 +2088,45 @@
      "ms": "(b) Lazat Sdn Bhd: tempoh asas"
     },
     {
+     "k": "plan",
+     "en": "A basis period for every YA from 2020 to 2025",
+     "ms": "Tempoh asas bagi setiap YA dari 2020 hingga 2025",
+     "req": {
+      "en": "Determine the basis period for all the relevant years of assessment until year of assessment 2025.",
+      "ms": "Determine the basis period for all the relevant years of assessment until year of assessment 2025."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "all the relevant years",
+        "ms": "all the relevant years"
+       },
+       "en": "From YA2020 to YA2025, with none skipped",
+       "ms": "Dari YA2020 hingga YA2025, tanpa tertinggal"
+      }
+     ],
+     "list": {
+      "en": [
+       "First accounts rule",
+       "Two accounts in one YA: combine with the next",
+       "Failure year: divide by two"
+      ],
+      "ms": [
+       "Peraturan akaun pertama",
+       "Dua akaun dalam satu YA: gabung dengan berikutnya",
+       "Tahun gagal: bahagi dua"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Lazat Sdn. Bhd. ==1|commenced business on 1 July 2020== and prepare its ==2|first set of accounts to 31 March 2021==. The company decided to change its accounting period to end on 31 December annually. Later, after the appointment of the new Chairman and Board of Directors in 2024, the company again change its accounting period to 31 October annually. The following information pertaining to the accounting periods:<br>Year of assessment 2021: 1/7/2020 – 31/3/2021<br>Year of assessment 2022: 1/4/2021 – 31/3/2022<br>==3|Year of assessment 2022: 1/4/2022 – 31/12/2022==<br>Year of assessment 2023: 1/1/2023 – 31/12/2023<br>Year of assessment 2025: ==4|1/1/2024 – 31/10/2025==",
      "ms": "**Soalan**<br>Lazat Sdn. Bhd. ==1|commenced business on 1 July 2020== and prepare its ==2|first set of accounts to 31 March 2021==. The company decided to change its accounting period to end on 31 December annually. Later, after the appointment of the new Chairman and Board of Directors in 2024, the company again change its accounting period to 31 October annually. The following information pertaining to the accounting periods:<br>Year of assessment 2021: 1/7/2020 – 31/3/2021<br>Year of assessment 2022: 1/4/2021 – 31/3/2022<br>==3|Year of assessment 2022: 1/4/2022 – 31/12/2022==<br>Year of assessment 2023: 1/1/2023 – 31/12/2023<br>Year of assessment 2025: ==4|1/1/2024 – 31/10/2025=="
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Determine the basis period for ==5|all the relevant years== of assessment until year of assessment 2025.",
-     "ms": "**Diperlukan**<br>Determine the basis period for ==5|all the relevant years== of assessment until year of assessment 2025."
+     "en": "**Required**<br>Determine the basis period for all the relevant years of assessment until year of assessment 2025.",
+     "ms": "**Diperlukan**<br>Determine the basis period for all the relevant years of assessment until year of assessment 2025."
     },
     {
      "k": "coach",
@@ -1967,14 +2162,6 @@
        },
        "en": "22 months and nothing closes in 2024: failure year",
        "ms": "22 bulan dan tiada akaun tutup pada 2024: tahun gagal"
-      },
-      {
-       "q": {
-        "en": "all the relevant years",
-        "ms": "all the relevant years"
-       },
-       "en": "From YA2020 to YA2025, with none skipped",
-       "ms": "Dari YA2020 hingga YA2025, tanpa tertinggal"
       }
      ],
      "steps": {

@@ -448,6 +448,7 @@
     },
     {
      "k": "coach",
+     "gen": 1,
      "steps": {
       "en": [
        "Turn every expenditure date into a **YA** first",
@@ -481,6 +482,55 @@
      "k": "h",
      "en": "Q1: BioBloom Farm",
      "ms": "Q1: BioBloom Farm"
+    },
+    {
+     "k": "plan",
+     "en": "A full nine-item table, one charge, and one yes/no with reasons",
+     "ms": "Jadual penuh sembilan item, satu caj, dan satu ya/tidak dengan sebab",
+     "req": {
+      "en": "(a) Compute the agriculture allowances available to BBF for each of the years of assessment 2023 and 2024.<br>Note: You should list all of the items (i) to (ix) and indicate by the use of the word ‘nil’ any item for which an allowance is not available.<br>(b) Compute the agriculture charge for the year of assessment 2026, if any, if BBF disposed of the mill for RM180,000 on 10 January 2026.<br>(c) State, with reasons, whether there would be an agriculture charge if BBF did not dispose of the mill until the year 2030.",
+      "ms": "(a) Compute the agriculture allowances available to BBF for each of the years of assessment 2023 and 2024.<br>Note: You should list all of the items (i) to (ix) and indicate by the use of the word ‘nil’ any item for which an allowance is not available.<br>(b) Compute the agriculture charge for the year of assessment 2026, if any, if BBF disposed of the mill for RM180,000 on 10 January 2026.<br>(c) State, with reasons, whether there would be an agriculture charge if BBF did not dispose of the mill until the year 2030."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "use of the word ‘nil’",
+        "ms": "use of the word ‘nil’"
+       },
+       "en": "An instruction: list all nine items",
+       "ms": "Arahan: senaraikan kesembilan-sembilan item"
+      },
+      {
+       "q": {
+        "en": "disposed of the mill for RM180,000 on 10 January 2026",
+        "ms": "disposed of the mill for RM180,000 on 10 January 2026"
+       },
+       "en": "Within 5 years: charge. 10 days of allowance. Ignore the price",
+       "ms": "Dalam 5 tahun: caj. Elaun 10 hari. Abaikan harga"
+      },
+      {
+       "q": {
+        "en": "until the year 2030",
+        "ms": "until the year 2030"
+       },
+       "en": "More than 5 years after 2023: no charge",
+       "ms": "Lebih 5 tahun selepas 2023: tiada caj"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -619,8 +669,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(a) Compute the agriculture allowances available to BBF for each of the years of assessment 2023 and 2024.<br>Note: You should list all of the items (i) to (ix) and indicate by the ==7|use of the word ‘nil’== any item for which an allowance is not available.<br>(b) Compute the agriculture charge for the year of assessment 2026, if any, if BBF ==8|disposed of the mill for RM180,000 on 10 January 2026==.<br>(c) State, with reasons, whether there would be an agriculture charge if BBF did not dispose of the mill ==9|until the year 2030==.",
-     "ms": "**Diperlukan**<br>(a) Compute the agriculture allowances available to BBF for each of the years of assessment 2023 and 2024.<br>Note: You should list all of the items (i) to (ix) and indicate by the ==7|use of the word ‘nil’== any item for which an allowance is not available.<br>(b) Compute the agriculture charge for the year of assessment 2026, if any, if BBF ==8|disposed of the mill for RM180,000 on 10 January 2026==.<br>(c) State, with reasons, whether there would be an agriculture charge if BBF did not dispose of the mill ==9|until the year 2030==."
+     "en": "**Required**<br>(a) Compute the agriculture allowances available to BBF for each of the years of assessment 2023 and 2024.<br>Note: You should list all of the items (i) to (ix) and indicate by the use of the word ‘nil’ any item for which an allowance is not available.<br>(b) Compute the agriculture charge for the year of assessment 2026, if any, if BBF disposed of the mill for RM180,000 on 10 January 2026.<br>(c) State, with reasons, whether there would be an agriculture charge if BBF did not dispose of the mill until the year 2030.",
+     "ms": "**Diperlukan**<br>(a) Compute the agriculture allowances available to BBF for each of the years of assessment 2023 and 2024.<br>Note: You should list all of the items (i) to (ix) and indicate by the use of the word ‘nil’ any item for which an allowance is not available.<br>(b) Compute the agriculture charge for the year of assessment 2026, if any, if BBF disposed of the mill for RM180,000 on 10 January 2026.<br>(c) State, with reasons, whether there would be an agriculture charge if BBF did not dispose of the mill until the year 2030."
     },
     {
      "k": "coach",
@@ -672,30 +722,6 @@
        },
        "en": "Not new planting: nil (a revenue deduction)",
        "ms": "Bukan tanaman baharu: nil (potongan hasil)"
-      },
-      {
-       "q": {
-        "en": "use of the word ‘nil’",
-        "ms": "use of the word ‘nil’"
-       },
-       "en": "An instruction: list all nine items",
-       "ms": "Arahan: senaraikan kesembilan-sembilan item"
-      },
-      {
-       "q": {
-        "en": "disposed of the mill for RM180,000 on 10 January 2026",
-        "ms": "disposed of the mill for RM180,000 on 10 January 2026"
-       },
-       "en": "Within 5 years: charge. 10 days of allowance. Ignore the price",
-       "ms": "Dalam 5 tahun: caj. Elaun 10 hari. Abaikan harga"
-      },
-      {
-       "q": {
-        "en": "until the year 2030",
-        "ms": "until the year 2030"
-       },
-       "en": "More than 5 years after 2023: no charge",
-       "ms": "Lebih 5 tahun selepas 2023: tiada caj"
       }
      ],
      "steps": {
@@ -898,6 +924,39 @@
      "ms": "Q2: Sunleaf Plantations dan Terra Estate"
     },
     {
+     "k": "plan",
+     "en": "Allowances and spread charges for seller and buyer",
+     "ms": "Elaun dan caj disebar bagi penjual dan pembeli",
+     "req": {
+      "en": "Determine the qualifying agriculture expenditure and calculate the agriculture allowances and agriculture charges if applicable due to SPSB and SESB up to the year of assessment 2026. KPSB has elected for the agriculture charge be spread back evenly over the year of assessments for which the allowances were given.<br>(The names SESB and KPSB are as printed in the sheet; they refer to Terra Estate and Sunleaf.)",
+      "ms": "Determine the qualifying agriculture expenditure and calculate the agriculture allowances and agriculture charges if applicable due to SPSB and SESB up to the year of assessment 2026. KPSB has elected for the agriculture charge be spread back evenly over the year of assessments for which the allowances were given.<br>(The names SESB and KPSB are as printed in the sheet; they refer to Terra Estate and Sunleaf.)"
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "elected for the agriculture charge be spread back evenly",
+        "ms": "elected for the agriculture charge be spread back evenly"
+       },
+       "en": "Divide each item’s charge by its own number of YAs",
+       "ms": "Bahagi caj setiap item dengan bilangan YAnya sendiri"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Sunleaf Plantations Sdn Bhd (SPSB) (==1|accounting date 30 June==) had worked an oil palm estate for several years. The company had incurred the following expenses (RM):",
      "ms": "**Soalan**<br>Sunleaf Plantations Sdn Bhd (SPSB) (==1|accounting date 30 June==) had worked an oil palm estate for several years. The company had incurred the following expenses (RM):"
@@ -1009,8 +1068,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Determine the qualifying agriculture expenditure and calculate the agriculture allowances and agriculture charges if applicable due to SPSB and SESB up to the year of assessment 2026. KPSB has ==6|elected for the agriculture charge be spread back evenly== over the year of assessments for which the allowances were given.<br>(The names SESB and KPSB are as printed in the sheet; they refer to Terra Estate and Sunleaf.)",
-     "ms": "**Diperlukan**<br>Determine the qualifying agriculture expenditure and calculate the agriculture allowances and agriculture charges if applicable due to SPSB and SESB up to the year of assessment 2026. KPSB has ==6|elected for the agriculture charge be spread back evenly== over the year of assessments for which the allowances were given.<br>(The names SESB and KPSB are as printed in the sheet; they refer to Terra Estate and Sunleaf.)"
+     "en": "**Required**<br>Determine the qualifying agriculture expenditure and calculate the agriculture allowances and agriculture charges if applicable due to SPSB and SESB up to the year of assessment 2026. KPSB has elected for the agriculture charge be spread back evenly over the year of assessments for which the allowances were given.<br>(The names SESB and KPSB are as printed in the sheet; they refer to Terra Estate and Sunleaf.)",
+     "ms": "**Diperlukan**<br>Determine the qualifying agriculture expenditure and calculate the agriculture allowances and agriculture charges if applicable due to SPSB and SESB up to the year of assessment 2026. KPSB has elected for the agriculture charge be spread back evenly over the year of assessments for which the allowances were given.<br>(The names SESB and KPSB are as printed in the sheet; they refer to Terra Estate and Sunleaf.)"
     },
     {
      "k": "coach",
@@ -1054,14 +1113,6 @@
        },
        "en": "Ignored for the allowance and the charge",
        "ms": "Diabaikan bagi elaun dan caj"
-      },
-      {
-       "q": {
-        "en": "elected for the agriculture charge be spread back evenly",
-        "ms": "elected for the agriculture charge be spread back evenly"
-       },
-       "en": "Divide each item’s charge by its own number of YAs",
-       "ms": "Bahagi caj setiap item dengan bilangan YAnya sendiri"
       }
      ],
      "steps": {
@@ -1172,6 +1223,39 @@
      "k": "h",
      "en": "Q3: Dense Palm Oil Sdn Bhd (YA2026)",
      "ms": "Q3: Dense Palm Oil Sdn Bhd (YA2026)"
+    },
+    {
+     "k": "plan",
+     "en": "Three linked numbers: allowance → statutory income → spread charge",
+     "ms": "Tiga angka berkait: elaun → pendapatan berkanun → caj disebar",
+     "req": {
+      "en": "(a) Calculate agriculture allowance under Schedule 3, Income Tax Act that can be claimed by DPO for the year of assessment 2026.<br>(b) Calculate the statutory income of DPO for the year of assessment 2026.<br>(c) Calculate the agriculture charge on the basis that DPO made an election to spread the charge under para 27, Schedule 3, Income Tax Act, clearly indicating the years of assessment affected.",
+      "ms": "(a) Calculate agriculture allowance under Schedule 3, Income Tax Act that can be claimed by DPO for the year of assessment 2026.<br>(b) Calculate the statutory income of DPO for the year of assessment 2026.<br>(c) Calculate the agriculture charge on the basis that DPO made an election to spread the charge under para 27, Schedule 3, Income Tax Act, clearly indicating the years of assessment affected."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "clearly indicating the years of assessment affected",
+        "ms": "clearly indicating the years of assessment affected"
+       },
+       "en": "The answer must name YA2024, YA2025 and YA2026",
+       "ms": "Jawapan mesti sebut YA2024, YA2025 dan YA2026"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -1330,8 +1414,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(a) Calculate agriculture allowance under Schedule 3, Income Tax Act that can be claimed by DPO for the year of assessment 2026.<br>(b) Calculate the statutory income of DPO for the year of assessment 2026.<br>(c) Calculate the agriculture charge on the basis that DPO made an election to spread the charge under para 27, Schedule 3, Income Tax Act, ==9|clearly indicating the years of assessment affected==.",
-     "ms": "**Diperlukan**<br>(a) Calculate agriculture allowance under Schedule 3, Income Tax Act that can be claimed by DPO for the year of assessment 2026.<br>(b) Calculate the statutory income of DPO for the year of assessment 2026.<br>(c) Calculate the agriculture charge on the basis that DPO made an election to spread the charge under para 27, Schedule 3, Income Tax Act, ==9|clearly indicating the years of assessment affected==."
+     "en": "**Required**<br>(a) Calculate agriculture allowance under Schedule 3, Income Tax Act that can be claimed by DPO for the year of assessment 2026.<br>(b) Calculate the statutory income of DPO for the year of assessment 2026.<br>(c) Calculate the agriculture charge on the basis that DPO made an election to spread the charge under para 27, Schedule 3, Income Tax Act, clearly indicating the years of assessment affected.",
+     "ms": "**Diperlukan**<br>(a) Calculate agriculture allowance under Schedule 3, Income Tax Act that can be claimed by DPO for the year of assessment 2026.<br>(b) Calculate the statutory income of DPO for the year of assessment 2026.<br>(c) Calculate the agriculture charge on the basis that DPO made an election to spread the charge under para 27, Schedule 3, Income Tax Act, clearly indicating the years of assessment affected."
     },
     {
      "k": "coach",
@@ -1399,14 +1483,6 @@
        },
        "en": "Sale prices: ignore them",
        "ms": "Harga jualan: abaikan"
-      },
-      {
-       "q": {
-        "en": "clearly indicating the years of assessment affected",
-        "ms": "clearly indicating the years of assessment affected"
-       },
-       "en": "The answer must name YA2024, YA2025 and YA2026",
-       "ms": "Jawapan mesti sebut YA2024, YA2025 dan YA2026"
       }
      ],
      "steps": {
@@ -1582,6 +1658,39 @@
      "ms": "Q4: Maroon Sdn Bhd dan Violet Bhd"
     },
     {
+     "k": "plan",
+     "en": "Allowances for two companies, then the spread charge",
+     "ms": "Elaun bagi dua syarikat, kemudian caj disebar",
+     "req": {
+      "en": "(a) Compute agriculture allowances available for Maroon and Violet for all relevant years of assessment up to the year of assessment 2026.<br>(b) Compute any agriculture charges that may arise from the disposal. Assume Maroon decided to spread the agriculture charges.",
+      "ms": "(a) Compute agriculture allowances available for Maroon and Violet for all relevant years of assessment up to the year of assessment 2026.<br>(b) Compute any agriculture charges that may arise from the disposal. Assume Maroon decided to spread the agriculture charges."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "decided to spread the agriculture charges",
+        "ms": "decided to spread the agriculture charges"
+       },
+       "en": "Election made: show it by YA",
+       "ms": "Pilihan dibuat: tunjuk ikut YA"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Maroon Sdn. Bhd. (==1|accounting year end 30 June==) engages in the horticulture business and has a farm of various vegetables. The following expenditures were incurred by the company since operation (RM):",
      "ms": "**Soalan**<br>Maroon Sdn. Bhd. (==1|accounting year end 30 June==) engages in the horticulture business and has a farm of various vegetables. The following expenditures were incurred by the company since operation (RM):"
@@ -1678,8 +1787,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(a) Compute agriculture allowances available for Maroon and Violet for all relevant years of assessment up to the year of assessment 2026.<br>(b) Compute any agriculture charges that may arise from the disposal. Assume Maroon ==8|decided to spread the agriculture charges==.",
-     "ms": "**Diperlukan**<br>(a) Compute agriculture allowances available for Maroon and Violet for all relevant years of assessment up to the year of assessment 2026.<br>(b) Compute any agriculture charges that may arise from the disposal. Assume Maroon ==8|decided to spread the agriculture charges==."
+     "en": "**Required**<br>(a) Compute agriculture allowances available for Maroon and Violet for all relevant years of assessment up to the year of assessment 2026.<br>(b) Compute any agriculture charges that may arise from the disposal. Assume Maroon decided to spread the agriculture charges.",
+     "ms": "**Diperlukan**<br>(a) Compute agriculture allowances available for Maroon and Violet for all relevant years of assessment up to the year of assessment 2026.<br>(b) Compute any agriculture charges that may arise from the disposal. Assume Maroon decided to spread the agriculture charges."
     },
     {
      "k": "coach",
@@ -1739,14 +1848,6 @@
        },
        "en": "Buyer: 29.7.2025 is in YA2025. **Different** YA from the seller",
        "ms": "Pembeli: 29.7.2025 dalam YA2025. YA **berbeza** daripada penjual"
-      },
-      {
-       "q": {
-        "en": "decided to spread the agriculture charges",
-        "ms": "decided to spread the agriculture charges"
-       },
-       "en": "Election made: show it by YA",
-       "ms": "Pilihan dibuat: tunjuk ikut YA"
       }
      ],
      "steps": {
@@ -1896,6 +1997,47 @@
      "ms": "Q5: Lai Lai Sdn Bhd dan Bye Bye Sdn Bhd"
     },
     {
+     "k": "plan",
+     "en": "Allowances and charge for both, then total income for two YAs",
+     "ms": "Elaun dan caj bagi kedua-duanya, kemudian jumlah pendapatan bagi dua YA",
+     "req": {
+      "en": "(a) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Lai Lai Sdn Bhd. for all relevant years of assessment up to YA 2026. No election to spread back charges was made upon disposal of the cocoa plantation.<br>(b) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Bye Bye Sdn Bhd. for all relevant years of assessment up to YA 2026.<br>(c) Calculate total income of Lai Lai Sdn. Bhd. for YA 2025 and YA 2026.",
+      "ms": "(a) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Lai Lai Sdn Bhd. for all relevant years of assessment up to YA 2026. No election to spread back charges was made upon disposal of the cocoa plantation.<br>(b) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Bye Bye Sdn Bhd. for all relevant years of assessment up to YA 2026.<br>(c) Calculate total income of Lai Lai Sdn. Bhd. for YA 2025 and YA 2026."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "No election to spread back",
+        "ms": "No election to spread back"
+       },
+       "en": "The whole charge falls in YA2026",
+       "ms": "Keseluruhan caj jatuh dalam YA2026"
+      },
+      {
+       "q": {
+        "en": "total income",
+        "ms": "total income"
+       },
+       "en": "Go on past statutory income to aggregate and total",
+       "ms": "Teruskan selepas berkanun hingga agregat dan jumlah"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Lai Lai Sdn. Bhd. (==1|accounting year end 30 June==) has been carrying on the business of cocoa plantation since 2018. On 18 January 2023, the company acquired ==2|2 acres of agricultural land for RM500,000== to open new cocoa plantation.",
      "ms": "**Soalan**<br>Lai Lai Sdn. Bhd. (==1|accounting year end 30 June==) has been carrying on the business of cocoa plantation since 2018. On 18 January 2023, the company acquired ==2|2 acres of agricultural land for RM500,000== to open new cocoa plantation."
@@ -2020,8 +2162,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(a) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Lai Lai Sdn Bhd. for all relevant years of assessment up to YA 2026. ==8|No election to spread back== charges was made upon disposal of the cocoa plantation.<br>(b) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Bye Bye Sdn Bhd. for all relevant years of assessment up to YA 2026.<br>(c) Calculate ==9|total income== of Lai Lai Sdn. Bhd. for YA 2025 and YA 2026.",
-     "ms": "**Diperlukan**<br>(a) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Lai Lai Sdn Bhd. for all relevant years of assessment up to YA 2026. ==8|No election to spread back== charges was made upon disposal of the cocoa plantation.<br>(b) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Bye Bye Sdn Bhd. for all relevant years of assessment up to YA 2026.<br>(c) Calculate ==9|total income== of Lai Lai Sdn. Bhd. for YA 2025 and YA 2026."
+     "en": "**Required**<br>(a) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Lai Lai Sdn Bhd. for all relevant years of assessment up to YA 2026. No election to spread back charges was made upon disposal of the cocoa plantation.<br>(b) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Bye Bye Sdn Bhd. for all relevant years of assessment up to YA 2026.<br>(c) Calculate total income of Lai Lai Sdn. Bhd. for YA 2025 and YA 2026.",
+     "ms": "**Diperlukan**<br>(a) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Lai Lai Sdn Bhd. for all relevant years of assessment up to YA 2026. No election to spread back charges was made upon disposal of the cocoa plantation.<br>(b) Calculate the agriculture allowances/charges under Schedule 3 of Income Tax Act 1967 that can be claimed by Bye Bye Sdn Bhd. for all relevant years of assessment up to YA 2026.<br>(c) Calculate total income of Lai Lai Sdn. Bhd. for YA 2025 and YA 2026."
     },
     {
      "k": "coach",
@@ -2081,22 +2223,6 @@
        },
        "en": "Deducted from aggregate income, limit 10%",
        "ms": "Ditolak daripada pendapatan agregat, had 10%"
-      },
-      {
-       "q": {
-        "en": "No election to spread back",
-        "ms": "No election to spread back"
-       },
-       "en": "The whole charge falls in YA2026",
-       "ms": "Keseluruhan caj jatuh dalam YA2026"
-      },
-      {
-       "q": {
-        "en": "total income",
-        "ms": "total income"
-       },
-       "en": "Go on past statutory income to aggregate and total",
-       "ms": "Teruskan selepas berkanun hingga agregat dan jumlah"
       }
      ],
      "steps": {
@@ -2145,14 +2271,63 @@
      "ms": "Q6 dan Q9: Hibiscus / Hijau Sdn Bhd (fakta sama)"
     },
     {
+     "k": "plan",
+     "en": "Allowances, a reason, the charge in two versions, and the buyer in two versions",
+     "ms": "Elaun, sebab, caj dalam dua versi, dan pembeli dalam dua versi",
+     "req": {
+      "en": "(i) Compute the agricultural allowances for HSB in respect of the quarters for workers for the years of assessment 2023 to 2026.<br>(ii) Explain why an agricultural charge will be imposed on HSB in relation to the disposal of the quarters to Rose Sdn Bhd in the year of assessment 2026 and compute the charge assuming no elections were made by HSB.<br>(iii) For (ii) above, calculate the agricultural charge for the relevant years of assessment for HSB assuming an election was made for the spread back of the charges under Paragraph 27 of Schedule 3 of the ITA.<br>(iv) Compute the agricultural allowances that can be claimed by Rose Sdn Bhd for the year of assessment 2026 if its year end was:<br>(a) 30 June<br>(b) 30 November<br>(a) Compute the agricultural allowances for HSB in respect of the quarters for workers for the years of assessment 2023 to 2026.<br>(b) Calculate the agricultural charge will be imposed on HSB in relation to the disposal of the quarters to Ria Sdn. Bhd. in the year of assessment 2026 assuming:<br>(i) no elections were made by HSB.<br>(ii) an election was made for the spread back of the charges under Paragraph 27 of Schedule 3 of the ITA.<br>(c) Compute the agricultural allowances that can be claimed by Ria Sdn. Bhd. for the year of assessment 2026 if its year end was:<br>(i) 30 June<br>(iii) 30 November (numbered as printed in the sheet)",
+      "ms": "(i) Compute the agricultural allowances for HSB in respect of the quarters for workers for the years of assessment 2023 to 2026.<br>(ii) Explain why an agricultural charge will be imposed on HSB in relation to the disposal of the quarters to Rose Sdn Bhd in the year of assessment 2026 and compute the charge assuming no elections were made by HSB.<br>(iii) For (ii) above, calculate the agricultural charge for the relevant years of assessment for HSB assuming an election was made for the spread back of the charges under Paragraph 27 of Schedule 3 of the ITA.<br>(iv) Compute the agricultural allowances that can be claimed by Rose Sdn Bhd for the year of assessment 2026 if its year end was:<br>(a) 30 June<br>(b) 30 November<br>(a) Compute the agricultural allowances for HSB in respect of the quarters for workers for the years of assessment 2023 to 2026.<br>(b) Calculate the agricultural charge will be imposed on HSB in relation to the disposal of the quarters to Ria Sdn. Bhd. in the year of assessment 2026 assuming:<br>(i) no elections were made by HSB.<br>(ii) an election was made for the spread back of the charges under Paragraph 27 of Schedule 3 of the ITA.<br>(c) Compute the agricultural allowances that can be claimed by Ria Sdn. Bhd. for the year of assessment 2026 if its year end was:<br>(i) 30 June<br>(iii) 30 November (numbered as printed in the sheet)"
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "Explain why",
+        "ms": "Explain why"
+       },
+       "en": "Needs a sentence: disposal within 5 years",
+       "ms": "Perlu ayat: pelupusan dalam 5 tahun"
+      },
+      {
+       "q": {
+        "en": "30 June",
+        "ms": "30 June"
+       },
+       "en": "Its year ends **before** the purchase: nil",
+       "ms": "Tahunnya berakhir **sebelum** belian: nil"
+      },
+      {
+       "q": {
+        "en": "30 November",
+        "ms": "30 November"
+       },
+       "en": "Same YA as HSB: takes the balance",
+       "ms": "YA sama dengan HSB: dapat bakinya"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Q6<br>Hibiscus Sdn Bhd (HSB) a Malaysian resident company with a ==1|31 December year end== is engaged in the plantation business. HSB had completed the construction of and commenced to use in its business, ==2|six units of quarters== for workers in the plantation ==3|on 1 September 2023 costing RM80,000==. ==4|On 30 September 2026, three of the units== were sold for ==5|RM40,000== to Rose Sdn Bhd an adjacent estate owner.",
      "ms": "**Soalan**<br>Q6<br>Hibiscus Sdn Bhd (HSB) a Malaysian resident company with a ==1|31 December year end== is engaged in the plantation business. HSB had completed the construction of and commenced to use in its business, ==2|six units of quarters== for workers in the plantation ==3|on 1 September 2023 costing RM80,000==. ==4|On 30 September 2026, three of the units== were sold for ==5|RM40,000== to Rose Sdn Bhd an adjacent estate owner."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(i) Compute the agricultural allowances for HSB in respect of the quarters for workers for the years of assessment 2023 to 2026.<br>(ii) ==6|Explain why== an agricultural charge will be imposed on HSB in relation to the disposal of the quarters to Rose Sdn Bhd in the year of assessment 2026 and compute the charge assuming no elections were made by HSB.<br>(iii) For (ii) above, calculate the agricultural charge for the relevant years of assessment for HSB assuming an election was made for the spread back of the charges under Paragraph 27 of Schedule 3 of the ITA.<br>(iv) Compute the agricultural allowances that can be claimed by Rose Sdn Bhd for the year of assessment 2026 if its year end was:<br>(a) ==7|30 June==<br>(b) ==8|30 November==",
-     "ms": "**Diperlukan**<br>(i) Compute the agricultural allowances for HSB in respect of the quarters for workers for the years of assessment 2023 to 2026.<br>(ii) ==6|Explain why== an agricultural charge will be imposed on HSB in relation to the disposal of the quarters to Rose Sdn Bhd in the year of assessment 2026 and compute the charge assuming no elections were made by HSB.<br>(iii) For (ii) above, calculate the agricultural charge for the relevant years of assessment for HSB assuming an election was made for the spread back of the charges under Paragraph 27 of Schedule 3 of the ITA.<br>(iv) Compute the agricultural allowances that can be claimed by Rose Sdn Bhd for the year of assessment 2026 if its year end was:<br>(a) ==7|30 June==<br>(b) ==8|30 November=="
+     "en": "**Required**<br>(i) Compute the agricultural allowances for HSB in respect of the quarters for workers for the years of assessment 2023 to 2026.<br>(ii) Explain why an agricultural charge will be imposed on HSB in relation to the disposal of the quarters to Rose Sdn Bhd in the year of assessment 2026 and compute the charge assuming no elections were made by HSB.<br>(iii) For (ii) above, calculate the agricultural charge for the relevant years of assessment for HSB assuming an election was made for the spread back of the charges under Paragraph 27 of Schedule 3 of the ITA.<br>(iv) Compute the agricultural allowances that can be claimed by Rose Sdn Bhd for the year of assessment 2026 if its year end was:<br>(a) 30 June<br>(b) 30 November",
+     "ms": "**Diperlukan**<br>(i) Compute the agricultural allowances for HSB in respect of the quarters for workers for the years of assessment 2023 to 2026.<br>(ii) Explain why an agricultural charge will be imposed on HSB in relation to the disposal of the quarters to Rose Sdn Bhd in the year of assessment 2026 and compute the charge assuming no elections were made by HSB.<br>(iii) For (ii) above, calculate the agricultural charge for the relevant years of assessment for HSB assuming an election was made for the spread back of the charges under Paragraph 27 of Schedule 3 of the ITA.<br>(iv) Compute the agricultural allowances that can be claimed by Rose Sdn Bhd for the year of assessment 2026 if its year end was:<br>(a) 30 June<br>(b) 30 November"
     },
     {
      "k": "p",
@@ -2206,30 +2381,6 @@
        },
        "en": "Sale price: ignore. It also equals half the cost, so do not confuse them",
        "ms": "Harga jual: abaikan. Ia juga sama dengan separuh kos, jadi jangan keliru"
-      },
-      {
-       "q": {
-        "en": "Explain why",
-        "ms": "Explain why"
-       },
-       "en": "Needs a sentence: disposal within 5 years",
-       "ms": "Perlu ayat: pelupusan dalam 5 tahun"
-      },
-      {
-       "q": {
-        "en": "30 June",
-        "ms": "30 June"
-       },
-       "en": "Its year ends **before** the purchase: nil",
-       "ms": "Tahunnya berakhir **sebelum** belian: nil"
-      },
-      {
-       "q": {
-        "en": "30 November",
-        "ms": "30 November"
-       },
-       "en": "Same YA as HSB: takes the balance",
-       "ms": "YA sama dengan HSB: dapat bakinya"
       }
      ],
      "steps": {
@@ -2278,6 +2429,39 @@
      "k": "h",
      "en": "Q7: Dusun Baik Sdn Bhd and Star Farm Sdn Bhd",
      "ms": "Q7: Dusun Baik Sdn Bhd dan Star Farm Sdn Bhd"
+    },
+    {
+     "k": "plan",
+     "en": "Allowances and charges, shown twice: with and without election",
+     "ms": "Elaun dan caj, ditunjuk dua kali: dengan dan tanpa pilihan",
+     "req": {
+      "en": "(i) Calculate the Agriculture Allowances / Charges for Dusun Baik Sdn. Bhd. and Star Farm Sdn. Bhd. for the relevant years of assessment up to the year of assessment 2026, assuming:<br>(1) Election is made under Paragraph 27 of the Income Tax Act 1967.<br>(2) No election is made under Paragraph 27 of the Income Tax Act 1967.",
+      "ms": "(i) Calculate the Agriculture Allowances / Charges for Dusun Baik Sdn. Bhd. and Star Farm Sdn. Bhd. for the relevant years of assessment up to the year of assessment 2026, assuming:<br>(1) Election is made under Paragraph 27 of the Income Tax Act 1967.<br>(2) No election is made under Paragraph 27 of the Income Tax Act 1967."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "No election is made",
+        "ms": "No election is made"
+       },
+       "en": "Two versions are needed: with and without",
+       "ms": "Dua versi diperlukan: dengan dan tanpa"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -2366,8 +2550,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(i) Calculate the Agriculture Allowances / Charges for Dusun Baik Sdn. Bhd. and Star Farm Sdn. Bhd. for the relevant years of assessment up to the year of assessment 2026, assuming:<br>(1) Election is made under Paragraph 27 of the Income Tax Act 1967.<br>(2) ==8|No election is made== under Paragraph 27 of the Income Tax Act 1967.",
-     "ms": "**Diperlukan**<br>(i) Calculate the Agriculture Allowances / Charges for Dusun Baik Sdn. Bhd. and Star Farm Sdn. Bhd. for the relevant years of assessment up to the year of assessment 2026, assuming:<br>(1) Election is made under Paragraph 27 of the Income Tax Act 1967.<br>(2) ==8|No election is made== under Paragraph 27 of the Income Tax Act 1967."
+     "en": "**Required**<br>(i) Calculate the Agriculture Allowances / Charges for Dusun Baik Sdn. Bhd. and Star Farm Sdn. Bhd. for the relevant years of assessment up to the year of assessment 2026, assuming:<br>(1) Election is made under Paragraph 27 of the Income Tax Act 1967.<br>(2) No election is made under Paragraph 27 of the Income Tax Act 1967.",
+     "ms": "**Diperlukan**<br>(i) Calculate the Agriculture Allowances / Charges for Dusun Baik Sdn. Bhd. and Star Farm Sdn. Bhd. for the relevant years of assessment up to the year of assessment 2026, assuming:<br>(1) Election is made under Paragraph 27 of the Income Tax Act 1967.<br>(2) No election is made under Paragraph 27 of the Income Tax Act 1967."
     },
     {
      "k": "coach",
@@ -2427,14 +2611,6 @@
        },
        "en": "Buyer’s YAs differ from the seller’s",
        "ms": "YA pembeli berbeza daripada penjual"
-      },
-      {
-       "q": {
-        "en": "No election is made",
-        "ms": "No election is made"
-       },
-       "en": "Two versions are needed: with and without",
-       "ms": "Dua versi diperlukan: dengan dan tanpa"
       }
      ],
      "steps": {
@@ -2562,6 +2738,39 @@
      "ms": "Q8: Semalu Bhd"
     },
     {
+     "k": "plan",
+     "en": "Allowance and spread charge for each YA to 2026",
+     "ms": "Elaun dan caj disebar bagi setiap YA hingga 2026",
+     "req": {
+      "en": "Compute the agriculture allowances or charges for Semalu Bhd. for each of the year of assessment until year of assessment 2026. Semalu Bhd. elect to spread back the agriculture charge under para 27, Schedule 3 of the ITA 1967.",
+      "ms": "Compute the agriculture allowances or charges for Semalu Bhd. for each of the year of assessment until year of assessment 2026. Semalu Bhd. elect to spread back the agriculture charge under para 27, Schedule 3 of the ITA 1967."
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "elect to spread back",
+        "ms": "elect to spread back"
+       },
+       "en": "Clearing and planting ÷ 2, warehouse ÷ 3",
+       "ms": "Pembersihan dan tanaman ÷ 2, gudang ÷ 3"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Semalu Bhd., a cucumber plantation company in Kota Tinggi has commenced the cucumber plantation since 2024. In the ==1|financial year ended 30 September 2024==, the company incurred the following capital expenditure (==2|RM’000==):",
      "ms": "**Soalan**<br>Semalu Bhd., a cucumber plantation company in Kota Tinggi has commenced the cucumber plantation since 2024. In the ==1|financial year ended 30 September 2024==, the company incurred the following capital expenditure (==2|RM’000==):"
@@ -2618,8 +2827,8 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Compute the agriculture allowances or charges for Semalu Bhd. for each of the year of assessment until year of assessment 2026. Semalu Bhd. ==7|elect to spread back== the agriculture charge under para 27, Schedule 3 of the ITA 1967.",
-     "ms": "**Diperlukan**<br>Compute the agriculture allowances or charges for Semalu Bhd. for each of the year of assessment until year of assessment 2026. Semalu Bhd. ==7|elect to spread back== the agriculture charge under para 27, Schedule 3 of the ITA 1967."
+     "en": "**Required**<br>Compute the agriculture allowances or charges for Semalu Bhd. for each of the year of assessment until year of assessment 2026. Semalu Bhd. elect to spread back the agriculture charge under para 27, Schedule 3 of the ITA 1967.",
+     "ms": "**Diperlukan**<br>Compute the agriculture allowances or charges for Semalu Bhd. for each of the year of assessment until year of assessment 2026. Semalu Bhd. elect to spread back the agriculture charge under para 27, Schedule 3 of the ITA 1967."
     },
     {
      "k": "coach",
@@ -2671,14 +2880,6 @@
        },
        "en": "Price and land both ignored",
        "ms": "Harga dan tanah diabaikan"
-      },
-      {
-       "q": {
-        "en": "elect to spread back",
-        "ms": "elect to spread back"
-       },
-       "en": "Clearing and planting ÷ 2, warehouse ÷ 3",
-       "ms": "Pembersihan dan tanaman ÷ 2, gudang ÷ 3"
       }
      ],
      "steps": {
@@ -2723,6 +2924,37 @@
      "k": "h",
      "en": "Q10: Mangguo Estate (MESB) and Mango Montel (MMB)",
      "ms": "Q10: Mangguo Estate (MESB) dan Mango Montel (MMB)"
+    },
+    {
+     "k": "plan",
+     "en": "IBA for one company, agriculture allowance for two, then an explanation",
+     "ms": "IBA bagi satu syarikat, elaun pertanian bagi dua, kemudian penerangan",
+     "req": {
+      "en": "(i) Calculate the relevant industrial building allowances / charges for the year of assessment up to 2026.<br>(ii) Calculate the agriculture allowance / charges claimed by the following companies for the relevant year assessments until 2026:<br>(a) MESB<br>(b) RTB<br>(Assume MESB made an election to spread the charge under para 27, Schedule 3, Income Tax Act)<br>(iii) Explain the tax implication if MESB did not make an election to spread the agriculture charges.",
+      "ms": "(i) Calculate the relevant industrial building allowances / charges for the year of assessment up to 2026.<br>(ii) Calculate the agriculture allowance / charges claimed by the following companies for the relevant year assessments until 2026:<br>(a) MESB<br>(b) RTB<br>(Assume MESB made an election to spread the charge under para 27, Schedule 3, Income Tax Act)<br>(iii) Explain the tax implication if MESB did not make an election to spread the agriculture charges."
+     },
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller",
+       "QBE: which costs are in and out (land is out)",
+       "10% rule for the non-industrial part",
+       "IA 10% + AA 3% in the first year of use",
+       "If sold: no AA, compare price without land with RE"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual",
+       "QBE: kos mana masuk dan keluar (tanah keluar)",
+       "Peraturan 10% bagi bahagian bukan industri",
+       "IA 10% + AA 3% pada tahun pertama diguna",
+       "Kalau dijual: tiada AA, banding harga tanpa tanah dengan RE"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -3050,14 +3282,55 @@
      "ms": "Choco Farm: pejabat estet RM120,000"
     },
     {
+     "k": "plan",
+     "en": "Four YAs × two companies, in two versions",
+     "ms": "Empat YA × dua syarikat, dalam dua versi",
+     "req": {
+      "en": "Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)",
+      "ms": "Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)"
+     },
+     "keys": [
+      {
+       "q": {
+        "en": "each of the years of assessment 2024 to 2027 by both",
+        "ms": "each of the years of assessment 2024 to 2027 by both"
+       },
+       "en": "Four YAs × two companies: do not skip the buyer",
+       "ms": "Empat YA × dua syarikat: jangan tinggalkan pembeli"
+      },
+      {
+       "q": {
+        "en": "made no election",
+        "ms": "made no election"
+       },
+       "en": "Two versions of the seller’s answer",
+       "ms": "Dua versi jawapan penjual"
+      }
+     ],
+     "list": {
+      "en": [
+       "Rates: 50% clearing and planting, 20% living quarters, 10% other farm buildings",
+       "Nil: land, replanting, machinery",
+       "Sold within 5 years: charge = all allowances given",
+       "Same YA or not, for buyer and seller"
+      ],
+      "ms": [
+       "Kadar: 50% pembersihan dan tanaman, 20% kediaman, 10% bangunan ladang lain",
+       "Nil: tanah, tanam semula, jentera",
+       "Dijual dalam 5 tahun: caj = semua elaun yang diberi",
+       "YA sama atau tidak, bagi pembeli dan penjual"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "**Question**<br>Choco Farm Sdn. Bhd. operates an agriculture business producing cocoa and makes up its accounts to ==1|31 December each year==. In June 2024, Choco Farm constructed an ==2|estate office building for RM120,000== and it was ==3|used during the basis period for the year of assessment 2024==. ==4|On 31 March 2026==, Choco Farm disposed of the estate office to Sweet Farm Sdn. Bhd. for ==5|RM88,000==.",
      "ms": "**Soalan**<br>Choco Farm Sdn. Bhd. operates an agriculture business producing cocoa and makes up its accounts to ==1|31 December each year==. In June 2024, Choco Farm constructed an ==2|estate office building for RM120,000== and it was ==3|used during the basis period for the year of assessment 2024==. ==4|On 31 March 2026==, Choco Farm disposed of the estate office to Sweet Farm Sdn. Bhd. for ==5|RM88,000==."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in ==6|each of the years of assessment 2024 to 2027 by both== Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) ==7|made no election== under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)",
-     "ms": "**Diperlukan**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in ==6|each of the years of assessment 2024 to 2027 by both== Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) ==7|made no election== under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)"
+     "en": "**Required**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)",
+     "ms": "**Diperlukan**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)"
     },
     {
      "k": "coach",
@@ -3101,22 +3374,6 @@
        },
        "en": "Ignore the price",
        "ms": "Abaikan harga"
-      },
-      {
-       "q": {
-        "en": "each of the years of assessment 2024 to 2027 by both",
-        "ms": "each of the years of assessment 2024 to 2027 by both"
-       },
-       "en": "Four YAs × two companies: do not skip the buyer",
-       "ms": "Empat YA × dua syarikat: jangan tinggalkan pembeli"
-      },
-      {
-       "q": {
-        "en": "made no election",
-        "ms": "made no election"
-       },
-       "en": "Two versions of the seller’s answer",
-       "ms": "Dua versi jawapan penjual"
       }
      ],
      "steps": {

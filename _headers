@@ -16,6 +16,8 @@
 # Kod aplikasi: cache 5 minit (kurangkan request berulang)
 /app.js
   Cache-Control: public, max-age=300, must-revalidate
+/ask.js
+  Cache-Control: public, max-age=300, must-revalidate
 /mindmap.js
   Cache-Control: public, max-age=300, must-revalidate
 /tools-far2.js

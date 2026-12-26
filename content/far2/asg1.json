@@ -38,9 +38,42 @@
    "ref": "FAR2 Assignment 1",
    "blocks": [
     {
+     "k": "plan",
+     "en": "Root causes, for two problems: impairment and liquidity",
+     "ms": "Punca utama, bagi dua masalah: rosot nilai dan kecairan",
+     "keys": [
+      {
+       "q": {
+        "en": "Discuss the root causes",
+        "ms": "Bincangkan punca utama"
+       },
+       "en": "Causes, not a story: explain **why**",
+       "ms": "Punca, bukan cerita: terangkan **kenapa**"
+      },
+      {
+       "q": {
+        "en": "asset impairment and liquidity issues",
+        "ms": "rosot nilai aset dan isu kecairan"
+       },
+       "en": "Two results: cover both",
+       "ms": "Dua kesan: jawab kedua-duanya"
+      }
+     ],
+     "list": {
+      "en": [
+       "Governance, accounting choices, investment risk, hibah policy",
+       "MFRS 136: carrying amount above recoverable amount"
+      ],
+      "ms": [
+       "Tadbir urus, pilihan perakaunan, risiko pelaburan, dasar hibah",
+       "MFRS 136: amaun dibawa melebihi amaun boleh pulih"
+      ]
+     }
+    },
+    {
      "k": "ex",
-     "en": "\"Lembaga Tabung Haji faced a severe financial and governance crisis between 2014 and 2018, characterized by ==1|asset-liability deficits==, ==2|inflated profit distributions (hibah)==, and ==3|high-risk investments==.\" ==4|Discuss the root causes== of Tabung Haji's ==5|asset impairment and liquidity issues==.",
-     "ms": "\"Lembaga Tabung Haji menghadapi krisis kewangan dan tadbir urus yang teruk antara 2014 dan 2018, dicirikan oleh ==1|defisit aset-liabiliti==, ==2|pengagihan keuntungan (hibah) yang dibesarkan==, dan ==3|pelaburan berisiko tinggi==.\" ==4|Bincangkan punca utama== ==5|rosot nilai aset dan isu kecairan== Tabung Haji."
+     "en": "\"Lembaga Tabung Haji faced a severe financial and governance crisis between 2014 and 2018, characterized by ==1|asset-liability deficits==, ==2|inflated profit distributions (hibah)==, and ==3|high-risk investments==.\" Discuss the root causes of Tabung Haji's asset impairment and liquidity issues.",
+     "ms": "\"Lembaga Tabung Haji menghadapi krisis kewangan dan tadbir urus yang teruk antara 2014 dan 2018, dicirikan oleh ==1|defisit aset-liabiliti==, ==2|pengagihan keuntungan (hibah) yang dibesarkan==, dan ==3|pelaburan berisiko tinggi==.\" Bincangkan punca utama rosot nilai aset dan isu kecairan Tabung Haji."
     },
     {
      "k": "coach",
@@ -68,22 +101,6 @@
        },
        "en": "Third issue: source of the impairment",
        "ms": "Isu ketiga: punca rosot nilai"
-      },
-      {
-       "q": {
-        "en": "Discuss the root causes",
-        "ms": "Bincangkan punca utama"
-       },
-       "en": "Causes, not a story: explain **why**",
-       "ms": "Punca, bukan cerita: terangkan **kenapa**"
-      },
-      {
-       "q": {
-        "en": "asset impairment and liquidity issues",
-        "ms": "rosot nilai aset dan isu kecairan"
-       },
-       "en": "Two results: cover both",
-       "ms": "Dua kesan: jawab kedua-duanya"
       }
      ],
      "steps": {

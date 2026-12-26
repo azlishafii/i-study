@@ -468,6 +468,19 @@
      ]
     },
     {
+     "k": "plan",
+     "en": "Yearly depreciation and its journal",
+     "ms": "Susut nilai tahunan dan jurnalnya",
+     "list": {
+      "en": [
+       "MFRS 140, cost model: like PPE"
+      ],
+      "ms": [
+       "MFRS 140, model kos: seperti PPE"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "On 1 Jan 20x1, MM Bhd purchased a factory ==1|for investment purposes==. Cost RM100 million, ==2|useful life 50 years==, ==3|no salvage value==.",
      "ms": "Pada 1 Jan 20x1, MM Bhd beli sebuah kilang untuk ==1|tujuan pelaburan==. Kos RM100 juta, ==2|hayat berguna 50 tahun==, ==3|tiada nilai sisa==."
@@ -582,6 +595,19 @@
       "**Tiada susut nilai** dicaj.",
       "**Untung atau rugi** daripada perubahan FV diiktiraf dalam **untung atau rugi** pada tempoh ia berlaku (para 35)."
      ]
+    },
+    {
+     "k": "plan",
+     "en": "The journals for two year ends",
+     "ms": "Jurnal bagi dua akhir tahun",
+     "list": {
+      "en": [
+       "No depreciation; change goes to P/L"
+      ],
+      "ms": [
+       "Tiada susut nilai; perubahan ke P/L"
+      ]
+     }
     },
     {
      "k": "ex",

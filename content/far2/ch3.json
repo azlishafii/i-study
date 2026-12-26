@@ -317,6 +317,21 @@
      ]
     },
     {
+     "k": "plan",
+     "en": "The journal for a granted licence",
+     "ms": "Jurnal bagi lesen yang diberi kerajaan",
+     "list": {
+      "en": [
+       "Fair value method or nominal method",
+       "Deferred income, then amortise"
+      ],
+      "ms": [
+       "Kaedah nilai saksama atau kaedah nominal",
+       "Pendapatan tertunda, kemudian lunaskan"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "Example 3.3: Rapid Row Bhd won a tender; on 1 January 2019 ==1|the government granted== a ==2|15-year licence== to operate a tramway. Legal and other ==3|fees were RM110,000==; there were no other costs. The ==4|fair value of a similar licence== on 1 Jan 2019 is RM1 million.",
      "ms": "Contoh 3.3: Rapid Row Bhd menang tender; pada 1 Januari 2019 ==1|kerajaan beri== ==2|lesen 15 tahun== untuk mengendalikan trem. Yuran guaman dan ==3|lain-lain RM110,000==; tiada kos lain. ==4|Nilai saksama lesen serupa== pada 1 Jan 2019 ialah RM1 juta."
@@ -552,6 +567,21 @@
      "ms": "Piawaian senaraikan enam kriteria (kebolehlaksanaan teknikal; niat menyiapkan; keupayaan guna atau jual; manfaat masa depan berkemungkinan; sumber mencukupi; pengukuran boleh dipercayai). Slide kumpulkannya dalam tiga poin."
     },
     {
+     "k": "plan",
+     "en": "Expense or capitalise, for each cost",
+     "ms": "Belanja atau permodalkan, bagi setiap kos",
+     "list": {
+      "en": [
+       "Research: always expense",
+       "Development: capitalise if six criteria are met"
+      ],
+      "ms": [
+       "Penyelidikan: sentiasa belanja",
+       "Pembangunan: permodalkan jika enam kriteria dipenuhi"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "Class exercise, Example 3.4 (Presto Bhd): a 12-month project to design a filtration system for air-conditioning units, with monthly costs: salaries for ==1|basic tests on existing filters== (RM145,000); a basic model (RM165,000) ==2|later found ineffective==; ==3|purchase of patent SPRING360== (RM330,000); revising the design (RM135,000); ==4|a prototype== (RM65,000); ==5|demonstrations to prospective customers== (RM25,000, including RM12,000 for food and beverages).",
      "ms": "Latihan kelas, Contoh 3.4 (Presto Bhd): projek 12 bulan mereka bentuk sistem penapisan untuk unit penyaman udara, dengan kos bulanan: gaji ==1|ujian asas penapis sedia ada== (RM145,000); model asas (RM165,000) ==2|kemudian didapati tidak berkesan==; ==3|pembelian paten SPRING360== (RM330,000); menyemak reka bentuk (RM135,000); ==4|prototaip== (RM65,000); ==5|demonstrasi kepada bakal pelanggan== (RM25,000, termasuk RM12,000 makanan dan minuman)."
@@ -690,6 +720,21 @@
      "k": "note",
      "en": "Extra: the amendments say a revenue-based method is presumed inappropriate, unless the intangible is expressed as a measure of revenue or revenue and consumption of benefits are highly correlated. An intangible with an **indefinite** life is **not amortised**.",
      "ms": "Tambahan: pindaan kata kaedah berasaskan hasil dianggap tidak sesuai, kecuali aset tak ketara dinyatakan sebagai ukuran hasil atau hasil dan penggunaan manfaat sangat berkorelasi. Aset tak ketara dengan hayat **tidak terhad** **tidak dilunaskan**."
+    },
+    {
+     "k": "plan",
+     "en": "The new yearly amortisation",
+     "ms": "Pelunasan tahunan baharu",
+     "list": {
+      "en": [
+       "Carrying amount ÷ remaining life",
+       "Change in estimate: prospective"
+      ],
+      "ms": [
+       "Amaun dibawa ÷ baki hayat",
+       "Perubahan anggaran: ke hadapan"
+      ]
+     }
     },
     {
      "k": "ex",

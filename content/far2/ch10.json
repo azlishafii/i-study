@@ -439,6 +439,21 @@
    "ref": "Slides 26–29",
    "blocks": [
     {
+     "k": "plan",
+     "en": "The impairment loss, and where it goes",
+     "ms": "Kerugian rosot nilai, dan ke mana ia dicaj",
+     "list": {
+      "en": [
+       "RA = higher of FVLCD and VIU",
+       "Surplus first, then P/L"
+      ],
+      "ms": [
+       "RA = lebih tinggi antara FVLCD dan VIU",
+       "Surplus dahulu, kemudian P/L"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "HMD Company built a property in 2015 for RM1.2 million. Its carrying amount at 31 December 2017 (==1|after revaluation==) ==2|was RM1.8 million==. At 31 December 2019: ==3|fair value less costs of disposal RM1 million==; ==4|value in use RM800,000==.",
      "ms": "HMD Company membina hartanah pada 2015 dengan kos RM1.2 juta. Amaun dibawa pada 31 Disember 2017 (==1|selepas penilaian semula==) ==2|ialah RM1.8 juta==. Pada 31 Disember 2019: ==3|nilai saksama tolak kos pelupusan RM1 juta==; ==4|nilai guna RM800,000==."
@@ -583,6 +598,19 @@
      "ms": "Tiada rosot nilai"
     },
     {
+     "k": "plan",
+     "en": "Is it impaired or not?",
+     "ms": "Rosot nilai atau tidak?",
+     "list": {
+      "en": [
+       "Impaired only if CA is above RA"
+      ],
+      "ms": [
+       "Rosot hanya jika CA melebihi RA"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "ABG Limited: equipment ==1|carrying amount RM200,000==; ==2|fair value less costs to sell RM210,000==.",
      "ms": "ABG Limited: peralatan ==1|amaun dibawa RM200,000==; ==2|nilai saksama tolak kos jualan RM210,000==."
@@ -633,6 +661,19 @@
      "k": "h",
      "en": "Impairment using value in use",
      "ms": "Rosot nilai menggunakan nilai guna"
+    },
+    {
+     "k": "plan",
+     "en": "VIU, then RA, then the loss",
+     "ms": "VIU, kemudian RA, kemudian kerugian",
+     "list": {
+      "en": [
+       "VIU = present value of cash flows + disposal value"
+      ],
+      "ms": [
+       "VIU = nilai kini aliran tunai + nilai pelupusan"
+      ]
+     }
     },
     {
      "k": "ex",
@@ -848,6 +889,21 @@
      "ms": "Tambahan: tiada aset ditulis turun di bawah yang tertinggi antara FVLCD, VIU (jika boleh ditentukan) dan sifar."
     },
     {
+     "k": "plan",
+     "en": "The CGU’s loss, and how it is shared",
+     "ms": "Kerugian CGU, dan cara ia diagih",
+     "list": {
+      "en": [
+       "Include goodwill in CA",
+       "Goodwill takes the loss first"
+      ],
+      "ms": [
+       "Masukkan muhibah dalam CA",
+       "Muhibah menanggung kerugian dahulu"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "IJ Corporation bought 100% of SP Limited in 2015 ==1|for RM500 million==; SP's net assets had a fair value of RM400 million, so ==2|goodwill was RM100 million==. SP is a CGU. At the end of 2018 SP's net assets have a ==3|book value of RM380 million== and the CGU's ==4|recoverable amount is RM350 million==.",
      "ms": "IJ Corporation membeli 100% SP Limited pada 2015 ==1|dengan RM500 juta==; aset bersih SP bernilai saksama RM400 juta, jadi ==2|muhibah RM100 juta==. SP ialah CGU. Pada akhir 2018 aset bersih SP ==3|bernilai buku RM380 juta== dan ==4|amaun boleh pulih CGU ialah RM350 juta==."
@@ -1004,6 +1060,19 @@
      ]
     },
     {
+     "k": "plan",
+     "en": "How much each asset loses",
+     "ms": "Berapa kerugian setiap aset",
+     "list": {
+      "en": [
+       "Goodwill first, then pro rata"
+      ],
+      "ms": [
+       "Muhibah dahulu, kemudian ikut kadar"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "Practice (own numbers): a CGU has ==1|goodwill RM50==, ==2|asset A RM300 and asset B RM200== (RM million). The CGU's ==3|recoverable amount is RM450==.",
      "ms": "Latihan (nombor sendiri): CGU ada ==1|muhibah RM50==, ==2|aset A RM300 dan aset B RM200== (RM juta). ==3|Amaun boleh pulih CGU ialah RM450==."
@@ -1085,6 +1154,19 @@
      ]
     },
     {
+     "k": "plan",
+     "en": "The reversal, and where it goes",
+     "ms": "Pembalikan, dan ke mana ia dikredit",
+     "list": {
+      "en": [
+       "P/L up to the earlier P/L charge, then the surplus"
+      ],
+      "ms": [
+       "P/L hingga caj P/L terdahulu, kemudian surplus"
+      ]
+     }
+    },
+    {
      "k": "ex",
      "en": "Continuing HMD: at 31 December 2020 the ==1|recoverable amount of the property is RM1.5 million== (carrying amount RM1 million ==2|after the 2019 impairment==).",
      "ms": "Sambung HMD: pada 31 Disember 2020 ==1|amaun boleh pulih hartanah ialah RM1.5 juta== (amaun dibawa RM1 juta ==2|selepas rosot nilai 2019==)."
@@ -1151,6 +1233,19 @@
        "300,000"
       ]
      ]
+    },
+    {
+     "k": "plan",
+     "en": "The reversal allowed",
+     "ms": "Pembalikan yang dibenarkan",
+     "list": {
+      "en": [
+       "Ceiling = CA if never impaired"
+      ],
+      "ms": [
+       "Siling = CA jika tidak pernah rosot"
+      ]
+     }
     },
     {
      "k": "ex",

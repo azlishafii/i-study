@@ -65,7 +65,7 @@ async function loadLib() {
 }
 
 /* ----------------------------------------------------------- validation */
-const KINDS = { p: 's', h: 's', h2: 's', tip: 's', note: 's', ex: 's', calc: 's', ul: 'a', flow: 'a', table: 't', je: 'j', coach: 'c' };
+const KINDS = { p: 's', h: 's', h2: 's', tip: 's', note: 's', ex: 's', calc: 's', ul: 'a', flow: 'a', table: 't', je: 'j', coach: 'c', plan: 'p' };
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,23}$/;
 function validate(o) {
   const E = [], err = (p, m) => E.push(p + ': ' + m);
@@ -102,6 +102,11 @@ function validate(o) {
       if (!isO(b) || !(b.k in KINDS)) return err(q + '.k', 'must be one of: ' + Object.keys(KINDS).join(', '));
       const kind = KINDS[b.k];
       if (kind === 's' || kind === 'a') bi(b, q, kind);
+      else if (kind === 'p') {
+        bi(b, q, 's'); if (b.req !== undefined) bi(b.req, q + '.req', 's'); if (b.list !== undefined) bi(b.list, q + '.list', 'a');
+        if (b.keys !== undefined && !Array.isArray(b.keys)) err(q + '.keys', 'must be an array of {q,en,ms}');
+        else (b.keys || []).forEach((x, k) => { const w = q + '.keys[' + k + ']'; if (!isO(x)) return err(w, 'must be an object'); bi(x, w, 's'); bi(x.q, w + '.q', 's'); });
+      }
       else if (kind === 'c') {
         ['steps', 'score'].forEach(k => { if (b[k] !== undefined) bi(b[k], q + '.' + k, 'a'); });
         if (b.clues !== undefined && !Array.isArray(b.clues)) err(q + '.clues', 'must be an array of {q,en,ms}');
@@ -158,7 +163,7 @@ const UI = {
   back: { en: 'Back', ms: 'Kembali' }, lib: { en: 'Library', ms: 'Pustaka' }
 };
 const u = (k) => { const x = UI[k]; return S.lang === 'en' ? x.en : S.lang === 'ms' ? x.ms : x.ms + ' · ' + x.en; };
-const hl = (s) => s.replace(/==(\d+)\|(.+?)==/g, '<mark class="hl">$2<sup>$1</sup></mark>'); // ==3|clue== : yellow, numbered as in the coach block
+const hl = (s) => s.replace(/==(\d+|[A-Z])\|(.+?)==/g, (m, n, t) => `<mark class="hl${/\d/.test(n) ? '' : ' ask'}">${t}<sup>${n}</sup></mark>`); // ==3|clue== yellow (case), ==A|word== green (question)
 const md = (s) => hl(String(s == null ? '' : s)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 /* bilingual block: {en, ms} → html according to language mode */
@@ -440,6 +445,14 @@ routes.home = function (v) {
 };
 
 /* ----------------------------------------------------------------- NOTES */
+/* The three-step technique: 1 the question (green) and a short list, 2 the case or article (yellow), 3 link both. */
+const two = (en, ms) => S.lang === 'en' || (S.lang === 'dual' && en === ms) ? md(en) : S.lang === 'ms' ? md(ms) : `${md(ms)}<small>${md(en)}</small>`;
+const stepH = (n, en, ms) => `<h4><b class="st st${n}">${n}</b> ${T(en, ms)}</h4>`;
+/* question text with green command words + what each one wants */
+function askBox(q, extra) {
+  const L = S.lang === 'ms' && q.ms && q.ms !== q.en ? 'ms' : 'en', a = ASK.parse(q[L] || q.en, L, extra);
+  return `<div class="ask-q">${md(a.text)}</div>${a.keys.length ? `<ol class="co-q">${a.keys.map(k => `<li data-l="${k.l}"><span><mark class="hl ask">${esc(k.w)}</mark> ${two(k.en, k.ms)}</span></li>`).join('')}</ol>` : ''}`;
+}
 function renderBlock(b) {
   switch (b.k) {
     case 'p': return `<div class="blk">${B(b)}</div>`;
@@ -455,12 +468,16 @@ function renderBlock(b) {
       const mk = (l) => `<ol class="steps">${l.map(i => `<li>${md(i)}</li>`).join('')}</ol>`;
       return n ? `<div class="blk">${mk(n)}</div>` : `<div class="blk en">${mk(b.en)}</div><div class="blk ms">${mk(b.ms)}</div>`;
     }
+    case 'plan': return `<div class="coach plan">${stepH(1, 'Read the question first', 'Baca soalan dahulu')}
+      ${b.req ? askBox(b.req, b.keys) : (b.keys || []).length ? `<ul class="co-a">${b.keys.map(k => `<li><span><mark class="hl ask">${esc(S.lang === 'ms' ? k.q.ms : k.q.en)}</mark> ${two(k.en, k.ms)}</span></li>`).join('')}</ul>` : ''}
+      <p class="want"><b>🎯 ${T('The question wants', 'Soalan nak')}:</b> ${two(b.en, b.ms)}</p>
+      ${b.list ? `<h4>📝 ${T('Short list from memory, before reading', 'Senarai ringkas dari ingatan, sebelum membaca')}</h4><ul class="co-l">${b.list.en.map((e, i) => `<li><span>${two(e, b.list.ms[i])}</span></li>`).join('')}</ul>` : ''}</div>`;
     case 'coach': {
-      const two = (en, ms) => S.lang === 'en' || (S.lang === 'dual' && en === ms) ? md(en) : S.lang === 'ms' ? md(ms) : `${md(ms)}<small>${md(en)}</small>`;
       const li = (o) => o.en.map((e, i) => `<li><span>${two(e, (o.ms || o.en)[i])}</span></li>`).join('');
-      return `<div class="coach">
-        ${b.clues ? `<h4>🔍 ${T('Find the clues', 'Cari maklumat penting')}</h4><ol class="co-c">${b.clues.map(x => `<li><span><mark class="hl">${esc(S.lang === 'ms' ? x.q.ms : x.q.en)}</mark> ${two(x.en, x.ms)}</span></li>`).join('')}</ol>` : ''}
-        ${b.steps ? `<h4>✍️ ${b.clues ? T('How I answer', 'Cara saya menjawab') : T('How to read any question here', 'Cara baca mana-mana soalan di sini')}</h4><ol class="co-s">${li(b.steps)}</ol>` : ''}
+      const case2 = b.clues && b.clues.length;
+      return `<div class="coach">${b.gen ? `<div class="flow3"><span><b class="st st1">1</b>${T('Question first: green', 'Soalan dahulu: hijau')}</span><i>→</i><span><b class="st st2">2</b>${T('Then the case: yellow', 'Baru baca kes: kuning')}</span><i>→</i><span><b class="st st3">3</b>${T('Link both, write', 'Kaitkan, tulis')}</span></div>` : ''}
+        ${case2 ? `${stepH(2, 'Now read the case: highlight what fits your list', 'Baru baca kes: highlight yang kena dengan senarai tadi')}<ol class="co-c">${b.clues.map(x => `<li><span><mark class="hl">${esc(S.lang === 'ms' ? x.q.ms : x.q.en)}</mark> ${two(x.en, x.ms)}</span></li>`).join('')}</ol>` : ''}
+        ${b.steps ? `${b.gen ? `<h4>✍️ ${T('What to look for in this chapter', 'Apa yang dicari dalam chapter ini')}</h4>` : stepH(3, 'Link the question and the case: full answer', 'Kaitkan soalan dengan kes: jawapan lengkap')}<ol class="co-s">${li(b.steps)}</ol>` : ''}
         ${b.score ? `<h4>🏆 ${T('To score an A', 'Untuk dapat A')}</h4><ul class="co-a">${li(b.score)}</ul>` : ''}</div>`;
     }
     case 'info': {
@@ -544,7 +561,7 @@ routes.notes = function (v, a) {
     }
     $('#ns').addEventListener('input', e => {
       const q = e.target.value.trim().toLowerCase(); const out = $('#nres'); if (q.length < 2) { out.innerHTML = ''; return; }
-      const hits = c.sections.filter(s => JSON.stringify(s).replace(/==\d+\|(.+?)==/g, '$1').toLowerCase().includes(q));
+      const hits = c.sections.filter(s => JSON.stringify(s).replace(/==\w+\|(.+?)==/g, '$1').toLowerCase().includes(q));
       out.innerHTML = hits.length ? `<div class="list">${hits.map(s => `<a class="item" href="#/notes/${encodeURIComponent(s.id)}"><span class="ico">${s.icon}</span><span class="grow"><b>${esc(s.title.en)}</b><small class="muted">${esc(s.title.ms)}</small></span></a>`).join('')}</div>` : `<p class="muted">–</p>`;
     });
     return;
@@ -624,13 +641,38 @@ routes.quiz = function (v, a) {
 function essay(v, c, id) {
   const e = c.essay.find(x => x.id === id); if (!e) return go('/quiz');
   let shown = false, got = {};
+  const mem = (k, val) => { const key = k + '.' + id; if (val === undefined) return sessionStorage.getItem(key) || ''; sessionStorage.setItem(key, val); };
+  const sec = c.sections.find(s => s.id === e.t), picks = new Map(); // highlighted note text, by position
+  try { JSON.parse(mem('pick') || '[]').forEach(([i, t]) => picks.set(i, t)); } catch (x) { /* ignore */ }
+  const pickList = () => { const p = [...picks].sort((a, b) => a[0] - b[0]); $('#pk').innerHTML = p.length ? `<ul class="picks">${p.map(x => `<li><mark class="hl">${esc(x[1])}</mark></li>`).join('')}</ul>` : `<p class="muted text-sm">${T('Nothing highlighted yet.', 'Belum ada yang di-highlight.')}</p>`; };
   const draw = () => {
     v.innerHTML = `<a class="back" href="#/quiz">← ${u('quiz')}</a><div class="eyebrow">${e.marks} ${u('marks')} · ${esc(topicName(c, e.t).en)}</div>
-    <div class="qtext">${B(e.q)}</div>
-    <textarea id="ans" class="ans" placeholder="${S.lang === 'en' ? 'Write your answer in English first…' : 'Tulis jawapan anda dalam English dahulu…'}">${esc(sessionStorage.getItem('ans.' + id) || '')}</textarea>
+    <div class="coach plan">${stepH(1, 'Read the question first', 'Baca soalan dahulu')}
+      ${askBox(e.q)}
+      ${S.lang === 'dual' && e.q.ms !== e.q.en ? `<div class="ms mt-2">${md(e.q.ms)}</div>` : ''}
+      <p class="want">🎯 ${T(`${e.marks} marks: aim for about ${e.marks} separate points`, `${e.marks} markah: sasarkan kira-kira ${e.marks} isi berasingan`)}</p>
+      <h4>📝 ${T('Your short list, from memory', 'Senarai ringkas anda, dari ingatan')}</h4>
+      <textarea id="brf" class="ans short" placeholder="${S.lang === 'en' ? 'One line per point, a few words only…' : 'Satu baris satu isi, beberapa patah kata sahaja…'}">${esc(mem('brf'))}</textarea></div>
+    ${sec ? `<div class="coach">${stepH(2, 'Now read the note and highlight', 'Baru baca nota dan highlight')}
+      <p class="muted text-sm">${T('Tap a line that fits your list. Tap again to remove.', 'Tekan baris yang kena dengan senarai anda. Tekan sekali lagi untuk buang.')}</p>
+      <details id="nt"><summary>📖 ${esc(S.lang === 'ms' ? sec.title.ms : sec.title.en)}</summary><div id="art"></div></details></div>` : ''}
+    <div class="coach s3">${stepH(3, 'Link both and write the full answer', 'Kaitkan dua-dua, tulis jawapan lengkap')}
+      ${sec ? '<div id="pk"></div>' : ''}
+      <textarea id="ans" class="ans" placeholder="${S.lang === 'en' ? 'Write your answer in English first…' : 'Tulis jawapan anda dalam English dahulu…'}">${esc(mem('ans'))}</textarea></div>
     ${shown ? `<div class="card"><h3>${S.lang === 'en' ? 'Marking points — tick what you covered' : 'Poin markah — tanda yang anda dah tulis'}</h3>${e.pts.en.map((p, i) => `<label class="pt"><input type="checkbox" data-i="${i}" ${got[i] ? 'checked' : ''}><span>${S.lang === 'ms' ? esc(e.pts.ms[i]) : esc(p)}${S.lang === 'dual' ? `<small class="muted">${esc(e.pts.ms[i])}</small>` : ''}</span></label>`).join('')}<div class="row"><b id="tot"></b><button class="btn" id="sv">${S.lang === 'en' ? 'Save score' : 'Simpan skor'}</button></div></div>` : `<button class="btn wide" id="rv">${u('show')}</button>`}`;
-    const ta = $('#ans'); ta.oninput = () => sessionStorage.setItem('ans.' + id, ta.value);
-    if ($('#rv')) $('#rv').onclick = () => { shown = true; draw(); };
+    ['ans', 'brf'].forEach(k => { const t = $('#' + k); t.oninput = () => mem(k, t.value); });
+    if (sec) {
+      pickList();
+      $('#nt').ontoggle = () => { // built on first opening only
+        const art = $('#art'); if (art.innerHTML) return;
+        art.innerHTML = sec.blocks.map(renderBlock).join('');
+        [...art.querySelectorAll('li, tbody tr, .callout > div:last-child, .jl, div.blk')].filter(x => !x.querySelector('li')).forEach((x, i) => {
+          x.classList.add('tap'); x.classList.toggle('picked', picks.has(i));
+          x.onclick = () => { if (picks.has(i)) picks.delete(i); else picks.set(i, clip1([...(x.cells || [x])].map(y => y.innerText.trim()).filter(Boolean).join(' · '))); x.classList.toggle('picked', picks.has(i)); mem('pick', JSON.stringify([...picks])); pickList(); };
+        });
+      };
+    }
+    if ($('#rv')) $('#rv').onclick = () => { shown = true; const y = scrollY; draw(); scrollTo(0, y); };
     if (shown) {
       const upd = () => { let m = 0; e.pts.en.forEach((p, i) => { if (got[i]) m += +(p.match(/\((\d)\)\s*$/) || [0, 1])[1]; }); $('#tot').textContent = m + ' / ' + e.marks; return m; };
       v.querySelectorAll('.pt input').forEach(cb => cb.onchange = () => { got[cb.dataset.i] = cb.checked; upd(); }); upd();
@@ -639,6 +681,7 @@ function essay(v, c, id) {
   };
   draw();
 }
+const clip1 = (t) => { t = t.replace(/\s+/g, ' '); return t.length > 160 ? t.slice(0, t.lastIndexOf(' ', 160)) + '…' : t; };
 function buildQueue(c, mode, n) {
   let qs = c.quiz;
   if (mode === 'weak') qs = qs.filter(q => S.q[q.id] && S.q[q.id].bad > S.q[q.id].ok);
