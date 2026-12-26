@@ -1,0 +1,4682 @@
+{
+ "subject": {
+  "id": "sbsc3183",
+  "code": "SBSC3183",
+  "name": {
+   "en": "Taxation 2",
+   "ms": "Percukaian 2"
+  }
+ },
+ "id": "ch4",
+ "num": 5,
+ "title": {
+  "en": "Real Property Gains Tax (RPGT)",
+  "ms": "Cukai Keuntungan Harta Tanah (CKHT)"
+ },
+ "standard": "Chapter 4",
+ "outcomes": {
+  "en": [
+   "Explain what RPGT covers and who pays it",
+   "Compute the acquisition price and disposal price",
+   "Fix the disposal date and choose the correct RPGT rate",
+   "Apply exemptions and the rules for gifts and inheritance",
+   "State the duties of the acquirer and disposer under self-assessment"
+  ],
+  "ms": [
+   "Terangkan skop RPGT dan siapa yang membayar",
+   "Hitung harga pemerolehan dan harga pelupusan",
+   "Tentukan tarikh pelupusan dan pilih kadar RPGT yang betul",
+   "Gunakan pengecualian serta peraturan hadiah dan pusaka",
+   "Nyatakan tanggungjawab pemeroleh dan pelupus di bawah taksir sendiri"
+  ]
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "icon": "🏠",
+   "title": {
+    "en": "What RPGT Is and Who Pays",
+    "ms": "Apa Itu RPGT dan Siapa Membayar"
+   },
+   "ref": "Slides 2–5",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Real Property Gains Tax (RPGT, CKHT in Malay) is a tax on the **gain from disposing of a chargeable asset**. It is governed by the **Real Property Gains Tax Act 1976** (RPGT Act), not the Income Tax Act.",
+     "ms": "Cukai Keuntungan Harta Tanah (CKHT, RPGT dalam Inggeris) ialah cukai ke atas **keuntungan daripada pelupusan aset bercukai**. Ia dikawal oleh **Akta Cukai Keuntungan Harta Tanah 1976** (ACKHT 1976), bukan Akta Cukai Pendapatan."
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Chargeable assets: real property in Malaysia, and shares in a real property company (RPC)",
+      "Both tax residents and non-residents are caught; residence decides nothing here",
+      "Real property = land situated in Malaysia, or any interest, option or right in or over that land"
+     ],
+     "ms": [
+      "Aset bercukai: harta tanah di Malaysia, dan syer dalam syarikat harta tanah (RPC)",
+      "Residen dan bukan residen cukai sama-sama dikenakan; status residen tidak menentukan apa-apa di sini",
+      "Harta tanah = tanah yang terletak di Malaysia, atau apa-apa kepentingan, opsyen atau hak ke atas tanah itu"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "‘Land’ includes (slide 5)",
+     "ms": "‘Tanah’ termasuk (slaid 5)"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "The surface of the earth and all substances forming it",
+      "The earth below the surface and substances in it",
+      "Buildings, and anything attached to land or permanently fastened to something attached to land",
+      "Standing timber, trees, crops and vegetation",
+      "Land covered with water"
+     ],
+     "ms": [
+      "Permukaan bumi dan semua bahan yang membentuknya",
+      "Bumi di bawah permukaan dan bahan di dalamnya",
+      "Bangunan, dan apa-apa yang tercantum pada tanah atau dipasang kekal pada benda yang tercantum pada tanah",
+      "Kayu balak yang masih berdiri, pokok, tanaman dan tumbuhan",
+      "Tanah yang diliputi air"
+     ]
+    },
+    {
+     "k": "note",
+     "en": "RPGT and income tax do not overlap. If the gain is taxed under the Income Tax Act 1967 (a developer selling houses that are its trading stock), it is not under RPGT and no RPGT return is needed from either side (LHDN Operational Guidelines 2/2026, paras 2.1.4 and 3.1.7).",
+     "ms": "RPGT dan cukai pendapatan tidak bertindih. Jika keuntungan dicukai di bawah Akta Cukai Pendapatan 1967 (pemaju menjual rumah yang merupakan stok perniagaannya), ia bukan di bawah RPGT dan kedua-dua pihak tidak perlu hantar borang nyata CKHT (Garis Panduan Operasi CKHT 2/2026, perenggan 2.1.4 dan 3.1.7)."
+    }
+   ]
+  },
+  {
+   "id": "format",
+   "icon": "🧮",
+   "title": {
+    "en": "Computation Format",
+    "ms": "Format Pengiraan"
+   },
+   "ref": "Slides 6, 14, 18, 19",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "RPGT = (disposal price − acquisition price − exemption − allowable loss) × RPGT rate.",
+     "ms": "RPGT = (harga pelupusan − harga pemerolehan − pengecualian − kerugian dibenarkan) × kadar RPGT."
+    },
+    {
+     "k": "flow",
+     "en": [
+      "Fix the acquisition date and the disposal date",
+      "Compute the acquisition price (AP)",
+      "Compute the disposal price (DP)",
+      "DP − AP = chargeable gain or allowable loss",
+      "Individual only: deduct the exemption",
+      "Deduct allowable losses brought forward",
+      "Multiply by the rate for the year of holding and type of disposer"
+     ],
+     "ms": [
+      "Tentukan tarikh pemerolehan dan tarikh pelupusan",
+      "Kira harga pemerolehan (AP)",
+      "Kira harga pelupusan (DP)",
+      "DP − AP = keuntungan bercukai atau kerugian dibenarkan",
+      "Individu sahaja: tolak pengecualian",
+      "Tolak kerugian dibenarkan dibawa ke hadapan",
+      "Darab dengan kadar mengikut tahun pegangan dan jenis pelupus"
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Layout",
+       "RM"
+      ],
+      "ms": [
+       "Susun atur",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "XXX"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "XXX"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(XX)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(XX)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain",
+        "XX"
+       ],
+       "ms": [
+        "Keuntungan bercukai",
+        "XX"
+       ]
+      },
+      {
+       "en": [
+        "Less: exemption (RM10,000 or 10% of the chargeable gain, whichever is higher)",
+        "(XX)"
+       ],
+       "ms": [
+        "Tolak: pengecualian (RM10,000 atau 10% keuntungan bercukai, yang mana lebih tinggi)",
+        "(XX)"
+       ]
+      },
+      {
+       "en": [
+        "Less: allowable loss brought forward",
+        "(XX)"
+       ],
+       "ms": [
+        "Tolak: kerugian dibenarkan dibawa ke hadapan",
+        "(XX)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain subject to tax",
+        "XXX"
+       ],
+       "ms": [
+        "Keuntungan tertakluk kepada cukai",
+        "XXX"
+       ]
+      },
+      {
+       "en": [
+        "× RPGT rate = RPGT payable",
+        "XX"
+       ],
+       "ms": [
+        "× kadar RPGT = RPGT kena dibayar",
+        "XX"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Gain or loss (s7)",
+     "ms": "Untung atau rugi (s7)"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Position",
+       "Result"
+      ],
+      "ms": [
+       "Kedudukan",
+       "Hasil"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "DP > AP",
+        "Chargeable gain"
+       ],
+       "ms": [
+        "DP > AP",
+        "Keuntungan bercukai"
+       ]
+      },
+      {
+       "en": [
+        "DP < AP",
+        "Allowable loss"
+       ],
+       "ms": [
+        "DP < AP",
+        "Kerugian dibenarkan"
+       ]
+      },
+      {
+       "en": [
+        "DP = AP",
+        "No gain, no loss"
+       ],
+       "ms": [
+        "DP = AP",
+        "Tiada untung, tiada rugi"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Allowable losses not yet used are carried forward **indefinitely** against later chargeable gains, **except** losses on RPC shares (slide 18).",
+     "ms": "Kerugian dibenarkan yang belum diguna dibawa ke hadapan **tanpa had masa** untuk ditolak daripada keuntungan bercukai kemudian, **kecuali** kerugian atas syer RPC (slaid 18)."
+    },
+    {
+     "k": "tip",
+     "en": "The exemption is for **individuals only**. A company never deducts it. Compare both amounts every time: the RM10,000 wins when the gain is below RM100,000.",
+     "ms": "Pengecualian untuk **individu sahaja**. Syarikat tidak boleh menolaknya. Banding kedua-dua jumlah setiap kali: RM10,000 lebih tinggi apabila keuntungan di bawah RM100,000."
+    }
+   ]
+  },
+  {
+   "id": "ap",
+   "icon": "📥",
+   "title": {
+    "en": "Acquisition Price",
+    "ms": "Harga Pemerolehan"
+   },
+   "ref": "Slides 10–12",
+   "blocks": [
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Acquisition price",
+       "RM"
+      ],
+      "ms": [
+       "Harga pemerolehan",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid",
+        "XX"
+       ],
+       "ms": [
+        "Balasan dibayar",
+        "XX"
+       ]
+      },
+      {
+       "en": [
+        "Add incidental costs: stamp duty, legal and professional fees, advertisement (to find a seller), commission",
+        "X"
+       ],
+       "ms": [
+        "Tambah kos sampingan: duti setem, yuran guaman dan profesional, iklan (mencari penjual), komisen",
+        "X"
+       ]
+      },
+      {
+       "en": [
+        "Less recoveries: insurance compensation, compensation for damage, deposit forfeited",
+        "(X)"
+       ],
+       "ms": [
+        "Tolak perolehan semula: pampasan insurans, pampasan kerosakan, deposit dilucut hak",
+        "(X)"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price",
+        "XX"
+       ],
+       "ms": [
+        "Harga pemerolehan",
+        "XX"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Incidental costs: fees, commission or remuneration for a surveyor, valuer, accountant or lawyer; cost of transfer such as stamp duty; advertisement to find a seller",
+      "Interest on the purchase loan counted only before 1 January 2010. Today: ignore it",
+      "Recoveries are money received **during ownership**: insurance, compensation for damage, and a deposit you kept when an intended buyer pulled out"
+     ],
+     "ms": [
+      "Kos sampingan: yuran, komisen atau saraan juruukur, penilai, akauntan atau peguam; kos pindah milik seperti duti setem; iklan mencari penjual",
+      "Faedah pinjaman pembelian hanya dikira sebelum 1 Januari 2010. Sekarang: abaikan",
+      "Perolehan semula ialah wang yang diterima **semasa memiliki aset**: insurans, pampasan kerosakan, dan deposit yang anda simpan apabila bakal pembeli menarik diri"
+     ]
+    },
+    {
+     "k": "tip",
+     "en": "Recoveries always **reduce** the acquisition price, so they increase the gain. This is the easiest sign to get wrong; the lecturer’s sheet slips on it twice (Q4 Supardi and CCSB).",
+     "ms": "Perolehan semula sentiasa **mengurangkan** harga pemerolehan, jadi keuntungan bertambah. Inilah tanda yang paling mudah tersilap; lembaran pensyarah tersilap dua kali (Q4 Supardi dan CCSB)."
+    }
+   ]
+  },
+  {
+   "id": "dp",
+   "icon": "📤",
+   "title": {
+    "en": "Disposal Price",
+    "ms": "Harga Pelupusan"
+   },
+   "ref": "Slides 7–9",
+   "blocks": [
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Disposal price",
+       "RM"
+      ],
+      "ms": [
+       "Harga pelupusan",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received",
+        "XX"
+       ],
+       "ms": [
+        "Balasan diterima",
+        "XX"
+       ]
+      },
+      {
+       "en": [
+        "Less permitted expenses: enhancement cost",
+        "(X)"
+       ],
+       "ms": [
+        "Tolak perbelanjaan dibenarkan: kos penambahbaikan",
+        "(X)"
+       ]
+      },
+      {
+       "en": [
+        "Less permitted expenses: legal fees in defending title",
+        "(X)"
+       ],
+       "ms": [
+        "Tolak perbelanjaan dibenarkan: yuran guaman mempertahankan hak milik",
+        "(X)"
+       ]
+      },
+      {
+       "en": [
+        "Less incidental costs: commission, legal fees, advertisement",
+        "(X)"
+       ],
+       "ms": [
+        "Tolak kos sampingan: komisen, yuran guaman, iklan",
+        "(X)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price",
+        "XX"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "XX"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Permitted expenses",
+       "Incidental costs"
+      ],
+      "ms": [
+       "Perbelanjaan dibenarkan",
+       "Kos sampingan"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Incurred on the asset after acquisition",
+        "Incurred to carry out the sale"
+       ],
+       "ms": [
+        "Dibelanjakan ke atas aset selepas pemerolehan",
+        "Dibelanjakan untuk melaksanakan jualan"
+       ]
+      },
+      {
+       "en": [
+        "Wholly and exclusively to enhance or preserve its value, or to establish or defend title or a right over it",
+        "Fees of surveyor, valuer, accountant or lawyer; commission; cost of transfer; advertisement to find a buyer"
+       ],
+       "ms": [
+        "Semata-mata untuk menambah atau mengekalkan nilainya, atau untuk mewujudkan atau mempertahankan hak milik",
+        "Yuran juruukur, penilai, akauntan atau peguam; komisen; kos pindah milik; iklan mencari pembeli"
+       ]
+      },
+      {
+       "en": [
+        "Example: extending the kitchen, building a house on the land",
+        "Example: agent’s commission, valuation fee"
+       ],
+       "ms": [
+        "Contoh: membesarkan dapur, membina rumah atas tanah",
+        "Contoh: komisen ejen, yuran penilaian"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "tip",
+     "en": "Legal fees go to three places. Buying: add to AP. Defending title: permitted expense, off DP. Selling: incidental cost, off DP.",
+     "ms": "Yuran guaman ada tiga tempat. Semasa membeli: tambah ke AP. Mempertahankan hak milik: perbelanjaan dibenarkan, tolak daripada DP. Semasa menjual: kos sampingan, tolak daripada DP."
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "icon": "📅",
+   "title": {
+    "en": "Disposal and Acquisition Dates",
+    "ms": "Tarikh Pelupusan dan Pemerolehan"
+   },
+   "ref": "Slide 13",
+   "blocks": [
+    {
+     "k": "ul",
+     "en": [
+      "Written agreement: the **date of the agreement** (sale and purchase agreement), not the date of payment",
+      "No agreement: the date the disposal is completed, i.e. the **earlier** of (a) transfer of ownership by the disposer and (b) receipt of the whole consideration",
+      "The buyer’s acquisition date is the same as the seller’s disposal date"
+     ],
+     "ms": [
+      "Ada perjanjian bertulis: **tarikh perjanjian** (perjanjian jual beli), bukan tarikh bayaran",
+      "Tiada perjanjian: tarikh pelupusan selesai, iaitu yang **lebih awal** antara (a) pindah hak milik oleh pelupus dan (b) penerimaan balasan penuh",
+      "Tarikh pemerolehan pembeli sama dengan tarikh pelupusan penjual"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Counting the year of holding",
+     "ms": "Mengira tahun pegangan"
+    },
+    {
+     "k": "p",
+     "en": "Count from one anniversary to the next. Land acquired on 18 July 2022: 1st year ends 17 July 2023, 4th year ends 17 July 2026, so a sale on 10 August 2026 is in the **5th year**.",
+     "ms": "Kira dari satu ulang tahun ke ulang tahun berikutnya. Tanah diperoleh pada 18 Julai 2022: tahun ke-1 tamat 17 Julai 2023, tahun ke-4 tamat 17 Julai 2026, jadi jualan pada 10 Ogos 2026 berada dalam **tahun ke-5**."
+    },
+    {
+     "k": "tip",
+     "en": "Shortcut: completed years held + 1 = the year of disposal. 4 completed years → 5th year.",
+     "ms": "Jalan pintas: bilangan tahun genap dipegang + 1 = tahun pelupusan. 4 tahun genap → tahun ke-5."
+    }
+   ]
+  },
+  {
+   "id": "rate",
+   "icon": "💹",
+   "title": {
+    "en": "RPGT Rates",
+    "ms": "Kadar RPGT"
+   },
+   "ref": "Slides 20–21",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Rates for disposals from 1 January 2022 (Schedule 5):",
+     "ms": "Kadar bagi pelupusan mulai 1 Januari 2022 (Jadual 5):"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Disposal in",
+       "Part I: citizens and PRs",
+       "Part II: companies",
+       "Part III: non-citizens, non-PRs"
+      ],
+      "ms": [
+       "Pelupusan dalam",
+       "Bahagian I: warganegara dan PR",
+       "Bahagian II: syarikat",
+       "Bahagian III: bukan warganegara, bukan PR"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "1st, 2nd, 3rd year",
+        "30%",
+        "30%",
+        "30%"
+       ],
+       "ms": [
+        "Tahun ke-1, 2, 3",
+        "30%",
+        "30%",
+        "30%"
+       ]
+      },
+      {
+       "en": [
+        "4th year",
+        "20%",
+        "20%",
+        "30%"
+       ],
+       "ms": [
+        "Tahun ke-4",
+        "20%",
+        "20%",
+        "30%"
+       ]
+      },
+      {
+       "en": [
+        "5th year",
+        "15%",
+        "15%",
+        "30%"
+       ],
+       "ms": [
+        "Tahun ke-5",
+        "15%",
+        "15%",
+        "30%"
+       ]
+      },
+      {
+       "en": [
+        "6th year and beyond",
+        "0%",
+        "10%",
+        "10%"
+       ],
+       "ms": [
+        "Tahun ke-6 dan seterusnya",
+        "0%",
+        "10%",
+        "10%"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Before 2022 the only difference was Part I, 6th year and beyond: 5%, now 0% (slide 20)",
+      "Part II covers companies incorporated in Malaysia, trustees of a trust and societies",
+      "Part III also covers companies **not** incorporated in Malaysia, and the executor of a deceased person who was not a citizen or PR"
+     ],
+     "ms": [
+      "Sebelum 2022, satu-satunya beza ialah Bahagian I, tahun ke-6 dan seterusnya: 5%, kini 0% (slaid 20)",
+      "Bahagian II meliputi syarikat diperbadankan di Malaysia, pemegang amanah dan pertubuhan",
+      "Bahagian III juga meliputi syarikat yang **tidak** diperbadankan di Malaysia, dan wasi si mati yang bukan warganegara atau PR"
+     ]
+    },
+    {
+     "k": "tip",
+     "en": "Memorise it as 30-20-15 then 0 (citizen/PR) or 10 (company). A foreigner pays 30% for all five years, then 10%.",
+     "ms": "Ingat 30-20-15 kemudian 0 (warganegara/PR) atau 10 (syarikat). Warga asing bayar 30% untuk kesemua lima tahun, kemudian 10%."
+    }
+   ]
+  },
+  {
+   "id": "exempt",
+   "icon": "🎁",
+   "title": {
+    "en": "Exemptions, Gifts and Inheritance",
+    "ms": "Pengecualian, Hadiah dan Pusaka"
+   },
+   "ref": "Slides 15–17, 24–26",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Exemptions (slide 24)",
+     "ms": "Pengecualian (slaid 24)"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Individual: RM10,000 or 10% of the chargeable gain, whichever is greater",
+      "Citizen or PR individual: the gain on **one** private residence (s8). It must be elected, with Form CKHT 3",
+      "Disposals connected with securitisation of assets",
+      "Disposals to real estate investment trusts and property trust funds"
+     ],
+     "ms": [
+      "Individu: RM10,000 atau 10% keuntungan bercukai, yang mana lebih tinggi",
+      "Individu warganegara atau PR: keuntungan atas **satu** kediaman persendirian (s8). Perlu dipilih, melalui Borang CKHT 3",
+      "Pelupusan berkaitan pensekuritian aset",
+      "Pelupusan kepada amanah pelaburan hartanah (REIT) dan dana amanah hartanah"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Disposal price deemed equal to acquisition price (slide 25)",
+     "ms": "Harga pelupusan disifatkan sama dengan harga pemerolehan (slaid 25)"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Devolution of a deceased individual’s assets",
+      "Transfer between spouses of assets owned by a citizen",
+      "Gifts to the government, state government, local authority or approved charity",
+      "Compulsory acquisition under any law",
+      "Disposal under an approved syariah financing scheme"
+     ],
+     "ms": [
+      "Penurunan harta individu yang meninggal dunia",
+      "Pindah milik antara pasangan bagi aset milik warganegara",
+      "Hadiah kepada kerajaan, kerajaan negeri, pihak berkuasa tempatan atau badan amal diluluskan",
+      "Pengambilan paksa di bawah mana-mana undang-undang",
+      "Pelupusan di bawah skim pembiayaan syariah yang diluluskan"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "No gain, no loss (slide 26)",
+     "ms": "Tiada untung, tiada rugi (slaid 26)"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Transfer within a group of companies with the DGIR’s prior approval, for greater efficiency, with at least 75% of the consideration in shares",
+      "Gift between husband and wife, parent and child, or grandparent and grandchild, if the donor is a citizen",
+      "Transfer between former spouses under a court order on divorce or annulment, if the transferor is a citizen"
+     ],
+     "ms": [
+      "Pindah milik dalam kumpulan syarikat dengan kelulusan awal KPHDN, untuk kecekapan, dengan sekurang-kurangnya 75% balasan dalam bentuk syer",
+      "Hadiah antara suami isteri, ibu bapa dan anak, atau datuk nenek dan cucu, jika pemberi ialah warganegara",
+      "Pindah milik antara bekas pasangan melalui perintah mahkamah selepas perceraian atau pembatalan, jika pemindah ialah warganegara"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Gifts: donor and recipient (Schedule 2, para 12)",
+     "ms": "Hadiah: pemberi dan penerima (Jadual 2, perenggan 12)"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Situation",
+       "Donor",
+       "Recipient’s acquisition price"
+      ],
+      "ms": [
+       "Keadaan",
+       "Pemberi",
+       "Harga pemerolehan penerima"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Family gift, citizen donor, within 5 years of the donor’s acquisition",
+        "No gain, no loss",
+        "Donor’s acquisition price plus the donor’s permitted expenses"
+       ],
+       "ms": [
+        "Hadiah keluarga, pemberi warganegara, dalam 5 tahun dari pemerolehan pemberi",
+        "Tiada untung, tiada rugi",
+        "Harga pemerolehan pemberi campur perbelanjaan dibenarkan pemberi"
+       ]
+      },
+      {
+       "en": [
+        "Family gift, citizen donor, after 5 years",
+        "No gain, no loss",
+        "Market value on the date of the gift"
+       ],
+       "ms": [
+        "Hadiah keluarga, pemberi warganegara, selepas 5 tahun",
+        "Tiada untung, tiada rugi",
+        "Nilai pasaran pada tarikh hadiah"
+       ]
+      },
+      {
+       "en": [
+        "Donor not a citizen, or not a listed relationship",
+        "Taxed: disposal at market value",
+        "Market value on the date of the gift"
+       ],
+       "ms": [
+        "Pemberi bukan warganegara, atau hubungan tidak tersenarai",
+        "Dicukai: pelupusan pada nilai pasaran",
+        "Nilai pasaran pada tarikh hadiah"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Two points to keep apart. (1) In the worked answers the recipient’s holding period starts on the **date of the gift**. (2) Slide 15 says ‘sale’ between family members, while slide 26 and para 12 say ‘gift’. Use no gain, no loss for a gift; if a question gives an actual sale between parent and child, check with your lecturer.",
+     "ms": "Dua perkara perlu dibezakan. (1) Dalam jawapan contoh, tempoh pegangan penerima bermula pada **tarikh hadiah**. (2) Slaid 15 menyebut ‘jualan’ antara ahli keluarga, manakala slaid 26 dan perenggan 12 menyebut ‘hadiah’. Guna tiada untung tiada rugi untuk hadiah; jika soalan memberi jualan sebenar antara ibu bapa dan anak, semak dengan pensyarah."
+    },
+    {
+     "k": "h",
+     "en": "Inherited property (slide 17)",
+     "ms": "Harta pusaka (slaid 17)"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Beneficiary’s acquisition date: the date ownership is transferred to the beneficiary, not the date of death",
+      "Acquisition price: market value on that transfer date, less recoveries (damage compensation, insurance, forfeited deposit)"
+     ],
+     "ms": [
+      "Tarikh pemerolehan waris: tarikh hak milik dipindahkan kepada waris, bukan tarikh kematian",
+      "Harga pemerolehan: nilai pasaran pada tarikh pindah milik itu, tolak perolehan semula (pampasan kerosakan, insurans, deposit dilucut hak)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acq",
+   "icon": "🧾",
+   "title": {
+    "en": "Acquirer’s Duties",
+    "ms": "Tanggungjawab Pemeroleh"
+   },
+   "ref": "Slide 22; Garis Panduan Operasi CKHT 2/2026, para 2",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "From LHDN’s Operational Guidelines (RPGT) No. 2/2026, 17 March 2026, which replace those of 13 January 2025. They apply to the RPGT **self-assessment system** that began on 1 January 2025.",
+     "ms": "Daripada Garis Panduan Operasi CKHT Bil. 2/2026 bertarikh 17 Mac 2026, yang menggantikan garis panduan 13 Januari 2025. Ia terpakai kepada **Sistem Taksir Sendiri CKHT** yang bermula 1 Januari 2025."
+    },
+    {
+     "k": "ul",
+     "en": [
+      "File **Form CKHT 2A within 60 days** after the acquisition date, one form per acquirer",
+      "Filing is compulsory by **e-CKHT on MyTax**; a paper form counts as not filed",
+      "Withhold part of the money consideration and pay it to the DGIR **within 60 days** after the disposal date (s21B)"
+     ],
+     "ms": [
+      "Hantar **Borang CKHT 2A dalam 60 hari** selepas tarikh pemerolehan, satu borang bagi setiap pemeroleh",
+      "Wajib melalui **e-CKHT di MyTax**; borang kertas dianggap tidak dihantar",
+      "Pegang simpan sebahagian balasan wang dan bayar kepada KPHDN **dalam 60 hari** selepas tarikh pelupusan (s21B)"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "How much to withhold (s21B)",
+     "ms": "Berapa perlu dipegang simpan (s21B)"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Disposer",
+       "Holding period",
+       "Rate on total consideration"
+      ],
+      "ms": [
+       "Pelupus",
+       "Tempoh pegangan",
+       "Kadar atas jumlah balasan"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Part I (citizen, PR)",
+        "Any",
+        "3%"
+       ],
+       "ms": [
+        "Bahagian I (warganegara, PR)",
+        "Mana-mana",
+        "3%"
+       ]
+      },
+      {
+       "en": [
+        "Part II (company)",
+        "Within 3 years",
+        "5%"
+       ],
+       "ms": [
+        "Bahagian II (syarikat)",
+        "Dalam 3 tahun",
+        "5%"
+       ]
+      },
+      {
+       "en": [
+        "Part II (company)",
+        "4th year onwards",
+        "3%"
+       ],
+       "ms": [
+        "Bahagian II (syarikat)",
+        "Tahun ke-4 dan seterusnya",
+        "3%"
+       ]
+      },
+      {
+       "en": [
+        "Part III (non-citizen, non-PR)",
+        "Any",
+        "7%"
+       ],
+       "ms": [
+        "Bahagian III (bukan warganegara, bukan PR)",
+        "Mana-mana",
+        "7%"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The amount is the **lowest** of: the whole money consideration; the 3% / 5% / 7%; or, **from 1 January 2026**, the disposer’s deemed-assessed tax, but only if the disposer told the acquirer that figure before the payment is made.",
+     "ms": "Jumlahnya ialah yang **paling rendah** antara: keseluruhan balasan wang; 3% / 5% / 7%; atau, **mulai 1 Januari 2026**, cukai taksiran disifatkan pelupus, tetapi hanya jika pelupus memaklumkan angka itu sebelum bayaran dibuat."
+    },
+    {
+     "k": "note",
+     "en": "The payment is a part payment of the **disposer’s** tax. If the acquirer receives the disposer’s Form CKHT 3 through e-CKHT, nothing needs to be withheld.",
+     "ms": "Bayaran ini ialah sebahagian daripada cukai **pelupus**. Jika pemeroleh menerima Borang CKHT 3 pelupus melalui e-CKHT, tiada apa perlu dipegang simpan."
+    },
+    {
+     "k": "calc",
+     "en": "Example (mine): citizen sells for RM600,000. 3% = RM18,000. If the disposer declares deemed tax of RM12,000 before payment, the acquirer may remit RM12,000 instead. If RPGT is RM87,300 and RM18,000 was remitted, the disposer pays the balance of RM69,300.",
+     "ms": "Contoh (saya): warganegara menjual pada RM600,000. 3% = RM18,000. Jika pelupus mengisytihar cukai disifatkan RM12,000 sebelum bayaran, pemeroleh boleh meremit RM12,000. Jika RPGT ialah RM87,300 dan RM18,000 telah diremit, pelupus membayar baki RM69,300."
+    },
+    {
+     "k": "h",
+     "en": "If the acquirer fails",
+     "ms": "Jika pemeroleh gagal"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Late or no s21B payment: increase of **10%** of the unpaid amount (s21B(2)), civil suit (s23) and travel restriction (s22)",
+      "No Form CKHT 2A: fine up to RM5,000, jail up to 12 months, or both (s29(1))",
+      "Nominee / trading-stock cases, or ignoring certain notices: jail up to 1 year, fine up to RM2,000, or both (s36)"
+     ],
+     "ms": [
+      "Lewat atau tidak membayar s21B: kenaikan **10%** daripada amaun tidak dibayar (s21B(2)), saman sivil (s23) dan sekatan perjalanan (s22)",
+      "Tidak menghantar CKHT 2A: denda sehingga RM5,000, penjara sehingga 12 bulan, atau kedua-duanya (s29(1))",
+      "Kes nomini / stok dagangan, atau mengabaikan notis tertentu: penjara sehingga 1 tahun, denda sehingga RM2,000, atau kedua-duanya (s36)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dispo",
+   "icon": "📮",
+   "title": {
+    "en": "Disposer’s Duties",
+    "ms": "Tanggungjawab Pelupus"
+   },
+   "ref": "Slide 23; Garis Panduan Operasi CKHT 2/2026, para 3",
+   "blocks": [
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Form",
+       "Used for"
+      ],
+      "ms": [
+       "Borang",
+       "Kegunaan"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "CKHT 1A",
+        "Disposal of real property"
+       ],
+       "ms": [
+        "CKHT 1A",
+        "Pelupusan harta tanah"
+       ]
+      },
+      {
+       "en": [
+        "CKHT 1B",
+        "Disposal of RPC shares (para 34 or 34A, Schedule 2)"
+       ],
+       "ms": [
+        "CKHT 1B",
+        "Pelupusan syer RPC (perenggan 34 atau 34A, Jadual 2)"
+       ]
+      },
+      {
+       "en": [
+        "CKHT 2A",
+        "Acquisition (filed by the acquirer)"
+       ],
+       "ms": [
+        "CKHT 2A",
+        "Pemerolehan (dihantar oleh pemeroleh)"
+       ]
+      },
+      {
+       "en": [
+        "CKHT 3",
+        "Notice under s13(6): not taxable or exempt, e.g. private residence election, a loss, no gain no loss"
+       ],
+       "ms": [
+        "CKHT 3",
+        "Pemberitahuan s13(6): tidak kena cukai atau dikecualikan, cth pilihan kediaman persendirian, rugi, tiada untung tiada rugi"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Deadlines",
+     "ms": "Tarikh akhir"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Action",
+       "Time limit"
+      ],
+      "ms": [
+       "Tindakan",
+       "Had masa"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "File CKHT 1A / 1B (and CKHT 3)",
+        "60 days after the disposal date"
+       ],
+       "ms": [
+        "Hantar CKHT 1A / 1B (dan CKHT 3)",
+        "60 hari selepas tarikh pelupusan"
+       ]
+      },
+      {
+       "en": [
+        "Pay the tax or balance of tax (self-assessed)",
+        "90 days from the disposal date"
+       ],
+       "ms": [
+        "Bayar cukai atau baki cukai (taksir sendiri)",
+        "90 hari dari tarikh pelupusan"
+       ]
+      },
+      {
+       "en": [
+        "Pay tax on a notice of assessment issued by LHDN (original or additional)",
+        "30 days from the date of the notice"
+       ],
+       "ms": [
+        "Bayar cukai atas notis taksiran LHDN (asal atau tambahan)",
+        "30 hari dari tarikh notis"
+       ]
+      },
+      {
+       "en": [
+        "Keep records",
+        "7 years from the end of the year of assessment"
+       ],
+       "ms": [
+        "Simpan rekod",
+        "7 tahun dari akhir tahun taksiran"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "For YA 2025 onwards the return **is** the notice of assessment, deemed served on the day it is filed",
+      "For YA 2024 and earlier, LHDN processed the return and issued Form K / KA (taxable) or CKHT 5A (not taxable)",
+      "From 1 January 2026, deemed-assessed tax may be paid by instalments set by the DGIR",
+      "An appeal does not postpone payment"
+     ],
+     "ms": [
+      "Mulai TT 2025, borang nyata **ialah** notis taksiran, disifatkan diserah pada hari ia dihantar",
+      "Bagi TT 2024 dan sebelumnya, LHDN memproses borang dan mengeluarkan Borang K / KA (kena cukai) atau CKHT 5A (tidak kena cukai)",
+      "Mulai 1 Januari 2026, cukai taksiran disifatkan boleh dibayar secara ansuran yang ditetapkan KPHDN",
+      "Rayuan tidak menangguhkan bayaran"
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Slide 23 still shows the old rule (60 days from the notice of assessment) next to the new one. For a 2025 or later disposal answer **90 days from the disposal date**.",
+     "ms": "Slaid 23 masih menunjukkan peraturan lama (60 hari dari notis taksiran) di sebelah peraturan baharu. Bagi pelupusan 2025 dan selepasnya, jawab **90 hari dari tarikh pelupusan**."
+    },
+    {
+     "k": "h",
+     "en": "Penalties",
+     "ms": "Penalti"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Fault",
+       "Consequence"
+      ],
+      "ms": [
+       "Kesalahan",
+       "Akibat"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Tax not paid within 90 days, s21(4)",
+        "10% of the unpaid tax"
+       ],
+       "ms": [
+        "Cukai tidak dibayar dalam 90 hari, s21(4)",
+        "10% cukai yang belum dibayar"
+       ]
+      },
+      {
+       "en": [
+        "No return / disposal not declared, s29(3)",
+        "Penalty up to 3 times (treble) the tax"
+       ],
+       "ms": [
+        "Tiada borang nyata / pelupusan tidak diisytihar, s29(3)",
+        "Penalti sehingga 3 kali ganda cukai"
+       ]
+      },
+      {
+       "en": [
+        "Incorrect return or information, s30(2)",
+        "Penalty equal to the tax undercharged"
+       ],
+       "ms": [
+        "Borang nyata atau maklumat tidak betul, s30(2)",
+        "Penalti sama dengan cukai terkurang lapor"
+       ]
+      },
+      {
+       "en": [
+        "Wrong CKHT 3 notice, s14(5) and s15(4)",
+        "10% of the tax payable added to the assessment"
+       ],
+       "ms": [
+        "Pemberitahuan CKHT 3 yang salah, s14(5) dan s15(4)",
+        "10% cukai kena dibayar ditambah dalam taksiran"
+       ]
+      },
+      {
+       "en": [
+        "Prosecution for no return, s29(1)",
+        "Fine up to RM5,000, jail up to 12 months, or both"
+       ],
+       "ms": [
+        "Pendakwaan kerana tiada borang nyata, s29(1)",
+        "Denda sehingga RM5,000, penjara sehingga 12 bulan, atau kedua-duanya"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "icon": "🔁",
+   "title": {
+    "en": "Refunds, Amended Return and Relief",
+    "ms": "Bayaran Balik, Borang Terpinda dan Relif"
+   },
+   "ref": "Garis Panduan Operasi CKHT 2/2026, para 4–7",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Refund (para 4)",
+     "ms": "Bayaran balik (perenggan 4)"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Grounds: sale agreement cancelled, disposal exempt, disposal not taxable, tax overpaid, or an increase remitted",
+      "Paid to the **disposer**. Paid to the acquirer only with the disposer’s sworn consent letter",
+      "Claim within 5 years after the end of the relevant year of assessment"
+     ],
+     "ms": [
+      "Sebab: perjanjian jual beli dibatalkan, pelupusan dikecualikan, pelupusan tidak kena cukai, cukai terlebih bayar, atau kenaikan dihapuskan",
+      "Dibayar kepada **pelupus**. Kepada pemeroleh hanya dengan surat akuan persetujuan pelupus",
+      "Tuntut dalam 5 tahun selepas akhir tahun taksiran berkaitan"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Amended Return Form (s13A, from 1 January 2025)",
+     "ms": "Borang Nyata Terpinda, BNT (s13A, mulai 1 Januari 2025)"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Only if the original return was filed on time",
+      "Within 6 months after the original filing due date, and **once only**",
+      "For under-declared gains, over-claimed costs, or a change of date that changes the rate",
+      "Not allowed once the DGIR has already raised an assessment",
+      "Tax or additional tax is increased by **10%** (s13A(4)) and is payable on the day the form is filed"
+     ],
+     "ms": [
+      "Hanya jika borang nyata asal dihantar dalam tempoh",
+      "Dalam 6 bulan selepas tarikh akhir penghantaran asal, dan **sekali sahaja**",
+      "Untuk keuntungan terkurang lapor, kos terlebih tuntut, atau perubahan tarikh yang mengubah kadar",
+      "Tidak dibenarkan jika KPHDN telah membuat taksiran",
+      "Cukai atau cukai tambahan dikenakan kenaikan **10%** (s13A(4)) dan kena dibayar pada hari borang dihantar"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Relief: s19 and s19A",
+     "ms": "Relif: s19 dan s19A"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "",
+       "s19",
+       "s19A"
+      ],
+      "ms": [
+       "",
+       "s19",
+       "s19A"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Ground",
+        "Error or mistake made by the taxpayer in the return",
+        "Exemption, relief, remission, allowance or deduction gazetted or approved after the year the return was filed"
+       ],
+       "ms": [
+        "Sebab",
+        "Kesalahan atau kesilapan pembayar cukai dalam borang nyata",
+        "Pengecualian, relif, penghapusan, elaun atau potongan yang diwartakan atau diluluskan selepas tahun borang dihantar"
+       ]
+      },
+      {
+       "en": [
+        "Form",
+        "Letter or CKHT 15H",
+        "Letter or CKHT 15J"
+       ],
+       "ms": [
+        "Borang",
+        "Surat atau CKHT 15H",
+        "Surat atau CKHT 15J"
+       ]
+      },
+      {
+       "en": [
+        "Time limit",
+        "5 years after the end of the year of assessment",
+        "5 years after the end of the year of gazette or approval, whichever is later"
+       ],
+       "ms": [
+        "Had masa",
+        "5 tahun selepas berakhir tahun taksiran",
+        "5 tahun selepas berakhir tahun warta atau kelulusan, yang terkemudian"
+       ]
+      },
+      {
+       "en": [
+        "Condition",
+        "All tax assessed has been paid",
+        "Return filed and all tax assessed has been paid"
+       ],
+       "ms": [
+        "Syarat",
+        "Semua cukai ditaksir telah dibayar",
+        "Borang nyata dihantar dan semua cukai ditaksir telah dibayar"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "If the taxpayer disagrees with the DGIR’s decision, they may ask (Form RF/CKHT 15K) for the claim to be sent to the Special Commissioners (PKCP) within 6 months of the decision letter.",
+     "ms": "Jika tidak bersetuju dengan keputusan KPHDN, pembayar cukai boleh meminta (Borang RF/CKHT 15K) supaya permohonan dihantar kepada Pesuruhjaya Khas Cukai Pendapatan (PKCP) dalam 6 bulan dari surat keputusan."
+    }
+   ]
+  },
+  {
+   "id": "worked",
+   "icon": "🧪",
+   "title": {
+    "en": "Worked Examples",
+    "ms": "Contoh Kerja"
+   },
+   "ref": "Example_RPGT.pdf",
+   "blocks": [
+    {
+     "k": "note",
+     "en": "From Example_RPGT.pdf (6 questions). The lecturer gives answers for Q1, Q3, Q4(b) and Q6; Q2, Q4(a) and Q5 are mine. I recomputed every answer. Q3 and Q4 Seha agree with the sheet. I corrected three: **Q4 Supardi** and **Q4 CCSB** (recoveries added instead of deducted) and **Q6 Azzahra** (acquisition price). The sheet’s own figure is shown each time, so confirm with your lecturer before the test.",
+     "ms": "Daripada Example_RPGT.pdf (6 soalan). Pensyarah beri jawapan untuk Q1, Q3, Q4(b) dan Q6; Q2, Q4(a) dan Q5 jawapan saya. Saya kira semula setiap jawapan. Q3 dan Q4 Seha sepadan dengan lembaran. Saya betulkan tiga: **Q4 Supardi** dan **Q4 CCSB** (perolehan semula ditambah, sepatutnya ditolak) dan **Q6 Azzahra** (harga pemerolehan). Angka lembaran ditunjukkan setiap kali, jadi sahkan dengan pensyarah sebelum ujian."
+    },
+    {
+     "k": "h",
+     "en": "Q1: Ali",
+     "ms": "Q1: Ali"
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Ali acquired a land at cost RM100,000 on 1 March 2023. He paid the following cost in the purchased of the land: (1) Stamp duty RM6,000. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and forfeited a deposit of RM10,000 from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 on 1 June 2026. He incurred advertising cost in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (if any) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land.",
+     "ms": "**Question**<br>Ali acquired a land at cost RM100,000 on 1 March 2023. He paid the following cost in the purchased of the land: (1) Stamp duty RM6,000. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and forfeited a deposit of RM10,000 from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 on 1 June 2026. He incurred advertising cost in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (if any) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land."
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (1/3/2023)",
+        "100,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (1/3/2023)",
+        "100,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: stamp duty",
+        "6,000"
+       ],
+       "ms": [
+        "Tambah: duti setem",
+        "6,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: legal fees",
+        "3,000"
+       ],
+       "ms": [
+        "Tambah: yuran guaman",
+        "3,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: deposit forfeited",
+        "(10,000)"
+       ],
+       "ms": [
+        "Tolak: deposit dilucut hak",
+        "(10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "99,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "99,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (1/6/2026)",
+        "600,000"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (1/6/2026)",
+        "600,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: advertising",
+        "(4,000)"
+       ],
+       "ms": [
+        "Tolak: iklan",
+        "(4,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: agent fee",
+        "(12,000)"
+       ],
+       "ms": [
+        "Tolak: yuran ejen",
+        "(12,000)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "584,000"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "584,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "584,000"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "584,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(99,000)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(99,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain",
+        "485,000"
+       ],
+       "ms": [
+        "Keuntungan bercukai",
+        "485,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: exemption (10,000 or 10% = 48,500, higher)",
+        "(48,500)"
+       ],
+       "ms": [
+        "Tolak: pengecualian (10,000 atau 10% = 48,500, yang lebih tinggi)",
+        "(48,500)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain after exemption",
+        "436,500"
+       ],
+       "ms": [
+        "Keuntungan bercukai selepas pengecualian",
+        "436,500"
+       ]
+      },
+      {
+       "en": [
+        "RPGT at 20% (4th year)",
+        "87,300"
+       ],
+       "ms": [
+        "RPGT pada 20% (tahun ke-4)",
+        "87,300"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The sheet stops at ‘20% × 436,500 =’; the answer is RM87,300. It also shows ‘485k × 20%’ (= RM97,000), without the exemption: that would only suit a disposer who is not an individual, such as a company. Ali is an individual, assumed to be a citizen or PR.",
+     "ms": "Lembaran berhenti pada ‘20% × 436,500 =’; jawapannya RM87,300. Ia juga menunjukkan ‘485k × 20%’ (= RM97,000), tanpa pengecualian: itu hanya sesuai untuk pelupus yang bukan individu, seperti syarikat. Ali ialah individu, dianggap warganegara atau PR."
+    },
+    {
+     "k": "h",
+     "en": "Q2: Mr B and son (gift after 5 years)",
+     "ms": "Q2: Mr B dan anak (hadiah selepas 5 tahun)"
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Mr B, a Malaysian citizen, acquired a piece of land on 1 April 2017 for RM200,000. On 1 May 2022, he gifted the land to his son. The market value on that date was RM500,000. On 1 July 2026, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT payable by the son.",
+     "ms": "**Question**<br>Mr B, a Malaysian citizen, acquired a piece of land on 1 April 2017 for RM200,000. On 1 May 2022, he gifted the land to his son. The market value on that date was RM500,000. On 1 July 2026, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT payable by the son."
+    },
+    {
+     "k": "p",
+     "en": "Mr B held the land for 5 years and 1 month, so the gift was made **after** 5 years. The son’s acquisition price is therefore the **market value** of RM500,000 on 1 May 2022. Mr B himself: no gain, no loss.",
+     "ms": "Mr B memegang tanah selama 5 tahun 1 bulan, jadi hadiah dibuat **selepas** 5 tahun. Harga pemerolehan anak ialah **nilai pasaran** RM500,000 pada 1 Mei 2022. Mr B sendiri: tiada untung, tiada rugi."
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (1/5/2022)",
+        "500,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (1/5/2022)",
+        "500,000"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "500,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "500,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (1/7/2026)",
+        "900,000"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (1/7/2026)",
+        "900,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: incidental costs",
+        "(30,000)"
+       ],
+       "ms": [
+        "Tolak: kos sampingan",
+        "(30,000)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "870,000"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "870,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "870,000"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "870,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(500,000)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(500,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain",
+        "370,000"
+       ],
+       "ms": [
+        "Keuntungan bercukai",
+        "370,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: exemption (10,000 or 10% = 37,000, higher)",
+        "(37,000)"
+       ],
+       "ms": [
+        "Tolak: pengecualian (10,000 atau 10% = 37,000, yang lebih tinggi)",
+        "(37,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain after exemption",
+        "333,000"
+       ],
+       "ms": [
+        "Keuntungan bercukai selepas pengecualian",
+        "333,000"
+       ]
+      },
+      {
+       "en": [
+        "RPGT at 15% (5th year)",
+        "49,950"
+       ],
+       "ms": [
+        "RPGT pada 15% (tahun ke-5)",
+        "49,950"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "No lecturer answer. The son is assumed to be a citizen or PR.",
+     "ms": "Tiada jawapan pensyarah. Anak dianggap warganegara atau PR."
+    },
+    {
+     "k": "h",
+     "en": "Q3: Anusha",
+     "ms": "Q3: Anusha"
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Anusha, a Malaysian citizen, entered into a sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022 to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on 25 October 2022 and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total interest expense of RM69,000 for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to defend her title to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received compensation of RM8,000 for damages to the property from a third party and also an insurance amount of RM2,000 relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement on 10 August 2026. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an allowable loss of RM2,168.<br>**Required:** (a) State, with reasons, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha.",
+     "ms": "**Question**<br>Anusha, a Malaysian citizen, entered into a sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022 to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on 25 October 2022 and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total interest expense of RM69,000 for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to defend her title to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received compensation of RM8,000 for damages to the property from a third party and also an insurance amount of RM2,000 relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement on 10 August 2026. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an allowable loss of RM2,168.<br>**Required:** (a) State, with reasons, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha."
+    },
+    {
+     "k": "p",
+     "en": "(a) **18 July 2022**, the date of the sale and purchase agreement. Where there is a written agreement, its date is the date of disposal and acquisition; the payment on 25 October 2022 does not matter.",
+     "ms": "(a) **18 Julai 2022**, tarikh perjanjian jual beli. Jika ada perjanjian bertulis, tarikhnya ialah tarikh pelupusan dan pemerolehan; bayaran pada 25 Oktober 2022 tidak penting."
+    },
+    {
+     "k": "p",
+     "en": "(b) Computation",
+     "ms": "(b) Pengiraan"
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (18/7/2022)",
+        "330,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (18/7/2022)",
+        "330,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: legal fees",
+        "12,000"
+       ],
+       "ms": [
+        "Tambah: yuran guaman",
+        "12,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: compensation for damage",
+        "(8,000)"
+       ],
+       "ms": [
+        "Tolak: pampasan kerosakan",
+        "(8,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: insurance",
+        "(2,000)"
+       ],
+       "ms": [
+        "Tolak: insurans",
+        "(2,000)"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "332,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "332,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (10/8/2026)",
+        "680,000"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (10/8/2026)",
+        "680,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: legal fees to defend title",
+        "(9,000)"
+       ],
+       "ms": [
+        "Tolak: yuran guaman mempertahankan hak milik",
+        "(9,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: agent commission",
+        "(5,180)"
+       ],
+       "ms": [
+        "Tolak: komisen ejen",
+        "(5,180)"
+       ]
+      },
+      {
+       "en": [
+        "Less: tax agent fees",
+        "(300)"
+       ],
+       "ms": [
+        "Tolak: yuran ejen cukai",
+        "(300)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "665,520"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "665,520"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "665,520"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "665,520"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(332,000)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(332,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain",
+        "333,520"
+       ],
+       "ms": [
+        "Keuntungan bercukai",
+        "333,520"
+       ]
+      },
+      {
+       "en": [
+        "Less: exemption (10,000 or 10% = 33,352, higher)",
+        "(33,352)"
+       ],
+       "ms": [
+        "Tolak: pengecualian (10,000 atau 10% = 33,352, yang lebih tinggi)",
+        "(33,352)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain after exemption",
+        "300,168"
+       ],
+       "ms": [
+        "Keuntungan bercukai selepas pengecualian",
+        "300,168"
+       ]
+      },
+      {
+       "en": [
+        "Less: allowable loss b/f",
+        "(2,168)"
+       ],
+       "ms": [
+        "Tolak: kerugian dibenarkan b/h",
+        "(2,168)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain subject to RPGT",
+        "298,000"
+       ],
+       "ms": [
+        "Keuntungan tertakluk kepada RPGT",
+        "298,000"
+       ]
+      },
+      {
+       "en": [
+        "RPGT at 15% (5th year)",
+        "44,700"
+       ],
+       "ms": [
+        "RPGT pada 15% (tahun ke-5)",
+        "44,700"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Agrees with the sheet (its working line shows 33,520; the figure used, 33,352, is right). Interest of RM69,000: ignored, not allowed since 1 January 2010. The RM300 fee is for filing the return, not for making the sale; the lecturer allows it, so I follow, but confirm.",
+     "ms": "Sepadan dengan lembaran (baris kerjanya tertulis 33,520; angka yang diguna, 33,352, betul). Faedah RM69,000: diabaikan, tidak dibenarkan sejak 1 Januari 2010. Yuran RM300 adalah untuk menghantar borang nyata, bukan untuk membuat jualan; pensyarah membenarkannya, jadi saya ikut, tetapi sahkan."
+    },
+    {
+     "k": "h",
+     "en": "Q4(a): Gift from parent to child (theory)",
+     "ms": "Q4(a): Hadiah daripada ibu bapa kepada anak (teori)"
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a gift from a parent to a child.<br>(ii) What are the conditions that need to be satisfied that would result in no gain or loss position for the donor?<br>(iii) State which provision of the RPGT Act governs the treatment of gift.",
+     "ms": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a gift from a parent to a child.<br>(ii) What are the conditions that need to be satisfied that would result in no gain or loss position for the donor?<br>(iii) State which provision of the RPGT Act governs the treatment of gift."
+    },
+    {
+     "k": "ul",
+     "en": [
+      "(i) The donor is deemed to have no gain and no loss, so pays no RPGT. The child takes the donor’s acquisition price plus permitted expenses if the gift is within 5 years of the donor’s acquisition, or market value on the gift date if later",
+      "(ii) It is a gift (no consideration); it is between husband and wife, parent and child, or grandparent and grandchild; and the donor is a Malaysian citizen (from 1 January 2017)",
+      "(iii) Paragraph 12, Schedule 2, RPGT Act 1976"
+     ],
+     "ms": [
+      "(i) Pemberi disifatkan tiada untung dan tiada rugi, jadi tiada RPGT. Anak mengambil harga pemerolehan pemberi campur perbelanjaan dibenarkan jika hadiah dalam 5 tahun dari pemerolehan pemberi, atau nilai pasaran pada tarikh hadiah jika selepas itu",
+      "(ii) Ia hadiah (tiada balasan); antara suami isteri, ibu bapa dan anak, atau datuk nenek dan cucu; dan pemberi ialah warganegara Malaysia (mulai 1 Januari 2017)",
+      "(iii) Perenggan 12, Jadual 2, ACKHT 1976"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Q4(b): Supardi, Seha and Cerdik Ceria Sdn. Bhd.",
+     "ms": "Q4(b): Supardi, Seha dan Cerdik Ceria Sdn. Bhd."
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Supardi is an Indonesian and married to Seha, a Malaysian citizen. In 2022, Supardi acquired a bungalow in Johor Bahru. On 3 January 2022, he paid a deposit of RM50,000 and signed the sale and purchase agreement on that date. The balance of the purchase price was paid through a bank loan of RM450,000.<br>Supardi incurred the following expenditures in respect of the property: (i) Stamp duty and lawyer fees on the S&P RM5,500; (ii) Repainting RM1,200; (iii) Purchase of furniture and fittings RM10,000; (iv) Kitchen area expansion RM19,000.<br>The bungalow was rented by Zharfan, a business owner in Johor Bahru for RM2,500 per month. In May 2025, Supardi received RM23,000 from a property developer as compensation for damages to his property caused by construction work at a nearby housing area.<br>On 16 September 2025, Supardi gave the bungalow to Seha as an anniversary present when the market value of the property was RM2,100,000. Seha paid the legal fees of RM61,000 associated with the gift. In October 2025, Seha renovated the porch of the bungalow at a cost of RM10,000. On 7 December 2025, Seha signed an agreement to sell the bungalow for RM2,200,000 to Cerdik Ceria Sdn. Bhd. (CCSB).<br>CCSB operates a kindergarten, but due to the restructuring process of the companies’ group, CCSB decided to sell the bungalow and spent RM2,000 for advertisement in a newspaper. On 20 May 2026, CCSB received a deposit of RM10,000 from a potential buyer who eventually call off the deal. Hence, CCSB forfeited from the potential buyer’s deposit. However, on 2 July 2026, CCSB successfully sold the bungalow as evidenced in the sale and purchase agreement. As a consideration for disposal of the bungalow, CCSB received the following payments from the buyer: 15 June 2026 deposit of RM18,000; 2 July 2026 partial payment of RM242,000; 16 August 2026 final payment of RM440,000.<br>CCSB paid a sum of RM7,500 as legal and stamp duty fees for the disposal of the bungalow.<br>**Required:** Calculate the real property gains tax (RPGT) payable by: (i) Supardi (ii) Seha (iii) Cerdik Ceria Sdn. Bhd.",
+     "ms": "**Question**<br>Supardi is an Indonesian and married to Seha, a Malaysian citizen. In 2022, Supardi acquired a bungalow in Johor Bahru. On 3 January 2022, he paid a deposit of RM50,000 and signed the sale and purchase agreement on that date. The balance of the purchase price was paid through a bank loan of RM450,000.<br>Supardi incurred the following expenditures in respect of the property: (i) Stamp duty and lawyer fees on the S&P RM5,500; (ii) Repainting RM1,200; (iii) Purchase of furniture and fittings RM10,000; (iv) Kitchen area expansion RM19,000.<br>The bungalow was rented by Zharfan, a business owner in Johor Bahru for RM2,500 per month. In May 2025, Supardi received RM23,000 from a property developer as compensation for damages to his property caused by construction work at a nearby housing area.<br>On 16 September 2025, Supardi gave the bungalow to Seha as an anniversary present when the market value of the property was RM2,100,000. Seha paid the legal fees of RM61,000 associated with the gift. In October 2025, Seha renovated the porch of the bungalow at a cost of RM10,000. On 7 December 2025, Seha signed an agreement to sell the bungalow for RM2,200,000 to Cerdik Ceria Sdn. Bhd. (CCSB).<br>CCSB operates a kindergarten, but due to the restructuring process of the companies’ group, CCSB decided to sell the bungalow and spent RM2,000 for advertisement in a newspaper. On 20 May 2026, CCSB received a deposit of RM10,000 from a potential buyer who eventually call off the deal. Hence, CCSB forfeited from the potential buyer’s deposit. However, on 2 July 2026, CCSB successfully sold the bungalow as evidenced in the sale and purchase agreement. As a consideration for disposal of the bungalow, CCSB received the following payments from the buyer: 15 June 2026 deposit of RM18,000; 2 July 2026 partial payment of RM242,000; 16 August 2026 final payment of RM440,000.<br>CCSB paid a sum of RM7,500 as legal and stamp duty fees for the disposal of the bungalow.<br>**Required:** Calculate the real property gains tax (RPGT) payable by: (i) Supardi (ii) Seha (iii) Cerdik Ceria Sdn. Bhd."
+    },
+    {
+     "k": "h",
+     "en": "(i) Supardi",
+     "ms": "(i) Supardi"
+    },
+    {
+     "k": "p",
+     "en": "Supardi is **not a citizen**, so the spouse-gift rule does not protect him. The gift is a disposal at market value of RM2,100,000. As a non-citizen he uses Part III: 30% in the 4th year.",
+     "ms": "Supardi **bukan warganegara**, jadi peraturan hadiah antara pasangan tidak melindunginya. Hadiah itu ialah pelupusan pada nilai pasaran RM2,100,000. Sebagai bukan warganegara dia guna Bahagian III: 30% dalam tahun ke-4."
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (3/1/2022)",
+        "500,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (3/1/2022)",
+        "500,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: stamp duty and lawyer fees",
+        "5,500"
+       ],
+       "ms": [
+        "Tambah: duti setem dan yuran peguam",
+        "5,500"
+       ]
+      },
+      {
+       "en": [
+        "Less: compensation for damage",
+        "(23,000)"
+       ],
+       "ms": [
+        "Tolak: pampasan kerosakan",
+        "(23,000)"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "482,500"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "482,500"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (16/9/2025)",
+        "2,100,000"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (16/9/2025)",
+        "2,100,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: repainting",
+        "(1,200)"
+       ],
+       "ms": [
+        "Tolak: mengecat semula",
+        "(1,200)"
+       ]
+      },
+      {
+       "en": [
+        "Less: kitchen expansion",
+        "(19,000)"
+       ],
+       "ms": [
+        "Tolak: membesarkan dapur",
+        "(19,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: furniture and fittings",
+        "(10,000)"
+       ],
+       "ms": [
+        "Tolak: perabot dan kelengkapan",
+        "(10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "2,069,800"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "2,069,800"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "2,069,800"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "2,069,800"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(482,500)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(482,500)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain",
+        "1,587,300"
+       ],
+       "ms": [
+        "Keuntungan bercukai",
+        "1,587,300"
+       ]
+      },
+      {
+       "en": [
+        "Less: exemption (10,000 or 10% = 158,730, higher)",
+        "(158,730)"
+       ],
+       "ms": [
+        "Tolak: pengecualian (10,000 atau 10% = 158,730, yang lebih tinggi)",
+        "(158,730)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain after exemption",
+        "1,428,570"
+       ],
+       "ms": [
+        "Keuntungan bercukai selepas pengecualian",
+        "1,428,570"
+       ]
+      },
+      {
+       "en": [
+        "RPGT at 30% (4th year)",
+        "428,571"
+       ],
+       "ms": [
+        "RPGT pada 30% (tahun ke-4)",
+        "428,571"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "**Differs from the sheet: RM419,121.** The sheet adds 17,500 to get AP 517,500, but 5,500 − 23,000 = **(17,500)**, so AP is 482,500. The correct RPGT is RM428,571.<br>Furniture: I followed the lecturer in deducting it, but loose furniture is not attached to the land (slide 5), so it is doubtful. Without it RPGT is RM431,271. Confirm.",
+     "ms": "**Berbeza dengan lembaran: RM419,121.** Lembaran menambah 17,500 untuk mendapat AP 517,500, tetapi 5,500 − 23,000 = **(17,500)**, jadi AP ialah 482,500. RPGT yang betul ialah RM428,571.<br>Perabot: saya ikut pensyarah menolaknya, tetapi perabot yang boleh dialih tidak tercantum pada tanah (slaid 5), jadi ia boleh dipertikai. Tanpanya RPGT ialah RM431,271. Sahkan."
+    },
+    {
+     "k": "h",
+     "en": "(ii) Seha",
+     "ms": "(ii) Seha"
+    },
+    {
+     "k": "p",
+     "en": "The gift was at market value, so Seha’s acquisition price starts at RM2,100,000 on 16 September 2025. The sale on 7 December 2025 is less than 3 months later: 1st year.",
+     "ms": "Hadiah dibuat pada nilai pasaran, jadi harga pemerolehan Seha bermula pada RM2,100,000 pada 16 September 2025. Jualan pada 7 Disember 2025 kurang 3 bulan kemudian: tahun ke-1."
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (16/9/2025)",
+        "2,100,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (16/9/2025)",
+        "2,100,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: legal fees",
+        "61,000"
+       ],
+       "ms": [
+        "Tambah: yuran guaman",
+        "61,000"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "2,161,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "2,161,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (7/12/2025)",
+        "2,200,000"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (7/12/2025)",
+        "2,200,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: porch renovation",
+        "(10,000)"
+       ],
+       "ms": [
+        "Tolak: ubah suai anjung",
+        "(10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "2,190,000"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "2,190,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "2,190,000"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "2,190,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(2,161,000)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(2,161,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain",
+        "29,000"
+       ],
+       "ms": [
+        "Keuntungan bercukai",
+        "29,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: exemption (10,000 or 10% = 2,900, higher)",
+        "(10,000)"
+       ],
+       "ms": [
+        "Tolak: pengecualian (10,000 atau 10% = 2,900, yang lebih tinggi)",
+        "(10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain after exemption",
+        "19,000"
+       ],
+       "ms": [
+        "Keuntungan bercukai selepas pengecualian",
+        "19,000"
+       ]
+      },
+      {
+       "en": [
+        "RPGT at 30% (1st year)",
+        "5,700"
+       ],
+       "ms": [
+        "RPGT pada 30% (tahun ke-1)",
+        "5,700"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Same tax as the sheet. The sheet writes ‘3rd year’, but it is the 1st year; the rate is 30% either way. 10% of the gain is only 2,900, so the RM10,000 exemption applies.",
+     "ms": "Cukai sama dengan lembaran. Lembaran menulis ‘tahun ke-3’, tetapi sebenarnya tahun ke-1; kadar tetap 30%. 10% keuntungan hanya 2,900, jadi pengecualian RM10,000 terpakai."
+    },
+    {
+     "k": "h",
+     "en": "(iii) Cerdik Ceria Sdn. Bhd. (CCSB)",
+     "ms": "(iii) Cerdik Ceria Sdn. Bhd. (CCSB)"
+    },
+    {
+     "k": "p",
+     "en": "Consideration = 18,000 + 242,000 + 440,000 = RM700,000. Disposal date = agreement date, 2 July 2026.",
+     "ms": "Balasan = 18,000 + 242,000 + 440,000 = RM700,000. Tarikh pelupusan = tarikh perjanjian, 2 Julai 2026."
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (7/12/2025)",
+        "2,200,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (7/12/2025)",
+        "2,200,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: deposit forfeited",
+        "(10,000)"
+       ],
+       "ms": [
+        "Tolak: deposit dilucut hak",
+        "(10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "2,190,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "2,190,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (2/7/2026)",
+        "700,000"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (2/7/2026)",
+        "700,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: legal and stamp duty",
+        "(7,500)"
+       ],
+       "ms": [
+        "Tolak: guaman dan duti setem",
+        "(7,500)"
+       ]
+      },
+      {
+       "en": [
+        "Less: advertisement",
+        "(2,000)"
+       ],
+       "ms": [
+        "Tolak: iklan",
+        "(2,000)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "690,500"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "690,500"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "690,500"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "690,500"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(2,190,000)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(2,190,000)"
+       ]
+      },
+      {
+       "en": [
+        "Allowable loss",
+        "(1,499,500)"
+       ],
+       "ms": [
+        "Kerugian dibenarkan",
+        "(1,499,500)"
+       ]
+      },
+      {
+       "en": [
+        "RPGT",
+        "Nil"
+       ],
+       "ms": [
+        "RPGT",
+        "Nil"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "**Differs from the sheet: loss of RM1,519,500.** The sheet adds the forfeited deposit (AP 2,210,000); it is a recovery and must be deducted (AP 2,190,000), as in Q1. RPGT is Nil either way, and the loss is carried forward.",
+     "ms": "**Berbeza dengan lembaran: rugi RM1,519,500.** Lembaran menambah deposit dilucut hak (AP 2,210,000); ia perolehan semula dan mesti ditolak (AP 2,190,000), seperti Q1. RPGT tetap Nil, dan kerugian dibawa ke hadapan."
+    },
+    {
+     "k": "h",
+     "en": "Q5: Khairul Amin",
+     "ms": "Q5: Khairul Amin"
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>On 21 September 2021, Khairul Amin acquired his second residential property, an apartment for RM540,000, incurring a stamp duty of RM10,000.<br>Khairul Amin then renovated the apartment, costing him RM70,000. Following a dispute with the seller of the apartment, he incurred legal fees of RM14,000 to defend his legal title to the apartment.<br>In September 2025, Khairul Amin received an offer to sell the apartment to Khairy, who paid him a deposit of RM3,000. However, due to a lack of loan facility, Khairy decided not to pursue the acquisition, and the deposit was forfeited.<br>On 5 July 2026, Khairul Amin signed a sale and purchase agreement to dispose of the apartment to Dedaun Biru Sdn Bhd for RM720,000. The valuation fee and brokerage fee for the sale were RM15,000 and RM20,000 respectively.<br>**Required:** Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd.",
+     "ms": "**Question**<br>On 21 September 2021, Khairul Amin acquired his second residential property, an apartment for RM540,000, incurring a stamp duty of RM10,000.<br>Khairul Amin then renovated the apartment, costing him RM70,000. Following a dispute with the seller of the apartment, he incurred legal fees of RM14,000 to defend his legal title to the apartment.<br>In September 2025, Khairul Amin received an offer to sell the apartment to Khairy, who paid him a deposit of RM3,000. However, due to a lack of loan facility, Khairy decided not to pursue the acquisition, and the deposit was forfeited.<br>On 5 July 2026, Khairul Amin signed a sale and purchase agreement to dispose of the apartment to Dedaun Biru Sdn Bhd for RM720,000. The valuation fee and brokerage fee for the sale were RM15,000 and RM20,000 respectively.<br>**Required:** Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd."
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (21/9/2021)",
+        "540,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (21/9/2021)",
+        "540,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: stamp duty",
+        "10,000"
+       ],
+       "ms": [
+        "Tambah: duti setem",
+        "10,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: deposit forfeited",
+        "(3,000)"
+       ],
+       "ms": [
+        "Tolak: deposit dilucut hak",
+        "(3,000)"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "547,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "547,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (5/7/2026)",
+        "720,000"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (5/7/2026)",
+        "720,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: renovation",
+        "(70,000)"
+       ],
+       "ms": [
+        "Tolak: ubah suai",
+        "(70,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: legal fees to defend title",
+        "(14,000)"
+       ],
+       "ms": [
+        "Tolak: yuran guaman mempertahankan hak milik",
+        "(14,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: valuation fee",
+        "(15,000)"
+       ],
+       "ms": [
+        "Tolak: yuran penilaian",
+        "(15,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: brokerage fee",
+        "(20,000)"
+       ],
+       "ms": [
+        "Tolak: yuran broker",
+        "(20,000)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "601,000"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "601,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "601,000"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "601,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(547,000)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(547,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain",
+        "54,000"
+       ],
+       "ms": [
+        "Keuntungan bercukai",
+        "54,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: exemption (10,000 or 10% = 5,400, higher)",
+        "(10,000)"
+       ],
+       "ms": [
+        "Tolak: pengecualian (10,000 atau 10% = 5,400, yang lebih tinggi)",
+        "(10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain after exemption",
+        "44,000"
+       ],
+       "ms": [
+        "Keuntungan bercukai selepas pengecualian",
+        "44,000"
+       ]
+      },
+      {
+       "en": [
+        "RPGT at 15% (5th year)",
+        "6,600"
+       ],
+       "ms": [
+        "RPGT pada 15% (tahun ke-5)",
+        "6,600"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "No lecturer answer. Assumes that he is a citizen or PR and has not elected the once-only private residence exemption for this second home; if he did elect it and qualified, RPGT would be nil.",
+     "ms": "Tiada jawapan pensyarah. Andaian: dia warganegara atau PR dan tidak memilih pengecualian kediaman persendirian (sekali sahaja) untuk rumah kedua ini; jika dia memilihnya dan layak, RPGT ialah nil."
+    },
+    {
+     "k": "h",
+     "en": "Q6: Aila, Azzahra and Untaian Bhd.",
+     "ms": "Q6: Aila, Azzahra dan Untaian Bhd."
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Aila, a Malaysian citizen, inherited one land from his father’s estate when his father died on 10 December 2015. On this date, the market value of the land was RM900,000. The land had been acquired by Aila’s father in 2014 for RM300,000. The executor transferred the land to Aila on 4 April 2018 when its market value was RM1,000,000. Aila constructed a two-storey house on the land. The transactions related with the land was as follows:",
+     "ms": "**Question**<br>Aila, a Malaysian citizen, inherited one land from his father’s estate when his father died on 10 December 2015. On this date, the market value of the land was RM900,000. The land had been acquired by Aila’s father in 2014 for RM300,000. The executor transferred the land to Aila on 4 April 2018 when its market value was RM1,000,000. Aila constructed a two-storey house on the land. The transactions related with the land was as follows:"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Date",
+       "Details of transactions"
+      ],
+      "ms": [
+       "Date",
+       "Details of transactions"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "10 May 2020",
+        "Aila received compensation of RM500,000 from his neighbor who had caused significant damage to the land."
+       ],
+       "ms": [
+        "10 May 2020",
+        "Aila received compensation of RM500,000 from his neighbor who had caused significant damage to the land."
+       ]
+      },
+      {
+       "en": [
+        "2 January 2021",
+        "Aila constructed a new house building on the land for RM800,000."
+       ],
+       "ms": [
+        "2 January 2021",
+        "Aila constructed a new house building on the land for RM800,000."
+       ]
+      },
+      {
+       "en": [
+        "30 March 2023",
+        "Aila transferred the land to her daughter, Azzahra, as her wedding gift, when the market value of the property was RM1,800,000."
+       ],
+       "ms": [
+        "30 March 2023",
+        "Aila transferred the land to her daughter, Azzahra, as her wedding gift, when the market value of the property was RM1,800,000."
+       ]
+      },
+      {
+       "en": [
+        "14 March 2026",
+        "Azzahra sold the property for RM2,800,000 with stamp duty of RM8,499 to Untaian Bhd. evidenced by the sale and purchase agreement."
+       ],
+       "ms": [
+        "14 March 2026",
+        "Azzahra sold the property for RM2,800,000 with stamp duty of RM8,499 to Untaian Bhd. evidenced by the sale and purchase agreement."
+       ]
+      },
+      {
+       "en": [
+        "April 2026",
+        "There were some defects in the construction of the house. Untaian Bhd. renovated and extended part of the walls and the drainage system to prevent further flood, for RM67,850."
+       ],
+       "ms": [
+        "April 2026",
+        "There were some defects in the construction of the house. Untaian Bhd. renovated and extended part of the walls and the drainage system to prevent further flood, for RM67,850."
+       ]
+      },
+      {
+       "en": [
+        "October 2026",
+        "Untaian Bhd. wanted to sell the house and advertised it in the local papers. The advertisement cost was RM1,764. A prospective buyer viewed the house and paid a deposit of RM6,000 while he proceeded to make an application for a bank loan. The loan application was however not successful and Untaian Bhd. forfeited the deposit."
+       ],
+       "ms": [
+        "October 2026",
+        "Untaian Bhd. wanted to sell the house and advertised it in the local papers. The advertisement cost was RM1,764. A prospective buyer viewed the house and paid a deposit of RM6,000 while he proceeded to make an application for a bank loan. The loan application was however not successful and Untaian Bhd. forfeited the deposit."
+       ]
+      },
+      {
+       "en": [
+        "October 2026",
+        "Untaian Bhd. decided to put the house for sale. They engaged a professional valuer to value the house, and advertised the house for RM800,000. The valuation fee was RM9,092. There were no takers for some time; until they became desperate and engaged a broker to sell the house. The broker advised the company to sell the house in the range between RM600,000 and RM700,000."
+       ],
+       "ms": [
+        "October 2026",
+        "Untaian Bhd. decided to put the house for sale. They engaged a professional valuer to value the house, and advertised the house for RM800,000. The valuation fee was RM9,092. There were no takers for some time; until they became desperate and engaged a broker to sell the house. The broker advised the company to sell the house in the range between RM600,000 and RM700,000."
+       ]
+      },
+      {
+       "en": [
+        "December 2026",
+        "The house was finally disposed of for RM678,500 to a newly married couple from Sweden. The broker charged Untaian Bhd. a fee of RM20,355 after completion of the disposal."
+       ],
+       "ms": [
+        "December 2026",
+        "The house was finally disposed of for RM678,500 to a newly married couple from Sweden. The broker charged Untaian Bhd. a fee of RM20,355 after completion of the disposal."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "ex",
+     "en": "**Required:** With reference to the Real Property Gains Tax Act 1976, calculate the Real Property Gains Tax of: (a) Aila; (b) Azzahra; and (c) Untaian Bhd.",
+     "ms": "**Required:** With reference to the Real Property Gains Tax Act 1976, calculate the Real Property Gains Tax of: (a) Aila; (b) Azzahra; and (c) Untaian Bhd."
+    },
+    {
+     "k": "h",
+     "en": "(a) Aila",
+     "ms": "(a) Aila"
+    },
+    {
+     "k": "p",
+     "en": "**RPGT: Nil.** It is a gift from parent to child by a citizen donor, so no gain, no loss. For the daughter’s figure we still need the donor’s cost. Inherited land: acquired on 4 April 2018 at the market value on transfer, not the RM900,000 at death.",
+     "ms": "**RPGT: Nil.** Ini hadiah daripada ibu bapa kepada anak oleh pemberi warganegara, jadi tiada untung, tiada rugi. Untuk angka anak, kita masih perlu kos pemberi. Tanah pusaka: diperoleh pada 4 April 2018 pada nilai pasaran semasa pindah milik, bukan RM900,000 semasa kematian."
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Market value on transfer, 4/4/2018",
+        "1,000,000"
+       ],
+       "ms": [
+        "Nilai pasaran semasa pindah milik, 4/4/2018",
+        "1,000,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: compensation for damage",
+        "(500,000)"
+       ],
+       "ms": [
+        "Tolak: pampasan kerosakan",
+        "(500,000)"
+       ]
+      },
+      {
+       "en": [
+        "Aila’s acquisition price",
+        "500,000"
+       ],
+       "ms": [
+        "Harga pemerolehan Aila",
+        "500,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: permitted expense, house built",
+        "800,000"
+       ],
+       "ms": [
+        "Tambah: perbelanjaan dibenarkan, rumah dibina",
+        "800,000"
+       ]
+      },
+      {
+       "en": [
+        "Passes to Azzahra (gift within 5 years)",
+        "1,300,000"
+       ],
+       "ms": [
+        "Dipindah kepada Azzahra (hadiah dalam 5 tahun)",
+        "1,300,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "h",
+     "en": "(b) Azzahra",
+     "ms": "(b) Azzahra"
+    },
+    {
+     "k": "p",
+     "en": "4 April 2018 to 30 March 2023 is just **under 5 years** (5 days short), so Azzahra takes the donor’s acquisition price plus permitted expenses: RM1,300,000. Market value of RM1,800,000 is not used. From 30 March 2023 to 14 March 2026 is the 3rd year: 30%.",
+     "ms": "4 April 2018 hingga 30 Mac 2023 ialah **kurang 5 tahun** (kurang 5 hari), jadi Azzahra mengambil harga pemerolehan pemberi campur perbelanjaan dibenarkan: RM1,300,000. Nilai pasaran RM1,800,000 tidak diguna. Dari 30 Mac 2023 hingga 14 Mac 2026 ialah tahun ke-3: 30%."
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (30/3/2023)",
+        "1,300,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (30/3/2023)",
+        "1,300,000"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "1,300,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "1,300,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (14/3/2026)",
+        "2,800,000"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (14/3/2026)",
+        "2,800,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: stamp duty",
+        "(8,499)"
+       ],
+       "ms": [
+        "Tolak: duti setem",
+        "(8,499)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "2,791,501"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "2,791,501"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "2,791,501"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "2,791,501"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(1,300,000)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(1,300,000)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain",
+        "1,491,501"
+       ],
+       "ms": [
+        "Keuntungan bercukai",
+        "1,491,501"
+       ]
+      },
+      {
+       "en": [
+        "Less: exemption (10,000 or 10% = 149,150.10, higher)",
+        "(149,150.10)"
+       ],
+       "ms": [
+        "Tolak: pengecualian (10,000 atau 10% = 149,150.10, yang lebih tinggi)",
+        "(149,150.10)"
+       ]
+      },
+      {
+       "en": [
+        "Chargeable gain after exemption",
+        "1,342,350.90"
+       ],
+       "ms": [
+        "Keuntungan bercukai selepas pengecualian",
+        "1,342,350.90"
+       ]
+      },
+      {
+       "en": [
+        "RPGT at 30% (3rd year)",
+        "402,705.27"
+       ],
+       "ms": [
+        "RPGT pada 30% (tahun ke-3)",
+        "402,705.27"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "**Differs from the sheet: RM567,705.27.** The sheet uses RM800,000 (the cost of the house alone) as the acquisition price, which leaves out Aila’s net land cost of RM500,000. By the para 12 rule it should be 500,000 + 800,000. The method after that is the same. Ask your lecturer which figure they will mark.",
+     "ms": "**Berbeza dengan lembaran: RM567,705.27.** Lembaran menggunakan RM800,000 (kos rumah sahaja) sebagai harga pemerolehan, jadi kos bersih tanah Aila RM500,000 tertinggal. Mengikut perenggan 12 ia sepatutnya 500,000 + 800,000. Kaedah selepas itu sama. Tanya pensyarah angka mana yang akan diterima."
+    },
+    {
+     "k": "h",
+     "en": "(c) Untaian Bhd.",
+     "ms": "(c) Untaian Bhd."
+    },
+    {
+     "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (14/3/2026)",
+        "2,800,000"
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (14/3/2026)",
+        "2,800,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: deposit forfeited",
+        "(6,000)"
+       ],
+       "ms": [
+        "Tolak: deposit dilucut hak",
+        "(6,000)"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "2,794,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "2,794,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 2: disposal price",
+     "ms": "Langkah 2: harga pelupusan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration received / deemed (Dec 2026)",
+        "678,500"
+       ],
+       "ms": [
+        "Balasan diterima / disifatkan (Dec 2026)",
+        "678,500"
+       ]
+      },
+      {
+       "en": [
+        "Less: renovation and extension",
+        "(67,850)"
+       ],
+       "ms": [
+        "Tolak: ubah suai dan pembesaran",
+        "(67,850)"
+       ]
+      },
+      {
+       "en": [
+        "Less: advertisement",
+        "(1,764)"
+       ],
+       "ms": [
+        "Tolak: iklan",
+        "(1,764)"
+       ]
+      },
+      {
+       "en": [
+        "Less: valuation fee",
+        "(9,092)"
+       ],
+       "ms": [
+        "Tolak: yuran penilaian",
+        "(9,092)"
+       ]
+      },
+      {
+       "en": [
+        "Less: broker fee",
+        "(20,355)"
+       ],
+       "ms": [
+        "Tolak: yuran broker",
+        "(20,355)"
+       ]
+      },
+      {
+       "en": [
+        "Disposal price (DP)",
+        "579,439"
+       ],
+       "ms": [
+        "Harga pelupusan (DP)",
+        "579,439"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Step 3: gain or loss and RPGT",
+     "ms": "Langkah 3: untung atau rugi dan RPGT"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Item",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal price",
+        "579,439"
+       ],
+       "ms": [
+        "Harga pelupusan",
+        "579,439"
+       ]
+      },
+      {
+       "en": [
+        "Less: acquisition price",
+        "(2,794,000)"
+       ],
+       "ms": [
+        "Tolak: harga pemerolehan",
+        "(2,794,000)"
+       ]
+      },
+      {
+       "en": [
+        "Allowable loss",
+        "(2,214,561)"
+       ],
+       "ms": [
+        "Kerugian dibenarkan",
+        "(2,214,561)"
+       ]
+      },
+      {
+       "en": [
+        "RPGT",
+        "Nil"
+       ],
+       "ms": [
+        "RPGT",
+        "Nil"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The sheet leaves the last figures blank. AP = 2,794,000 and the allowable loss is RM2,214,561, carried forward. No exemption line: Untaian Bhd. is a company.",
+     "ms": "Lembaran membiarkan angka akhir kosong. AP = 2,794,000 dan kerugian dibenarkan ialah RM2,214,561, dibawa ke hadapan. Tiada baris pengecualian: Untaian Bhd. ialah syarikat."
+    },
+    {
+     "k": "h",
+     "en": "Summary of answers",
+     "ms": "Ringkasan jawapan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Question",
+       "RPGT (this note)",
+       "Lecturer’s sheet"
+      ],
+      "ms": [
+       "Soalan",
+       "RPGT (nota ini)",
+       "Lembaran pensyarah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Q1 Ali",
+        "87,300",
+        "20% × 436,500 (not worked out)"
+       ],
+       "ms": [
+        "Q1 Ali",
+        "87,300",
+        "20% × 436,500 (tidak dikira)"
+       ]
+      },
+      {
+       "en": [
+        "Q2 Son of Mr B",
+        "49,950",
+        "No answer"
+       ],
+       "ms": [
+        "Q2 Anak Mr B",
+        "49,950",
+        "Tiada jawapan"
+       ]
+      },
+      {
+       "en": [
+        "Q3 Anusha",
+        "44,700",
+        "44,700"
+       ],
+       "ms": [
+        "Q3 Anusha",
+        "44,700",
+        "44,700"
+       ]
+      },
+      {
+       "en": [
+        "Q4 Supardi",
+        "428,571",
+        "419,121"
+       ],
+       "ms": [
+        "Q4 Supardi",
+        "428,571",
+        "419,121"
+       ]
+      },
+      {
+       "en": [
+        "Q4 Seha",
+        "5,700",
+        "5,700"
+       ],
+       "ms": [
+        "Q4 Seha",
+        "5,700",
+        "5,700"
+       ]
+      },
+      {
+       "en": [
+        "Q4 CCSB",
+        "Nil (loss 1,499,500)",
+        "Nil (loss 1,519,500)"
+       ],
+       "ms": [
+        "Q4 CCSB",
+        "Nil (rugi 1,499,500)",
+        "Nil (rugi 1,519,500)"
+       ]
+      },
+      {
+       "en": [
+        "Q5 Khairul Amin",
+        "6,600",
+        "No answer"
+       ],
+       "ms": [
+        "Q5 Khairul Amin",
+        "6,600",
+        "Tiada jawapan"
+       ]
+      },
+      {
+       "en": [
+        "Q6 Aila",
+        "Nil",
+        "Nil"
+       ],
+       "ms": [
+        "Q6 Aila",
+        "Nil",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Q6 Azzahra",
+        "402,705.27",
+        "567,705.27"
+       ],
+       "ms": [
+        "Q6 Azzahra",
+        "402,705.27",
+        "567,705.27"
+       ]
+      },
+      {
+       "en": [
+        "Q6 Untaian Bhd.",
+        "Nil (loss 2,214,561)",
+        "Nil (loss left blank)"
+       ],
+       "ms": [
+        "Q6 Untaian Bhd.",
+        "Nil (rugi 2,214,561)",
+        "Nil (rugi dibiarkan kosong)"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "t": "intro",
+   "q": {
+    "en": "What does RPGT tax, and under which Act?",
+    "ms": "Apa yang dicukai oleh RPGT, dan di bawah Akta apa?"
+   },
+   "a": {
+    "en": "Gains on disposal of real property in Malaysia and RPC shares; Real Property Gains Tax Act 1976.",
+    "ms": "Keuntungan pelupusan harta tanah di Malaysia dan syer RPC; Akta Cukai Keuntungan Harta Tanah 1976."
+   }
+  },
+  {
+   "id": "c2",
+   "t": "intro",
+   "q": {
+    "en": "Does RPGT apply to non-residents?",
+    "ms": "Adakah RPGT terpakai kepada bukan residen?"
+   },
+   "a": {
+    "en": "Yes, both residents and non-residents.",
+    "ms": "Ya, residen dan bukan residen."
+   }
+  },
+  {
+   "id": "c3",
+   "t": "format",
+   "q": {
+    "en": "Exemption for an individual?",
+    "ms": "Pengecualian bagi individu?"
+   },
+   "a": {
+    "en": "RM10,000 or 10% of the chargeable gain, whichever is higher. Companies get none.",
+    "ms": "RM10,000 atau 10% keuntungan bercukai, yang mana lebih tinggi. Syarikat tidak layak."
+   }
+  },
+  {
+   "id": "c4",
+   "t": "format",
+   "q": {
+    "en": "How long can allowable losses be carried forward?",
+    "ms": "Berapa lama kerugian dibenarkan boleh dibawa ke hadapan?"
+   },
+   "a": {
+    "en": "Indefinitely, except losses on RPC shares.",
+    "ms": "Tanpa had masa, kecuali kerugian atas syer RPC."
+   }
+  },
+  {
+   "id": "c5",
+   "t": "ap",
+   "q": {
+    "en": "Name the three recoveries.",
+    "ms": "Namakan tiga perolehan semula."
+   },
+   "a": {
+    "en": "Insurance compensation, compensation for damage, deposit forfeited. All reduce the acquisition price.",
+    "ms": "Pampasan insurans, pampasan kerosakan, deposit dilucut hak. Semua mengurangkan harga pemerolehan."
+   }
+  },
+  {
+   "id": "c6",
+   "t": "ap",
+   "q": {
+    "en": "Is loan interest part of the acquisition price?",
+    "ms": "Adakah faedah pinjaman sebahagian harga pemerolehan?"
+   },
+   "a": {
+    "en": "Only before 1 January 2010. Not now.",
+    "ms": "Hanya sebelum 1 Januari 2010. Kini tidak."
+   }
+  },
+  {
+   "id": "c7",
+   "t": "dp",
+   "q": {
+    "en": "What are permitted expenses?",
+    "ms": "Apakah perbelanjaan dibenarkan?"
+   },
+   "a": {
+    "en": "Spending after acquisition, wholly and exclusively to enhance or preserve the asset’s value, or to establish or defend title.",
+    "ms": "Perbelanjaan selepas pemerolehan, semata-mata untuk menambah atau mengekalkan nilai aset, atau untuk mewujudkan atau mempertahankan hak milik."
+   }
+  },
+  {
+   "id": "c8",
+   "t": "dp",
+   "q": {
+    "en": "Legal fees to defend title: where?",
+    "ms": "Yuran guaman mempertahankan hak milik: di mana?"
+   },
+   "a": {
+    "en": "Deduct from the disposal price as a permitted expense.",
+    "ms": "Tolak daripada harga pelupusan sebagai perbelanjaan dibenarkan."
+   }
+  },
+  {
+   "id": "c9",
+   "t": "date",
+   "q": {
+    "en": "Disposal date with a written agreement?",
+    "ms": "Tarikh pelupusan jika ada perjanjian bertulis?"
+   },
+   "a": {
+    "en": "The date of the agreement.",
+    "ms": "Tarikh perjanjian."
+   }
+  },
+  {
+   "id": "c10",
+   "t": "date",
+   "q": {
+    "en": "Disposal date with no agreement?",
+    "ms": "Tarikh pelupusan jika tiada perjanjian?"
+   },
+   "a": {
+    "en": "The earlier of the transfer of ownership and receipt of the whole consideration.",
+    "ms": "Yang lebih awal antara pindah hak milik dan penerimaan balasan penuh."
+   }
+  },
+  {
+   "id": "c11",
+   "t": "rate",
+   "q": {
+    "en": "Citizen’s rates by year?",
+    "ms": "Kadar warganegara mengikut tahun?"
+   },
+   "a": {
+    "en": "Years 1–3: 30%; 4th: 20%; 5th: 15%; 6th on: 0%.",
+    "ms": "Tahun 1–3: 30%; ke-4: 20%; ke-5: 15%; ke-6 dan seterusnya: 0%."
+   }
+  },
+  {
+   "id": "c12",
+   "t": "rate",
+   "q": {
+    "en": "Malaysian company’s rates by year?",
+    "ms": "Kadar syarikat Malaysia mengikut tahun?"
+   },
+   "a": {
+    "en": "Years 1–3: 30%; 4th: 20%; 5th: 15%; 6th on: 10%.",
+    "ms": "Tahun 1–3: 30%; ke-4: 20%; ke-5: 15%; ke-6 dan seterusnya: 10%."
+   }
+  },
+  {
+   "id": "c13",
+   "t": "rate",
+   "q": {
+    "en": "Non-citizen, non-PR rates?",
+    "ms": "Kadar bukan warganegara, bukan PR?"
+   },
+   "a": {
+    "en": "30% for the first five years, then 10%.",
+    "ms": "30% untuk lima tahun pertama, kemudian 10%."
+   }
+  },
+  {
+   "id": "c14",
+   "t": "exempt",
+   "q": {
+    "en": "Conditions for a no gain, no loss family gift?",
+    "ms": "Syarat hadiah keluarga tiada untung tiada rugi?"
+   },
+   "a": {
+    "en": "Spouses, parent–child or grandparent–grandchild, and the donor is a Malaysian citizen (Sch 2 para 12).",
+    "ms": "Pasangan, ibu bapa–anak atau datuk nenek–cucu, dan pemberi ialah warganegara Malaysia (Jadual 2 perenggan 12)."
+   }
+  },
+  {
+   "id": "c15",
+   "t": "exempt",
+   "q": {
+    "en": "Recipient’s acquisition price: gift within 5 years?",
+    "ms": "Harga pemerolehan penerima: hadiah dalam 5 tahun?"
+   },
+   "a": {
+    "en": "Donor’s acquisition price plus the donor’s permitted expenses.",
+    "ms": "Harga pemerolehan pemberi campur perbelanjaan dibenarkan pemberi."
+   }
+  },
+  {
+   "id": "c16",
+   "t": "exempt",
+   "q": {
+    "en": "Recipient’s acquisition price: gift after 5 years?",
+    "ms": "Harga pemerolehan penerima: hadiah selepas 5 tahun?"
+   },
+   "a": {
+    "en": "Market value on the date of the gift.",
+    "ms": "Nilai pasaran pada tarikh hadiah."
+   }
+  },
+  {
+   "id": "c17",
+   "t": "exempt",
+   "q": {
+    "en": "Inherited property: beneficiary’s date and price?",
+    "ms": "Harta pusaka: tarikh dan harga waris?"
+   },
+   "a": {
+    "en": "Date of transfer of ownership to the beneficiary; market value on that date less recoveries.",
+    "ms": "Tarikh pindah hak milik kepada waris; nilai pasaran pada tarikh itu tolak perolehan semula."
+   }
+  },
+  {
+   "id": "c18",
+   "t": "exempt",
+   "q": {
+    "en": "Private residence exemption: who and how many?",
+    "ms": "Pengecualian kediaman persendirian: siapa dan berapa?"
+   },
+   "a": {
+    "en": "A citizen or PR individual, for one private residence (s8), by election on Form CKHT 3.",
+    "ms": "Individu warganegara atau PR, bagi satu kediaman persendirian (s8), dipilih melalui Borang CKHT 3."
+   }
+  },
+  {
+   "id": "c19",
+   "t": "acq",
+   "q": {
+    "en": "Acquirer’s form and deadline?",
+    "ms": "Borang dan tarikh akhir pemeroleh?"
+   },
+   "a": {
+    "en": "CKHT 2A, within 60 days after acquisition, via e-CKHT.",
+    "ms": "CKHT 2A, dalam 60 hari selepas pemerolehan, melalui e-CKHT."
+   }
+  },
+  {
+   "id": "c20",
+   "t": "acq",
+   "q": {
+    "en": "s21B withholding rates?",
+    "ms": "Kadar pegang simpan s21B?"
+   },
+   "a": {
+    "en": "Part I 3%; Part II 5% within 3 years, then 3%; Part III 7%.",
+    "ms": "Bahagian I 3%; Bahagian II 5% dalam 3 tahun, kemudian 3%; Bahagian III 7%."
+   }
+  },
+  {
+   "id": "c21",
+   "t": "acq",
+   "q": {
+    "en": "New withholding option from 1 January 2026?",
+    "ms": "Pilihan pegang simpan baharu mulai 1 Januari 2026?"
+   },
+   "a": {
+    "en": "Remit an amount equal to the disposer’s deemed-assessed tax, if notified before payment and it is lower.",
+    "ms": "Remit amaun sama dengan cukai taksiran disifatkan pelupus, jika dimaklumkan sebelum bayaran dan ia lebih rendah."
+   }
+  },
+  {
+   "id": "c22",
+   "t": "dispo",
+   "q": {
+    "en": "Disposer’s filing and payment deadlines?",
+    "ms": "Tarikh akhir pelupus menghantar borang dan membayar?"
+   },
+   "a": {
+    "en": "File within 60 days, pay within 90 days, both from the disposal date.",
+    "ms": "Hantar dalam 60 hari, bayar dalam 90 hari, kedua-duanya dari tarikh pelupusan."
+   }
+  },
+  {
+   "id": "c23",
+   "t": "dispo",
+   "q": {
+    "en": "CKHT 1A, 1B and 3?",
+    "ms": "CKHT 1A, 1B dan 3?"
+   },
+   "a": {
+    "en": "1A: real property. 1B: RPC shares. 3: not taxable or exempt.",
+    "ms": "1A: harta tanah. 1B: syer RPC. 3: tidak kena cukai atau dikecualikan."
+   }
+  },
+  {
+   "id": "c24",
+   "t": "dispo",
+   "q": {
+    "en": "Penalty under s29(3) for not filing?",
+    "ms": "Penalti s29(3) kerana tidak menghantar borang?"
+   },
+   "a": {
+    "en": "Up to three times the tax payable.",
+    "ms": "Sehingga tiga kali ganda cukai kena dibayar."
+   }
+  },
+  {
+   "id": "c25",
+   "t": "after",
+   "q": {
+    "en": "Amended return: when and how often?",
+    "ms": "Borang nyata terpinda: bila dan berapa kali?"
+   },
+   "a": {
+    "en": "Within 6 months after the original due date, once only, with a 10% increase.",
+    "ms": "Dalam 6 bulan selepas tarikh akhir asal, sekali sahaja, dengan kenaikan 10%."
+   }
+  },
+  {
+   "id": "c26",
+   "t": "after",
+   "q": {
+    "en": "s19 versus s19A relief?",
+    "ms": "Relif s19 lawan s19A?"
+   },
+   "a": {
+    "en": "s19: error or mistake in the return. s19A: exemption or relief gazetted or approved later.",
+    "ms": "s19: kesilapan dalam borang nyata. s19A: pengecualian atau relif diwartakan atau diluluskan kemudian."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "t": "intro",
+   "q": {
+    "en": "RPGT is governed by:",
+    "ms": "RPGT dikawal oleh:"
+   },
+   "o": [
+    "Income Tax Act 1967",
+    "Real Property Gains Tax Act 1976",
+    "Stamp Act 1949",
+    "National Land Code"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Slide 2.",
+    "ms": "Slaid 2."
+   }
+  },
+  {
+   "id": "q2",
+   "t": "intro",
+   "q": {
+    "en": "Which is NOT ‘land’ for RPGT?",
+    "ms": "Yang mana BUKAN ‘tanah’ bagi RPGT?"
+   },
+   "o": [
+    "Standing timber",
+    "A building",
+    "Land covered with water",
+    "A lorry parked on the site"
+   ],
+   "a": 3,
+   "e": {
+    "en": "It is not attached to the land. Slide 5.",
+    "ms": "Ia tidak tercantum pada tanah. Slaid 5."
+   }
+  },
+  {
+   "id": "q3",
+   "t": "intro",
+   "q": {
+    "en": "A housing developer sells houses that are its trading stock. The gain is taxed under:",
+    "ms": "Pemaju perumahan menjual rumah yang merupakan stok perniagaannya. Keuntungan dicukai di bawah:"
+   },
+   "o": [
+    "Income Tax Act 1967",
+    "RPGT Act 1976",
+    "Both Acts",
+    "Neither Act"
+   ],
+   "a": 0,
+   "e": {
+    "en": "Garis Panduan CKHT 2/2026, para 3.1.7.",
+    "ms": "Garis Panduan CKHT 2/2026, perenggan 3.1.7."
+   }
+  },
+  {
+   "id": "q4",
+   "t": "format",
+   "q": {
+    "en": "A company makes a chargeable gain of RM300,000. Its exemption is:",
+    "ms": "Syarikat memperoleh keuntungan bercukai RM300,000. Pengecualiannya:"
+   },
+   "o": [
+    "RM10,000",
+    "RM30,000",
+    "Nil",
+    "RM40,000"
+   ],
+   "a": 2,
+   "e": {
+    "en": "The exemption is for individuals only. Slides 19, 24.",
+    "ms": "Pengecualian untuk individu sahaja. Slaid 19, 24."
+   }
+  },
+  {
+   "id": "q5",
+   "t": "format",
+   "q": {
+    "en": "An individual’s chargeable gain is RM54,000. The exemption is:",
+    "ms": "Keuntungan bercukai seorang individu ialah RM54,000. Pengecualiannya:"
+   },
+   "o": [
+    "RM5,400",
+    "RM15,400",
+    "RM10,000",
+    "Nil"
+   ],
+   "a": 2,
+   "e": {
+    "en": "10% = 5,400, lower than 10,000. Example Q5.",
+    "ms": "10% = 5,400, lebih rendah daripada 10,000. Contoh Q5."
+   }
+  },
+  {
+   "id": "q6",
+   "t": "format",
+   "q": {
+    "en": "Which allowable loss cannot be carried forward?",
+    "ms": "Kerugian dibenarkan mana tidak boleh dibawa ke hadapan?"
+   },
+   "o": [
+    "Loss on shares in a real property company",
+    "Loss on vacant land",
+    "Loss on a house",
+    "Loss on a factory"
+   ],
+   "a": 0,
+   "e": {
+    "en": "Slide 18.",
+    "ms": "Slaid 18."
+   }
+  },
+  {
+   "id": "q7",
+   "t": "ap",
+   "q": {
+    "en": "A forfeited deposit kept by the owner in an earlier failed sale:",
+    "ms": "Deposit dilucut hak yang disimpan pemilik daripada jualan gagal terdahulu:"
+   },
+   "o": [
+    "Increases the acquisition price",
+    "Is added to the disposal price",
+    "Is ignored",
+    "Reduces the acquisition price"
+   ],
+   "a": 3,
+   "e": {
+    "en": "It is a recovery. Slides 10, 12.",
+    "ms": "Ia perolehan semula. Slaid 10, 12."
+   }
+  },
+  {
+   "id": "q8",
+   "t": "ap",
+   "q": {
+    "en": "Cost RM100,000, stamp duty RM6,000, legal fee RM3,000, deposit forfeited RM10,000. Acquisition price?",
+    "ms": "Kos RM100,000, duti setem RM6,000, yuran guaman RM3,000, deposit dilucut hak RM10,000. Harga pemerolehan?"
+   },
+   "o": [
+    "RM119,000",
+    "RM99,000",
+    "RM109,000",
+    "RM90,000"
+   ],
+   "a": 1,
+   "e": {
+    "en": "100,000 + 9,000 − 10,000. Example Q1.",
+    "ms": "100,000 + 9,000 − 10,000. Contoh Q1."
+   }
+  },
+  {
+   "id": "q9",
+   "t": "ap",
+   "q": {
+    "en": "Interest on a loan taken in 2022 to buy land is:",
+    "ms": "Faedah pinjaman 2022 untuk membeli tanah:"
+   },
+   "o": [
+    "Added to the acquisition price",
+    "Not included in the RPGT computation",
+    "Deducted from the disposal price",
+    "A recovery"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Only before 1 January 2010. Slide 10.",
+    "ms": "Hanya sebelum 1 Januari 2010. Slaid 10."
+   }
+  },
+  {
+   "id": "q10",
+   "t": "dp",
+   "q": {
+    "en": "Legal fees to defend title are:",
+    "ms": "Yuran guaman mempertahankan hak milik ialah:"
+   },
+   "o": [
+    "Added to the acquisition price",
+    "A recovery",
+    "Not allowed",
+    "A permitted expense deducted from the disposal price"
+   ],
+   "a": 3,
+   "e": {
+    "en": "Slides 7–8.",
+    "ms": "Slaid 7–8."
+   }
+  },
+  {
+   "id": "q11",
+   "t": "dp",
+   "q": {
+    "en": "Which is an incidental cost of disposal?",
+    "ms": "Yang mana kos sampingan pelupusan?"
+   },
+   "o": [
+    "Agent’s commission on the sale",
+    "Extension of the kitchen",
+    "Insurance compensation",
+    "Loan interest"
+   ],
+   "a": 0,
+   "e": {
+    "en": "Slide 9.",
+    "ms": "Slaid 9."
+   }
+  },
+  {
+   "id": "q12",
+   "t": "date",
+   "q": {
+    "en": "SPA signed 18 July 2022, full payment 25 October 2022. Acquisition date?",
+    "ms": "SPA ditandatangani 18 Julai 2022, bayaran penuh 25 Oktober 2022. Tarikh pemerolehan?"
+   },
+   "o": [
+    "25 October 2022",
+    "1 January 2022",
+    "18 July 2022",
+    "31 December 2022"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Agreement date. Slide 13, Example Q3.",
+    "ms": "Tarikh perjanjian. Slaid 13, Contoh Q3."
+   }
+  },
+  {
+   "id": "q13",
+   "t": "date",
+   "q": {
+    "en": "Acquired 1 March 2023, sold 1 June 2026. Year of disposal?",
+    "ms": "Diperoleh 1 Mac 2023, dijual 1 Jun 2026. Tahun pelupusan?"
+   },
+   "o": [
+    "2nd year",
+    "3rd year",
+    "4th year",
+    "5th year"
+   ],
+   "a": 2,
+   "e": {
+    "en": "3 completed years + 1. Example Q1.",
+    "ms": "3 tahun genap + 1. Contoh Q1."
+   }
+  },
+  {
+   "id": "q14",
+   "t": "rate",
+   "q": {
+    "en": "A citizen sells in the 6th year in 2026. Rate?",
+    "ms": "Warganegara menjual dalam tahun ke-6 pada 2026. Kadar?"
+   },
+   "o": [
+    "0%",
+    "5%",
+    "10%",
+    "15%"
+   ],
+   "a": 0,
+   "e": {
+    "en": "Reduced from 5% from 2022. Slide 21.",
+    "ms": "Dikurangkan daripada 5% mulai 2022. Slaid 21."
+   }
+  },
+  {
+   "id": "q15",
+   "t": "rate",
+   "q": {
+    "en": "A non-citizen, non-PR sells in the 4th year. Rate?",
+    "ms": "Bukan warganegara, bukan PR menjual dalam tahun ke-4. Kadar?"
+   },
+   "o": [
+    "20%",
+    "15%",
+    "10%",
+    "30%"
+   ],
+   "a": 3,
+   "e": {
+    "en": "Part III: 30% for all first five years. Slide 21.",
+    "ms": "Bahagian III: 30% untuk lima tahun pertama. Slaid 21."
+   }
+  },
+  {
+   "id": "q16",
+   "t": "rate",
+   "q": {
+    "en": "A Malaysian company sells in the 7th year. Rate?",
+    "ms": "Syarikat Malaysia menjual dalam tahun ke-7. Kadar?"
+   },
+   "o": [
+    "0%",
+    "10%",
+    "5%",
+    "15%"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Part II. Slide 21.",
+    "ms": "Bahagian II. Slaid 21."
+   }
+  },
+  {
+   "id": "q17",
+   "t": "exempt",
+   "q": {
+    "en": "A Malaysian mother gives land to her son 3 years after buying it. The son’s acquisition price is:",
+    "ms": "Ibu warganegara memberi tanah kepada anak 3 tahun selepas membelinya. Harga pemerolehan anak:"
+   },
+   "o": [
+    "Market value at the gift date",
+    "Her acquisition price plus permitted expenses",
+    "Nil",
+    "RM10,000"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Gift within 5 years. Slide 16; Sch 2 para 12.",
+    "ms": "Hadiah dalam 5 tahun. Slaid 16; Jadual 2 perenggan 12."
+   }
+  },
+  {
+   "id": "q18",
+   "t": "exempt",
+   "q": {
+    "en": "An Indonesian husband (not a PR) gives a house in Johor to his Malaysian wife. He is:",
+    "ms": "Suami warga Indonesia (bukan PR) memberi rumah di Johor kepada isterinya warga Malaysia. Dia:"
+   },
+   "o": [
+    "Under no gain, no loss",
+    "Exempt because they are married",
+    "Taxed at 0%",
+    "Taxed on a disposal at market value"
+   ],
+   "a": 3,
+   "e": {
+    "en": "The donor must be a citizen. Example Q4.",
+    "ms": "Pemberi mesti warganegara. Contoh Q4."
+   }
+  },
+  {
+   "id": "q19",
+   "t": "exempt",
+   "q": {
+    "en": "A beneficiary’s acquisition date for inherited land is:",
+    "ms": "Tarikh pemerolehan waris bagi tanah pusaka:"
+   },
+   "o": [
+    "The date ownership is transferred to the beneficiary",
+    "The date of death",
+    "The date the deceased bought it",
+    "The date of the will"
+   ],
+   "a": 0,
+   "e": {
+    "en": "Slide 17.",
+    "ms": "Slaid 17."
+   }
+  },
+  {
+   "id": "q20",
+   "t": "exempt",
+   "q": {
+    "en": "Private residence exemption is available for:",
+    "ms": "Pengecualian kediaman persendirian terpakai kepada:"
+   },
+   "o": [
+    "Every house sold",
+    "Company houses",
+    "One private residence of a citizen or PR individual",
+    "Any foreigner’s first house"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Slide 24.",
+    "ms": "Slaid 24."
+   }
+  },
+  {
+   "id": "q21",
+   "t": "acq",
+   "q": {
+    "en": "The acquirer files:",
+    "ms": "Pemeroleh menghantar:"
+   },
+   "o": [
+    "CKHT 1A within 60 days",
+    "CKHT 3 within 90 days",
+    "CKHT 2A within 60 days",
+    "CKHT 2A within 90 days"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Garis Panduan CKHT 2/2026, para 2.1.1.",
+    "ms": "Garis Panduan CKHT 2/2026, perenggan 2.1.1."
+   }
+  },
+  {
+   "id": "q22",
+   "t": "acq",
+   "q": {
+    "en": "A Malaysian company disposes in the 2nd year. The acquirer withholds up to:",
+    "ms": "Syarikat Malaysia melupuskan dalam tahun ke-2. Pemeroleh memegang simpan sehingga:"
+   },
+   "o": [
+    "5% of the total consideration",
+    "3% of the total consideration",
+    "7% of the total consideration",
+    "10% of the gain"
+   ],
+   "a": 0,
+   "e": {
+    "en": "Garis Panduan CKHT 2/2026, para 2.2.1(c).",
+    "ms": "Garis Panduan CKHT 2/2026, perenggan 2.2.1(c)."
+   }
+  },
+  {
+   "id": "q23",
+   "t": "acq",
+   "q": {
+    "en": "A citizen disposer notified deemed tax of RM12,000 before payment; 3% is RM18,000. In 2026 the acquirer may remit:",
+    "ms": "Pelupus warganegara memaklumkan cukai disifatkan RM12,000 sebelum bayaran; 3% ialah RM18,000. Pada 2026 pemeroleh boleh meremit:"
+   },
+   "o": [
+    "RM18,000 only",
+    "RM30,000",
+    "Nothing",
+    "RM12,000"
+   ],
+   "a": 3,
+   "e": {
+    "en": "New option from 1 January 2026, whichever is lower. Garis Panduan CKHT 2/2026, para 2.2.1(f).",
+    "ms": "Pilihan baharu mulai 1 Januari 2026, yang mana rendah. Garis Panduan CKHT 2/2026, perenggan 2.2.1(f)."
+   }
+  },
+  {
+   "id": "q24",
+   "t": "dispo",
+   "q": {
+    "en": "For a 2026 disposal, the disposer pays the balance of tax within:",
+    "ms": "Bagi pelupusan 2026, pelupus membayar baki cukai dalam:"
+   },
+   "o": [
+    "30 days from the SPA",
+    "90 days from the disposal date",
+    "60 days from the notice of assessment",
+    "7 months from the disposal date"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Slide 23; Garis Panduan CKHT 2/2026, para 3.3.1.",
+    "ms": "Slaid 23; Garis Panduan CKHT 2/2026, perenggan 3.3.1."
+   }
+  },
+  {
+   "id": "q25",
+   "t": "dispo",
+   "q": {
+    "en": "A disposer whose sale made a loss files:",
+    "ms": "Pelupus yang jualannya rugi menghantar:"
+   },
+   "o": [
+    "CKHT 2A",
+    "CKHT 3 notification",
+    "CKHT 15H",
+    "Nothing at all"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Garis Panduan CKHT 2/2026, para 3.1.6(b).",
+    "ms": "Garis Panduan CKHT 2/2026, perenggan 3.1.6(b)."
+   }
+  },
+  {
+   "id": "q26",
+   "t": "dispo",
+   "q": {
+    "en": "The penalty under s29(3) for not filing the return may reach:",
+    "ms": "Penalti s29(3) kerana tidak menghantar borang nyata boleh mencapai:"
+   },
+   "o": [
+    "10% of the tax",
+    "The tax undercharged",
+    "RM2,000",
+    "Three times the tax payable"
+   ],
+   "a": 3,
+   "e": {
+    "en": "Garis Panduan CKHT 2/2026, para 3.5.1.",
+    "ms": "Garis Panduan CKHT 2/2026, perenggan 3.5.1."
+   }
+  },
+  {
+   "id": "q27",
+   "t": "dispo",
+   "q": {
+    "en": "From YA 2025 the RPGT return is treated as:",
+    "ms": "Mulai TT 2025 borang nyata CKHT disifatkan sebagai:"
+   },
+   "o": [
+    "A notice of assessment served on the filing date",
+    "A draft for LHDN to process",
+    "An appeal",
+    "A refund claim"
+   ],
+   "a": 0,
+   "e": {
+    "en": "Garis Panduan CKHT 2/2026, para 3.2.2.",
+    "ms": "Garis Panduan CKHT 2/2026, perenggan 3.2.2."
+   }
+  },
+  {
+   "id": "q28",
+   "t": "after",
+   "q": {
+    "en": "The amended return can be filed:",
+    "ms": "Borang nyata terpinda boleh dihantar:"
+   },
+   "o": [
+    "Any number of times in 5 years",
+    "Once, within 60 days of disposal",
+    "Once, within 6 months after the original due date",
+    "Twice in 7 years"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Garis Panduan CKHT 2/2026, para 5.1.",
+    "ms": "Garis Panduan CKHT 2/2026, perenggan 5.1."
+   }
+  },
+  {
+   "id": "q29",
+   "t": "after",
+   "q": {
+    "en": "An exemption is gazetted after the return was filed. Relief is claimed under:",
+    "ms": "Pengecualian diwartakan selepas borang nyata dihantar. Relif dituntut di bawah:"
+   },
+   "o": [
+    "Section 19",
+    "Section 21B",
+    "Section 19A",
+    "Section 13A"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Garis Panduan CKHT 2/2026, para 7.1.",
+    "ms": "Garis Panduan CKHT 2/2026, perenggan 7.1."
+   }
+  }
+ ],
+ "essay": [
+  {
+   "id": "e1",
+   "t": "exempt",
+   "marks": 8,
+   "q": {
+    "en": "Explain the RPGT treatment of a gift of real property from a parent to a child, for both the donor and the recipient.",
+    "ms": "Terangkan layanan RPGT bagi hadiah harta tanah daripada ibu bapa kepada anak, untuk pemberi dan penerima."
+   },
+   "pts": {
+    "en": [
+     "Donor deemed no gain, no loss; no RPGT (2)",
+     "Donor must be a Malaysian citizen, from 1 January 2017 (1)",
+     "Governed by paragraph 12, Schedule 2 (1)",
+     "Within 5 years: recipient takes the donor’s acquisition price plus permitted expenses (2)",
+     "After 5 years: market value at the gift date (2)"
+    ],
+    "ms": [
+     "Pemberi disifatkan tiada untung, tiada rugi; tiada RPGT (2)",
+     "Pemberi mesti warganegara Malaysia, mulai 1 Januari 2017 (1)",
+     "Di bawah perenggan 12, Jadual 2 (1)",
+     "Dalam 5 tahun: penerima mengambil harga pemerolehan pemberi campur perbelanjaan dibenarkan (2)",
+     "Selepas 5 tahun: nilai pasaran pada tarikh hadiah (2)"
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "t": "dp",
+   "marks": 6,
+   "q": {
+    "en": "Distinguish permitted expenses from incidental costs, with two examples of each.",
+    "ms": "Bezakan perbelanjaan dibenarkan dengan kos sampingan, dengan dua contoh setiap satu."
+   },
+   "pts": {
+    "en": [
+     "Permitted: after acquisition, wholly and exclusively to enhance or preserve value or defend title (2)",
+     "Examples: extension, legal fees defending title (1)",
+     "Incidental: professional fees, commission, transfer and advertising costs of buying or selling (2)",
+     "Examples: agent’s commission, stamp duty (1)"
+    ],
+    "ms": [
+     "Dibenarkan: selepas pemerolehan, semata-mata menambah atau mengekalkan nilai atau mempertahankan hak milik (2)",
+     "Contoh: pembesaran, yuran guaman mempertahankan hak milik (1)",
+     "Sampingan: yuran profesional, komisen, kos pindah milik dan iklan semasa membeli atau menjual (2)",
+     "Contoh: komisen ejen, duti setem (1)"
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "t": "acq",
+   "marks": 8,
+   "q": {
+    "en": "Explain the acquirer’s responsibilities under the RPGT Act for a disposal in 2026.",
+    "ms": "Terangkan tanggungjawab pemeroleh di bawah ACKHT 1976 bagi pelupusan pada 2026."
+   },
+   "pts": {
+    "en": [
+     "File CKHT 2A within 60 days through e-CKHT (2)",
+     "Withhold under s21B and pay the DGIR within 60 days (2)",
+     "3% / 5% / 7% by category of disposer (2)",
+     "Option of the deemed-assessed amount from 1 January 2026 (1)",
+     "10% increase on failure to pay (1)"
+    ],
+    "ms": [
+     "Hantar CKHT 2A dalam 60 hari melalui e-CKHT (2)",
+     "Pegang simpan di bawah s21B dan bayar KPHDN dalam 60 hari (2)",
+     "3% / 5% / 7% mengikut kategori pelupus (2)",
+     "Pilihan amaun taksiran disifatkan mulai 1 Januari 2026 (1)",
+     "Kenaikan 10% jika gagal membayar (1)"
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "t": "dispo",
+   "marks": 8,
+   "q": {
+    "en": "State the disposer’s duties and the consequences of failing them.",
+    "ms": "Nyatakan tanggungjawab pelupus dan akibat jika gagal."
+   },
+   "pts": {
+    "en": [
+     "File CKHT 1A / 1B or CKHT 3 within 60 days (2)",
+     "Pay the balance within 90 days of disposal (1)",
+     "Keep records for 7 years (1)",
+     "Late payment: 10% increase, s21(4) (1)",
+     "No return: penalty up to treble the tax, or fine up to RM5,000 and/or jail up to 12 months (2)",
+     "Incorrect return: penalty equal to the tax undercharged (1)"
+    ],
+    "ms": [
+     "Hantar CKHT 1A / 1B atau CKHT 3 dalam 60 hari (2)",
+     "Bayar baki dalam 90 hari dari pelupusan (1)",
+     "Simpan rekod 7 tahun (1)",
+     "Lewat bayar: kenaikan 10%, s21(4) (1)",
+     "Tiada borang: penalti sehingga tiga kali ganda cukai, atau denda sehingga RM5,000 dan/atau penjara sehingga 12 bulan (2)",
+     "Borang tidak betul: penalti sama dengan cukai terkurang lapor (1)"
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "t": "worked",
+   "marks": 10,
+   "q": {
+    "en": "Khairul Amin bought an apartment on 21 September 2021 for RM540,000 (stamp duty RM10,000), renovated it for RM70,000, paid RM14,000 to defend title and kept a forfeited deposit of RM3,000. He sold it on 5 July 2026 for RM720,000, paying a valuation fee of RM15,000 and brokerage of RM20,000. Compute the RPGT.",
+    "ms": "Khairul Amin membeli pangsapuri pada 21 September 2021 dengan harga RM540,000 (duti setem RM10,000), mengubah suai RM70,000, membayar RM14,000 untuk mempertahankan hak milik dan menyimpan deposit dilucut hak RM3,000. Dia menjualnya pada 5 Julai 2026 dengan harga RM720,000, dengan yuran penilaian RM15,000 dan broker RM20,000. Hitung RPGT."
+   },
+   "pts": {
+    "en": [
+     "Acquisition price 540,000 + 10,000 − 3,000 = 547,000 (3)",
+     "Disposal price 720,000 − 70,000 − 14,000 − 35,000 = 601,000 (4)",
+     "Chargeable gain 54,000 less exemption 10,000 = 44,000 (2)",
+     "5th year, 15%: RPGT 6,600 (1)"
+    ],
+    "ms": [
+     "Harga pemerolehan 540,000 + 10,000 − 3,000 = 547,000 (3)",
+     "Harga pelupusan 720,000 − 70,000 − 14,000 − 35,000 = 601,000 (4)",
+     "Keuntungan bercukai 54,000 tolak pengecualian 10,000 = 44,000 (2)",
+     "Tahun ke-5, 15%: RPGT 6,600 (1)"
+    ]
+   }
+  }
+ ],
+ "glossary": [
+  [
+   "Real property",
+   "Harta tanah"
+  ],
+  [
+   "Real property company (RPC)",
+   "Syarikat harta tanah"
+  ],
+  [
+   "Disposal",
+   "Pelupusan"
+  ],
+  [
+   "Disposer",
+   "Pelupus"
+  ],
+  [
+   "Acquirer",
+   "Pemeroleh"
+  ],
+  [
+   "Disposal price",
+   "Harga pelupusan"
+  ],
+  [
+   "Acquisition price",
+   "Harga pemerolehan"
+  ],
+  [
+   "Permitted expenses",
+   "Perbelanjaan dibenarkan"
+  ],
+  [
+   "Incidental costs",
+   "Kos sampingan"
+  ],
+  [
+   "Recoveries",
+   "Perolehan semula"
+  ],
+  [
+   "Deposit forfeited",
+   "Deposit dilucut hak"
+  ],
+  [
+   "Chargeable gain",
+   "Keuntungan bercukai"
+  ],
+  [
+   "Allowable loss",
+   "Kerugian dibenarkan"
+  ],
+  [
+   "Consideration",
+   "Balasan"
+  ],
+  [
+   "Market value",
+   "Nilai pasaran"
+  ],
+  [
+   "Withhold",
+   "Pegang simpan"
+  ],
+  [
+   "Deemed assessment",
+   "Taksiran disifatkan"
+  ],
+  [
+   "Amended return form",
+   "Borang nyata terpinda"
+  ],
+  [
+   "Executor",
+   "Wasi"
+  ]
+ ],
+ "flows": [
+  {
+   "id": "gift",
+   "icon": "🎁",
+   "title": {
+    "en": "Gift of real property",
+    "ms": "Hadiah harta tanah"
+   },
+   "sub": {
+    "en": "Is the donor taxed, and what is the recipient’s price?",
+    "ms": "Adakah pemberi dicukai, dan apa harga penerima?"
+   },
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "q": {
+      "en": "Is the gift between spouses, parent and child, or grandparent and grandchild?",
+      "ms": "Adakah hadiah antara pasangan, ibu bapa dan anak, atau datuk nenek dan cucu?"
+     },
+     "y": "n2",
+     "n": "r3"
+    },
+    "n2": {
+     "q": {
+      "en": "Is the donor a Malaysian citizen?",
+      "ms": "Adakah pemberi warganegara Malaysia?"
+     },
+     "y": "n3",
+     "n": "r3"
+    },
+    "n3": {
+     "q": {
+      "en": "Was the gift made within 5 years of the donor’s acquisition?",
+      "ms": "Adakah hadiah dibuat dalam 5 tahun dari pemerolehan pemberi?"
+     },
+     "y": "r1",
+     "n": "r2"
+    }
+   },
+   "results": {
+    "r1": {
+     "c": "good",
+     "t": {
+      "en": "Donor: no gain, no loss. Recipient: donor’s cost",
+      "ms": "Pemberi: tiada untung, tiada rugi. Penerima: kos pemberi"
+     },
+     "d": {
+      "en": "Recipient’s price = donor’s acquisition price plus the donor’s permitted expenses.",
+      "ms": "Harga penerima = harga pemerolehan pemberi campur perbelanjaan dibenarkan pemberi."
+     }
+    },
+    "r2": {
+     "c": "good",
+     "t": {
+      "en": "Donor: no gain, no loss. Recipient: market value",
+      "ms": "Pemberi: tiada untung, tiada rugi. Penerima: nilai pasaran"
+     },
+     "d": {
+      "en": "Use the market value on the date of the gift.",
+      "ms": "Guna nilai pasaran pada tarikh hadiah."
+     }
+    },
+    "r3": {
+     "c": "warn",
+     "t": {
+      "en": "Donor is taxed at market value",
+      "ms": "Pemberi dicukai pada nilai pasaran"
+     },
+     "d": {
+      "en": "The donor’s disposal price and the recipient’s acquisition price are both the market value. Gifts to government or approved charities have their own rule.",
+      "ms": "Harga pelupusan pemberi dan harga pemerolehan penerima ialah nilai pasaran. Hadiah kepada kerajaan atau badan amal diluluskan ada peraturan sendiri."
+     }
+    }
+   }
+  }
+ ]
+}
