@@ -59,6 +59,7 @@ Commit `tailwind.css` yang dihasilkan dan naikkan nombor `CACHE` dalam `sw.js`.
 | Fail | Fungsi |
 |---|---|
 | `index.html`, `app.js` | App generik (sidebar, dashboard, pengesahan format, import, SRS, kuiz) |
+| `mindmap.js` | Paparan nota gaya brainstorm (peta minda), dijana automatik daripada blok seksyen |
 | `tailwind.css` | CSS Tailwind yang sudah dikompil (dicommit; tiada langkah build semasa deploy) |
 | `src/input.css`, `tailwind.config.js`, `package.json` | Sumber Tailwind untuk membina semula `tailwind.css` |
 | `tools-far2.js` | Alat khas FAR2 (kalkulator, pembantu pemindahan) |

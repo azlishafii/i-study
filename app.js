@@ -477,12 +477,22 @@ function renderBlock(b) {
   }
   return '';
 }
+/* Brainstorm (mind map) or full text; the choice is remembered. See mindmap.js. */
+const mmH = (c) => ({ lang: S.lang, md, renderBlock, T, accent: accent(c.subj) });
+const nvSeg = () => `<div class="seg my-3" role="group" aria-label="${T('Note style', 'Gaya nota')}"><button data-nv="map" class="${S.nv === 'full' ? '' : 'on'}">🧠 Brainstorm</button><button data-nv="full" class="${S.nv === 'full' ? 'on' : ''}">📖 ${T('Full notes', 'Nota penuh')}</button></div>`;
+const wireNv = (v) => v.querySelectorAll('[data-nv]').forEach(b => { b.onclick = () => { S.nv = b.dataset.nv; save(); render(); }; });
 routes.notes = function (v, a) {
-  const c = curCh();
+  const c = curCh(), map = S.nv !== 'full';
   if (!a[0]) {
-    v.innerHTML = `<h1>${u('notes')}</h1><p class="muted">${esc(c.subj.code)}${c.standard ? ' · ' + esc(c.standard) : ''} · ${S.lang === 'en' ? 'tap a section' : 'pilih seksyen'}</p>
-    <div class="list">${c.sections.map((s, i) => `<a class="item" href="#/notes/${encodeURIComponent(s.id)}"><span class="ico">${s.icon}</span><span class="grow"><b>${i + 1}. ${esc(S.lang === 'ms' ? s.title.ms : s.title.en)}</b>${S.lang === 'dual' ? `<small class="muted">${esc(s.title.ms)}</small>` : ''}${s.ref ? `<small class="muted">${esc(s.ref)}</small>` : ''}</span><span class="tick">${S.read[s.id] ? '✓' : ''}</span></a>`).join('')}</div>
+    v.innerHTML = `<h1>${u('notes')}</h1><p class="muted">${esc(c.subj.code)}${c.standard ? ' · ' + esc(c.standard) : ''} · ${S.lang === 'en' ? 'tap a section' : 'pilih seksyen'}</p>${nvSeg()}
+    ${map ? '<div id="mm"></div>' : ''}
+    <div class="list ${map ? 'hidden' : ''}">${c.sections.map((s, i) => `<a class="item" href="#/notes/${encodeURIComponent(s.id)}"><span class="ico">${s.icon}</span><span class="grow"><b>${i + 1}. ${esc(S.lang === 'ms' ? s.title.ms : s.title.en)}</b>${S.lang === 'dual' ? `<small class="muted">${esc(s.title.ms)}</small>` : ''}${s.ref ? `<small class="muted">${esc(s.ref)}</small>` : ''}</span><span class="tick">${S.read[s.id] ? '✓' : ''}</span></a>`).join('')}</div>
     <input class="search" id="ns" type="search" placeholder="${S.lang === 'en' ? 'Search notes…' : 'Cari nota…'}"><div id="nres"></div>`;
+    wireNv(v);
+    if (map) {
+      const m = MM.chapterModel(c); m.branches.forEach(b => { b.done = S.read[b.id]; });
+      $('#mm').innerHTML = MM.html(m, { icon: '🧠', title: c.title }, mmH(c)); MM.mount($('#mm'), m, mmH(c));
+    }
     $('#ns').addEventListener('input', e => {
       const q = e.target.value.trim().toLowerCase(); const out = $('#nres'); if (q.length < 2) { out.innerHTML = ''; return; }
       const hits = c.sections.filter(s => JSON.stringify(s).toLowerCase().includes(q));
@@ -496,12 +506,15 @@ routes.notes = function (v, a) {
   <div class="eyebrow">${i + 1} / ${c.sections.length}${s.ref ? ' · ' + esc(s.ref) : ''}</div>
   <h1>${s.icon} ${B(s.title, 'span')}</h1>
   ${s.big ? `<div class="big">${B(s.big)}</div>` : ''}
-  ${s.blocks.map(renderBlock).join('')}
+  ${nvSeg()}
+  ${map ? '<div id="mm"></div>' : s.blocks.map(renderBlock).join('')}
   <div class="actions">
     <button class="btn ${S.read[s.id] ? 'ghost' : ''}" id="rd">${S.read[s.id] ? '✓ ' + u('read') : u('mark')}</button>
     <a class="btn ghost" href="#/quiz/run/${encodeURIComponent(s.id)}">${u('quiz')} →</a>
   </div>
   <div class="pager">${prev ? `<a href="#/notes/${encodeURIComponent(prev.id)}">← ${esc(prev.title.en)}</a>` : '<span></span>'}${next ? `<a href="#/notes/${encodeURIComponent(next.id)}">${esc(next.title.en)} →</a>` : '<span></span>'}</div>`;
+  wireNv(v);
+  if (map) { const m = MM.build(s); $('#mm').innerHTML = MM.html(m, s, mmH(c)); MM.mount($('#mm'), m, mmH(c)); }
   $('#rd').onclick = () => { S.read[s.id] = !S.read[s.id]; if (S.read[s.id]) bump(1); save(); render(); };
 };
 
