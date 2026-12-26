@@ -229,6 +229,7 @@ function render() {
   renderSidebar(isCh ? c : null);
   window.scrollTo(0, 0);
   document.querySelectorAll('[data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === S.lang));
+  const nr = $('#navreftxt'); if (nr) nr.textContent = T('Update app', 'Kemas kini app');
   const nl = $('#navlibtxt'); if (nl) nl.innerHTML = u('lib');
   const nlk = $('#navlib'); if (nlk) nlk.classList.toggle('on', ROUTE === 'lib');
 }
@@ -825,6 +826,16 @@ async function init() {
   try { await loadLib(); }
   catch (e) { view().innerHTML = `<div class="card"><h2>⚠️ Could not load content</h2><p>${esc(e.message)}</p><p class="muted"><small>i-Study must be opened from a web address (e.g. Netlify or a local server), not by double-clicking index.html. If you are offline, open the app once online first so it can save itself.</small></p></div>`; }
   window.addEventListener('hashchange', render);
+  // Home Screen apps (iPad/iPhone) have no browser refresh button
+  document.querySelectorAll('[data-refresh]').forEach(b => { b.onclick = async () => {
+    if (!navigator.onLine) { alert(T('No internet. Connect, then try again.', 'Tiada internet. Sambung dahulu, kemudian cuba lagi.')); return; }
+    b.disabled = true;
+    // refetch the app files first: a plain reload may reuse copies held in memory
+    const files = [location.pathname, ...[...document.querySelectorAll('script[src], link[rel=stylesheet]')].map(x => x.src || x.href)];
+    await Promise.race([Promise.allSettled(files.map(f => fetch(f, { cache: 'reload' }))), new Promise(x => setTimeout(x, 8000))]);
+    try { const r = await navigator.serviceWorker.getRegistration(); if (r) await Promise.race([r.update(), new Promise(x => setTimeout(x, 4000))]); } catch (e) {}
+    location.reload();
+  }; });
   render();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 }

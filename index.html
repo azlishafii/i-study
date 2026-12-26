@@ -32,6 +32,7 @@
   <nav id="sidenav" class="flex-1 space-y-1 overflow-y-auto px-3 pb-4"></nav>
   <div class="border-t border-white/10 p-3">
     <a href="#/lib" id="navlib" class="nav-link"><span class="text-lg">📚</span><span class="grow" id="navlibtxt">Pustaka</span></a>
+    <button data-refresh class="nav-link w-full"><span class="text-lg">🔄</span><span class="grow" id="navreftxt">Kemas kini app</span></button>
   </div>
 </aside>
 
@@ -45,6 +46,7 @@
       <div class="seg" role="group" aria-label="Language">
         <button data-lang="en">EN</button><button data-lang="dual">EN+BM</button><button data-lang="ms">BM</button>
       </div>
+      <button data-refresh class="hidden h-9 w-9 place-items-center rounded-lg text-base ring-1 ring-slate-200 hover:bg-slate-100 dark:ring-slate-700 dark:hover:bg-slate-800 sm:grid" aria-label="Refresh" title="Refresh">🔄</button>
       <button id="theme" class="grid h-9 w-9 place-items-center rounded-lg text-base ring-1 ring-slate-200 hover:bg-slate-100 dark:ring-slate-700 dark:hover:bg-slate-800" aria-label="Theme">🌓</button>
     </div>
   </header>
