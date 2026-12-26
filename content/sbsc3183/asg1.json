@@ -1,0 +1,5292 @@
+{
+ "subject": {
+  "id": "sbsc3183",
+  "code": "SBSC3183",
+  "name": {
+   "en": "Taxation 2",
+   "ms": "Percukaian 2"
+  }
+ },
+ "id": "asg1",
+ "title": {
+  "en": "Individual Assignment 1",
+  "ms": "Tugasan Individu 1"
+ },
+ "standard": "Chapters 1, 2 and 2B · 10%",
+ "outcomes": {
+  "en": [
+   "Determine basis periods, including a change of accounting date",
+   "Apply the CP204 rules for deadline, minimum and instalments",
+   "Compute industrial building allowances and balancing charges for seller and buyer",
+   "Compute agriculture allowances and charges"
+  ],
+  "ms": [
+   "Tentukan tempoh asas, termasuk pertukaran tarikh akaun",
+   "Guna peraturan CP204 bagi tarikh akhir, minimum dan ansuran",
+   "Kira elaun bangunan industri dan caj imbangan bagi penjual dan pembeli",
+   "Kira elaun dan caj pertanian"
+  ]
+ },
+ "sections": [
+  {
+   "id": "brief",
+   "icon": "📌",
+   "title": {
+    "en": "Assignment 1: Overview",
+    "ms": "Tugasan 1: Gambaran"
+   },
+   "ref": "IA1_10.pdf",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Seven questions, **10%** of the course. Each one follows your worked-example style: what the question wants → yellow clues → steps → format with XX → full answer.",
+     "ms": "Tujuh soalan, **10%** markah kursus. Setiap satu ikut gaya worked example anda: apa soalan mahu → klu kuning → langkah → format XX → jawapan penuh."
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Question",
+       "Topic",
+       "Main answer"
+      ],
+      "ms": [
+       "Soalan",
+       "Topik",
+       "Jawapan utama"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Q1",
+        "Basis periods",
+        "YA2024 = 1.4.2023 – 30.9.2024"
+       ],
+       "ms": [
+        "S1",
+        "Tempoh asas",
+        "YA2024 = 1.4.2023 – 30.9.2024"
+       ]
+      },
+      {
+       "en": [
+        "Q2",
+        "CP204",
+        "1 March 2025; no, at least RM85,000; 15 May 2025; yes"
+       ],
+       "ms": [
+        "S2",
+        "CP204",
+        "1 Mac 2025; tidak, sekurang-kurangnya RM85,000; 15 Mei 2025; ya"
+       ]
+      },
+      {
+       "en": [
+        "Q3",
+        "Commencement",
+        "31 March 2026"
+       ],
+       "ms": [
+        "S3",
+        "Permulaan",
+        "31 Mac 2026"
+       ]
+      },
+      {
+       "en": [
+        "Q4",
+        "IBA",
+        "Sunset charge RM331,360; Sunrise IBA RM205,920"
+       ],
+       "ms": [
+        "S4",
+        "IBA",
+        "Caj Sunset RM331,360; IBA Sunrise RM205,920"
+       ]
+      },
+      {
+       "en": [
+        "Q5",
+        "QBE",
+        "RM2,616,960"
+       ],
+       "ms": [
+        "S5",
+        "QBE",
+        "RM2,616,960"
+       ]
+      },
+      {
+       "en": [
+        "Q6",
+        "Agriculture",
+        "SMSB charge RM1,295,000, spread over YA2022 to YA2024; UBSB RM90,000 in YA2026"
+       ],
+       "ms": [
+        "S6",
+        "Pertanian",
+        "Caj SMSB RM1,295,000, disebar YA2022 hingga YA2024; UBSB RM90,000 dalam YA2026"
+       ]
+      },
+      {
+       "en": [
+        "Q7",
+        "Agriculture",
+        "CPSB charge RM59,616.44; SUSB RM8,383.56 and RM17,000"
+       ],
+       "ms": [
+        "S7",
+        "Pertanian",
+        "Caj CPSB RM59,616.44; SUSB RM8,383.56 dan RM17,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "There is no answer key. **These are my workings**, using the rules in Chapters 1, 2 and 2B. Try each question yourself first, then write the submission in your own words.",
+     "ms": "Tiada skema jawapan. **Ini kiraan saya**, menggunakan peraturan Bab 1, 2 dan 2B. Cuba setiap soalan sendiri dahulu, kemudian tulis jawapan hantar dalam ayat anda sendiri."
+    },
+    {
+     "k": "h",
+     "en": "Ask your lecturer before you submit",
+     "ms": "Tanya pensyarah sebelum hantar"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "**Q4(b)** says “Sunset”, but the facts are Sunrise’s. Is it Sunrise?",
+      "**Q2** says “YA2021” for the RM100,000 estimate. Is it YA2025?"
+     ],
+     "ms": [
+      "**S4(b)** tulis “Sunset”, tetapi faktanya milik Sunrise. Adakah ia Sunrise?",
+      "**S2** tulis “YA2021” bagi anggaran RM100,000. Adakah ia YA2025?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "icon": "📅",
+   "title": {
+    "en": "Q1: Basis Periods",
+    "ms": "S1: Tempoh Asas"
+   },
+   "ref": "IA1, Question 1",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Question 1: ‘SBSC Got talent’ Sdn Bhd",
+     "ms": "Soalan 1: ‘SBSC Got talent’ Sdn Bhd"
+    },
+    {
+     "k": "plan",
+     "en": "Basis periods for three choices, then after a change of date, then why they matter",
+     "ms": "Tempoh asas bagi tiga pilihan, kemudian selepas tukar tarikh, kemudian kepentingannya",
+     "req": {
+      "en": "(a) Determine basis period for alternatives (i) to (iii) above until year of assessment 2023.<br>(b) Determine basis period for the year of assessments 2024 to 2026 after the change of accounting date.<br>(c) State significance of basis period for the companies.",
+      "ms": "(a) Determine basis period for alternatives (i) to (iii) above until year of assessment 2023.<br>(b) Determine basis period for the year of assessments 2024 to 2026 after the change of accounting date.<br>(c) State significance of basis period for the companies."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "Which calendar year do the first accounts end in?",
+       "Two accounts closing in one YA: combine",
+       "Significance: compliance, estimate, liability"
+      ],
+      "ms": [
+       "Akaun pertama tamat dalam tahun kalendar mana?",
+       "Dua akaun tutup dalam satu YA: gabungkan",
+       "Kepentingan: pematuhan, anggaran, liabiliti"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>‘SBSC Got talent’ Sdn. Bhd. was incorporated on 1 November 2021 and ==1|commenced operations on 1 December 2021==. The company contemplating closing its first set of accounts to one of the following alternative dates:<br>(i) ==2|31 December 2021==, thereafter to 31 December annually<br>(ii) ==3|31 March 2022==, thereafter to 31 March annually<br>(iii) ==4|31 March 2023==, thereafter to 31 March annually<br>After first meeting, ‘SBSC Got talent’ Sdn. Bhd. decided to ==5|first closed their accounts on 31 March 2023==. However, in April 2023, the company decided to change its accounting date to 30 September. Hence, other accounts were ==6|closed on 30 September 2023==.<br>**Required:** (a) Determine basis period for alternatives (i) to (iii) above until year of assessment 2023.<br>(b) Determine basis period for the year of assessments 2024 to 2026 after the change of accounting date.<br>(c) State significance of basis period for the companies.",
+     "ms": "**Question**<br>‘SBSC Got talent’ Sdn. Bhd. was incorporated on 1 November 2021 and ==1|commenced operations on 1 December 2021==. The company contemplating closing its first set of accounts to one of the following alternative dates:<br>(i) ==2|31 December 2021==, thereafter to 31 December annually<br>(ii) ==3|31 March 2022==, thereafter to 31 March annually<br>(iii) ==4|31 March 2023==, thereafter to 31 March annually<br>After first meeting, ‘SBSC Got talent’ Sdn. Bhd. decided to ==5|first closed their accounts on 31 March 2023==. However, in April 2023, the company decided to change its accounting date to 30 September. Hence, other accounts were ==6|closed on 30 September 2023==.<br>**Required:** (a) Determine basis period for alternatives (i) to (iii) above until year of assessment 2023.<br>(b) Determine basis period for the year of assessments 2024 to 2026 after the change of accounting date.<br>(c) State significance of basis period for the companies."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "commenced operations on 1 December 2021",
+        "ms": "commenced operations on 1 December 2021"
+       },
+       "en": "Every first basis period starts here, not on the incorporation date",
+       "ms": "Semua tempoh asas pertama bermula di sini, bukan tarikh penubuhan"
+      },
+      {
+       "q": {
+        "en": "31 December 2021",
+        "ms": "31 December 2021"
+       },
+       "en": "Ends in the 1st year: YA2021 has a basis period",
+       "ms": "Tamat dalam tahun pertama: YA2021 ada tempoh asas"
+      },
+      {
+       "q": {
+        "en": "31 March 2022",
+        "ms": "31 March 2022"
+       },
+       "en": "Ends in the 2nd year: nothing for YA2021",
+       "ms": "Tamat dalam tahun ke-2: tiada bagi YA2021"
+      },
+      {
+       "q": {
+        "en": "31 March 2023",
+        "ms": "31 March 2023"
+       },
+       "en": "Ends in the 3rd year: nothing for YA2021 and YA2022",
+       "ms": "Tamat dalam tahun ke-3: tiada bagi YA2021 dan YA2022"
+      },
+      {
+       "q": {
+        "en": "first closed their accounts on 31 March 2023",
+        "ms": "first closed their accounts on 31 March 2023"
+       },
+       "en": "Part (b) continues from alternative (iii): YA2023 is already used",
+       "ms": "Bahagian (b) bersambung daripada pilihan (iii): YA2023 sudah diguna"
+      },
+      {
+       "q": {
+        "en": "closed on 30 September 2023",
+        "ms": "closed on 30 September 2023"
+       },
+       "en": "A second closing in 2023: it cannot be another YA2023",
+       "ms": "Penutupan kedua dalam 2023: tidak boleh jadi YA2023 sekali lagi"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Write the start date 1.12.2021 on a time line",
+       "Mark each closing date; count which year it falls in",
+       "(b): 31.3.2023 and 30.9.2023 both fall in 2023, so join the six months to the next accounts"
+      ],
+      "ms": [
+       "Tulis tarikh mula 1.12.2021 pada garis masa",
+       "Tanda setiap tarikh tutup; kira jatuh tahun ke berapa",
+       "(b): 31.3.2023 dan 30.9.2023 kedua-duanya dalam 2023, jadi gabungkan enam bulan itu dengan akaun berikutnya"
+      ]
+     },
+     "score": {
+      "en": [
+       "Write “no basis period” for the empty YAs; a blank loses the mark",
+       "Give a reason: no YA missing, no two accounts in one YA"
+      ],
+      "ms": [
+       "Tulis “no basis period” bagi YA kosong; ruang kosong hilang markah",
+       "Beri sebab: tiada YA tertinggal, tiada dua akaun dalam satu YA"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "YA",
+         "(i) 31 December",
+         "(ii) 31 March 2022",
+         "(iii) 31 March 2023"
+        ],
+        "ms": [
+         "YA",
+         "(i) 31 Disember",
+         "(ii) 31 Mac 2022",
+         "(iii) 31 Mac 2023"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "2021",
+          "XX",
+          "…",
+          "…"
+         ],
+         "ms": [
+          "2021",
+          "XX",
+          "…",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2022",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2022",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2023",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2023",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(a) Basis periods to YA2023",
+        "ms": "(a) Tempoh asas hingga YA2023"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "YA",
+         "Basis period",
+         "Reason"
+        ],
+        "ms": [
+         "YA",
+         "Tempoh asas",
+         "Sebab"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "2024",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2024",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "2025",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2025",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "2026",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2026",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) After the change to 30 September",
+        "ms": "(b) Selepas tukar kepada 30 September"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "YA",
+       "(i) 31 December",
+       "(ii) 31 March 2022",
+       "(iii) 31 March 2023"
+      ],
+      "ms": [
+       "YA",
+       "(i) 31 Disember",
+       "(ii) 31 Mac 2022",
+       "(iii) 31 Mac 2023"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "2021",
+        "1.12.2021 – 31.12.2021 (1 month)",
+        "No basis period",
+        "No basis period"
+       ],
+       "ms": [
+        "2021",
+        "1.12.2021 – 31.12.2021 (1 bulan)",
+        "Tiada tempoh asas",
+        "Tiada tempoh asas"
+       ]
+      },
+      {
+       "en": [
+        "2022",
+        "1.1.2022 – 31.12.2022",
+        "1.12.2021 – 31.3.2022 (4 months)",
+        "No basis period"
+       ],
+       "ms": [
+        "2022",
+        "1.1.2022 – 31.12.2022",
+        "1.12.2021 – 31.3.2022 (4 bulan)",
+        "Tiada tempoh asas"
+       ]
+      },
+      {
+       "en": [
+        "2023",
+        "1.1.2023 – 31.12.2023",
+        "1.4.2022 – 31.3.2023",
+        "1.12.2021 – 31.3.2023 (16 months)"
+       ],
+       "ms": [
+        "2023",
+        "1.1.2023 – 31.12.2023",
+        "1.4.2022 – 31.3.2023",
+        "1.12.2021 – 31.3.2023 (16 bulan)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(a) Basis periods to YA2023",
+      "ms": "(a) Tempoh asas hingga YA2023"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "YA",
+       "Basis period",
+       "Reason"
+      ],
+      "ms": [
+       "YA",
+       "Tempoh asas",
+       "Sebab"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "2024",
+        "1.4.2023 – 30.9.2024 (18 months)",
+        "The six months to 30.9.2023 close in the same YA as 31.3.2023, so they are combined with the accounts to 30.9.2024"
+       ],
+       "ms": [
+        "2024",
+        "1.4.2023 – 30.9.2024 (18 bulan)",
+        "Enam bulan hingga 30.9.2023 tutup dalam YA sama dengan 31.3.2023, jadi digabung dengan akaun hingga 30.9.2024"
+       ]
+      },
+      {
+       "en": [
+        "2025",
+        "1.10.2024 – 30.9.2025",
+        "Normal 12 months"
+       ],
+       "ms": [
+        "2025",
+        "1.10.2024 – 30.9.2025",
+        "Biasa, 12 bulan"
+       ]
+      },
+      {
+       "en": [
+        "2026",
+        "1.10.2025 – 30.9.2026",
+        "Normal 12 months"
+       ],
+       "ms": [
+        "2026",
+        "1.10.2025 – 30.9.2026",
+        "Biasa, 12 bulan"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(b) After the change to 30 September",
+      "ms": "(b) Selepas tukar kepada 30 September"
+     }
+    },
+    {
+     "k": "p",
+     "en": "**(a) Reasons.** (i) The first accounts end in the year of commencement. (ii) They end in the second year, so the first YA has no basis period. (iii) They exceed 12 months and end in the third year, so the first two YAs have none.",
+     "ms": "**(a) Sebab.** (i) Akaun pertama tamat dalam tahun permulaan. (ii) Tamat dalam tahun kedua, jadi YA pertama tiada tempoh asas. (iii) Melebihi 12 bulan dan tamat dalam tahun ketiga, jadi dua YA pertama tiada."
+    },
+    {
+     "k": "p",
+     "en": "**(c) Significance of the basis period:**",
+     "ms": "**(c) Kepentingan tempoh asas:**"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "**Compliance:** it fixes the reporting duties and deadlines, such as the return (7 months after it ends)",
+      "**Tax estimate:** CP204, instalments and revisions are counted from its first day",
+      "**Tax liability:** it fixes which income, expenses and capital allowances belong to each YA"
+     ],
+     "ms": [
+      "**Pematuhan:** menetapkan tugas pelaporan dan tarikh akhir, contohnya borang nyata (7 bulan selepas tamat)",
+      "**Anggaran cukai:** CP204, ansuran dan pindaan dikira dari hari pertamanya",
+      "**Liabiliti cukai:** menentukan pendapatan, belanja dan elaun modal bagi setiap YA"
+     ]
+    },
+    {
+     "k": "note",
+     "en": "**Rule:** PR 8/2014 paras 4.1 and 5.2; same pattern as Hidup Keras on your slides (22 months combined). **Check:** 1.4.2023 to 30.9.2024 = 9 + 9 = 18 months.",
+     "ms": "**Peraturan:** PR 8/2014 perenggan 4.1 dan 5.2; corak sama seperti Hidup Keras dalam slaid (22 bulan digabung). **Semak:** 1.4.2023 hingga 30.9.2024 = 9 + 9 = 18 bulan."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "icon": "🧾",
+   "title": {
+    "en": "Q2: Tax Estimate (CP204)",
+    "ms": "S2: Anggaran Cukai (CP204)"
+   },
+   "ref": "IA1, Question 2",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Question 2: Musang Tembaga Sdn Bhd",
+     "ms": "Soalan 2: Musang Tembaga Sdn Bhd"
+    },
+    {
+     "k": "plan",
+     "en": "Four short answers: a date, a yes/no with a figure, a date, a yes/no with a reason",
+     "ms": "Empat jawapan pendek: tarikh, ya/tidak dengan angka, tarikh, ya/tidak dengan sebab",
+     "req": {
+      "en": "(i) What is the deadline for MTSB to submit Form CP204 (original tax estimate) for the financial year ending 31 March 2026?<br>(ii) Based on the ITA, advise the management of MTSB whether it can submit RM82,000 as the original tax estimate for YA2026.<br>(iii) When is the due date for MTSB to pay the first tax instalment for YA 2026?<br>(iv) If a company does NOT have any tax payable for the past 3 consecutive years of assessment, is such company still needed to submit an original tax estimate for the coming YA?",
+      "ms": "(i) What is the deadline for MTSB to submit Form CP204 (original tax estimate) for the financial year ending 31 March 2026?<br>(ii) Based on the ITA, advise the management of MTSB whether it can submit RM82,000 as the original tax estimate for YA2026.<br>(iii) When is the due date for MTSB to pay the first tax instalment for YA 2026?<br>(iv) If a company does NOT have any tax payable for the past 3 consecutive years of assessment, is such company still needed to submit an original tax estimate for the coming YA?"
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "Existing company: 30 days before the basis period",
+       "Minimum: 85% of last year’s estimate",
+       "First instalment: 2nd month, the 15th"
+      ],
+      "ms": [
+       "Syarikat sedia ada: 30 hari sebelum tempoh asas",
+       "Minimum: 85% anggaran tahun lepas",
+       "Ansuran pertama: bulan ke-2, 15 hb"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Musang Tembaga Sdn. Bhd. (MTSB), a resident company, was incorporated in Malaysia and has been ==1|operating in Malaysia for many years==. MTSB’s financial year is 31 March. For YA2021, MTSB had submitted its ==2|original tax estimate of RM100,000== within the stipulated deadline and ==3|made no revisions==. It is now time to furnish YA2026’s original tax estimate. However, due to ==4|unfavorable business conditions==, MTSB wishes to submit RM82,000 as the original tax estimate for YA2026.<br>YA 2025: basis period 1.4.2024 – 31.3.2025, tax estimate RM100,000<br>YA 2026: basis period ==5|1.4.2025 – 31.3.2026==, tax estimate RM82,000 (proposed by DGSB)<br>**Required:** (i) What is the deadline for MTSB to submit Form CP204 (original tax estimate) for the financial year ending 31 March 2026?<br>(ii) Based on the ITA, advise the management of MTSB whether it can submit RM82,000 as the original tax estimate for YA2026.<br>(iii) When is the due date for MTSB to pay the first tax instalment for YA 2026?<br>(iv) If a company does NOT have any tax payable for the past 3 consecutive years of assessment, is such company still needed to submit an original tax estimate for the coming YA?",
+     "ms": "**Question**<br>Musang Tembaga Sdn. Bhd. (MTSB), a resident company, was incorporated in Malaysia and has been ==1|operating in Malaysia for many years==. MTSB’s financial year is 31 March. For YA2021, MTSB had submitted its ==2|original tax estimate of RM100,000== within the stipulated deadline and ==3|made no revisions==. It is now time to furnish YA2026’s original tax estimate. However, due to ==4|unfavorable business conditions==, MTSB wishes to submit RM82,000 as the original tax estimate for YA2026.<br>YA 2025: basis period 1.4.2024 – 31.3.2025, tax estimate RM100,000<br>YA 2026: basis period ==5|1.4.2025 – 31.3.2026==, tax estimate RM82,000 (proposed by DGSB)<br>**Required:** (i) What is the deadline for MTSB to submit Form CP204 (original tax estimate) for the financial year ending 31 March 2026?<br>(ii) Based on the ITA, advise the management of MTSB whether it can submit RM82,000 as the original tax estimate for YA2026.<br>(iii) When is the due date for MTSB to pay the first tax instalment for YA 2026?<br>(iv) If a company does NOT have any tax payable for the past 3 consecutive years of assessment, is such company still needed to submit an original tax estimate for the coming YA?"
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "operating in Malaysia for many years",
+        "ms": "operating in Malaysia for many years"
+       },
+       "en": "Use the existing-company rules",
+       "ms": "Guna peraturan syarikat sedia ada"
+      },
+      {
+       "q": {
+        "en": "original tax estimate of RM100,000",
+        "ms": "original tax estimate of RM100,000"
+       },
+       "en": "The base for the 85% test",
+       "ms": "Asas ujian 85%"
+      },
+      {
+       "q": {
+        "en": "made no revisions",
+        "ms": "made no revisions"
+       },
+       "en": "So the base stays RM100,000",
+       "ms": "Jadi asas kekal RM100,000"
+      },
+      {
+       "q": {
+        "en": "unfavorable business conditions",
+        "ms": "unfavorable business conditions"
+       },
+       "en": "A trap: a bad year does not remove the 85% minimum",
+       "ms": "Perangkap: tahun teruk tidak menghapuskan minimum 85%"
+      },
+      {
+       "q": {
+        "en": "1.4.2025 – 31.3.2026",
+        "ms": "1.4.2025 – 31.3.2026"
+       },
+       "en": "Count (i) and (iii) from 1.4.2025",
+       "ms": "Kira (i) dan (iii) dari 1.4.2025"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Write the first day: 1.4.2025",
+       "Back 30 clear days for CP204; forward to the 2nd month for the instalment",
+       "Compute 85% and compare it with RM82,000"
+      ],
+      "ms": [
+       "Tulis hari pertama: 1.4.2025",
+       "Undur 30 hari penuh untuk CP204; maju ke bulan ke-2 untuk ansuran",
+       "Kira 85% dan banding dengan RM82,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Each answer = the result + the section",
+       "(ii): show the 85% calculation, then advise what to do next"
+      ],
+      "ms": [
+       "Setiap jawapan = keputusan + seksyen",
+       "(ii): tunjuk kiraan 85%, kemudian nasihat tindakan seterusnya"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "YA2025 estimate (never revised)",
+          "XX"
+         ],
+         "ms": [
+          "Anggaran YA2025 (tiada pindaan)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Minimum estimate for YA2026",
+          "XX"
+         ],
+         "ms": [
+          "Anggaran minimum YA2026",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Proposed by the company",
+          "XX"
+         ],
+         "ms": [
+          "Dicadang oleh syarikat",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Short of the minimum",
+          "XX"
+         ],
+         "ms": [
+          "Kurang daripada minimum",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(ii) The 85% test",
+        "ms": "(ii) Ujian 85%"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "YA2025 estimate (never revised)",
+        "100,000"
+       ],
+       "ms": [
+        "Anggaran YA2025 (tiada pindaan)",
+        "100,000"
+       ]
+      },
+      {
+       "en": [
+        "Minimum estimate for YA2026",
+        "85,000\n(100,000 × 85%)"
+       ],
+       "ms": [
+        "Anggaran minimum YA2026",
+        "85,000\n(100,000 × 85%)"
+       ]
+      },
+      {
+       "en": [
+        "Proposed by the company",
+        "82,000"
+       ],
+       "ms": [
+        "Dicadang oleh syarikat",
+        "82,000"
+       ]
+      },
+      {
+       "en": [
+        "Short of the minimum",
+        "3,000\n(85,000 − 82,000)"
+       ],
+       "ms": [
+        "Kurang daripada minimum",
+        "3,000\n(85,000 − 82,000)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(ii) The 85% test",
+      "ms": "(ii) Ujian 85%"
+     }
+    },
+    {
+     "k": "p",
+     "en": "**(i) 1 March 2025.** An existing company files CP204 not later than 30 days before the basis period begins [s107C(2)]. The basis period begins on 1.4.2025.",
+     "ms": "**(i) 1 March 2025.** Syarikat sedia ada hantar CP204 selewat-lewatnya 30 hari sebelum tempoh asas bermula [s107C(2)]. Tempoh asas bermula 1.4.2025."
+    },
+    {
+     "k": "p",
+     "en": "**(ii) No.** The estimate must be at least 85% of the preceding YA’s estimate, RM85,000 [s107C(3)]. MTSB should submit **RM85,000 or more**. If business stays weak, it can revise down with CP204A in the 6th, 9th or 11th month (September 2025, December 2025, February 2026).",
+     "ms": "**(ii) Tidak boleh.** Anggaran mesti sekurang-kurangnya 85% anggaran YA sebelumnya, RM85,000 [s107C(3)]. MTSB patut hantar **RM85,000 atau lebih**. Jika perniagaan masih lemah, ia boleh pinda turun dengan CP204A pada bulan ke-6, ke-9 atau ke-11 (September 2025, Disember 2025, Februari 2026)."
+    },
+    {
+     "k": "p",
+     "en": "**(iii) 15 May 2025.** An existing company pays from the 2nd month of the basis period, by the 15th [s107C(12)].",
+     "ms": "**(iii) 15 May 2025.** Syarikat sedia ada bayar mulai bulan ke-2 tempoh asas, sebelum atau pada 15 hb [s107C(12)]."
+    },
+    {
+     "k": "p",
+     "en": "**(iv) Yes.** Every company must furnish an estimate for each YA, even when no tax was payable before. The exemptions are only for certain new companies. The amount may be nil if 85% of last year’s estimate is also nil.",
+     "ms": "**(iv) Ya.** Setiap syarikat mesti hantar anggaran bagi setiap YA, walaupun tiada cukai sebelum ini. Pengecualian hanya untuk syarikat baharu tertentu. Amaunnya boleh nil jika 85% anggaran tahun lepas juga nil."
+    },
+    {
+     "k": "note",
+     "en": "**About the date:** LHDN’s own table gives 1 March for a basis period starting 1 April. Plain subtraction gives 2 March; 1 March is safe either way. **Misprints in the sheet:** “YA2021” must be YA2025, and “DGSB” must be MTSB.",
+     "ms": "**Tentang tarikh:** jadual LHDN sendiri memberi 1 Mac bagi tempoh asas bermula 1 April. Tolak biasa memberi 2 Mac; 1 Mac selamat bagi kedua-duanya. **Salah cetak dalam soalan:** “YA2021” sepatutnya YA2025, dan “DGSB” sepatutnya MTSB."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "icon": "🏨",
+   "title": {
+    "en": "Q3: Commencement Date",
+    "ms": "S3: Tarikh Mula Berniaga"
+   },
+   "ref": "IA1, Question 3",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Question 3: Senyum Hotel Sdn Bhd",
+     "ms": "Soalan 3: Senyum Hotel Sdn Bhd"
+    },
+    {
+     "k": "plan",
+     "en": "One date and its reason",
+     "ms": "Satu tarikh dan sebabnya",
+     "req": {
+      "en": "Determine the hotel’s business commencement date. Briefly explain the reason(s).",
+      "ms": "Determine the hotel’s business commencement date. Briefly explain the reason(s)."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "Hotel: able to offer food, drink and rooms to the public",
+       "Preparation is not commencement"
+      ],
+      "ms": [
+       "Hotel: mampu menawarkan makanan, minuman dan bilik kepada orang awam",
+       "Persediaan bukan permulaan"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Senyum Hotel Sdn Bhd (SHSB) obtained ==1|approval for its registration== from the Companies Commission of Malaysia on 4 March 2026 with a paid-up capital of RM2.2 million. The company completed its ==2|internal design and decoration== work on 20 March 2026 amounting RM1.2 million. The company also hired and paid RM5,600 to a ==3|cleaning company== to ensure the hotel is ready for the guests on 28 March 2026. On 31 March 2026, the hotel is ==4|ready to receive its first guest==. However, the company received its ==5|first booking== only on 2 April 2026. The ==6|official launch== of the hotel was carried out on 5 April 2026.<br>**Required:** Determine the hotel’s business commencement date. Briefly explain the reason(s).",
+     "ms": "**Question**<br>Senyum Hotel Sdn Bhd (SHSB) obtained ==1|approval for its registration== from the Companies Commission of Malaysia on 4 March 2026 with a paid-up capital of RM2.2 million. The company completed its ==2|internal design and decoration== work on 20 March 2026 amounting RM1.2 million. The company also hired and paid RM5,600 to a ==3|cleaning company== to ensure the hotel is ready for the guests on 28 March 2026. On 31 March 2026, the hotel is ==4|ready to receive its first guest==. However, the company received its ==5|first booking== only on 2 April 2026. The ==6|official launch== of the hotel was carried out on 5 April 2026.<br>**Required:** Determine the hotel’s business commencement date. Briefly explain the reason(s)."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "approval for its registration",
+        "ms": "approval for its registration"
+       },
+       "en": "Only creates the company",
+       "ms": "Hanya mewujudkan syarikat"
+      },
+      {
+       "q": {
+        "en": "internal design and decoration",
+        "ms": "internal design and decoration"
+       },
+       "en": "Preparation",
+       "ms": "Persediaan"
+      },
+      {
+       "q": {
+        "en": "cleaning company",
+        "ms": "cleaning company"
+       },
+       "en": "Still preparation",
+       "ms": "Masih persediaan"
+      },
+      {
+       "q": {
+        "en": "ready to receive its first guest",
+        "ms": "ready to receive its first guest"
+       },
+       "en": "**The test is met here**",
+       "ms": "**Ujian dipenuhi di sini**"
+      },
+      {
+       "q": {
+        "en": "first booking",
+        "ms": "first booking"
+       },
+       "en": "A trap: a customer is not needed",
+       "ms": "Perangkap: pelanggan tidak diperlukan"
+      },
+      {
+       "q": {
+        "en": "official launch",
+        "ms": "official launch"
+       },
+       "en": "A trap: only a ceremony",
+       "ms": "Perangkap: majlis sahaja"
+      }
+     ],
+     "steps": {
+      "en": [
+       "List all six dates",
+       "Ask of each: can the hotel serve the public now?",
+       "Take the first “yes”"
+      ],
+      "ms": [
+       "Senaraikan enam tarikh",
+       "Tanya setiap satu: bolehkah hotel melayan orang awam sekarang?",
+       "Ambil “ya” yang pertama"
+      ]
+     },
+     "score": {
+      "en": [
+       "State the date first, then the rule, then link the facts",
+       "Say why the later dates are too late"
+      ],
+      "ms": [
+       "Nyatakan tarikh dahulu, kemudian peraturan, kemudian kaitkan fakta",
+       "Nyatakan kenapa tarikh selepas itu terlalu lewat"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Date",
+         "Event",
+         "Commenced?",
+         "Reason"
+        ],
+        "ms": [
+         "Tarikh",
+         "Peristiwa",
+         "Mula?",
+         "Sebab"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "4.3.2026",
+          "…",
+          "…",
+          "…"
+         ],
+         "ms": [
+          "4.3.2026",
+          "…",
+          "…",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "20.3.2026",
+          "…",
+          "…",
+          "…"
+         ],
+         "ms": [
+          "20.3.2026",
+          "…",
+          "…",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "28.3.2026",
+          "…",
+          "…",
+          "…"
+         ],
+         "ms": [
+          "28.3.2026",
+          "…",
+          "…",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "31.3.2026",
+          "…",
+          "…",
+          "…"
+         ],
+         "ms": [
+          "31.3.2026",
+          "…",
+          "…",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2.4.2026",
+          "…",
+          "…",
+          "…"
+         ],
+         "ms": [
+          "2.4.2026",
+          "…",
+          "…",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "5.4.2026",
+          "…",
+          "…",
+          "…"
+         ],
+         "ms": [
+          "5.4.2026",
+          "…",
+          "…",
+          "…"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Testing each date",
+        "ms": "Uji setiap tarikh"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Date",
+       "Event",
+       "Commenced?",
+       "Reason"
+      ],
+      "ms": [
+       "Tarikh",
+       "Peristiwa",
+       "Mula?",
+       "Sebab"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "4.3.2026",
+        "Registration with CCM",
+        "No",
+        "The company exists, but no business yet"
+       ],
+       "ms": [
+        "4.3.2026",
+        "Pendaftaran SSM",
+        "Tidak",
+        "Syarikat wujud, tetapi belum berniaga"
+       ]
+      },
+      {
+       "en": [
+        "20.3.2026",
+        "Design and decoration completed",
+        "No",
+        "Preparatory"
+       ],
+       "ms": [
+        "20.3.2026",
+        "Reka bentuk dan hiasan siap",
+        "Tidak",
+        "Persediaan"
+       ]
+      },
+      {
+       "en": [
+        "28.3.2026",
+        "Cleaning",
+        "No",
+        "Preparatory"
+       ],
+       "ms": [
+        "28.3.2026",
+        "Pembersihan",
+        "Tidak",
+        "Persediaan"
+       ]
+      },
+      {
+       "en": [
+        "31.3.2026",
+        "Ready to receive guests",
+        "**Yes**",
+        "Can offer its services to the public"
+       ],
+       "ms": [
+        "31.3.2026",
+        "Sedia menerima tetamu",
+        "**Ya**",
+        "Boleh menawarkan perkhidmatan kepada orang awam"
+       ]
+      },
+      {
+       "en": [
+        "2.4.2026",
+        "First booking",
+        "Too late",
+        "Result of the business, not its start"
+       ],
+       "ms": [
+        "2.4.2026",
+        "Tempahan pertama",
+        "Terlalu lewat",
+        "Hasil perniagaan, bukan permulaannya"
+       ]
+      },
+      {
+       "en": [
+        "5.4.2026",
+        "Official launch",
+        "Too late",
+        "A ceremony only"
+       ],
+       "ms": [
+        "5.4.2026",
+        "Pelancaran rasmi",
+        "Terlalu lewat",
+        "Majlis sahaja"
+       ]
+      }
+     ],
+     "title": {
+      "en": "Testing each date",
+      "ms": "Uji setiap tarikh"
+     }
+    },
+    {
+     "k": "p",
+     "en": "**Answer: 31 March 2026.** A hotel commences business when it is able to offer food, beverages and accommodation to the public. On that date SHSB was ready to receive its first guest. The earlier events were preparatory. The first booking and the official launch came after the business was already open.",
+     "ms": "**Jawapan: 31 March 2026.** Hotel memulakan perniagaan apabila ia mampu menawarkan makanan, minuman dan penginapan kepada orang awam. Pada tarikh itu SHSB sedia menerima tetamu pertama. Peristiwa sebelumnya hanyalah persediaan. Tempahan pertama dan pelancaran rasmi berlaku selepas perniagaan sudah dibuka."
+    },
+    {
+     "k": "note",
+     "en": "**Rule:** Chapter 1 slides (commencement of operation) and PR 11/2013. The sheet does not mention food and drink, so I assume the hotel could serve them on 31 March.",
+     "ms": "**Peraturan:** slaid Bab 1 (permulaan operasi) dan PR 11/2013. Soalan tidak sebut makanan dan minuman, jadi saya andaikan hotel boleh menyediakannya pada 31 Mac."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "icon": "🏭",
+   "title": {
+    "en": "Q4: IBA, Seller and Buyer",
+    "ms": "S4: IBA, Penjual dan Pembeli"
+   },
+   "ref": "IA1, Question 4",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Question 4: Sunset Sdn Bhd and Sunrise Sdn Bhd",
+     "ms": "Soalan 4: Sunset Sdn Bhd dan Sunrise Sdn Bhd"
+    },
+    {
+     "k": "plan",
+     "en": "QBE, yearly allowances, then the sale; then the buyer",
+     "ms": "QBE, elaun setiap tahun, kemudian jualan; kemudian pembeli",
+     "req": {
+      "en": "(a) Calculate the amount of capital allowances, industrial building allowances, balancing charges and/or balancing allowances (if any) for Sunset for all relevant years of assessment up to YA 2026.<br>(b) Calculate the amount of capital allowances, industrial building allowances, balancing charges and/or balancing allowances (if any) for Sunset for year of assessment 2026.",
+      "ms": "(a) Calculate the amount of capital allowances, industrial building allowances, balancing charges and/or balancing allowances (if any) for Sunset for all relevant years of assessment up to YA 2026.<br>(b) Calculate the amount of capital allowances, industrial building allowances, balancing charges and/or balancing allowances (if any) for Sunset for year of assessment 2026."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "75% test for the plant and the levelling",
+       "10% test for the office",
+       "IA 10%, AA 3%; no AA in the year of sale",
+       "Balancing charge: capped at the allowances given"
+      ],
+      "ms": [
+       "Ujian 75% bagi loji dan kerja meratakan tanah",
+       "Ujian 10% bagi pejabat",
+       "IA 10%, AA 3%; tiada AA dalam tahun jualan",
+       "Caj imbangan: had setakat elaun diberi"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Sunset Sdn. Bhd. (Sunset) involves in the manufacturing of swimming attire. The company was incorporated on 1 December 2019. On 1 March 2020, the company purchased a piece of land in an industrial area and constructed a factory for its operation. The following expenses were incurred:<br>1 March 2020: ==1|Purchase of land== RM850,000<br>18 March 2020: Architectural and planning fees RM48,000<br>25 March 2020: Stamp duty and legal fees (==2|RM6,000 relate to land==) RM17,000<br>3 April 2020: Clearing land RM145,000<br>15 May 2020: Piling and foundation RM110,000<br>1 December 2020: Construction cost RM1,004,000<br>20 May 2021: Wiring and plumbing RM82,000<br>16 July 2021: Purchase of plant and machinery RM36,000<br>18 July 2021: ==3|Levelling land to install plant and machinery== RM120,000<br>1 September 2021: Construction of internal road RM44,000<br>Total RM2,456,000<br>The construction of the factory was completed at the end of September 2021. The company then ==4|commenced its business operation on 1 October 2021== and prepared its accounts to 30 June every year. ==5|One-eighth of the building was used as an office==, and another one-tenth was used for ==6|staff welfare== (canteen, prayer room and washroom).<br>Due to the expansion of its manufacturing activities, the company built an extension to the factory. Construction work for the extension commenced in April 2023. The extension was completed and ==7|brought into use in November 2023==. The overall costs to build the extension was RM200,000, of which ==8|RM54,000 was attributed to the land==.<br>==9|In January 2026==, Sunrise offered Sunrise Sdn. Bhd. (Sunrise) to purchase the entire building for RM3 million (==10|RM1.2 million was for the land==). Sunrise accepted the offer and ownership status was transferred in the same month. Sunrise used ==11|9% of the area for office and 3% for showroom==. Sunrise accounts ended on 31 December every year.<br>**Required:** (a) Calculate the amount of capital allowances, industrial building allowances, balancing charges and/or balancing allowances (if any) for Sunset for all relevant years of assessment up to YA 2026.<br>(b) Calculate the amount of capital allowances, industrial building allowances, balancing charges and/or balancing allowances (if any) for Sunset for year of assessment 2026.",
+     "ms": "**Question**<br>Sunset Sdn. Bhd. (Sunset) involves in the manufacturing of swimming attire. The company was incorporated on 1 December 2019. On 1 March 2020, the company purchased a piece of land in an industrial area and constructed a factory for its operation. The following expenses were incurred:<br>1 March 2020: ==1|Purchase of land== RM850,000<br>18 March 2020: Architectural and planning fees RM48,000<br>25 March 2020: Stamp duty and legal fees (==2|RM6,000 relate to land==) RM17,000<br>3 April 2020: Clearing land RM145,000<br>15 May 2020: Piling and foundation RM110,000<br>1 December 2020: Construction cost RM1,004,000<br>20 May 2021: Wiring and plumbing RM82,000<br>16 July 2021: Purchase of plant and machinery RM36,000<br>18 July 2021: ==3|Levelling land to install plant and machinery== RM120,000<br>1 September 2021: Construction of internal road RM44,000<br>Total RM2,456,000<br>The construction of the factory was completed at the end of September 2021. The company then ==4|commenced its business operation on 1 October 2021== and prepared its accounts to 30 June every year. ==5|One-eighth of the building was used as an office==, and another one-tenth was used for ==6|staff welfare== (canteen, prayer room and washroom).<br>Due to the expansion of its manufacturing activities, the company built an extension to the factory. Construction work for the extension commenced in April 2023. The extension was completed and ==7|brought into use in November 2023==. The overall costs to build the extension was RM200,000, of which ==8|RM54,000 was attributed to the land==.<br>==9|In January 2026==, Sunrise offered Sunrise Sdn. Bhd. (Sunrise) to purchase the entire building for RM3 million (==10|RM1.2 million was for the land==). Sunrise accepted the offer and ownership status was transferred in the same month. Sunrise used ==11|9% of the area for office and 3% for showroom==. Sunrise accounts ended on 31 December every year.<br>**Required:** (a) Calculate the amount of capital allowances, industrial building allowances, balancing charges and/or balancing allowances (if any) for Sunset for all relevant years of assessment up to YA 2026.<br>(b) Calculate the amount of capital allowances, industrial building allowances, balancing charges and/or balancing allowances (if any) for Sunset for year of assessment 2026."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "Purchase of land",
+        "ms": "Purchase of land"
+       },
+       "en": "Not QBE",
+       "ms": "Bukan QBE"
+      },
+      {
+       "q": {
+        "en": "RM6,000 relate to land",
+        "ms": "RM6,000 relate to land"
+       },
+       "en": "Take out 6,000; the other 11,000 qualifies",
+       "ms": "Keluarkan 6,000; baki 11,000 layak"
+      },
+      {
+       "q": {
+        "en": "Levelling land to install plant and machinery",
+        "ms": "Levelling land to install plant and machinery"
+       },
+       "en": "Do the 75% test with the plant cost",
+       "ms": "Buat ujian 75% dengan kos loji"
+      },
+      {
+       "q": {
+        "en": "commenced its business operation on 1 October 2021",
+        "ms": "commenced its business operation on 1 October 2021"
+       },
+       "en": "First basis period 1.10.2021–30.6.2022 = YA2022",
+       "ms": "Tempoh asas pertama 1.10.2021–30.6.2022 = YA2022"
+      },
+      {
+       "q": {
+        "en": "One-eighth of the building was used as an office",
+        "ms": "One-eighth of the building was used as an office"
+       },
+       "en": "12.5%, above 10%: take it out",
+       "ms": "12.5%, melebihi 10%: keluarkan"
+      },
+      {
+       "q": {
+        "en": "staff welfare",
+        "ms": "staff welfare"
+       },
+       "en": "Qualifies as an industrial building",
+       "ms": "Layak sebagai bangunan industri"
+      },
+      {
+       "q": {
+        "en": "brought into use in November 2023",
+        "ms": "brought into use in November 2023"
+       },
+       "en": "Year end 30 June: YA2024",
+       "ms": "Akhir tahun 30 Jun: YA2024"
+      },
+      {
+       "q": {
+        "en": "RM54,000 was attributed to the land",
+        "ms": "RM54,000 was attributed to the land"
+       },
+       "en": "Extension QBE 146,000",
+       "ms": "QBE sambungan 146,000"
+      },
+      {
+       "q": {
+        "en": "In January 2026",
+        "ms": "In January 2026"
+       },
+       "en": "Sunset YA2026; Sunrise YA2026",
+       "ms": "Sunset YA2026; Sunrise YA2026"
+      },
+      {
+       "q": {
+        "en": "RM1.2 million was for the land",
+        "ms": "RM1.2 million was for the land"
+       },
+       "en": "Disposal value 1,800,000",
+       "ms": "Nilai pelupusan 1,800,000"
+      },
+      {
+       "q": {
+        "en": "9% of the area for office and 3% for showroom",
+        "ms": "9% of the area for office and 3% for showroom"
+       },
+       "en": "Add them: 12%, above 10%",
+       "ms": "Campurkan: 12%, melebihi 10%"
+      }
+     ],
+     "steps": {
+      "en": [
+       "75% test first: it decides whether the plant is a building cost",
+       "List the QBE items; strike out the land",
+       "10% test, then QBE",
+       "One line per YA down to the RE",
+       "Sale: compare with RE, then cap the charge"
+      ],
+      "ms": [
+       "Ujian 75% dahulu: ia menentukan sama ada loji jadi kos bangunan",
+       "Senaraikan item QBE; potong tanah",
+       "Ujian 10%, kemudian QBE",
+       "Satu baris setiap YA hingga RE",
+       "Jualan: banding dengan RE, kemudian had caj"
+      ]
+     },
+     "score": {
+      "en": [
+       "Show the 75% ratio; it carries marks and explains why capital allowance is nil",
+       "Write “no AA in the year of disposal”",
+       "Show both figures before choosing the lower"
+      ],
+      "ms": [
+       "Tunjuk nisbah 75%; ada markah dan menerangkan kenapa elaun modal nil",
+       "Tulis “no AA in the year of disposal”",
+       "Tunjuk dua angka sebelum pilih yang lebih rendah"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Plant and machinery",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Loji dan mesin",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Levelling land for the plant",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Meratakan tanah untuk loji",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Aggregate",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Agregat",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Ratio: above 75%, so all of it is a building cost",
+          "",
+          "XX%"
+         ],
+         "ms": [
+          "Nisbah: melebihi 75%, jadi semuanya kos bangunan",
+          "",
+          "XX%"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 1: the 75% test",
+        "ms": "Langkah 1: ujian 75%"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Architect and planning",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Arkitek dan perancangan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Stamp duty and legal, building part",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Duti setem dan guaman, bahagian bangunan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Clearing land",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Membersihkan tanah",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Piling and foundation",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Cerucuk dan asas",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Construction",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pembinaan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Wiring and plumbing",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pendawaian dan paip",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Internal road",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Jalan dalaman",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plant and levelling (75% test)",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Loji dan meratakan tanah (ujian 75%)",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total cost",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah kos",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: office 1/8 (12.5%)",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pejabat 1/8 (12.5%)",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "QBE, factory",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE, kilang",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "QBE, extension",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE, sambungan",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: qualifying building expenditure",
+        "ms": "Langkah 2: perbelanjaan bangunan layak"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "Factory (RM)",
+         "Extension (RM)",
+         "Total (RM)"
+        ],
+        "ms": [
+         "Butiran",
+         "Kilang (RM)",
+         "Sambungan (RM)",
+         "Jumlah (RM)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2022: IA 10%",
+          "(XX)",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2022: IA 10%",
+          "(XX)",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "YA2022: AA 3%",
+          "(XX)",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2022: AA 3%",
+          "(XX)",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE b/h",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2023: AA 3%",
+          "(XX)",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2023: AA 3%",
+          "(XX)",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE b/h",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2024: IA 10%",
+          "",
+          "(XX)",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2024: IA 10%",
+          "",
+          "(XX)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "YA2024: AA 3%",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2024: AA 3%",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "RE b/h",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: AA 3%",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2025: AA 3%",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "RE b/h",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(a) Sunset: IBA, YA2022 to YA2025",
+        "ms": "(a) Sunset: IBA, YA2022 hingga YA2025"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "YA",
+         "IA (RM)",
+         "AA (RM)",
+         "Total IBA (RM)"
+        ],
+        "ms": [
+         "YA",
+         "IA (RM)",
+         "AA (RM)",
+         "Jumlah IBA (RM)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "2022",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2022",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "2023",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2023",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "2024",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2024",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "2025",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2025",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "2026",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2026",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(a) Sunset: summary by YA",
+        "ms": "(a) Sunset: ringkasan ikut YA"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal value, without land",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Nilai pelupusan, tanpa tanah",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: RE",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: RE",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Excess over RE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan atas RE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Allowances given",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Elaun yang diberi",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Balancing charge, YA2026: the lower",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Caj imbangan, YA2026: yang lebih rendah",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(a) Sunset: sale in January 2026",
+        "ms": "(a) Sunset: jualan pada Januari 2026"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Price of the building",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Harga bangunan",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: office and showroom",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pejabat dan bilik pameran",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "AA 3%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "AA 3%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total IBA, YA2026",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Jumlah IBA, YA2026",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE b/h",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) Sunrise: YA2026",
+        "ms": "(b) Sunrise: YA2026"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Plant and machinery",
+        "36,000",
+        ""
+       ],
+       "ms": [
+        "Loji dan mesin",
+        "36,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Levelling land for the plant",
+        "120,000",
+        ""
+       ],
+       "ms": [
+        "Meratakan tanah untuk loji",
+        "120,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Aggregate",
+        "",
+        "156,000\n(36,000 + 120,000)"
+       ],
+       "ms": [
+        "Agregat",
+        "",
+        "156,000\n(36,000 + 120,000)"
+       ]
+      },
+      {
+       "en": [
+        "Ratio: above 75%, so all of it is a building cost",
+        "",
+        "76.9%\n(120,000 ÷ 156,000)"
+       ],
+       "ms": [
+        "Nisbah: melebihi 75%, jadi semuanya kos bangunan",
+        "",
+        "76.9%\n(120,000 ÷ 156,000)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "Step 1: the 75% test",
+      "ms": "Langkah 1: ujian 75%"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Architect and planning",
+        "48,000",
+        ""
+       ],
+       "ms": [
+        "Arkitek dan perancangan",
+        "48,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Stamp duty and legal, building part",
+        "11,000\n(17,000 − 6,000)",
+        ""
+       ],
+       "ms": [
+        "Duti setem dan guaman, bahagian bangunan",
+        "11,000\n(17,000 − 6,000)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Clearing land",
+        "145,000",
+        ""
+       ],
+       "ms": [
+        "Membersihkan tanah",
+        "145,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Piling and foundation",
+        "110,000",
+        ""
+       ],
+       "ms": [
+        "Cerucuk dan asas",
+        "110,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Construction",
+        "1,004,000",
+        ""
+       ],
+       "ms": [
+        "Pembinaan",
+        "1,004,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Wiring and plumbing",
+        "82,000",
+        ""
+       ],
+       "ms": [
+        "Pendawaian dan paip",
+        "82,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Internal road",
+        "44,000",
+        ""
+       ],
+       "ms": [
+        "Jalan dalaman",
+        "44,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Plant and levelling (75% test)",
+        "156,000",
+        ""
+       ],
+       "ms": [
+        "Loji dan meratakan tanah (ujian 75%)",
+        "156,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total cost",
+        "",
+        "1,600,000\n(48,000 + 11,000 + 145,000 + 110,000 + 1,004,000 + 82,000 + 44,000 + 156,000)"
+       ],
+       "ms": [
+        "Jumlah kos",
+        "",
+        "1,600,000\n(48,000 + 11,000 + 145,000 + 110,000 + 1,004,000 + 82,000 + 44,000 + 156,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: office 1/8 (12.5%)",
+        "",
+        "(200,000)\n(1,600,000 × 1/8)"
+       ],
+       "ms": [
+        "Tolak: pejabat 1/8 (12.5%)",
+        "",
+        "(200,000)\n(1,600,000 × 1/8)"
+       ]
+      },
+      {
+       "en": [
+        "QBE, factory",
+        "",
+        "1,400,000\n(1,600,000 − 200,000)"
+       ],
+       "ms": [
+        "QBE, kilang",
+        "",
+        "1,400,000\n(1,600,000 − 200,000)"
+       ]
+      },
+      {
+       "en": [
+        "QBE, extension",
+        "",
+        "146,000\n(200,000 − 54,000)"
+       ],
+       "ms": [
+        "QBE, sambungan",
+        "",
+        "146,000\n(200,000 − 54,000)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "Step 2: qualifying building expenditure",
+      "ms": "Langkah 2: perbelanjaan bangunan layak"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "Factory (RM)",
+       "Extension (RM)",
+       "Total (RM)"
+      ],
+      "ms": [
+       "Butiran",
+       "Kilang (RM)",
+       "Sambungan (RM)",
+       "Jumlah (RM)"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE",
+        "1,400,000",
+        "146,000",
+        "1,546,000\n(1,400,000 + 146,000)"
+       ],
+       "ms": [
+        "QBE",
+        "1,400,000",
+        "146,000",
+        "1,546,000\n(1,400,000 + 146,000)"
+       ]
+      },
+      {
+       "en": [
+        "YA2022: IA 10%",
+        "(140,000)\n(1,400,000 × 10%)",
+        "",
+        "(140,000)"
+       ],
+       "ms": [
+        "YA2022: IA 10%",
+        "(140,000)\n(1,400,000 × 10%)",
+        "",
+        "(140,000)"
+       ]
+      },
+      {
+       "en": [
+        "YA2022: AA 3%",
+        "(42,000)\n(1,400,000 × 3%)",
+        "",
+        "(42,000)"
+       ],
+       "ms": [
+        "YA2022: AA 3%",
+        "(42,000)\n(1,400,000 × 3%)",
+        "",
+        "(42,000)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f",
+        "1,218,000\n(1,400,000 − 140,000 − 42,000)",
+        "",
+        "1,218,000"
+       ],
+       "ms": [
+        "RE b/h",
+        "1,218,000\n(1,400,000 − 140,000 − 42,000)",
+        "",
+        "1,218,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2023: AA 3%",
+        "(42,000)\n(1,400,000 × 3%)",
+        "",
+        "(42,000)"
+       ],
+       "ms": [
+        "YA2023: AA 3%",
+        "(42,000)\n(1,400,000 × 3%)",
+        "",
+        "(42,000)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f",
+        "1,176,000\n(1,218,000 − 42,000)",
+        "",
+        "1,176,000"
+       ],
+       "ms": [
+        "RE b/h",
+        "1,176,000\n(1,218,000 − 42,000)",
+        "",
+        "1,176,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2024: IA 10%",
+        "",
+        "(14,600)\n(146,000 × 10%)",
+        "(14,600)"
+       ],
+       "ms": [
+        "YA2024: IA 10%",
+        "",
+        "(14,600)\n(146,000 × 10%)",
+        "(14,600)"
+       ]
+      },
+      {
+       "en": [
+        "YA2024: AA 3%",
+        "(42,000)\n(1,400,000 × 3%)",
+        "(4,380)\n(146,000 × 3%)",
+        "(46,380)\n(42,000 + 4,380)"
+       ],
+       "ms": [
+        "YA2024: AA 3%",
+        "(42,000)\n(1,400,000 × 3%)",
+        "(4,380)\n(146,000 × 3%)",
+        "(46,380)\n(42,000 + 4,380)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f",
+        "1,134,000\n(1,176,000 − 42,000)",
+        "127,020\n(146,000 − 14,600 − 4,380)",
+        "1,261,020\n(1,134,000 + 127,020)"
+       ],
+       "ms": [
+        "RE b/h",
+        "1,134,000\n(1,176,000 − 42,000)",
+        "127,020\n(146,000 − 14,600 − 4,380)",
+        "1,261,020\n(1,134,000 + 127,020)"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: AA 3%",
+        "(42,000)\n(1,400,000 × 3%)",
+        "(4,380)\n(146,000 × 3%)",
+        "(46,380)\n(42,000 + 4,380)"
+       ],
+       "ms": [
+        "YA2025: AA 3%",
+        "(42,000)\n(1,400,000 × 3%)",
+        "(4,380)\n(146,000 × 3%)",
+        "(46,380)\n(42,000 + 4,380)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f",
+        "1,092,000\n(1,134,000 − 42,000)",
+        "122,640\n(127,020 − 4,380)",
+        "1,214,640\n(1,092,000 + 122,640)"
+       ],
+       "ms": [
+        "RE b/h",
+        "1,092,000\n(1,134,000 − 42,000)",
+        "122,640\n(127,020 − 4,380)",
+        "1,214,640\n(1,092,000 + 122,640)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(a) Sunset: IBA, YA2022 to YA2025",
+      "ms": "(a) Sunset: IBA, YA2022 hingga YA2025"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "YA",
+       "IA (RM)",
+       "AA (RM)",
+       "Total IBA (RM)"
+      ],
+      "ms": [
+       "YA",
+       "IA (RM)",
+       "AA (RM)",
+       "Jumlah IBA (RM)"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "2022",
+        "140,000",
+        "42,000",
+        "182,000\n(140,000 + 42,000)"
+       ],
+       "ms": [
+        "2022",
+        "140,000",
+        "42,000",
+        "182,000\n(140,000 + 42,000)"
+       ]
+      },
+      {
+       "en": [
+        "2023",
+        "Nil",
+        "42,000",
+        "42,000"
+       ],
+       "ms": [
+        "2023",
+        "Nil",
+        "42,000",
+        "42,000"
+       ]
+      },
+      {
+       "en": [
+        "2024",
+        "14,600",
+        "46,380",
+        "60,980\n(14,600 + 46,380)"
+       ],
+       "ms": [
+        "2024",
+        "14,600",
+        "46,380",
+        "60,980\n(14,600 + 46,380)"
+       ]
+      },
+      {
+       "en": [
+        "2025",
+        "Nil",
+        "46,380",
+        "46,380"
+       ],
+       "ms": [
+        "2025",
+        "Nil",
+        "46,380",
+        "46,380"
+       ]
+      },
+      {
+       "en": [
+        "2026",
+        "Nil",
+        "Nil",
+        "Nil"
+       ],
+       "ms": [
+        "2026",
+        "Nil",
+        "Nil",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Total",
+        "154,600\n(140,000 + 14,600)",
+        "176,760\n(42,000 + 42,000 + 46,380 + 46,380)",
+        "331,360\n(154,600 + 176,760)"
+       ],
+       "ms": [
+        "Jumlah",
+        "154,600\n(140,000 + 14,600)",
+        "176,760\n(42,000 + 42,000 + 46,380 + 46,380)",
+        "331,360\n(154,600 + 176,760)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(a) Sunset: summary by YA",
+      "ms": "(a) Sunset: ringkasan ikut YA"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal value, without land",
+        "",
+        "1,800,000\n(3,000,000 − 1,200,000)"
+       ],
+       "ms": [
+        "Nilai pelupusan, tanpa tanah",
+        "",
+        "1,800,000\n(3,000,000 − 1,200,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: RE",
+        "",
+        "(1,214,640)"
+       ],
+       "ms": [
+        "Tolak: RE",
+        "",
+        "(1,214,640)"
+       ]
+      },
+      {
+       "en": [
+        "Excess over RE",
+        "",
+        "585,360\n(1,800,000 − 1,214,640)"
+       ],
+       "ms": [
+        "Lebihan atas RE",
+        "",
+        "585,360\n(1,800,000 − 1,214,640)"
+       ]
+      },
+      {
+       "en": [
+        "Allowances given",
+        "331,360\n(182,000 + 42,000 + 60,980 + 46,380)",
+        ""
+       ],
+       "ms": [
+        "Elaun yang diberi",
+        "331,360\n(182,000 + 42,000 + 60,980 + 46,380)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Balancing charge, YA2026: the lower",
+        "",
+        "331,360"
+       ],
+       "ms": [
+        "Caj imbangan, YA2026: yang lebih rendah",
+        "",
+        "331,360"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(a) Sunset: sale in January 2026",
+      "ms": "(a) Sunset: jualan pada Januari 2026"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Price of the building",
+        "",
+        "1,800,000\n(3,000,000 − 1,200,000)"
+       ],
+       "ms": [
+        "Harga bangunan",
+        "",
+        "1,800,000\n(3,000,000 − 1,200,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: office and showroom",
+        "",
+        "(216,000)\n(1,800,000 × (9% + 3%))"
+       ],
+       "ms": [
+        "Tolak: pejabat dan bilik pameran",
+        "",
+        "(216,000)\n(1,800,000 × (9% + 3%))"
+       ]
+      },
+      {
+       "en": [
+        "QBE",
+        "",
+        "1,584,000\n(1,800,000 − 216,000)"
+       ],
+       "ms": [
+        "QBE",
+        "",
+        "1,584,000\n(1,800,000 − 216,000)"
+       ]
+      },
+      {
+       "en": [
+        "IA 10%",
+        "158,400\n(1,584,000 × 10%)",
+        ""
+       ],
+       "ms": [
+        "IA 10%",
+        "158,400\n(1,584,000 × 10%)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "AA 3%",
+        "47,520\n(1,584,000 × 3%)",
+        ""
+       ],
+       "ms": [
+        "AA 3%",
+        "47,520\n(1,584,000 × 3%)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total IBA, YA2026",
+        "",
+        "(205,920)\n(158,400 + 47,520)"
+       ],
+       "ms": [
+        "Jumlah IBA, YA2026",
+        "",
+        "(205,920)\n(158,400 + 47,520)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f",
+        "",
+        "1,378,080\n(1,584,000 − 205,920)"
+       ],
+       "ms": [
+        "RE b/h",
+        "",
+        "1,378,080\n(1,584,000 − 205,920)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(b) Sunrise: YA2026",
+      "ms": "(b) Sunrise: YA2026"
+     }
+    },
+    {
+     "k": "p",
+     "en": "**(a)** Sunset has **no capital allowance** on the plant, because the 75% test turns it into a building cost. Its balancing charge for YA2026 is **RM331,360**: the excess of 585,360 is limited to the allowances given.",
+     "ms": "**(a)** Sunset **tiada elaun modal** bagi loji, kerana ujian 75% menjadikannya kos bangunan. Caj imbangan YA2026 ialah **RM331,360**: lebihan 585,360 dihadkan kepada elaun yang diberi."
+    },
+    {
+     "k": "p",
+     "en": "**(b)** Sunrise claims **RM205,920** for YA2026. It has no balancing adjustment.",
+     "ms": "**(b)** Sunrise menuntut **RM205,920** bagi YA2026. Tiada pelarasan imbangan."
+    },
+    {
+     "k": "note",
+     "en": "**Misprints in the sheet:** part (b) says “Sunset” again, and the offer says “Sunrise offered Sunrise”. The new facts in (b) are Sunrise’s, so I answer for the buyer. **Ask your lecturer to confirm.** **Assumptions:** the extension is all factory; the rest of Sunrise’s building is factory. Taking out the office’s share of the selling price would not change the charge, because the cap still applies.",
+     "ms": "**Salah cetak dalam soalan:** bahagian (b) tulis “Sunset” sekali lagi, dan tawaran tulis “Sunrise offered Sunrise”. Fakta baharu dalam (b) milik Sunrise, jadi saya jawab bagi pembeli. **Tanya pensyarah untuk sahkan.** **Andaian:** sambungan semuanya kilang; baki bangunan Sunrise ialah kilang. Jika bahagian pejabat ditolak daripada harga jualan, caj tetap sama kerana had masih terpakai."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "icon": "🪑",
+   "title": {
+    "en": "Q5: Qualifying Building Expenditure",
+    "ms": "S5: Perbelanjaan Bangunan Layak"
+   },
+   "ref": "IA1, Question 5",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Question 5: Aurora Berhad",
+     "ms": "Soalan 5: Aurora Berhad"
+    },
+    {
+     "k": "plan",
+     "en": "One figure: QBE",
+     "ms": "Satu angka: QBE",
+     "req": {
+      "en": "Calculate the qualifying building expenditure for the above building.",
+      "ms": "Calculate the qualifying building expenditure for the above building."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "Take out land, its legal fees and the old factory",
+       "10% test: office + showroom"
+      ],
+      "ms": [
+       "Keluarkan tanah, yuran guamannya dan kilang lama",
+       "Ujian 10%: pejabat + bilik pameran"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Aurora Berhad is a manufacturer of children furniture. The company bought a piece of land for the purpose of constructing a building, at a total cost of RM4.6 million. The breakdown of the cost is shown below (==1|RM’000==):<br>==2|Cost of land== 1,500<br>==3|Demolition of existing factory building== 60<br>Building plans and related fees 172<br>Construction cost 2,350<br>Internal roads and parking 264<br>Legal fees (==4|40% related to land==) 80<br>Piping and cabling 174<br>Total 4,600<br>The building is utilised in the following manner:<br>Factory - 75%<br>==5|Store - 12%==<br>==6|Office - 5%==<br>==7|Showroom - 8%==<br>**Required:** Calculate the qualifying building expenditure for the above building.",
+     "ms": "**Question**<br>Aurora Berhad is a manufacturer of children furniture. The company bought a piece of land for the purpose of constructing a building, at a total cost of RM4.6 million. The breakdown of the cost is shown below (==1|RM’000==):<br>==2|Cost of land== 1,500<br>==3|Demolition of existing factory building== 60<br>Building plans and related fees 172<br>Construction cost 2,350<br>Internal roads and parking 264<br>Legal fees (==4|40% related to land==) 80<br>Piping and cabling 174<br>Total 4,600<br>The building is utilised in the following manner:<br>Factory - 75%<br>==5|Store - 12%==<br>==6|Office - 5%==<br>==7|Showroom - 8%==<br>**Required:** Calculate the qualifying building expenditure for the above building."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "RM’000",
+        "ms": "RM’000"
+       },
+       "en": "Write the unit in the heading",
+       "ms": "Tulis unit pada tajuk"
+      },
+      {
+       "q": {
+        "en": "Cost of land",
+        "ms": "Cost of land"
+       },
+       "en": "Not QBE",
+       "ms": "Bukan QBE"
+      },
+      {
+       "q": {
+        "en": "Demolition of existing factory building",
+        "ms": "Demolition of existing factory building"
+       },
+       "en": "The old building was industrial: not QBE",
+       "ms": "Bangunan lama ialah industri: bukan QBE"
+      },
+      {
+       "q": {
+        "en": "40% related to land",
+        "ms": "40% related to land"
+       },
+       "en": "Only 60% qualifies",
+       "ms": "Hanya 60% layak"
+      },
+      {
+       "q": {
+        "en": "Store - 12%",
+        "ms": "Store - 12%"
+       },
+       "en": "Stores the factory’s goods: qualifies",
+       "ms": "Menyimpan barang kilang: layak"
+      },
+      {
+       "q": {
+        "en": "Office - 5%",
+        "ms": "Office - 5%"
+       },
+       "en": "Alone it is under 10%, a trap",
+       "ms": "Sendirian di bawah 10%, perangkap"
+      },
+      {
+       "q": {
+        "en": "Showroom - 8%",
+        "ms": "Showroom - 8%"
+       },
+       "en": "Add to the office: 13%, above 10%",
+       "ms": "Campur dengan pejabat: 13%, melebihi 10%"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Copy the list and mark each item in or out",
+       "Add the qualifying items",
+       "Add the non-industrial parts together, then test 10%"
+      ],
+      "ms": [
+       "Salin senarai dan tanda masuk atau keluar",
+       "Jumlahkan item yang layak",
+       "Campurkan bahagian bukan industri, kemudian uji 10%"
+      ]
+     },
+     "score": {
+      "en": [
+       "Show the excluded items as Nil with a reason",
+       "State that 13% is above 10%"
+      ],
+      "ms": [
+       "Tunjuk item yang dikeluarkan sebagai Nil dengan sebab",
+       "Nyatakan 13% melebihi 10%"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "Cost (RM’000)",
+         "QBE (RM’000)",
+         "Reason"
+        ],
+        "ms": [
+         "Butiran",
+         "Kos (RM’000)",
+         "QBE (RM’000)",
+         "Sebab"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Land",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "Tanah",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Demolition of the old factory",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "Meroboh kilang lama",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Building plans and fees",
+          "XX",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pelan bangunan dan yuran",
+          "XX",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Construction",
+          "XX",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pembinaan",
+          "XX",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Internal roads and parking",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "Jalan dalaman dan parkir",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Legal fees",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Yuran guaman",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Piping and cabling",
+          "XX",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Paip dan kabel",
+          "XX",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total",
+          "XX",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Jumlah",
+          "XX",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Less: office and showroom",
+          "",
+          "(XX)",
+          "XX"
+         ],
+         "ms": [
+          "Tolak: pejabat dan bilik pameran",
+          "",
+          "(XX)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX",
+          ""
+         ]
+        }
+       ],
+       "title": {
+        "en": "Qualifying building expenditure",
+        "ms": "Perbelanjaan bangunan layak"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "Cost (RM’000)",
+       "QBE (RM’000)",
+       "Reason"
+      ],
+      "ms": [
+       "Butiran",
+       "Kos (RM’000)",
+       "QBE (RM’000)",
+       "Sebab"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Land",
+        "1,500",
+        "Nil",
+        "Land never qualifies"
+       ],
+       "ms": [
+        "Tanah",
+        "1,500",
+        "Nil",
+        "Tanah tidak layak"
+       ]
+      },
+      {
+       "en": [
+        "Demolition of the old factory",
+        "60",
+        "Nil",
+        "It was an industrial building"
+       ],
+       "ms": [
+        "Meroboh kilang lama",
+        "60",
+        "Nil",
+        "Ia bangunan industri"
+       ]
+      },
+      {
+       "en": [
+        "Building plans and fees",
+        "172",
+        "172",
+        ""
+       ],
+       "ms": [
+        "Pelan bangunan dan yuran",
+        "172",
+        "172",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Construction",
+        "2,350",
+        "2,350",
+        ""
+       ],
+       "ms": [
+        "Pembinaan",
+        "2,350",
+        "2,350",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Internal roads and parking",
+        "264",
+        "264",
+        "Within the factory compound"
+       ],
+       "ms": [
+        "Jalan dalaman dan parkir",
+        "264",
+        "264",
+        "Dalam kawasan kilang"
+       ]
+      },
+      {
+       "en": [
+        "Legal fees",
+        "80",
+        "48\n(80 × 60%)",
+        "40% is for the land"
+       ],
+       "ms": [
+        "Yuran guaman",
+        "80",
+        "48\n(80 × 60%)",
+        "40% untuk tanah"
+       ]
+      },
+      {
+       "en": [
+        "Piping and cabling",
+        "174",
+        "174",
+        ""
+       ],
+       "ms": [
+        "Paip dan kabel",
+        "174",
+        "174",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total",
+        "4,600\n(1,500 + 60 + 172 + 2,350 + 264 + 80 + 174)",
+        "3,008\n(172 + 2,350 + 264 + 48 + 174)",
+        ""
+       ],
+       "ms": [
+        "Jumlah",
+        "4,600\n(1,500 + 60 + 172 + 2,350 + 264 + 80 + 174)",
+        "3,008\n(172 + 2,350 + 264 + 48 + 174)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Less: office and showroom",
+        "",
+        "(391.04)\n(3,008 × (5% + 8%))",
+        "13% is above 10%"
+       ],
+       "ms": [
+        "Tolak: pejabat dan bilik pameran",
+        "",
+        "(391.04)\n(3,008 × (5% + 8%))",
+        "13% melebihi 10%"
+       ]
+      },
+      {
+       "en": [
+        "QBE",
+        "",
+        "2,616.96\n(3,008 − 391.04)",
+        ""
+       ],
+       "ms": [
+        "QBE",
+        "",
+        "2,616.96\n(3,008 − 391.04)",
+        ""
+       ]
+      }
+     ],
+     "title": {
+      "en": "Qualifying building expenditure",
+      "ms": "Perbelanjaan bangunan layak"
+     }
+    },
+    {
+     "k": "p",
+     "en": "**QBE = RM2,616,960** (2,616.96 × 1,000). The factory (75%) and store (12%) are industrial: 87% × 3,008 gives the same figure.",
+     "ms": "**QBE = RM2,616,960** (2,616.96 × 1,000). Kilang (75%) dan stor (12%) ialah industri: 87% × 3,008 memberi angka sama."
+    },
+    {
+     "k": "note",
+     "en": "**Assumption:** the store keeps raw materials or finished goods in the factory compound. If it were not industrial, 25% would be taken out.",
+     "ms": "**Andaian:** stor menyimpan bahan mentah atau barang siap dalam kawasan kilang. Jika bukan industri, 25% perlu dikeluarkan."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "icon": "🍉",
+   "title": {
+    "en": "Q6: Agriculture Allowances, Business Ceased",
+    "ms": "S6: Elaun Pertanian, Perniagaan Berhenti"
+   },
+   "ref": "IA1, Question 6",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Question 6: Star Melon and Usaha Baru",
+     "ms": "Soalan 6: Star Melon dan Usaha Baru"
+    },
+    {
+     "k": "plan",
+     "en": "Allowances by YA, the charge spread back, then the buyer",
+     "ms": "Elaun ikut YA, caj disebar balik, kemudian pembeli",
+     "req": {
+      "en": "Calculate the agriculture allowances and charges (if any) for SMSB and UBSB for the year of assessments of 2022 until 2026, assuming SMSB decided to spread the agriculture charges.",
+      "ms": "Calculate the agriculture allowances and charges (if any) for SMSB and UBSB for the year of assessments of 2022 until 2026, assuming SMSB decided to spread the agriculture charges."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "50%: clearing, planting, bridge. 20%: labour quarters",
+       "Ceased first, sold later: which YA?",
+       "Spread: divide by the number of YAs claimed"
+      ],
+      "ms": [
+       "50%: membersih, menanam, jambatan. 20%: rumah pekerja",
+       "Berhenti dahulu, jual kemudian: YA mana?",
+       "Sebar: bahagi dengan bilangan YA dituntut"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Star Melon Sdn. Bhd. (SMSB), a plantation company acquired a 60-hectare piece of land on 1 March 2022 to plant watermelon (50 hectares) and star fruit (10 hectares). The following expenditures were incurred:<br>1 March 2022: ==1|Cost of acquiring land== RM1,300,000<br>15 March 2022: ==2|Clearing of land== RM600,000<br>1 April 2022: Planting of watermelon RM250,000<br>1 April 2022: Planting of star fruit RM150,000<br>15 August 2022: Construction of ==3|labor quarters== RM450,000<br>20 August 2023: ==4|Replanting of watermelon== RM150,000<br>16 September 2023: Construction of bridge RM25,000<br>The company’s year-end is on 31 December. SMSB ==5|ceased its activity on 31 October 2025==. SMSB disposed of its plantation to Usaha Baru Sdn. Bhd. (UBSB) on ==6|2 January 2026== for ==7|RM2,430,000==. UBSB’s accounting year ends on ==8|30 September==. UBSB used the acquired plantation for ==9|planting bananas==.<br>**Required:** Calculate the agriculture allowances and charges (if any) for SMSB and UBSB for the year of assessments of 2022 until 2026, assuming SMSB decided to spread the agriculture charges.",
+     "ms": "**Question**<br>Star Melon Sdn. Bhd. (SMSB), a plantation company acquired a 60-hectare piece of land on 1 March 2022 to plant watermelon (50 hectares) and star fruit (10 hectares). The following expenditures were incurred:<br>1 March 2022: ==1|Cost of acquiring land== RM1,300,000<br>15 March 2022: ==2|Clearing of land== RM600,000<br>1 April 2022: Planting of watermelon RM250,000<br>1 April 2022: Planting of star fruit RM150,000<br>15 August 2022: Construction of ==3|labor quarters== RM450,000<br>20 August 2023: ==4|Replanting of watermelon== RM150,000<br>16 September 2023: Construction of bridge RM25,000<br>The company’s year-end is on 31 December. SMSB ==5|ceased its activity on 31 October 2025==. SMSB disposed of its plantation to Usaha Baru Sdn. Bhd. (UBSB) on ==6|2 January 2026== for ==7|RM2,430,000==. UBSB’s accounting year ends on ==8|30 September==. UBSB used the acquired plantation for ==9|planting bananas==.<br>**Required:** Calculate the agriculture allowances and charges (if any) for SMSB and UBSB for the year of assessments of 2022 until 2026, assuming SMSB decided to spread the agriculture charges."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "Cost of acquiring land",
+        "ms": "Cost of acquiring land"
+       },
+       "en": "Nil",
+       "ms": "Nil"
+      },
+      {
+       "q": {
+        "en": "Clearing of land",
+        "ms": "Clearing of land"
+       },
+       "en": "50% for two years",
+       "ms": "50% selama dua tahun"
+      },
+      {
+       "q": {
+        "en": "labor quarters",
+        "ms": "labor quarters"
+       },
+       "en": "20% for five years",
+       "ms": "20% selama lima tahun"
+      },
+      {
+       "q": {
+        "en": "Replanting of watermelon",
+        "ms": "Replanting of watermelon"
+       },
+       "en": "A trap: revenue deduction, Nil here",
+       "ms": "Perangkap: potongan hasil, Nil di sini"
+      },
+      {
+       "q": {
+        "en": "ceased its activity on 31 October 2025",
+        "ms": "ceased its activity on 31 October 2025"
+       },
+       "en": "The disposal is treated as made in this YA: YA2025",
+       "ms": "Pelupusan dianggap dibuat dalam YA ini: YA2025"
+      },
+      {
+       "q": {
+        "en": "2 January 2026",
+        "ms": "2 January 2026"
+       },
+       "en": "After the business stopped; no allowance for YA2025",
+       "ms": "Selepas perniagaan berhenti; tiada elaun bagi YA2025"
+      },
+      {
+       "q": {
+        "en": "RM2,430,000",
+        "ms": "RM2,430,000"
+       },
+       "en": "A trap: the price is ignored",
+       "ms": "Perangkap: harga diabaikan"
+      },
+      {
+       "q": {
+        "en": "30 September",
+        "ms": "30 September"
+       },
+       "en": "UBSB buys in its YA2026",
+       "ms": "UBSB membeli dalam YA2026"
+      },
+      {
+       "q": {
+        "en": "planting bananas",
+        "ms": "planting bananas"
+       },
+       "en": "Still a farm, so the quarters stay in use",
+       "ms": "Masih ladang, jadi rumah pekerja masih diguna"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Put the YA and the rate beside each item",
+       "Fill in the allowances to YA2024",
+       "YA2025: business ceased, so allowance Nil and the charge arises",
+       "Charge = all allowances given; spread each item over its own YAs"
+      ],
+      "ms": [
+       "Letak YA dan kadar di sebelah setiap item",
+       "Isi elaun hingga YA2024",
+       "YA2025: perniagaan berhenti, jadi elaun Nil dan caj timbul",
+       "Caj = semua elaun diberi; sebar setiap item atas YA masing-masing"
+      ]
+     },
+     "score": {
+      "en": [
+       "List the Nil items with reasons",
+       "Explain the YA of disposal in one sentence: that is the difficult mark"
+      ],
+      "ms": [
+       "Senaraikan item Nil dengan sebab",
+       "Terangkan YA pelupusan dalam satu ayat: itulah markah yang susah"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Land",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Tanah",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Clearing (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Membersih (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Watermelon (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Tembikai (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Star fruit (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Belimbing (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Labour quarters (20%)",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Rumah pekerja (20%)",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Replanting",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Menanam semula",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Bridge (50%)",
+          "",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jambatan (50%)",
+          "",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "SMSB: agriculture allowances (RM)",
+        "ms": "SMSB: elaun pertanian (RM)"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Clearing, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Membersih, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Watermelon, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Tembikai, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Star fruit, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Belimbing, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Labour quarters, over 3 YAs",
+          "XX",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Rumah pekerja, atas 3 YA",
+          "XX",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Bridge, over 2 YAs",
+          "",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jambatan, atas 2 YA",
+          "",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total charge",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah caj",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "SMSB: agriculture charge, spread (RM)",
+        "ms": "SMSB: caj pertanian, disebar (RM)"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Labour quarters (20%)",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Rumah pekerja (20%)",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "UBSB: agriculture allowances (RM)",
+        "ms": "UBSB: elaun pertanian (RM)"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Land 1,300,000",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+       ],
+       "ms": [
+        "Tanah 1,300,000",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Clearing 600,000 (50%)",
+        "300,000\n(600,000 × 50%)",
+        "300,000\n(600,000 × 50%)",
+        "",
+        "",
+        "600,000\n(300,000 × 2)"
+       ],
+       "ms": [
+        "Membersih 600,000 (50%)",
+        "300,000\n(600,000 × 50%)",
+        "300,000\n(600,000 × 50%)",
+        "",
+        "",
+        "600,000\n(300,000 × 2)"
+       ]
+      },
+      {
+       "en": [
+        "Watermelon 250,000 (50%)",
+        "125,000\n(250,000 × 50%)",
+        "125,000\n(250,000 × 50%)",
+        "",
+        "",
+        "250,000\n(125,000 × 2)"
+       ],
+       "ms": [
+        "Tembikai 250,000 (50%)",
+        "125,000\n(250,000 × 50%)",
+        "125,000\n(250,000 × 50%)",
+        "",
+        "",
+        "250,000\n(125,000 × 2)"
+       ]
+      },
+      {
+       "en": [
+        "Star fruit 150,000 (50%)",
+        "75,000\n(150,000 × 50%)",
+        "75,000\n(150,000 × 50%)",
+        "",
+        "",
+        "150,000\n(75,000 × 2)"
+       ],
+       "ms": [
+        "Belimbing 150,000 (50%)",
+        "75,000\n(150,000 × 50%)",
+        "75,000\n(150,000 × 50%)",
+        "",
+        "",
+        "150,000\n(75,000 × 2)"
+       ]
+      },
+      {
+       "en": [
+        "Labour quarters 450,000 (20%)",
+        "90,000\n(450,000 × 20%)",
+        "90,000\n(450,000 × 20%)",
+        "90,000\n(450,000 × 20%)",
+        "Nil",
+        "270,000\n(90,000 × 3)"
+       ],
+       "ms": [
+        "Rumah pekerja 450,000 (20%)",
+        "90,000\n(450,000 × 20%)",
+        "90,000\n(450,000 × 20%)",
+        "90,000\n(450,000 × 20%)",
+        "Nil",
+        "270,000\n(90,000 × 3)"
+       ]
+      },
+      {
+       "en": [
+        "Replanting 150,000",
+        "",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+       ],
+       "ms": [
+        "Menanam semula 150,000",
+        "",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Bridge 25,000 (50%)",
+        "",
+        "12,500\n(25,000 × 50%)",
+        "12,500\n(25,000 × 50%)",
+        "",
+        "25,000\n(12,500 × 2)"
+       ],
+       "ms": [
+        "Jambatan 25,000 (50%)",
+        "",
+        "12,500\n(25,000 × 50%)",
+        "12,500\n(25,000 × 50%)",
+        "",
+        "25,000\n(12,500 × 2)"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance",
+        "590,000\n(300,000 + 125,000 + 75,000 + 90,000)",
+        "602,500\n(300,000 + 125,000 + 75,000 + 90,000 + 12,500)",
+        "102,500\n(90,000 + 12,500)",
+        "Nil",
+        "1,295,000\n(600,000 + 250,000 + 150,000 + 270,000 + 25,000)"
+       ],
+       "ms": [
+        "Jumlah elaun",
+        "590,000\n(300,000 + 125,000 + 75,000 + 90,000)",
+        "602,500\n(300,000 + 125,000 + 75,000 + 90,000 + 12,500)",
+        "102,500\n(90,000 + 12,500)",
+        "Nil",
+        "1,295,000\n(600,000 + 250,000 + 150,000 + 270,000 + 25,000)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "SMSB: agriculture allowances (RM)",
+      "ms": "SMSB: elaun pertanian (RM)"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Clearing, over 2 YAs",
+        "300,000\n(600,000 ÷ 2)",
+        "300,000\n(600,000 ÷ 2)",
+        "",
+        "",
+        "600,000"
+       ],
+       "ms": [
+        "Membersih, atas 2 YA",
+        "300,000\n(600,000 ÷ 2)",
+        "300,000\n(600,000 ÷ 2)",
+        "",
+        "",
+        "600,000"
+       ]
+      },
+      {
+       "en": [
+        "Watermelon, over 2 YAs",
+        "125,000\n(250,000 ÷ 2)",
+        "125,000\n(250,000 ÷ 2)",
+        "",
+        "",
+        "250,000"
+       ],
+       "ms": [
+        "Tembikai, atas 2 YA",
+        "125,000\n(250,000 ÷ 2)",
+        "125,000\n(250,000 ÷ 2)",
+        "",
+        "",
+        "250,000"
+       ]
+      },
+      {
+       "en": [
+        "Star fruit, over 2 YAs",
+        "75,000\n(150,000 ÷ 2)",
+        "75,000\n(150,000 ÷ 2)",
+        "",
+        "",
+        "150,000"
+       ],
+       "ms": [
+        "Belimbing, atas 2 YA",
+        "75,000\n(150,000 ÷ 2)",
+        "75,000\n(150,000 ÷ 2)",
+        "",
+        "",
+        "150,000"
+       ]
+      },
+      {
+       "en": [
+        "Labour quarters, over 3 YAs",
+        "90,000\n(270,000 ÷ 3)",
+        "90,000\n(270,000 ÷ 3)",
+        "90,000\n(270,000 ÷ 3)",
+        "",
+        "270,000"
+       ],
+       "ms": [
+        "Rumah pekerja, atas 3 YA",
+        "90,000\n(270,000 ÷ 3)",
+        "90,000\n(270,000 ÷ 3)",
+        "90,000\n(270,000 ÷ 3)",
+        "",
+        "270,000"
+       ]
+      },
+      {
+       "en": [
+        "Bridge, over 2 YAs",
+        "",
+        "12,500\n(25,000 ÷ 2)",
+        "12,500\n(25,000 ÷ 2)",
+        "",
+        "25,000"
+       ],
+       "ms": [
+        "Jambatan, atas 2 YA",
+        "",
+        "12,500\n(25,000 ÷ 2)",
+        "12,500\n(25,000 ÷ 2)",
+        "",
+        "25,000"
+       ]
+      },
+      {
+       "en": [
+        "Total charge",
+        "590,000\n(300,000 + 125,000 + 75,000 + 90,000)",
+        "602,500\n(300,000 + 125,000 + 75,000 + 90,000 + 12,500)",
+        "102,500\n(90,000 + 12,500)",
+        "Nil",
+        "1,295,000\n(590,000 + 602,500 + 102,500)"
+       ],
+       "ms": [
+        "Jumlah caj",
+        "590,000\n(300,000 + 125,000 + 75,000 + 90,000)",
+        "602,500\n(300,000 + 125,000 + 75,000 + 90,000 + 12,500)",
+        "102,500\n(90,000 + 12,500)",
+        "Nil",
+        "1,295,000\n(590,000 + 602,500 + 102,500)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "SMSB: agriculture charge, spread (RM)",
+      "ms": "SMSB: caj pertanian, disebar (RM)"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Labour quarters (20%)",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "90,000\n(450,000 × 20%)"
+       ],
+       "ms": [
+        "Rumah pekerja (20%)",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "90,000\n(450,000 × 20%)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "UBSB: agriculture allowances (RM)",
+      "ms": "UBSB: elaun pertanian (RM)"
+     }
+    },
+    {
+     "k": "p",
+     "en": "**SMSB, YA2025:** the business ceased on 31.10.2025, so the sale on 2.1.2026 is treated as made in the basis period of cessation, **YA2025**. The assets were last used more than one month before the sale, so there is no allowance for that year. Every item was sold within five years of its cost, so the charge equals all allowances given, **RM1,295,000**; the price is ignored.",
+     "ms": "**SMSB, YA2025:** perniagaan berhenti pada 31.10.2025, jadi jualan pada 2.1.2026 dianggap dibuat dalam tempoh asas ia berhenti, **YA2025**. Aset kali terakhir diguna lebih sebulan sebelum jualan, jadi tiada elaun bagi tahun itu. Setiap item dijual dalam lima tahun dari tarikh kos, jadi caj sama dengan semua elaun diberi, **RM1,295,000**; harga diabaikan."
+    },
+    {
+     "k": "p",
+     "en": "**Election:** SMSB spreads each charge equally over the YAs in which that item was claimed (para 27). Without it, the whole RM1,295,000 falls in YA2025.",
+     "ms": "**Pilihan:** SMSB menyebar setiap caj sama rata atas YA item itu dituntut (para 27). Tanpanya, seluruh RM1,295,000 jatuh dalam YA2025."
+    },
+    {
+     "k": "p",
+     "en": "**UBSB:** it buys in its YA2026 (1.10.2025–30.9.2026). It takes over the labour quarters at the original 20% and gets a **full year, RM90,000**; YA2026 is the fifth and last year. The 50% items are used up. New banana planting would be UBSB’s own 50% cost, but no figure is given.",
+     "ms": "**UBSB:** ia membeli dalam YA2026 (1.10.2025–30.9.2026). Ia mengambil alih rumah pekerja pada kadar asal 20% dan mendapat **setahun penuh, RM90,000**; YA2026 ialah tahun kelima dan terakhir. Item 50% sudah habis. Tanaman pisang baharu ialah kos 50% UBSB sendiri, tetapi tiada angka diberi."
+    },
+    {
+     "k": "note",
+     "en": "**Source:** PR 1/2016, read in full. Example 18: a business that ceased before the sale gets Nil allowance in the year of cessation, and the charge falls in that year. Example 15: a buyer whose purchase falls in a later YA than the seller’s starts with a full year. Example 20: the election. **Do not** take 304/365 for YA2025.",
+     "ms": "**Sumber:** PR 1/2016, dibaca penuh. Contoh 18: perniagaan yang berhenti sebelum jualan mendapat elaun Nil dalam tahun berhenti, dan caj jatuh dalam tahun itu. Contoh 15: pembeli yang pembeliannya jatuh dalam YA selepas YA penjual bermula dengan setahun penuh. Contoh 20: pilihan. **Jangan** guna 304/365 bagi YA2025."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "icon": "🍫",
+   "title": {
+    "en": "Q7: Agriculture Allowances, Block Sold",
+    "ms": "S7: Elaun Pertanian, Blok Dijual"
+   },
+   "ref": "IA1, Question 7",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Question 7: Cocoa Premium and Sahsiah Unggul",
+     "ms": "Soalan 7: Cocoa Premium dan Sahsiah Unggul"
+    },
+    {
+     "k": "plan",
+     "en": "Allowances by YA, the charge on block A, then the buyer’s share",
+     "ms": "Elaun ikut YA, caj bagi blok A, kemudian bahagian pembeli",
+     "req": {
+      "en": "Calculate the agriculture allowance and / or agriculture charges for CPSB and SUSB for all relevant years of assessment until year of assessment 2026.",
+      "ms": "Calculate the agriculture allowance and / or agriculture charges for CPSB and SUSB for all relevant years of assessment until year of assessment 2026."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "50%: clearing, planting. 20%: labour quarters. 10%: other farm buildings",
+       "Sold within 5 years: charge",
+       "Year of sale: share by days"
+      ],
+      "ms": [
+       "50%: membersih, menanam. 20%: rumah pekerja. 10%: bangunan ladang lain",
+       "Jual dalam 5 tahun: caj",
+       "Tahun jualan: bahagi ikut hari"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Cocoa Premium Sdn. Bhd. (CPSB) was incorporated on 1 May 2019 to carry on a business of operating cocoa plantation in Johor. The company makes up its account to ==1|30 April every year==. Details of capital expenditure incurred were as follows:<br>1 January 2020: ==2|Cost of land== RM500,000<br>1 March 2020: Clearing of land RM80,000<br>1 April 2020: ==3|Demolishing of Orang Asli’s house== RM50,000<br>1 June 2020: ==4|Construction of store== RM90,000<br>1 October 2020: Planting of cocoa seedlings RM140,000<br>==5|1 May 2021==: Construction of labor quarters block A RM85,000<br>1 September 2021: Building of cocoa ==6|fermentation & drying house== RM75,000<br>1 February 2023: ==7|Purchase of tractor== RM60,000<br>1 December 2023: Construction of new labor quarters block B RM105,000<br>On ==8|1 November 2024==, the old labor quarters block A was sold to Sahsiah Unggul Sdn. Bhd. (SUSB). SUSB closes its accounts on ==9|31 March every year==.<br>**Required:** Calculate the agriculture allowance and / or agriculture charges for CPSB and SUSB for all relevant years of assessment until year of assessment 2026.",
+     "ms": "**Question**<br>Cocoa Premium Sdn. Bhd. (CPSB) was incorporated on 1 May 2019 to carry on a business of operating cocoa plantation in Johor. The company makes up its account to ==1|30 April every year==. Details of capital expenditure incurred were as follows:<br>1 January 2020: ==2|Cost of land== RM500,000<br>1 March 2020: Clearing of land RM80,000<br>1 April 2020: ==3|Demolishing of Orang Asli’s house== RM50,000<br>1 June 2020: ==4|Construction of store== RM90,000<br>1 October 2020: Planting of cocoa seedlings RM140,000<br>==5|1 May 2021==: Construction of labor quarters block A RM85,000<br>1 September 2021: Building of cocoa ==6|fermentation & drying house== RM75,000<br>1 February 2023: ==7|Purchase of tractor== RM60,000<br>1 December 2023: Construction of new labor quarters block B RM105,000<br>On ==8|1 November 2024==, the old labor quarters block A was sold to Sahsiah Unggul Sdn. Bhd. (SUSB). SUSB closes its accounts on ==9|31 March every year==.<br>**Required:** Calculate the agriculture allowance and / or agriculture charges for CPSB and SUSB for all relevant years of assessment until year of assessment 2026."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "30 April every year",
+        "ms": "30 April every year"
+       },
+       "en": "YA2020 = 1.5.2019–30.4.2020; sort every date with this",
+       "ms": "YA2020 = 1.5.2019–30.4.2020; susun setiap tarikh dengan ini"
+      },
+      {
+       "q": {
+        "en": "Cost of land",
+        "ms": "Cost of land"
+       },
+       "en": "Nil",
+       "ms": "Nil"
+      },
+      {
+       "q": {
+        "en": "Demolishing of Orang Asli’s house",
+        "ms": "Demolishing of Orang Asli’s house"
+       },
+       "en": "Preparing the land: 50% with the clearing",
+       "ms": "Menyediakan tanah: 50% bersama kerja membersih"
+      },
+      {
+       "q": {
+        "en": "Construction of store",
+        "ms": "Construction of store"
+       },
+       "en": "10%",
+       "ms": "10%"
+      },
+      {
+       "q": {
+        "en": "1 May 2021",
+        "ms": "1 May 2021"
+       },
+       "en": "First day of YA2022, not YA2021",
+       "ms": "Hari pertama YA2022, bukan YA2021"
+      },
+      {
+       "q": {
+        "en": "fermentation & drying house",
+        "ms": "fermentation & drying house"
+       },
+       "en": "A farm building: 10%",
+       "ms": "Bangunan ladang: 10%"
+      },
+      {
+       "q": {
+        "en": "Purchase of tractor",
+        "ms": "Purchase of tractor"
+       },
+       "en": "Plant: capital allowance instead",
+       "ms": "Loji: elaun modal"
+      },
+      {
+       "q": {
+        "en": "1 November 2024",
+        "ms": "1 November 2024"
+       },
+       "en": "YA2025; 3 years 6 months after 1.5.2021: a charge",
+       "ms": "YA2025; 3 tahun 6 bulan selepas 1.5.2021: ada caj"
+      },
+      {
+       "q": {
+        "en": "31 March every year",
+        "ms": "31 March every year"
+       },
+       "en": "SUSB: also YA2025, so it shares the year",
+       "ms": "SUSB: juga YA2025, jadi ia berkongsi tahun itu"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Put the YA beside each date",
+       "Fill the table: 2 years at 50%, 5 years at 20%, 10 years at 10%",
+       "Days 1.5.2024–1.11.2024 = 185",
+       "Add block A’s allowances: that is the charge",
+       "Give the buyer the balance"
+      ],
+      "ms": [
+       "Letak YA di sebelah setiap tarikh",
+       "Isi jadual: 2 tahun pada 50%, 5 tahun pada 20%, 10 tahun pada 10%",
+       "Hari 1.5.2024–1.11.2024 = 185",
+       "Jumlahkan elaun blok A: itulah caj",
+       "Beri baki kepada pembeli"
+      ]
+     },
+     "score": {
+      "en": [
+       "List land and tractor as Nil with the reason",
+       "Show the day count",
+       "Ignore the selling price; the question does not even give it"
+      ],
+      "ms": [
+       "Senaraikan tanah dan traktor sebagai Nil dengan sebab",
+       "Tunjuk kiraan hari",
+       "Abaikan harga jualan; soalan pun tidak beri"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2020",
+         "YA2021",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2020",
+         "YA2021",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Land",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Tanah",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Clearing (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "Membersih (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Demolishing the house (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "Meroboh rumah (50%)",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Store (10%)",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Stor (10%)",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Planting (50%)",
+          "",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "Menanam (50%)",
+          "",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Quarters A (20%)",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Rumah pekerja A (20%)",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Fermentation house (10%)",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Rumah penapaian (10%)",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Tractor",
+          "",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Traktor",
+          "",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Quarters B (20%)",
+          "",
+          "",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Rumah pekerja B (20%)",
+          "",
+          "",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "CPSB: agriculture allowances (RM)",
+        "ms": "CPSB: elaun pertanian (RM)"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "YA2022 to YA2024: block A",
+          "XX"
+         ],
+         "ms": [
+          "YA2022 hingga YA2024: blok A",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: to 1.11.2024",
+          "XX"
+         ],
+         "ms": [
+          "YA2025: hingga 1.11.2024",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Agriculture charge, YA2025",
+          "XX"
+         ],
+         "ms": [
+          "Caj pertanian, YA2025",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "With an election: each of YA2022 to YA2025",
+          "XX"
+         ],
+         "ms": [
+          "Dengan pilihan: setiap YA2022 hingga YA2025",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "CPSB: agriculture charge on block A",
+        "ms": "CPSB: caj pertanian bagi blok A"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Quarters A (20%)",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Rumah pekerja A (20%)",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "SUSB: agriculture allowances (RM)",
+        "ms": "SUSB: elaun pertanian (RM)"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "YA2020",
+       "YA2021",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2020",
+       "YA2021",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Land 500,000",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+       ],
+       "ms": [
+        "Tanah 500,000",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Clearing 80,000 (50%)",
+        "40,000\n(80,000 × 50%)",
+        "40,000\n(80,000 × 50%)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ms": [
+        "Membersih 80,000 (50%)",
+        "40,000\n(80,000 × 50%)",
+        "40,000\n(80,000 × 50%)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Demolishing the house 50,000 (50%)",
+        "25,000\n(50,000 × 50%)",
+        "25,000\n(50,000 × 50%)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ms": [
+        "Meroboh rumah 50,000 (50%)",
+        "25,000\n(50,000 × 50%)",
+        "25,000\n(50,000 × 50%)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Store 90,000 (10%)",
+        "",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)"
+       ],
+       "ms": [
+        "Stor 90,000 (10%)",
+        "",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)",
+        "9,000\n(90,000 × 10%)"
+       ]
+      },
+      {
+       "en": [
+        "Planting 140,000 (50%)",
+        "",
+        "70,000\n(140,000 × 50%)",
+        "70,000\n(140,000 × 50%)",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ms": [
+        "Menanam 140,000 (50%)",
+        "",
+        "70,000\n(140,000 × 50%)",
+        "70,000\n(140,000 × 50%)",
+        "",
+        "",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Quarters A 85,000 (20%)",
+        "",
+        "",
+        "17,000\n(85,000 × 20%)",
+        "17,000\n(85,000 × 20%)",
+        "17,000\n(85,000 × 20%)",
+        "8,616.44\n(17,000 × 185/365)",
+        ""
+       ],
+       "ms": [
+        "Rumah pekerja A 85,000 (20%)",
+        "",
+        "",
+        "17,000\n(85,000 × 20%)",
+        "17,000\n(85,000 × 20%)",
+        "17,000\n(85,000 × 20%)",
+        "8,616.44\n(17,000 × 185/365)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Fermentation house 75,000 (10%)",
+        "",
+        "",
+        "7,500\n(75,000 × 10%)",
+        "7,500\n(75,000 × 10%)",
+        "7,500\n(75,000 × 10%)",
+        "7,500\n(75,000 × 10%)",
+        "7,500\n(75,000 × 10%)"
+       ],
+       "ms": [
+        "Rumah penapaian 75,000 (10%)",
+        "",
+        "",
+        "7,500\n(75,000 × 10%)",
+        "7,500\n(75,000 × 10%)",
+        "7,500\n(75,000 × 10%)",
+        "7,500\n(75,000 × 10%)",
+        "7,500\n(75,000 × 10%)"
+       ]
+      },
+      {
+       "en": [
+        "Tractor 60,000",
+        "",
+        "",
+        "",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+       ],
+       "ms": [
+        "Traktor 60,000",
+        "",
+        "",
+        "",
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Quarters B 105,000 (20%)",
+        "",
+        "",
+        "",
+        "",
+        "21,000\n(105,000 × 20%)",
+        "21,000\n(105,000 × 20%)",
+        "21,000\n(105,000 × 20%)"
+       ],
+       "ms": [
+        "Rumah pekerja B 105,000 (20%)",
+        "",
+        "",
+        "",
+        "",
+        "21,000\n(105,000 × 20%)",
+        "21,000\n(105,000 × 20%)",
+        "21,000\n(105,000 × 20%)"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance",
+        "65,000\n(40,000 + 25,000)",
+        "144,000\n(40,000 + 25,000 + 9,000 + 70,000)",
+        "103,500\n(9,000 + 70,000 + 17,000 + 7,500)",
+        "33,500\n(9,000 + 17,000 + 7,500)",
+        "54,500\n(9,000 + 17,000 + 7,500 + 21,000)",
+        "46,116.44\n(9,000 + 8,616.44 + 7,500 + 21,000)",
+        "37,500\n(9,000 + 7,500 + 21,000)"
+       ],
+       "ms": [
+        "Jumlah elaun",
+        "65,000\n(40,000 + 25,000)",
+        "144,000\n(40,000 + 25,000 + 9,000 + 70,000)",
+        "103,500\n(9,000 + 70,000 + 17,000 + 7,500)",
+        "33,500\n(9,000 + 17,000 + 7,500)",
+        "54,500\n(9,000 + 17,000 + 7,500 + 21,000)",
+        "46,116.44\n(9,000 + 8,616.44 + 7,500 + 21,000)",
+        "37,500\n(9,000 + 7,500 + 21,000)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "CPSB: agriculture allowances (RM)",
+      "ms": "CPSB: elaun pertanian (RM)"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "YA2022 to YA2024: block A",
+        "51,000\n(17,000 × 3)"
+       ],
+       "ms": [
+        "YA2022 hingga YA2024: blok A",
+        "51,000\n(17,000 × 3)"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: to 1.11.2024",
+        "8,616.44\n(17,000 × 185/365)"
+       ],
+       "ms": [
+        "YA2025: hingga 1.11.2024",
+        "8,616.44\n(17,000 × 185/365)"
+       ]
+      },
+      {
+       "en": [
+        "Agriculture charge, YA2025",
+        "59,616.44\n(51,000 + 8,616.44)"
+       ],
+       "ms": [
+        "Caj pertanian, YA2025",
+        "59,616.44\n(51,000 + 8,616.44)"
+       ]
+      },
+      {
+       "en": [
+        "With an election: each of YA2022 to YA2025",
+        "14,904.11\n(59,616.44 ÷ 4)"
+       ],
+       "ms": [
+        "Dengan pilihan: setiap YA2022 hingga YA2025",
+        "14,904.11\n(59,616.44 ÷ 4)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "CPSB: agriculture charge on block A",
+      "ms": "CPSB: caj pertanian bagi blok A"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Quarters A (20%)",
+        "8,383.56\n(17,000 − 8,616.44)",
+        "17,000\n(85,000 × 20%)"
+       ],
+       "ms": [
+        "Rumah pekerja A (20%)",
+        "8,383.56\n(17,000 − 8,616.44)",
+        "17,000\n(85,000 × 20%)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "SUSB: agriculture allowances (RM)",
+      "ms": "SUSB: elaun pertanian (RM)"
+     }
+    },
+    {
+     "k": "p",
+     "en": "**CPSB:** the charge is **RM59,616.44 in YA2025**, because block A was sold within five years. The question does not mention an election; if CPSB elects under para 27, it is RM14,904.11 for each of the four YAs.",
+     "ms": "**CPSB:** caj ialah **RM59,616.44 dalam YA2025**, kerana blok A dijual dalam lima tahun. Soalan tidak sebut pilihan; jika CPSB memilih di bawah para 27, caj ialah RM14,904.11 bagi setiap empat YA."
+    },
+    {
+     "k": "p",
+     "en": "**SUSB:** 1.11.2024 falls in its YA2025 (1.4.2024–31.3.2025), the same YA as CPSB’s, so it takes the balance of that year. YA2026 is block A’s fifth and last year.",
+     "ms": "**SUSB:** 1.11.2024 jatuh dalam YA2025 (1.4.2024–31.3.2025), sama dengan YA CPSB, jadi ia mengambil baki tahun itu. YA2026 ialah tahun kelima dan terakhir bagi blok A."
+    },
+    {
+     "k": "note",
+     "en": "**Days:** May 31 + June 30 + July 31 + August 31 + September 30 + October 31 + 1 = 185; the day of sale is counted, as in your lecturer’s BioBloom answer. **Judgement:** demolishing the house is treated as preparing the land. **Assumptions:** block A was in use until the sale, and SUSB uses it for its own farm workers.",
+     "ms": "**Hari:** Mei 31 + Jun 30 + Julai 31 + Ogos 31 + September 30 + Oktober 31 + 1 = 185; hari jualan dikira, seperti jawapan BioBloom pensyarah. **Pertimbangan:** meroboh rumah dianggap menyediakan tanah. **Andaian:** blok A diguna sehingga dijual, dan SUSB menggunakannya untuk pekerja ladangnya sendiri."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "t": "q1",
+   "q": {
+    "en": "First accounts end in the third calendar year. Which YAs have no basis period?",
+    "ms": "Akaun pertama tamat dalam tahun kalendar ketiga. YA mana tiada tempoh asas?"
+   },
+   "a": {
+    "en": "The first two (Q1(iii): YA2021 and YA2022).",
+    "ms": "Dua yang pertama (S1(iii): YA2021 dan YA2022)."
+   }
+  },
+  {
+   "id": "c2",
+   "t": "q1",
+   "q": {
+    "en": "Two accounts close in the same YA. What do you do with the second?",
+    "ms": "Dua akaun tutup dalam YA sama. Apa dibuat dengan yang kedua?"
+   },
+   "a": {
+    "en": "Combine it with the next accounts (Q1(b): 18 months).",
+    "ms": "Gabung dengan akaun berikutnya (S1(b): 18 bulan)."
+   }
+  },
+  {
+   "id": "c3",
+   "t": "q2",
+   "q": {
+    "en": "Last year’s estimate was RM100,000. The minimum this year?",
+    "ms": "Anggaran tahun lepas RM100,000. Minimum tahun ini?"
+   },
+   "a": {
+    "en": "RM85,000 (85%), s107C(3).",
+    "ms": "RM85,000 (85%), s107C(3)."
+   }
+  },
+  {
+   "id": "c4",
+   "t": "q2",
+   "q": {
+    "en": "First instalment for an existing company?",
+    "ms": "Ansuran pertama syarikat sedia ada?"
+   },
+   "a": {
+    "en": "15th of the 2nd month of the basis period.",
+    "ms": "15 hb bulan ke-2 tempoh asas."
+   }
+  },
+  {
+   "id": "c5",
+   "t": "q3",
+   "q": {
+    "en": "When does a hotel commence business?",
+    "ms": "Bila hotel memulakan perniagaan?"
+   },
+   "a": {
+    "en": "When it can offer food, beverages and accommodation to the public.",
+    "ms": "Apabila ia boleh menawarkan makanan, minuman dan penginapan kepada orang awam."
+   }
+  },
+  {
+   "id": "c6",
+   "t": "q4",
+   "q": {
+    "en": "Plant RM36,000; levelling RM120,000. How is the plant treated?",
+    "ms": "Loji RM36,000; meratakan tanah RM120,000. Bagaimana loji dilayan?"
+   },
+   "a": {
+    "en": "120 ÷ 156 = 76.9%, above 75%: the whole RM156,000 is a building cost.",
+    "ms": "120 ÷ 156 = 76.9%, melebihi 75%: seluruh RM156,000 ialah kos bangunan."
+   }
+  },
+  {
+   "id": "c7",
+   "t": "q4",
+   "q": {
+    "en": "What limits a balancing charge?",
+    "ms": "Apa yang mengehadkan caj imbangan?"
+   },
+   "a": {
+    "en": "The total allowances actually given.",
+    "ms": "Jumlah elaun yang sebenarnya diberi."
+   }
+  },
+  {
+   "id": "c8",
+   "t": "q5",
+   "q": {
+    "en": "Office 5% and showroom 8%: do they qualify?",
+    "ms": "Pejabat 5% dan bilik pameran 8%: layakkah?"
+   },
+   "a": {
+    "en": "No. Together 13%, above 10%, so 13% is taken out.",
+    "ms": "Tidak. Bersama 13%, melebihi 10%, jadi 13% dikeluarkan."
+   }
+  },
+  {
+   "id": "c9",
+   "t": "q6",
+   "q": {
+    "en": "Is replanting the same crop an agriculture allowance?",
+    "ms": "Adakah menanam semula tanaman sama elaun pertanian?"
+   },
+   "a": {
+    "en": "No. It is a revenue deduction.",
+    "ms": "Bukan. Ia potongan hasil."
+   }
+  },
+  {
+   "id": "c10",
+   "t": "q6",
+   "q": {
+    "en": "An asset is sold after the business has ceased. In which YA is the disposal?",
+    "ms": "Aset dijual selepas perniagaan berhenti. Pelupusan dalam YA mana?"
+   },
+   "a": {
+    "en": "The YA in which the business ceased (PR 1/2016 para 8.3).",
+    "ms": "YA perniagaan berhenti (PR 1/2016 perenggan 8.3)."
+   }
+  },
+  {
+   "id": "c11",
+   "t": "q7",
+   "q": {
+    "en": "How is the year of sale shared between seller and buyer?",
+    "ms": "Bagaimana tahun jualan dibahagi antara penjual dan pembeli?"
+   },
+   "a": {
+    "en": "Seller: days owned ÷ 365. Buyer: the balance, if the sale is in the same YA for both.",
+    "ms": "Penjual: hari dimiliki ÷ 365. Pembeli: baki, jika jualan dalam YA sama bagi kedua-duanya."
+   }
+  },
+  {
+   "id": "c12",
+   "t": "q7",
+   "q": {
+    "en": "Which farm items are not agriculture expenditure?",
+    "ms": "Item ladang mana bukan perbelanjaan pertanian?"
+   },
+   "a": {
+    "en": "Land, and plant such as a tractor.",
+    "ms": "Tanah, dan loji seperti traktor."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "t": "q1",
+   "q": {
+    "en": "Commenced 1.12.2021; first accounts to 31.3.2022. The basis period for YA2021 is:",
+    "ms": "Mula 1.12.2021; akaun pertama hingga 31.3.2022. Tempoh asas YA2021 ialah:"
+   },
+   "o": [
+    "1.12.2021 – 31.12.2021",
+    "None",
+    "1.12.2021 – 31.3.2022",
+    "1.11.2021 – 31.12.2021"
+   ],
+   "a": 1,
+   "e": {
+    "en": "The accounts end in the second year.",
+    "ms": "Akaun tamat dalam tahun kedua."
+   }
+  },
+  {
+   "id": "q2",
+   "t": "q1",
+   "q": {
+    "en": "Accounts close on 31.3.2023 and 30.9.2023. YA2024 is:",
+    "ms": "Akaun tutup pada 31.3.2023 dan 30.9.2023. YA2024 ialah:"
+   },
+   "o": [
+    "1.4.2023 – 30.9.2023",
+    "1.10.2023 – 30.9.2024",
+    "1.4.2023 – 30.9.2024",
+    "1.4.2023 – 31.3.2024"
+   ],
+   "a": 2,
+   "e": {
+    "en": "The six months join the next accounts: 18 months.",
+    "ms": "Enam bulan itu digabung dengan akaun berikutnya: 18 bulan."
+   }
+  },
+  {
+   "id": "q3",
+   "t": "q2",
+   "q": {
+    "en": "The basis period starts on 1.4.2025. The first instalment is due on:",
+    "ms": "Tempoh asas bermula 1.4.2025. Ansuran pertama perlu dibayar pada:"
+   },
+   "o": [
+    "15 April 2025",
+    "30 April 2025",
+    "15 May 2025",
+    "15 September 2025"
+   ],
+   "a": 2,
+   "e": {
+    "en": "2nd month, on the 15th.",
+    "ms": "Bulan ke-2, pada 15 hb."
+   }
+  },
+  {
+   "id": "q4",
+   "t": "q3",
+   "q": {
+    "en": "Which event fixes the hotel’s commencement?",
+    "ms": "Peristiwa mana menetapkan permulaan hotel?"
+   },
+   "o": [
+    "CCM registration",
+    "Ready to receive guests",
+    "First booking",
+    "Official launch"
+   ],
+   "a": 1,
+   "e": {
+    "en": "It can serve the public from that day.",
+    "ms": "Ia boleh melayan orang awam mulai hari itu."
+   }
+  },
+  {
+   "id": "q5",
+   "t": "q4",
+   "q": {
+    "en": "RE is RM1,214,640, disposal value RM1,800,000, allowances given RM331,360. The balancing charge is:",
+    "ms": "RE RM1,214,640, nilai pelupusan RM1,800,000, elaun diberi RM331,360. Caj imbangan ialah:"
+   },
+   "o": [
+    "RM331,360",
+    "RM585,360",
+    "RM1,214,640",
+    "RM1,800,000"
+   ],
+   "a": 0,
+   "e": {
+    "en": "The lower of 585,360 and 331,360.",
+    "ms": "Lebih rendah antara 585,360 dan 331,360."
+   }
+  },
+  {
+   "id": "q6",
+   "t": "q4",
+   "q": {
+    "en": "A buyer uses 9% as office and 3% as showroom. QBE on a RM1,800,000 building is:",
+    "ms": "Pembeli guna 9% sebagai pejabat dan 3% bilik pameran. QBE bagi bangunan RM1,800,000 ialah:"
+   },
+   "o": [
+    "RM1,800,000",
+    "RM1,638,000",
+    "RM1,746,000",
+    "RM1,584,000"
+   ],
+   "a": 3,
+   "e": {
+    "en": "12% is above 10%: 1,800,000 × 88%.",
+    "ms": "12% melebihi 10%: 1,800,000 × 88%."
+   }
+  },
+  {
+   "id": "q7",
+   "t": "q5",
+   "q": {
+    "en": "Legal fees are RM80,000, 40% for the land. The QBE is:",
+    "ms": "Yuran guaman RM80,000, 40% untuk tanah. QBE ialah:"
+   },
+   "o": [
+    "Nil",
+    "RM32,000",
+    "RM48,000",
+    "RM80,000"
+   ],
+   "a": 2,
+   "e": {
+    "en": "80,000 × 60%.",
+    "ms": "80,000 × 60%."
+   }
+  },
+  {
+   "id": "q8",
+   "t": "q5",
+   "q": {
+    "en": "Demolishing an existing factory to build a new one is:",
+    "ms": "Meroboh kilang sedia ada untuk bina yang baharu ialah:"
+   },
+   "o": [
+    "QBE in full",
+    "Not QBE",
+    "QBE at 75%",
+    "A capital allowance"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Clearing qualifies only if the old building was not industrial.",
+    "ms": "Kos layak hanya jika bangunan lama bukan industri."
+   }
+  },
+  {
+   "id": "q9",
+   "t": "q6",
+   "q": {
+    "en": "Labour quarters on a farm get:",
+    "ms": "Rumah pekerja di ladang mendapat:"
+   },
+   "o": [
+    "10%",
+    "20%",
+    "50%",
+    "100%"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Welfare or living accommodation: 20% for five years.",
+    "ms": "Kebajikan atau kediaman: 20% selama lima tahun."
+   }
+  },
+  {
+   "id": "q10",
+   "t": "q7",
+   "q": {
+    "en": "Labour quarters give RM17,000 a year and are sold on day 185 of the year. The seller’s allowance for that year is:",
+    "ms": "Rumah pekerja memberi RM17,000 setahun dan dijual pada hari ke-185. Elaun penjual bagi tahun itu ialah:"
+   },
+   "o": [
+    "Nil",
+    "RM8,383.56",
+    "RM8,616.44",
+    "RM17,000"
+   ],
+   "a": 2,
+   "e": {
+    "en": "17,000 × 185/365.",
+    "ms": "17,000 × 185/365."
+   }
+  }
+ ],
+ "essay": [],
+ "glossary": []
+}

@@ -17,6 +17,7 @@ The authoritative, AI-ready description (with an example) is [`content/ai-prompt
 | `subject` | yes | `{id, code, name:{en,ms}}` |
 | `id`, `title` | yes | chapter id, `{en,ms}` |
 | `num` | no | ordering; chapters without it sort last |
+| `no` | no | the number shown when it is not `num`, e.g. `"2B"` with `"num": 2.5` |
 | `standard` | no | label shown on Home (e.g. `MFRS 140`) |
 | `outcomes` | no | `{en:[..], ms:[..]}` |
 | `sections` | yes | notes (see below) |

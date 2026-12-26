@@ -29,6 +29,8 @@ function fillLang(x) { // a field with only "en" or only "ms" is shown in both l
     Object.values(x).forEach(fillLang);
   }
 }
+// the number shown: "no" (e.g. "2B") when a chapter has one; "num" only sorts
+function chNo(ch) { return esc(ch.no || ch.num); }
 function normalize(ch, subj, builtin) {
   fillLang(ch);
   ch.uid = subj.id + '.' + ch.id; ch.subj = subj; ch.builtin = builtin;
@@ -89,6 +91,7 @@ function validate(o) {
   if (!ID_RE.test(o.id || '')) err('id', 'lowercase letters, digits, hyphen; 1–24 chars (e.g. "ch6")');
   bi(o.title, 'title');
   if (o.num !== undefined && typeof o.num !== 'number') err('num', 'must be a number');
+  if (o.no !== undefined && (typeof o.no !== 'string' || o.no.length > 6)) err('no', 'short text, e.g. "2B"');
   if (!Array.isArray(o.sections) || !o.sections.length) err('sections', 'required: non-empty array');
   const secIds = new Set();
   (o.sections || []).forEach((s, i) => {
@@ -251,7 +254,7 @@ function chapterHeader(c) {
   const ac = accent(c.subj), cur = ROUTE === 'exam' ? 'quiz' : ROUTE;
   const tabs = [['home', '🏠', 'Overview', 'Ringkasan'], ['notes', '📘', 'Notes', 'Nota'], ['cards', '🃏', 'Cards', 'Kad'], ['quiz', '✅', 'Quiz', 'Kuiz'], ['tools', '🧰', 'Tools', 'Alat']];
   h.innerHTML = `<div class="mb-5">
-    <div class="mb-2 flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400"><span class="h-2.5 w-2.5 rounded-full" style="background:${ac}"></span><a class="no-underline !text-slate-500 hover:underline dark:!text-slate-400" href="#/subject/${esc(c.subj.id)}">${esc(c.subj.code)}</a><span>›</span><span class="truncate">${c.num < 999 ? 'Ch ' + c.num + ' · ' : ''}${esc(S.lang === 'ms' ? c.title.ms : c.title.en)}</span></div>
+    <div class="mb-2 flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400"><span class="h-2.5 w-2.5 rounded-full" style="background:${ac}"></span><a class="no-underline !text-slate-500 hover:underline dark:!text-slate-400" href="#/subject/${esc(c.subj.id)}">${esc(c.subj.code)}</a><span>›</span><span class="truncate">${c.num < 999 ? 'Ch ' + chNo(c) + ' · ' : ''}${esc(S.lang === 'ms' ? c.title.ms : c.title.en)}</span></div>
     <div class="tabs">${tabs.map(t => `<a class="tab ${cur === t[0] ? 'on' : ''}" href="#/${t[0]}"><span>${t[1]}</span>${S.lang === 'ms' ? t[3] : S.lang === 'en' ? t[2] : t[3] + ' · ' + t[2]}</a>`).join('')}</div></div>`;
 }
 function renderCrumb(c, p) {
@@ -259,7 +262,7 @@ function renderCrumb(c, p) {
   let t = 'Dashboard';
   if (ROUTE === 'subject') { const sj = LIB.subjects.find(x => x.id === (p && p[1])) || curSubject(); t = sj ? `${esc(sj.code)} · ${esc(subjName(sj))}` : t; }
   else if (ROUTE === 'lib') t = '📚 ' + u('lib');
-  else if (c) t = `${esc(c.subj.code)} › ${c.num < 999 ? 'Ch ' + c.num + ' · ' : ''}${esc(S.lang === 'ms' ? c.title.ms : c.title.en)}`;
+  else if (c) t = `${esc(c.subj.code)} › ${c.num < 999 ? 'Ch ' + chNo(c) + ' · ' : ''}${esc(S.lang === 'ms' ? c.title.ms : c.title.en)}`;
   el.innerHTML = t;
 }
 function renderSidebar(c) {
@@ -267,7 +270,7 @@ function renderSidebar(c) {
   const cur = curSubject(), onSubject = ROUTE === 'subject';
   const item = (sj) => {
     const st = subjStats(sj), ac = accent(sj), open = cur && sj.id === cur.id;
-    const chs = sj.chapters.map(x => `<a href="#/home" data-ch="${esc(x.uid)}" class="nav-chap ${c && ROUTE !== 'subject' && x.uid === c.uid ? 'on' : ''}"><span class="w-9 flex-none text-[11px] font-semibold opacity-70">${x.num < 999 ? 'Ch ' + x.num : '★'}</span><span class="truncate">${esc(S.lang === 'ms' ? x.title.ms : x.title.en)}</span></a>`).join('');
+    const chs = sj.chapters.map(x => `<a href="#/home" data-ch="${esc(x.uid)}" class="nav-chap ${c && ROUTE !== 'subject' && x.uid === c.uid ? 'on' : ''}"><span class="w-9 flex-none text-[11px] font-semibold opacity-70">${x.num < 999 ? 'Ch ' + chNo(x) : '★'}</span><span class="truncate">${esc(S.lang === 'ms' ? x.title.ms : x.title.en)}</span></a>`).join('');
     return `<div class="pt-1"><a href="#/subject/${esc(sj.id)}" class="nav-link ${open && onSubject ? 'on' : ''}">
       <span class="grid h-8 w-10 flex-none place-items-center rounded-lg text-[10px] font-bold text-white" style="background:${ac}">${esc(shortOf(sj))}</span>
       <span class="min-w-0 flex-1"><span class="block truncate text-[11px] font-semibold uppercase tracking-wide text-slate-400">${esc(sj.code)}</span><span class="block truncate leading-tight">${esc(subjName(sj))}</span></span>
@@ -346,7 +349,7 @@ routes.dashboard = function (v) {
     <h1 class="mt-1 !text-white">${T('Welcome back', 'Selamat kembali')} 👋</h1>
     <p class="mt-1 max-w-xl text-slate-300">${T('Study in two languages, answer in English.', 'Belajar dwibahasa, jawab dalam English.')}</p>
     <div class="mt-5 flex flex-wrap gap-3">
-      ${cur ? `<a class="btn !bg-white !text-slate-900 hover:!bg-slate-100" href="#/home" data-ch="${esc(cur.uid)}">▶ ${T('Continue', 'Sambung')}: ${cur.num < 999 ? 'Ch ' + cur.num : esc(cur.subj.code)}</a>` : ''}
+      ${cur ? `<a class="btn !bg-white !text-slate-900 hover:!bg-slate-100" href="#/home" data-ch="${esc(cur.uid)}">▶ ${T('Continue', 'Sambung')}: ${cur.num < 999 ? 'Ch ' + chNo(cur) : esc(cur.subj.code)}</a>` : ''}
       <a class="btn ghost !text-white !ring-white/40 hover:!bg-white/10" href="#/lib">＋ ${T('Add chapter', 'Tambah chapter')}</a></div>
   </section>
 
@@ -374,7 +377,7 @@ function coursePlan(sj) {
   const as = (I.assessment || []).map(x => `<div class="row"><span>${B(x.t, 'span')}</span><b>${x.pct}%</b></div><div class="bar"><i style="width:${x.pct}%"></i></div>`).join('');
   const plan = (I.plan || []).map(w => {
     const ch = w.ch && have(w.ch);
-    const st = w.brk ? '' : ch ? `<a class="chip ${ch.uid === S.ch ? 'sel' : ''}" href="#/home" data-ch="${esc(ch.uid)}">Ch ${ch.num}</a>` : `<span class="muted"><small>${T('not added yet', 'belum ditambah')}</small></span>`;
+    const st = w.brk ? '' : ch ? `<a class="chip ${ch.uid === S.ch ? 'sel' : ''}" href="#/home" data-ch="${esc(ch.uid)}">Ch ${chNo(ch)}</a>` : `<span class="muted"><small>${T('not added yet', 'belum ditambah')}</small></span>`;
     return `<div class="plan-row ${w.brk ? 'brk' : ''}"><b class="wk">${T('Wk', 'Mgg')} ${esc(w.wk)}</b><span class="grow">${B(w.t, 'span')}</span>${st}</div>`;
   }).join('');
   return `<section class="card"><h2>📅 ${T('Course plan', 'Pelan kursus')}</h2><div class="grid gap-x-8 lg:grid-cols-2"><div>${as ? `<h3>${T('Assessment', 'Penilaian')}</h3>${as}` : ''}</div><div>${plan ? `<h3>${T('Weekly topics', 'Topik mingguan')}</h3>${plan}` : ''}</div></div></section>`;
@@ -385,7 +388,7 @@ routes.subject = function (v, a) {
   S.subj = sj.id; save();
   const ac = accent(sj), st = subjStats(sj), cs = sj.chapters;
   const chCard = (c) => { const s2 = statsOf(c); return `<div class="card !my-0 flex flex-col">
-    <div class="flex items-start gap-3"><span class="grid h-10 w-10 flex-none place-items-center rounded-xl text-sm font-bold text-white" style="background:${ac}">${c.num < 999 ? c.num : '★'}</span>
+    <div class="flex items-start gap-3"><span class="grid h-10 w-10 flex-none place-items-center rounded-xl text-sm font-bold text-white" style="background:${ac}">${c.num < 999 ? chNo(c) : '★'}</span>
       <div class="min-w-0"><p class="font-semibold leading-snug text-slate-900 dark:text-white [&>span]:block [&>span.ms]:border-l-0 [&>span.ms]:pl-0 [&>span.ms]:text-sm">${B(c.title, 'span')}</p><p class="text-xs text-slate-500">${esc(c.standard || '')}${c.standard ? ' · ' : ''}${c.sections.length} ${T('sections', 'seksyen')} · ${c.cards.length} ${T('cards', 'kad')} · ${c.quiz.length} MCQ</p></div></div>
     ${bar2(T('Notes read', 'Nota dibaca'), s2.readPct, ac)}${bar2(T('Card mastery', 'Penguasaan kad'), s2.mastery, ac)}${bar2(T('Quiz accuracy', 'Ketepatan kuiz'), s2.acc, ac)}
     <div class="mt-4 flex flex-wrap gap-2"><a class="btn sm" data-ch="${esc(c.uid)}" href="#/home">${T('Open', 'Buka')}</a><a class="btn ghost sm" data-act data-ch="${esc(c.uid)}" data-to="/notes" href="#/notes">📘 ${u('notes')}</a><a class="btn ghost sm" data-act data-ch="${esc(c.uid)}" data-to="/quiz" href="#/quiz">✅ ${u('quiz')}</a>${s2.due ? `<span class="chip warn !py-1">${s2.due} ${T('due', 'ulang')}</span>` : ''}</div></div>`; };
@@ -839,7 +842,7 @@ function removeFromLib(uid) {
 }
 routes.lib = function (v, a) {
   const sj = LIB.subjects.find(x => x.id === (a && a[0])) || curSubject();
-  const subjHtml = LIB.subjects.map(s => `<div class="card"><h2>${esc(s.code)} · ${esc(S.lang === 'ms' ? s.name.ms : s.name.en)}</h2><div class="list">${s.chapters.map(x => `<div class="item"><span class="grow"><b>${x.num < 999 ? 'Ch ' + x.num + ' · ' : ''}${esc(S.lang === 'ms' ? x.title.ms : x.title.en)}</b><small class="muted">${x.sections.length} ${T('sections', 'seksyen')} · ${x.cards.length} ${T('cards', 'kad')} · ${x.quiz.length} MCQ · ${x.essay.length} ${T('essay', 'esei')} ${x.builtin ? '' : '· ' + T('imported', 'diimport')}</small></span><button class="btn ghost sm" data-open="${esc(x.uid)}">${T('Open', 'Buka')}</button>${x.builtin ? '' : `<button class="btn ghost sm danger" data-del="${esc(x.uid)}">${T('Delete', 'Padam')}</button>`}</div>`).join('') || `<p class="muted">–</p>`}</div></div>`).join('');
+  const subjHtml = LIB.subjects.map(s => `<div class="card"><h2>${esc(s.code)} · ${esc(S.lang === 'ms' ? s.name.ms : s.name.en)}</h2><div class="list">${s.chapters.map(x => `<div class="item"><span class="grow"><b>${x.num < 999 ? 'Ch ' + chNo(x) + ' · ' : ''}${esc(S.lang === 'ms' ? x.title.ms : x.title.en)}</b><small class="muted">${x.sections.length} ${T('sections', 'seksyen')} · ${x.cards.length} ${T('cards', 'kad')} · ${x.quiz.length} MCQ · ${x.essay.length} ${T('essay', 'esei')} ${x.builtin ? '' : '· ' + T('imported', 'diimport')}</small></span><button class="btn ghost sm" data-open="${esc(x.uid)}">${T('Open', 'Buka')}</button>${x.builtin ? '' : `<button class="btn ghost sm danger" data-del="${esc(x.uid)}">${T('Delete', 'Padam')}</button>`}</div>`).join('') || `<p class="muted">–</p>`}</div></div>`).join('');
   v.innerHTML = `<h1>📚 ${u('lib')}</h1>
   ${subjHtml || `<div class="card"><p>${T('No content yet. Import a chapter file below.', 'Belum ada kandungan. Import fail chapter di bawah.')}</p></div>`}
 

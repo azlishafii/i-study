@@ -8,7 +8,8 @@
   }
  },
  "id": "ch2b",
- "num": 3,
+ "num": 2.5,
+ "no": "2B",
  "title": {
   "en": "Agriculture Allowance",
   "ms": "Elaun Pertanian"
@@ -323,8 +324,8 @@
     },
     {
      "k": "note",
-     "en": "PR 1/2016 paras 7.1–7.2: the transmitter gets allowances apportioned on a time basis from the start of the basis period to the date of transfer, but none if the asset was not in use for its business within one month before the transfer (or such further period the DG allows). The recipient gets only the other part of the apportioned allowance, in the YA of the basis period in which the transfer took place and later YAs, if it uses the farm (or an adjacent/nearby building) in its own business; the price it paid is disregarded. Apportionment works only when the transfer date falls in the same YA for both parties; if it falls in different YAs, only the transmitter claims, and the remaining balance is disregarded and cannot be claimed by anyone. This explains why the lecturer’s answer shows different buyer figures for different year-ends.",
-     "ms": "PR 1/2016 para 7.1–7.2: pemindah mendapat elaun diagihkan mengikut masa dari awal tempoh asas hingga tarikh pindah, tetapi tiada jika aset tidak digunakan untuk perniagaannya dalam sebulan sebelum pindah (atau tempoh lanjut yang dibenarkan KP). Penerima hanya mendapat bahagian lain elaun agihan, dalam YA tempoh asas pemindahan berlaku dan YA seterusnya, jika ia menggunakan ladang (atau bangunan bersebelahan/berhampiran) dalam perniagaannya; harga yang dibayar diketepikan. Pengagihan hanya berfungsi apabila tarikh pindah jatuh dalam YA yang sama bagi kedua-dua pihak; jika jatuh dalam YA berbeza, hanya pemindah menuntut, dan baki diketepikan dan tidak boleh dituntut sesiapa. Ini menerangkan kenapa jawapan pensyarah menunjukkan angka pembeli berbeza bagi akhir tahun berbeza."
+     "en": "PR 1/2016 paras 7.1–7.2: the transmitter gets allowances apportioned on a time basis from the start of the basis period to the date of transfer, but none if the asset was not in use for its business within one month before the transfer (or such further period the DG allows). The recipient gets only the other part of the apportioned allowance, in the YA of the basis period in which the transfer took place and later YAs, if it uses the farm (or an adjacent/nearby building) in its own business; the price it paid is disregarded. Apportionment works only when the transfer date falls in the same YA for both parties; if it falls in different YAs, only the transmitter claims, and the remaining balance is disregarded and cannot be claimed by anyone; a buyer whose purchase falls in the next YA then starts with a full year’s allowance in that YA (Example 15). This explains why the lecturer’s answer shows different buyer figures for different year-ends.",
+     "ms": "PR 1/2016 para 7.1–7.2: pemindah mendapat elaun diagihkan mengikut masa dari awal tempoh asas hingga tarikh pindah, tetapi tiada jika aset tidak digunakan untuk perniagaannya dalam sebulan sebelum pindah (atau tempoh lanjut yang dibenarkan KP). Penerima hanya mendapat bahagian lain elaun agihan, dalam YA tempoh asas pemindahan berlaku dan YA seterusnya, jika ia menggunakan ladang (atau bangunan bersebelahan/berhampiran) dalam perniagaannya; harga yang dibayar diketepikan. Pengagihan hanya berfungsi apabila tarikh pindah jatuh dalam YA yang sama bagi kedua-dua pihak; jika jatuh dalam YA berbeza, hanya pemindah menuntut, dan baki diketepikan dan tidak boleh dituntut sesiapa; pembeli yang pembeliannya jatuh dalam YA berikutnya bermula dengan elaun setahun penuh dalam YA itu (Contoh 15). Ini menerangkan kenapa jawapan pensyarah menunjukkan angka pembeli berbeza bagi akhir tahun berbeza."
     }
    ]
   },
@@ -6162,8 +6163,8 @@
     },
     {
      "k": "note",
-     "en": "Star Farm (year end 31 January): the office bought 30.4.2025 falls in its BP 1.2.2025–31.1.2026 (YA2026), a different YA from Dusun’s YA2025, so the balance is disregarded: nil up to YA2026. The plantation bought 28.2.2026 falls in its YA2027, beyond the question.",
-     "ms": "Star Farm (akhir tahun 31 Januari): pejabat dibeli 30.4.2025 jatuh dalam TP 1.2.2025–31.1.2026 (YA2026), YA berbeza daripada YA2025 Dusun, jadi baki diabaikan: tiada hingga YA2026. Ladang dibeli 28.2.2026 jatuh dalam YA2027, di luar soalan."
+     "en": "Star Farm (year end 31 January): the office bought 30.4.2025 falls in its BP 1.2.2025–31.1.2026 (YA2026), a different YA from Dusun’s YA2025, so the balance of YA2025 is disregarded. Star Farm starts with a full year in YA2026: 120,000 × 10% = RM12,000 (PR 1/2016 Example 15). The plantation bought 28.2.2026 falls in its YA2027, beyond the question.",
+     "ms": "Star Farm (akhir tahun 31 Januari): pejabat dibeli 30.4.2025 jatuh dalam TP 1.2.2025–31.1.2026 (YA2026), YA berbeza daripada YA2025 Dusun, jadi baki YA2025 diabaikan. Star Farm bermula dengan setahun penuh dalam YA2026: 120,000 × 10% = RM12,000 (PR 1/2016 Contoh 15). Ladang dibeli 28.2.2026 jatuh dalam YA2027, di luar soalan."
     },
     {
      "k": "note",
