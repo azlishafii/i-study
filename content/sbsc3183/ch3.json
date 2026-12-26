@@ -364,8 +364,8 @@
     },
     {
      "k": "tip",
-     "en": "Eco Furniture (lecturer’s answer as given; my corrected figure is RM3,921,504 in Worked Examples): adjusted income RM15,540,600 − capital allowance b/f 25,000 − current 120,000 = statutory business income 15,395,600; − losses b/f 20,000 = 15,375,600; + interest 795,000 (dividend exempt) = aggregate income 16,170,600; − donation 15,000 = chargeable income 16,155,600; tax at 24% = RM3,877,344.",
-     "ms": "Eco Furniture (jawapan pensyarah seperti diberi; angka betul saya RM3,921,504 dalam Contoh Kerja): pendapatan diselaraskan RM15,540,600 − elaun modal b/h 25,000 − semasa 120,000 = pendapatan berkanun perniagaan 15,395,600; − kerugian b/h 20,000 = 15,375,600; + faedah 795,000 (dividen dikecualikan) = pendapatan agregat 16,170,600; − derma 15,000 = pendapatan bercukai 16,155,600; cukai pada 24% = RM3,877,344."
+     "en": "Eco Furniture (lecturer’s answer as given; my corrected figure is RM3,921,504 in Worked Examples): adjusted income RM15,540,600 − capital allowance b/f 25,000 − current 120,000 = statutory business income 15,395,600; − losses b/f 20,000 = 15,375,600; + interest 795,000 (dividend exempt) = aggregate income 16,170,600; − donation 15,000 = chargeable income 16,155,600; tax at 24% = RM3,877,344 (16,155,600 × 24%).",
+     "ms": "Eco Furniture (jawapan pensyarah seperti diberi; angka betul saya RM3,921,504 dalam Contoh Kerja): pendapatan diselaraskan RM15,540,600 − elaun modal b/h 25,000 − semasa 120,000 = pendapatan berkanun perniagaan 15,395,600; − kerugian b/h 20,000 = 15,375,600; + faedah 795,000 (dividen dikecualikan) = pendapatan agregat 16,170,600; − derma 15,000 = pendapatan bercukai 16,155,600; cukai pada 24% = RM3,877,344 (16,155,600 × 24%)."
     }
    ]
   },
@@ -1268,8 +1268,8 @@
     },
     {
      "k": "tip",
-     "en": "Chargeable income RM2,000,000: large company 24% = RM480,000. SME: 150,000 × 15% = 22,500; 450,000 × 17% = 76,500; 1,400,000 × 24% = 336,000; total RM435,000 (lecturer’s Health Best answer).",
-     "ms": "Pendapatan bercukai RM2,000,000: syarikat besar 24% = RM480,000. PKS: 150,000 × 15% = 22,500; 450,000 × 17% = 76,500; 1,400,000 × 24% = 336,000; jumlah RM435,000 (jawapan Health Best pensyarah)."
+     "en": "Chargeable income RM2,000,000: large company 24% = RM480,000 (2,000,000 × 24%). SME: 150,000 × 15% = 22,500; 450,000 × 17% = 76,500; 1,400,000 × 24% = 336,000; total RM435,000 (22,500 + 76,500 + 336,000) (lecturer’s Health Best answer).",
+     "ms": "Pendapatan bercukai RM2,000,000: syarikat besar 24% = RM480,000 (2,000,000 × 24%). PKS: 150,000 × 15% = 22,500; 450,000 × 17% = 76,500; 1,400,000 × 24% = 336,000; jumlah RM435,000 (22,500 + 76,500 + 336,000) (jawapan Health Best pensyarah)."
     }
    ]
   },
@@ -2145,6 +2145,384 @@
      "ms": "Tiada jawapan pensyarah: ini jawapan saya. Unit: penyata dalam RM’000 dan nota dalam RM, seperti dicetak. Angka tidak sepadan di dua tempat (keraian 190 dalam penyata berbanding 340,000 dalam nota; pendapatan lain 430 berbanding 238,500 dalam nota), jadi saya guna jumlah nota untuk layanan dan baki tidak dijelaskan tidak dilaraskan."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (total)"
+        ],
+        "ms": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (jumlah)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "1 · Profit before tax",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "1 · Keuntungan sebelum cukai",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: NON-ALLOWABLE EXPENSES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: SPECIAL / FURTHER DEDUCTION (S34)",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ALLOWABLE EXPENSES: NO ADJUSTMENT",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "PERBELANJAAN DIBENARKAN: TIADA PELARASAN",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "2 · ADJUSTED INCOME",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2 · PENDAPATAN DISELARASKAN",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "ADD: BALANCING CHARGES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: CAJ IMBANGAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: CAPITAL ALLOWANCE",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: ELAUN MODAL",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "3 · STATUTORY INCOME (BUSINESS)",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: PREVIOUS YEARS’ BUSINESS LOSSES",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: KERUGIAN PERNIAGAAN TAHUN LEPAS",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: STATUTORY INCOME FROM OTHER SOURCES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PENDAPATAN BERKANUN DARIPADA SUMBER LAIN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "4 · AGGREGATE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "4 · PENDAPATAN AGREGAT",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: APPROVED DONATIONS",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: DERMA DILULUSKAN",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "TOTAL / CHARGEABLE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "JUMLAH / PENDAPATAN BERCUKAI",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Tax at 24%",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Cukai pada 24%",
+          "",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Answer: tax computation",
+        "ms": "Jawapan: pengiraan cukai"
+       }
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -2345,13 +2723,13 @@
       },
       {
        "en": [
-        "Entertainment: 50% of (280,000 customers + 60,000 allowances to marketing staff)",
+        "Entertainment: 50% of (280,000 customers + 60,000 allowances to marketing staff)\n((280,000 + 60,000) × 50%)",
         "170,000",
         "",
         "s39(1)(l) disallows 50%, including sums paid to employees for entertainment. Ref: PR 4/2015 para 8, p. 8 (employees: para 7.1, p. 4)."
        ],
        "ms": [
-        "Keraian: 50% daripada (280,000 pelanggan + 60,000 elaun kakitangan pemasaran)",
+        "Keraian: 50% daripada (280,000 pelanggan + 60,000 elaun kakitangan pemasaran)\n((280,000 + 60,000) × 50%)",
         "170,000",
         "",
         "s39(1)(l) menolak 50%, termasuk sumber dibayar kepada pekerja untuk keraian. Rujukan: PR 4/2015 para 8, m/s 8 (pekerja: para 7.1, m/s 4)."
@@ -2387,13 +2765,13 @@
       },
       {
        "en": [
-        "Lease: motor car 1, 30,000",
+        "Lease: motor car 1, 30,000\n(30,000 − (50,000 − 50,000))",
         "30,000",
         "",
         "Cost 312,000 is above RM150,000, so the cumulative limit is RM50,000 over the lease (s39(1)(k)). Payments up to 30 June 2025 (60,000) already exceed it, so the whole 30,000 is disallowed. Ref: ITA s39(1)(k) (no PR in the folder)."
        ],
        "ms": [
-        "Sewa: kereta 1, 30,000",
+        "Sewa: kereta 1, 30,000\n(30,000 − (50,000 − 50,000))",
         "30,000",
         "",
         "Kos 312,000 melebihi RM150,000, jadi had kumulatif ialah RM50,000 sepanjang pajakan (s39(1)(k)). Bayaran hingga 30 Jun 2025 (60,000) sudah melebihinya, jadi keseluruhan 30,000 ditolak. Rujukan: ITA s39(1)(k) (tiada PR dalam folder)."
@@ -2401,13 +2779,13 @@
       },
       {
        "en": [
-        "Lease: motor car 2, 80,000",
+        "Lease: motor car 2, 80,000\n(80,000 − (50,000 − 40,000))",
         "70,000",
         "",
         "Cost when new 110,000. Not stated as brand new, so the cumulative limit is RM50,000 (s39(1)(k)). 40,000 was allowed before, so only 10,000 is allowed this year and 70,000 is added back. If the car was brand new the limit would be RM100,000 and the add-back 20,000: confirm. Ref: ITA s39(1)(k) (no PR in the folder)."
        ],
        "ms": [
-        "Sewa: kereta 2, 80,000",
+        "Sewa: kereta 2, 80,000\n(80,000 − (50,000 − 40,000))",
         "70,000",
         "",
         "Kos baharu 110,000. Tidak dinyatakan baharu, jadi had kumulatif ialah RM50,000 (s39(1)(k)). 40,000 telah dibenarkan sebelum ini, jadi hanya 10,000 dibenarkan tahun ini dan 70,000 ditambah balik. Jika kereta baharu, had ialah RM100,000 dan tambah balik 20,000: sahkan. Rujukan: ITA s39(1)(k) (tiada PR dalam folder)."
@@ -2457,13 +2835,13 @@
       },
       {
        "en": [
-        "Bad debts: advances to customer 30,000 and supplier 56,000 written off",
+        "Bad debts: advances to customer 30,000 and supplier 56,000 written off\n(30,000 + 56,000)",
         "86,000",
         "",
         "Advances are not trade debts that were taxed earlier: not allowable. Ref: PR 4/2019 para 5.3.4, p. 8 and para 7.2, p. 14."
        ],
        "ms": [
-        "Hutang lapuk: pendahuluan kepada pelanggan 30,000 dan pembekal 56,000",
+        "Hutang lapuk: pendahuluan kepada pelanggan 30,000 dan pembekal 56,000\n(30,000 + 56,000)",
         "86,000",
         "",
         "Pendahuluan bukan hutang dagangan yang dicukai terdahulu: tidak dibenarkan. Rujukan: PR 4/2019 para 5.3.4, m/s 8 dan para 7.2, m/s 14."
@@ -2485,13 +2863,13 @@
       },
       {
        "en": [
-        "Library contribution 102,000: excess over the RM100,000 limit",
+        "Library contribution 102,000: excess over the RM100,000 limit\n(102,000 − 100,000)",
         "2,000",
         "",
         "Deductible up to RM100,000 (s34(6)(g)); only the excess 2,000 is added back. Assumes the library is open to the public. Ref: ITA s33(1) (no PR in the folder)."
        ],
        "ms": [
-        "Sumbangan perpustakaan 102,000: lebihan atas had RM100,000",
+        "Sumbangan perpustakaan 102,000: lebihan atas had RM100,000\n(102,000 − 100,000)",
         "2,000",
         "",
         "Boleh ditolak sehingga RM100,000 (s34(6)(g)); hanya lebihan 2,000 ditambah balik. Andaian perpustakaan terbuka kepada orang awam. Rujukan: ITA s33(1) (tiada PR dalam folder)."
@@ -2584,18 +2962,22 @@
       {
        "en": [
         "Total",
-        "837,800",
-        "663,386",
+        "837,800\n(1,800 + 15,000 + 124,000 + 170,000 + 30,000 + 70,000 + 35,000 + 88,000 + 86,000 + 145,000 + 2,000 + 9,000 + 62,000)",
+        "663,386\n(92,000 + 124,500 + 22,000 + 168,886 + 56,000 + 200,000)",
         ""
        ],
        "ms": [
         "Jumlah",
-        "837,800",
-        "663,386",
+        "837,800\n(1,800 + 15,000 + 124,000 + 170,000 + 30,000 + 70,000 + 35,000 + 88,000 + 86,000 + 145,000 + 2,000 + 9,000 + 62,000)",
+        "663,386\n(92,000 + 124,500 + 22,000 + 168,886 + 56,000 + 200,000)",
         ""
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Working: treatment of each item",
+      "ms": "Kiraan sokongan: layanan setiap butiran"
+     }
     },
     {
      "k": "table",
@@ -2630,13 +3012,13 @@
       },
       {
        "en": [
-        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS\n(92,000 + 124,500 + 22,000 + 200,000)",
         "",
         "",
         "(438,500)"
        ],
        "ms": [
-        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN\n(92,000 + 124,500 + 22,000 + 200,000)",
         "",
         "",
         "(438,500)"
@@ -2700,13 +3082,13 @@
       },
       {
        "en": [
-        "ADD: NON-ALLOWABLE EXPENSES",
+        "ADD: NON-ALLOWABLE EXPENSES\n(1,800 + 15,000 + 124,000 + 170,000 + 30,000 + 70,000 + 35,000 + 88,000 + 86,000 + 145,000 + 2,000 + 9,000 + 62,000)",
         "",
         "",
         "837,800"
        ],
        "ms": [
-        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN\n(1,800 + 15,000 + 124,000 + 170,000 + 30,000 + 70,000 + 35,000 + 88,000 + 86,000 + 145,000 + 2,000 + 9,000 + 62,000)",
         "",
         "",
         "837,800"
@@ -2756,13 +3138,13 @@
       },
       {
        "en": [
-        "Entertainment: 50% of (280,000 customers + 60,000 allowances to marketing staff)",
+        "Entertainment: 50% of (280,000 customers + 60,000 allowances to marketing staff)\n((280,000 + 60,000) × 50%)",
         "170,000",
         "",
         ""
        ],
        "ms": [
-        "Keraian: 50% daripada (280,000 pelanggan + 60,000 elaun kakitangan pemasaran)",
+        "Keraian: 50% daripada (280,000 pelanggan + 60,000 elaun kakitangan pemasaran)\n((280,000 + 60,000) × 50%)",
         "170,000",
         "",
         ""
@@ -2770,13 +3152,13 @@
       },
       {
        "en": [
-        "Lease: motor car 1, 30,000",
+        "Lease: motor car 1, 30,000\n(30,000 − (50,000 − 50,000))",
         "30,000",
         "",
         ""
        ],
        "ms": [
-        "Sewa: kereta 1, 30,000",
+        "Sewa: kereta 1, 30,000\n(30,000 − (50,000 − 50,000))",
         "30,000",
         "",
         ""
@@ -2784,13 +3166,13 @@
       },
       {
        "en": [
-        "Lease: motor car 2, 80,000",
+        "Lease: motor car 2, 80,000\n(80,000 − (50,000 − 40,000))",
         "70,000",
         "",
         ""
        ],
        "ms": [
-        "Sewa: kereta 2, 80,000",
+        "Sewa: kereta 2, 80,000\n(80,000 − (50,000 − 40,000))",
         "70,000",
         "",
         ""
@@ -2826,13 +3208,13 @@
       },
       {
        "en": [
-        "Bad debts: advances to customer 30,000 and supplier 56,000 written off",
+        "Bad debts: advances to customer 30,000 and supplier 56,000 written off\n(30,000 + 56,000)",
         "86,000",
         "",
         ""
        ],
        "ms": [
-        "Hutang lapuk: pendahuluan kepada pelanggan 30,000 dan pembekal 56,000",
+        "Hutang lapuk: pendahuluan kepada pelanggan 30,000 dan pembekal 56,000\n(30,000 + 56,000)",
         "86,000",
         "",
         ""
@@ -2854,13 +3236,13 @@
       },
       {
        "en": [
-        "Library contribution 102,000: excess over the RM100,000 limit",
+        "Library contribution 102,000: excess over the RM100,000 limit\n(102,000 − 100,000)",
         "2,000",
         "",
         ""
        ],
        "ms": [
-        "Sumbangan perpustakaan 102,000: lebihan atas had RM100,000",
+        "Sumbangan perpustakaan 102,000: lebihan atas had RM100,000\n(102,000 − 100,000)",
         "2,000",
         "",
         ""
@@ -2896,13 +3278,13 @@
       },
       {
        "en": [
-        "LESS: SPECIAL / FURTHER DEDUCTION (S34)",
+        "LESS: SPECIAL / FURTHER DEDUCTION (S34)\n(168,886 + 56,000)",
         "",
         "",
         "(224,886)"
        ],
        "ms": [
-        "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)",
+        "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)\n(168,886 + 56,000)",
         "",
         "",
         "(224,886)"
@@ -3106,13 +3488,13 @@
       },
       {
        "en": [
-        "2 · ADJUSTED INCOME",
+        "2 · ADJUSTED INCOME\n(215,161,000 − 438,500 + 837,800 − 224,886)",
         "837,800",
         "663,386",
         "215,335,414"
        ],
        "ms": [
-        "2 · PENDAPATAN DISELARASKAN",
+        "2 · PENDAPATAN DISELARASKAN\n(215,161,000 − 438,500 + 837,800 − 224,886)",
         "837,800",
         "663,386",
         "215,335,414"
@@ -3176,13 +3558,13 @@
       },
       {
        "en": [
-        "3 · STATUTORY INCOME (BUSINESS)",
+        "3 · STATUTORY INCOME (BUSINESS)\n(215,335,414 + 45,000 − 80,000)",
         "",
         "",
         "215,300,414"
        ],
        "ms": [
-        "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+        "3 · PENDAPATAN BERKANUN (PERNIAGAAN)\n(215,335,414 + 45,000 − 80,000)",
         "",
         "",
         "215,300,414"
@@ -3246,13 +3628,13 @@
       },
       {
        "en": [
-        "4 · AGGREGATE INCOME",
+        "4 · AGGREGATE INCOME\n(215,300,414 − 580,000 + 124,500)",
         "",
         "",
         "214,844,914"
        ],
        "ms": [
-        "4 · PENDAPATAN AGREGAT",
+        "4 · PENDAPATAN AGREGAT\n(215,300,414 − 580,000 + 124,500)",
         "",
         "",
         "214,844,914"
@@ -3302,13 +3684,13 @@
       },
       {
        "en": [
-        "Donation: Majlis Bandaraya Iskandar Puteri (below the 10% limit of 21,484,491)",
+        "Donation: Majlis Bandaraya Iskandar Puteri (below the 10% limit of 21,484,491 (214,844,914 × 10%))",
         "",
         "145,000",
         ""
        ],
        "ms": [
-        "Derma: Majlis Bandaraya Iskandar Puteri (di bawah had 10% iaitu 21,484,491)",
+        "Derma: Majlis Bandaraya Iskandar Puteri (di bawah had 10% iaitu 21,484,491 (214,844,914 × 10%))",
         "",
         "145,000",
         ""
@@ -3330,13 +3712,13 @@
       },
       {
        "en": [
-        "TOTAL / CHARGEABLE INCOME",
+        "TOTAL / CHARGEABLE INCOME\n(214,844,914 − 145,000)",
         "",
         "",
         "214,699,914"
        ],
        "ms": [
-        "JUMLAH / PENDAPATAN BERCUKAI",
+        "JUMLAH / PENDAPATAN BERCUKAI\n(214,844,914 − 145,000)",
         "",
         "",
         "214,699,914"
@@ -3344,19 +3726,23 @@
       },
       {
        "en": [
-        "Tax at 24% (paid-up capital RM5 million, not SME)",
+        "Tax at 24% (paid-up capital RM5 million, not SME)\n(214,699,914 × 24%)",
         "",
         "",
         "RM51,527,979.36"
        ],
        "ms": [
-        "Cukai pada 24% (modal berbayar RM5 juta, bukan PKS)",
+        "Cukai pada 24% (modal berbayar RM5 juta, bukan PKS)\n(214,699,914 × 24%)",
         "",
         "",
         "RM51,527,979.36"
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Answer: tax computation",
+      "ms": "Jawapan: pengiraan cukai"
+     }
     },
     {
      "k": "note",
@@ -4397,6 +4783,547 @@
      "ms": "Lembaran pensyarah menyenaraikan setiap item tetapi berhenti pada ‘Tax payable’ tanpa jumlah. Saya lengkapkan dan betulkan mengikut PR. Pembetulan pada lembaran: arah terimaan tanda dagangan, pas cuti tempatan, arah untung lori, peruntukan penyelenggaraan 544,000, sewa awal 21,000, kajian pasaran (bukan R&D), masa faedah Affin, dan kadar 24%."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "New factory",
+         "Lorry",
+         "Computer"
+        ],
+        "ms": [
+         "Butiran",
+         "Kilang baharu",
+         "Lori",
+         "Komputer"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Qualifying cost",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kos layak",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2024: allowance",
+          "",
+          "(XX)",
+          ""
+         ],
+         "ms": [
+          "YA2024: elaun",
+          "",
+          "(XX)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2025: allowance",
+          "",
+          "(XX)",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2025: elaun",
+          "",
+          "(XX)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: initial allowance 10%",
+          "(XX)",
+          "",
+          ""
+         ],
+         "ms": [
+          "YA2026: elaun permulaan 10%",
+          "(XX)",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2026: annual allowance 3%",
+          "(XX)",
+          "",
+          ""
+         ],
+         "ms": [
+          "YA2026: elaun tahunan 3%",
+          "(XX)",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Residual expenditure",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Baki perbelanjaan",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Sale proceeds",
+          "",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Hasil jualan",
+          "",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Balancing charge",
+          "",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Caj imbangan",
+          "",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Capital allowance workings",
+        "ms": "Pengiraan elaun modal"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (total)"
+        ],
+        "ms": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (jumlah)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "1 · Profit before tax",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "1 · Keuntungan sebelum cukai",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: NON-ALLOWABLE EXPENSES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: DOUBLE DEDUCTION",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: POTONGAN BERGANDA",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: SPECIAL / FURTHER DEDUCTION (S34)",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ALLOWABLE EXPENSES: NO ADJUSTMENT",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "PERBELANJAAN DIBENARKAN: TIADA PELARASAN",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "2 · ADJUSTED INCOME",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2 · PENDAPATAN DISELARASKAN",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "ADD: BALANCING CHARGES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: CAJ IMBANGAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: CAPITAL ALLOWANCE",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: ELAUN MODAL",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "3 · STATUTORY INCOME (BUSINESS)",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: PREVIOUS YEARS’ BUSINESS LOSSES",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: KERUGIAN PERNIAGAAN TAHUN LEPAS",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: STATUTORY INCOME FROM OTHER SOURCES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PENDAPATAN BERKANUN DARIPADA SUMBER LAIN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "4 · AGGREGATE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "4 · PENDAPATAN AGREGAT",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: APPROVED DONATIONS",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: DERMA DILULUSKAN",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "TOTAL / CHARGEABLE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "JUMLAH / PENDAPATAN BERCUKAI",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Tax at 24%",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Cukai pada 24%",
+          "",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Answer: tax computation",
+        "ms": "Jawapan: pengiraan cukai"
+       }
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -4415,13 +5342,13 @@
      "rows": [
       {
        "en": [
-        "Other income: interest 13,000, rental 90,000, dividend 56,000",
+        "Other income: interest 13,000, rental 90,000, dividend 56,000\n(13,000 + 90,000 + 56,000)",
         "",
         "159,000",
         "Not business income: dealt with as other income below. Ref: ITA s4(c) (no PR in the folder)."
        ],
        "ms": [
-        "Pendapatan lain: faedah 13,000, sewa 90,000, dividen 56,000",
+        "Pendapatan lain: faedah 13,000, sewa 90,000, dividen 56,000\n(13,000 + 90,000 + 56,000)",
         "",
         "159,000",
         "Bukan pendapatan perniagaan: dikendalikan sebagai pendapatan lain di bawah. Rujukan: ITA s4(c) (tiada PR dalam folder)."
@@ -4457,13 +5384,13 @@
       },
       {
        "en": [
-        "Travel: marketing director, 4 days (3,000)",
+        "Travel: marketing director, 4 days (3,000)\n((300 + 150) × 4)",
         "",
         "1,800",
         "Further deduction capped at (300 + 150) × 4 days = 1,800). Ref: PR 1/2013 para 6.2.1(e), p. 8."
        ],
        "ms": [
-        "Perjalanan: pengarah pemasaran, 4 hari (3,000)",
+        "Perjalanan: pengarah pemasaran, 4 hari (3,000)\n((300 + 150) × 4)",
         "",
         "1,800",
         "Potongan tambahan had (300 + 150) × 4 hari = 1,800). Rujukan: PR 1/2013 para 6.2.1(e), m/s 8."
@@ -4471,13 +5398,13 @@
       },
       {
        "en": [
-        "Travel: marketing manager, 4 days (2,500)",
+        "Travel: marketing manager, 4 days (2,500)\n((300 + 150) × 4)",
         "",
         "1,800",
         "Further deduction, same cap as the director: (300 + 150) × 4 days = 1,800. Ref: PR 1/2013 para 6.2.1(e), p. 8."
        ],
        "ms": [
-        "Perjalanan: pengurus pemasaran, 4 hari (2,500)",
+        "Perjalanan: pengurus pemasaran, 4 hari (2,500)\n((300 + 150) × 4)",
         "",
         "1,800",
         "Potongan tambahan, had sama seperti pengarah: (300 + 150) × 4 hari = 1,800. Rujukan: PR 1/2013 para 6.2.1(e), m/s 8."
@@ -4583,13 +5510,13 @@
       },
       {
        "en": [
-        "Maintenance provision: 0.8% × 68,000,000",
+        "Maintenance provision: 0.8% × 68,000,000\n(68,000,000 × 0.8%)",
         "544,000",
         "",
         "General provision, not incurred. The sheet says 554,000, an arithmetic slip. Ref: ITA s33(1): must be incurred (no PR in the folder)."
        ],
        "ms": [
-        "Peruntukan penyelenggaraan: 0.8% × 68,000,000",
+        "Peruntukan penyelenggaraan: 0.8% × 68,000,000\n(68,000,000 × 0.8%)",
         "544,000",
         "",
         "Peruntukan am, tidak ditanggung. Lembaran tulis 554,000, silap aritmetik. Rujukan: ITA s33(1): mesti ditanggung (tiada PR dalam folder)."
@@ -4611,13 +5538,13 @@
       },
       {
        "en": [
-        "Rental paid in advance (1.5.2026 to 31.8.2027, 24,000)",
+        "Rental paid in advance (1.5.2026 to 31.8.2027, 24,000)\n(24,000 × 14/16)",
         "21,000",
         "",
         "16 months, 1,500 a month: 2 months belong to this year, 14 months (21,000) to later years. The sheet's 12,000 is wrong. Ref: ITA s33(1): time apportionment (no PR in the folder)."
        ],
        "ms": [
-        "Sewa dibayar awal (1.5.2026 hingga 31.8.2027, 24,000)",
+        "Sewa dibayar awal (1.5.2026 hingga 31.8.2027, 24,000)\n(24,000 × 14/16)",
         "21,000",
         "",
         "16 bulan, 1,500 sebulan: 2 bulan milik tahun ini, 14 bulan (21,000) tahun kemudian. 12,000 dalam lembaran salah. Rujukan: ITA s33(1): pembahagian mengikut masa (tiada PR dalam folder)."
@@ -4821,13 +5748,13 @@
       },
       {
        "en": [
-        "Contribution: public library 210,000",
+        "Contribution: public library 210,000\n(210,000 − 100,000)",
         "110,000",
         "",
         "Allowed up to RM100,000 (s34(6)(g)); excess 110,000 disallowed. Ref: ITA s34(6)(g) (no PR in the folder)."
        ],
        "ms": [
-        "Sumbangan: perpustakaan awam 210,000",
+        "Sumbangan: perpustakaan awam 210,000\n(210,000 − 100,000)",
         "110,000",
         "",
         "Dibenarkan sehingga RM100,000 (s34(6)(g)); lebihan 110,000 ditolak. Rujukan: ITA s34(6)(g) (tiada PR dalam folder)."
@@ -4920,23 +5847,162 @@
       {
        "en": [
         "Total",
-        "2,319,700",
-        "2,229,400",
+        "2,319,700\n(107,000 + 92,000 + 18,000 + 544,000 + 21,000 + 256,000 + 1,300 + 2,400 + 150,000 + 50,000 + 220,000 + 110,000 + 140,000 + 130,000 + 23,000 + 45,000 + 410,000)",
+        "2,229,400\n(159,000 + 1,500,000 + 1,800 + 1,800 + 26,000 + 40,000 + 90,000 + 280,000 + 5,800 + 35,000 + 75,000 + 15,000)",
         ""
        ],
        "ms": [
         "Jumlah",
-        "2,319,700",
-        "2,229,400",
+        "2,319,700\n(107,000 + 92,000 + 18,000 + 544,000 + 21,000 + 256,000 + 1,300 + 2,400 + 150,000 + 50,000 + 220,000 + 110,000 + 140,000 + 130,000 + 23,000 + 45,000 + 410,000)",
+        "2,229,400\n(159,000 + 1,500,000 + 1,800 + 1,800 + 26,000 + 40,000 + 90,000 + 280,000 + 5,800 + 35,000 + 75,000 + 15,000)",
         ""
+       ]
+      }
+     ],
+     "title": {
+      "en": "Working: treatment of each item",
+      "ms": "Kiraan sokongan: layanan setiap butiran"
+     }
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Capital allowance workings",
+      "ms": "Pengiraan elaun modal"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "New factory",
+       "Lorry",
+       "Computer"
+      ],
+      "ms": [
+       "Butiran",
+       "Kilang baharu",
+       "Lori",
+       "Komputer"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Qualifying cost",
+        "390,000\n(450,000 − 60,000)",
+        "120,000",
+        "40,000"
+       ],
+       "ms": [
+        "Kos layak",
+        "390,000\n(450,000 − 60,000)",
+        "120,000",
+        "40,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2024: allowance",
+        "",
+        "(48,000)\n(120,000 × 40%)",
+        ""
+       ],
+       "ms": [
+        "YA2024: elaun",
+        "",
+        "(48,000)\n(120,000 × 40%)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2025: allowance",
+        "",
+        "(24,000)\n(120,000 × 20%)",
+        "(24,000)\n(40,000 × 60%)"
+       ],
+       "ms": [
+        "YA2025: elaun",
+        "",
+        "(24,000)\n(120,000 × 20%)",
+        "(24,000)\n(40,000 × 60%)"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: initial allowance 10%",
+        "(39,000)\n(390,000 × 10%)",
+        "",
+        ""
+       ],
+       "ms": [
+        "YA2026: elaun permulaan 10%",
+        "(39,000)\n(390,000 × 10%)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2026: annual allowance 3%",
+        "(11,700)\n(390,000 × 3%)",
+        "",
+        ""
+       ],
+       "ms": [
+        "YA2026: elaun tahunan 3%",
+        "(11,700)\n(390,000 × 3%)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Residual expenditure",
+        "339,300\n(390,000 − 39,000 − 11,700)",
+        "48,000\n(120,000 − 48,000 − 24,000)",
+        "16,000\n(40,000 − 24,000)"
+       ],
+       "ms": [
+        "Baki perbelanjaan",
+        "339,300\n(390,000 − 39,000 − 11,700)",
+        "48,000\n(120,000 − 48,000 − 24,000)",
+        "16,000\n(40,000 − 24,000)"
+       ]
+      },
+      {
+       "en": [
+        "Sale proceeds",
+        "",
+        "70,000",
+        "18,000"
+       ],
+       "ms": [
+        "Hasil jualan",
+        "",
+        "70,000",
+        "18,000"
+       ]
+      },
+      {
+       "en": [
+        "Balancing charge",
+        "",
+        "22,000\n(70,000 − 48,000)",
+        "2,000\n(18,000 − 16,000)"
+       ],
+       "ms": [
+        "Caj imbangan",
+        "",
+        "22,000\n(70,000 − 48,000)",
+        "2,000\n(18,000 − 16,000)"
        ]
       }
      ]
     },
     {
-     "k": "calc",
-     "en": "Capital allowance workings for Styles\nNew factory: QBE 450,000 − 60,000 land = 390,000; first used March 2026\n  IA 10% = 39,000; AA 3% = 11,700 (full year)\nLorry (20% + 20%): cost 120,000; YA2024 48,000; YA2025 24,000; residual 48,000; sold 70,000\n  Balancing charge 70,000 − 48,000: 22,000\nComputer (IA 20% + AA 40%): cost 40,000; YA2025 24,000; residual 16,000; sold 18,000\n  Balancing charge 18,000 − 16,000: 2,000",
-     "ms": "Pengiraan elaun modal untuk Styles\nKilang baharu: PBL 450,000 − 60,000 tanah = 390,000; mula digunakan Mac 2026\n  EP 10% = 39,000; EL 3% = 11,700 (setahun penuh)\nLori (20% + 20%): kos 120,000; YA2024 48,000; YA2025 24,000; baki 48,000; dijual 70,000\n  Caj imbangan 70,000 − 48,000: 22,000\nKomputer (EP 20% + EL 40%): kos 40,000; YA2025 24,000; baki 16,000; dijual 18,000\n  Caj imbangan 18,000 − 16,000: 2,000"
+     "k": "note",
+     "en": "Factory: first used March 2026, a full year’s annual allowance. First-year rates: lorry 20% + 20% = 40%; computer 20% + 40% = 60%.",
+     "ms": "Kilang: mula digunakan Mac 2026, elaun tahunan setahun penuh. Kadar tahun pertama: lori 20% + 20% = 40%; komputer 20% + 40% = 60%."
     },
     {
      "k": "table",
@@ -4971,13 +6037,13 @@
       },
       {
        "en": [
-        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS\n(159,000 + 1,500,000 + 5,800 + 35,000 + 75,000 + 15,000)",
         "",
         "",
         "(1,789,800)"
        ],
        "ms": [
-        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN\n(159,000 + 1,500,000 + 5,800 + 35,000 + 75,000 + 15,000)",
         "",
         "",
         "(1,789,800)"
@@ -4985,13 +6051,13 @@
       },
       {
        "en": [
-        "Other income: interest 13,000, rental 90,000, dividend 56,000",
+        "Other income: interest 13,000, rental 90,000, dividend 56,000\n(13,000 + 90,000 + 56,000)",
         "",
         "159,000",
         ""
        ],
        "ms": [
-        "Pendapatan lain: faedah 13,000, sewa 90,000, dividen 56,000",
+        "Pendapatan lain: faedah 13,000, sewa 90,000, dividen 56,000\n(13,000 + 90,000 + 56,000)",
         "",
         "159,000",
         ""
@@ -5069,13 +6135,13 @@
       },
       {
        "en": [
-        "ADD: NON-ALLOWABLE EXPENSES",
+        "ADD: NON-ALLOWABLE EXPENSES\n(107,000 + 92,000 + 18,000 + 544,000 + 21,000 + 256,000 + 1,300 + 2,400 + 150,000 + 50,000 + 220,000 + 110,000 + 140,000 + 130,000 + 23,000 + 45,000 + 410,000)",
         "",
         "",
         "2,319,700"
        ],
        "ms": [
-        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN\n(107,000 + 92,000 + 18,000 + 544,000 + 21,000 + 256,000 + 1,300 + 2,400 + 150,000 + 50,000 + 220,000 + 110,000 + 140,000 + 130,000 + 23,000 + 45,000 + 410,000)",
         "",
         "",
         "2,319,700"
@@ -5125,13 +6191,13 @@
       },
       {
        "en": [
-        "Maintenance provision: 0.8% × 68,000,000",
+        "Maintenance provision: 0.8% × 68,000,000\n(68,000,000 × 0.8%)",
         "544,000",
         "",
         ""
        ],
        "ms": [
-        "Peruntukan penyelenggaraan: 0.8% × 68,000,000",
+        "Peruntukan penyelenggaraan: 0.8% × 68,000,000\n(68,000,000 × 0.8%)",
         "544,000",
         "",
         ""
@@ -5139,13 +6205,13 @@
       },
       {
        "en": [
-        "Rental paid in advance (1.5.2026 to 31.8.2027, 24,000)",
+        "Rental paid in advance (1.5.2026 to 31.8.2027, 24,000)\n(24,000 × 14/16)",
         "21,000",
         "",
         ""
        ],
        "ms": [
-        "Sewa dibayar awal (1.5.2026 hingga 31.8.2027, 24,000)",
+        "Sewa dibayar awal (1.5.2026 hingga 31.8.2027, 24,000)\n(24,000 × 14/16)",
         "21,000",
         "",
         ""
@@ -5237,13 +6303,13 @@
       },
       {
        "en": [
-        "Contribution: public library 210,000",
+        "Contribution: public library 210,000\n(210,000 − 100,000)",
         "110,000",
         "",
         ""
        ],
        "ms": [
-        "Sumbangan: perpustakaan awam 210,000",
+        "Sumbangan: perpustakaan awam 210,000\n(210,000 − 100,000)",
         "110,000",
         "",
         ""
@@ -5321,13 +6387,13 @@
       },
       {
        "en": [
-        "LESS: DOUBLE DEDUCTION",
+        "LESS: DOUBLE DEDUCTION\n(90,000 + 280,000)",
         "",
         "",
         "(370,000)"
        ],
        "ms": [
-        "TOLAK: POTONGAN BERGANDA",
+        "TOLAK: POTONGAN BERGANDA\n(90,000 + 280,000)",
         "",
         "",
         "(370,000)"
@@ -5363,13 +6429,13 @@
       },
       {
        "en": [
-        "LESS: SPECIAL / FURTHER DEDUCTION (S34)",
+        "LESS: SPECIAL / FURTHER DEDUCTION (S34)\n(1,800 + 1,800 + 26,000 + 40,000)",
         "",
         "",
         "(69,600)"
        ],
        "ms": [
-        "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)",
+        "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)\n(1,800 + 1,800 + 26,000 + 40,000)",
         "",
         "",
         "(69,600)"
@@ -5377,13 +6443,13 @@
       },
       {
        "en": [
-        "Travel: marketing director, 4 days (3,000)",
+        "Travel: marketing director, 4 days (3,000)\n((300 + 150) × 4)",
         "",
         "1,800",
         ""
        ],
        "ms": [
-        "Perjalanan: pengarah pemasaran, 4 hari (3,000)",
+        "Perjalanan: pengarah pemasaran, 4 hari (3,000)\n((300 + 150) × 4)",
         "",
         "1,800",
         ""
@@ -5391,13 +6457,13 @@
       },
       {
        "en": [
-        "Travel: marketing manager, 4 days (2,500)",
+        "Travel: marketing manager, 4 days (2,500)\n((300 + 150) × 4)",
         "",
         "1,800",
         ""
        ],
        "ms": [
-        "Perjalanan: pengurus pemasaran, 4 hari (2,500)",
+        "Perjalanan: pengurus pemasaran, 4 hari (2,500)\n((300 + 150) × 4)",
         "",
         "1,800",
         ""
@@ -5545,13 +6611,13 @@
       },
       {
        "en": [
-        "2 · ADJUSTED INCOME",
+        "2 · ADJUSTED INCOME\n(20,186,100 − 1,789,800 + 2,319,700 − 370,000 − 69,600)",
         "2,319,700",
         "2,229,400",
         "20,276,400"
        ],
        "ms": [
-        "2 · PENDAPATAN DISELARASKAN",
+        "2 · PENDAPATAN DISELARASKAN\n(20,186,100 − 1,789,800 + 2,319,700 − 370,000 − 69,600)",
         "2,319,700",
         "2,229,400",
         "20,276,400"
@@ -5559,13 +6625,13 @@
       },
       {
        "en": [
-        "ADD: BALANCING CHARGES",
+        "ADD: BALANCING CHARGES\n(22,000 + 2,000)",
         "",
         "",
         "24,000"
        ],
        "ms": [
-        "TAMBAH: CAJ IMBANGAN",
+        "TAMBAH: CAJ IMBANGAN\n(22,000 + 2,000)",
         "",
         "",
         "24,000"
@@ -5573,13 +6639,13 @@
       },
       {
        "en": [
-        "Balancing charge: lorry",
+        "Balancing charge: lorry\n(70,000 − 48,000)",
         "22,000",
         "",
         ""
        ],
        "ms": [
-        "Caj imbangan: lori",
+        "Caj imbangan: lori\n(70,000 − 48,000)",
         "22,000",
         "",
         ""
@@ -5587,13 +6653,13 @@
       },
       {
        "en": [
-        "Balancing charge: computer",
+        "Balancing charge: computer\n(18,000 − 16,000)",
         "2,000",
         "",
         ""
        ],
        "ms": [
-        "Caj imbangan: komputer",
+        "Caj imbangan: komputer\n(18,000 − 16,000)",
         "2,000",
         "",
         ""
@@ -5601,13 +6667,13 @@
       },
       {
        "en": [
-        "LESS: CAPITAL ALLOWANCE",
+        "LESS: CAPITAL ALLOWANCE\n(39,000 + 11,700 + 80,000)",
         "",
         "",
         "(130,700)"
        ],
        "ms": [
-        "TOLAK: ELAUN MODAL",
+        "TOLAK: ELAUN MODAL\n(39,000 + 11,700 + 80,000)",
         "",
         "",
         "(130,700)"
@@ -5615,13 +6681,13 @@
       },
       {
        "en": [
-        "Industrial building allowance 10%: new factory",
+        "Industrial building allowance 10%: new factory\n(390,000 × 10%)",
         "",
         "39,000",
         ""
        ],
        "ms": [
-        "Elaun bangunan perindustrian 10%: kilang baharu",
+        "Elaun bangunan perindustrian 10%: kilang baharu\n(390,000 × 10%)",
         "",
         "39,000",
         ""
@@ -5629,13 +6695,13 @@
       },
       {
        "en": [
-        "Annual allowance 3%: new factory",
+        "Annual allowance 3%: new factory\n(390,000 × 3%)",
         "",
         "11,700",
         ""
        ],
        "ms": [
-        "Elaun tahunan 3%: kilang baharu",
+        "Elaun tahunan 3%: kilang baharu\n(390,000 × 3%)",
         "",
         "11,700",
         ""
@@ -5657,13 +6723,13 @@
       },
       {
        "en": [
-        "3 · STATUTORY INCOME (BUSINESS)",
+        "3 · STATUTORY INCOME (BUSINESS)\n(20,276,400 + 24,000 − 130,700)",
         "",
         "",
         "20,169,700"
        ],
        "ms": [
-        "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+        "3 · PENDAPATAN BERKANUN (PERNIAGAAN)\n(20,276,400 + 24,000 − 130,700)",
         "",
         "",
         "20,169,700"
@@ -5699,13 +6765,13 @@
       },
       {
        "en": [
-        "ADD: STATUTORY INCOME FROM OTHER SOURCES",
+        "ADD: STATUTORY INCOME FROM OTHER SOURCES\n(4,000 + 90,000)",
         "",
         "",
         "94,000"
        ],
        "ms": [
-        "TAMBAH: PENDAPATAN BERKANUN DARIPADA SUMBER LAIN",
+        "TAMBAH: PENDAPATAN BERKANUN DARIPADA SUMBER LAIN\n(4,000 + 90,000)",
         "",
         "",
         "94,000"
@@ -5783,13 +6849,13 @@
       },
       {
        "en": [
-        "4 · AGGREGATE INCOME",
+        "4 · AGGREGATE INCOME\n(20,169,700 − 580,000 + 94,000)",
         "",
         "",
         "19,683,700"
        ],
        "ms": [
-        "4 · PENDAPATAN AGREGAT",
+        "4 · PENDAPATAN AGREGAT\n(20,169,700 − 580,000 + 94,000)",
         "",
         "",
         "19,683,700"
@@ -5867,13 +6933,13 @@
       },
       {
        "en": [
-        "TOTAL / CHARGEABLE INCOME",
+        "TOTAL / CHARGEABLE INCOME\n(19,683,700 − 140,000)",
         "",
         "",
         "19,543,700"
        ],
        "ms": [
-        "JUMLAH / PENDAPATAN BERCUKAI",
+        "JUMLAH / PENDAPATAN BERCUKAI\n(19,683,700 − 140,000)",
         "",
         "",
         "19,543,700"
@@ -5881,19 +6947,23 @@
       },
       {
        "en": [
-        "Tax at 24% (gross income above RM50 million, so not SME)",
+        "Tax at 24% (gross income above RM50 million, so not SME)\n(19,543,700 × 24%)",
         "",
         "",
         "RM4,690,488.00"
        ],
        "ms": [
-        "Cukai pada 24% (pendapatan kasar melebihi RM50 juta, jadi bukan PKS)",
+        "Cukai pada 24% (pendapatan kasar melebihi RM50 juta, jadi bukan PKS)\n(19,543,700 × 24%)",
         "",
         "",
         "RM4,690,488.00"
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Answer: tax computation",
+      "ms": "Jawapan: pengiraan cukai"
+     }
     },
     {
      "k": "note",
@@ -6750,6 +7820,412 @@
      "ms": "Lembaran bermula daripada ‘Nil (CYL 92,000)’, yang mencampur kerugian dalam langkah kemudian. Permulaan yang betul ialah kerugian 92,000. Lembaran juga menolak geran kerajaan dan membenarkan projek komuniti RM8,000; saya tidak jumpa sokongan untuk kedua-duanya dalam PR. Modal berbayar RM2.9 juta melebihi RM2.5 juta, jadi syarikat bukan PKS dan jadual PKS pada lembaran tidak terpakai."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (total)"
+        ],
+        "ms": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (jumlah)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "1 · Net loss before tax",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "1 · Kerugian bersih sebelum cukai",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: NON-ALLOWABLE EXPENSES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: DOUBLE DEDUCTION",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: POTONGAN BERGANDA",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: SPECIAL / FURTHER DEDUCTION (S34)",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ALLOWABLE EXPENSES: NO ADJUSTMENT",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "PERBELANJAAN DIBENARKAN: TIADA PELARASAN",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "2 · ADJUSTED INCOME",
+          "XX",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "2 · PENDAPATAN DISELARASKAN",
+          "XX",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "ADD: BALANCING CHARGES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: CAJ IMBANGAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: CAPITAL ALLOWANCE",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TOLAK: ELAUN MODAL",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "3 · STATUTORY INCOME (BUSINESS)",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: PREVIOUS YEARS’ BUSINESS LOSSES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TOLAK: KERUGIAN PERNIAGAAN TAHUN LEPAS",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: STATUTORY INCOME FROM OTHER SOURCES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PENDAPATAN BERKANUN DARIPADA SUMBER LAIN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "4 · AGGREGATE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "4 · PENDAPATAN AGREGAT",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: APPROVED DONATIONS",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TOLAK: DERMA DILULUSKAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "TOTAL / CHARGEABLE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "JUMLAH / PENDAPATAN BERCUKAI",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Business loss carried forward",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Kerugian perniagaan dibawa ke hadapan",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Tax payable",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Cukai kena bayar",
+          "",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Answer: tax computation",
+        "ms": "Jawapan: pengiraan cukai"
+       }
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -6880,13 +8356,13 @@
       },
       {
        "en": [
-        "EPF 22% × 560,000 = 123,200 against the 19% limit 106,400",
+        "EPF 22% × 560,000 = 123,200 against the 19% limit 106,400\n(560,000 × 22% − 560,000 × 19%)",
         "16,800",
         "",
         "Employer contribution above 19% disallowed. Ref: ITA: employer EPF deduction limited to 19% (no PR in the folder)."
        ],
        "ms": [
-        "KWSP 22% × 560,000 = 123,200 melawan had 19% 106,400",
+        "KWSP 22% × 560,000 = 123,200 melawan had 19% 106,400\n(560,000 × 22% − 560,000 × 19%)",
         "16,800",
         "",
         "Caruman majikan melebihi 19% ditolak. Rujukan: ITA: caruman KWSP majikan dihadkan 19% (tiada PR dalam folder)."
@@ -6992,13 +8468,13 @@
       },
       {
        "en": [
-        "Lease: Mercedes 10,000 × 9 months = 90,000",
+        "Lease: Mercedes 10,000 × 9 months = 90,000\n(90,000 − 50,000)",
         "40,000",
         "",
         "Over RM50,000 disallowed (s39(1)(k)); cost above 150,000 so no RM100,000 limit. Ref: ITA s39(1)(k) (no PR in the folder)."
        ],
        "ms": [
-        "Sewa: Mercedes 10,000 × 9 bulan = 90,000",
+        "Sewa: Mercedes 10,000 × 9 bulan = 90,000\n(90,000 − 50,000)",
         "40,000",
         "",
         "Melebihi RM50,000 ditolak (s39(1)(k)); kos melebihi 150,000 jadi tiada had RM100,000. Rujukan: ITA s39(1)(k) (tiada PR dalam folder)."
@@ -7147,18 +8623,22 @@
       {
        "en": [
         "Total",
-        "635,800",
-        "587,000",
+        "635,800\n(380,000 + 24,000 + 16,800 + 120,000 + 20,000 + 40,000 + 4,000 + 23,000 + 8,000)",
+        "587,000\n(9,000 + 102,000 + 155,000 + 14,000 + 148,000 + 16,000 + 120,000 + 23,000)",
         ""
        ],
        "ms": [
         "Jumlah",
-        "635,800",
-        "587,000",
+        "635,800\n(380,000 + 24,000 + 16,800 + 120,000 + 20,000 + 40,000 + 4,000 + 23,000 + 8,000)",
+        "587,000\n(9,000 + 102,000 + 155,000 + 14,000 + 148,000 + 16,000 + 120,000 + 23,000)",
         ""
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Working: treatment of each item",
+      "ms": "Kiraan sokongan: layanan setiap butiran"
+     }
     },
     {
      "k": "table",
@@ -7193,13 +8673,13 @@
       },
       {
        "en": [
-        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS\n(9,000 + 14,000)",
         "",
         "",
         "(23,000)"
        ],
        "ms": [
-        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN\n(9,000 + 14,000)",
         "",
         "",
         "(23,000)"
@@ -7235,13 +8715,13 @@
       },
       {
        "en": [
-        "ADD: NON-ALLOWABLE EXPENSES",
+        "ADD: NON-ALLOWABLE EXPENSES\n(380,000 + 24,000 + 16,800 + 120,000 + 20,000 + 40,000 + 4,000 + 23,000 + 8,000)",
         "",
         "",
         "635,800"
        ],
        "ms": [
-        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN\n(380,000 + 24,000 + 16,800 + 120,000 + 20,000 + 40,000 + 4,000 + 23,000 + 8,000)",
         "",
         "",
         "635,800"
@@ -7277,13 +8757,13 @@
       },
       {
        "en": [
-        "EPF 22% × 560,000 = 123,200 against the 19% limit 106,400",
+        "EPF 22% × 560,000 = 123,200 against the 19% limit 106,400\n(560,000 × 22% − 560,000 × 19%)",
         "16,800",
         "",
         ""
        ],
        "ms": [
-        "KWSP 22% × 560,000 = 123,200 melawan had 19% 106,400",
+        "KWSP 22% × 560,000 = 123,200 melawan had 19% 106,400\n(560,000 × 22% − 560,000 × 19%)",
         "16,800",
         "",
         ""
@@ -7319,13 +8799,13 @@
       },
       {
        "en": [
-        "Lease: Mercedes 10,000 × 9 months = 90,000",
+        "Lease: Mercedes 10,000 × 9 months = 90,000\n(90,000 − 50,000)",
         "40,000",
         "",
         ""
        ],
        "ms": [
-        "Sewa: Mercedes 10,000 × 9 bulan = 90,000",
+        "Sewa: Mercedes 10,000 × 9 bulan = 90,000\n(90,000 − 50,000)",
         "40,000",
         "",
         ""
@@ -7403,13 +8883,13 @@
       },
       {
        "en": [
-        "LESS: SPECIAL / FURTHER DEDUCTION (S34)",
+        "LESS: SPECIAL / FURTHER DEDUCTION (S34)\n(155,000 + 148,000 + 16,000 + 120,000 + 23,000)",
         "",
         "",
         "(462,000)"
        ],
        "ms": [
-        "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)",
+        "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)\n(155,000 + 148,000 + 16,000 + 120,000 + 23,000)",
         "",
         "",
         "(462,000)"
@@ -7641,13 +9121,13 @@
       },
       {
        "en": [
-        "2 · ADJUSTED INCOME",
+        "2 · ADJUSTED INCOME\n(−92,000 − 23,000 + 635,800 − 102,000 − 462,000)",
         "635,800",
         "587,000",
         "(43,200)"
        ],
        "ms": [
-        "2 · PENDAPATAN DISELARASKAN",
+        "2 · PENDAPATAN DISELARASKAN\n(−92,000 − 23,000 + 635,800 − 102,000 − 462,000)",
         "635,800",
         "587,000",
         "(43,200)"
@@ -7879,13 +9359,13 @@
       },
       {
        "en": [
-        "Business loss carried forward (up to 10 YAs)",
+        "Business loss carried forward (up to 10 YAs)\n(43,200 − 9,000)",
         "",
         "",
         "34,200"
        ],
        "ms": [
-        "Kerugian perniagaan dibawa ke hadapan (sehingga 10 YA)",
+        "Kerugian perniagaan dibawa ke hadapan (sehingga 10 YA)\n(43,200 − 9,000)",
         "",
         "",
         "34,200"
@@ -7905,7 +9385,11 @@
         "Nil"
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Answer: tax computation",
+      "ms": "Jawapan: pengiraan cukai"
+     }
     },
     {
      "k": "note",
@@ -9002,6 +10486,384 @@
      "ms": "Lembaran betul pada kebanyakan baris. Saya ubah lima: derma perabot (dicukai pada nilai pasaran, jadi tambah 42,000, bukan tolak), untung tukaran asing nyata tahun lepas (tambah 5,000), pendahuluan kepada pembekal (tambah balik 40,000), derma Persatuan Perdagangan Perabot (tiada tuntutan s44(6) kecuali kelulusan dinyatakan) dan sewa kereta (had RM50,000 di bawah s39(1)(k) ialah kumulatif sepanjang pajakan, jadi 22,000 dan 18,000 ditambah balik). Bukan PKS: modal berbayar RM2.9 juta."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (total)"
+        ],
+        "ms": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (jumlah)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "1 · Profit before tax",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "1 · Keuntungan sebelum cukai",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: NON-ALLOWABLE EXPENSES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: SPECIAL / FURTHER DEDUCTION (S34)",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ALLOWABLE EXPENSES: NO ADJUSTMENT",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "PERBELANJAAN DIBENARKAN: TIADA PELARASAN",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "2 · ADJUSTED INCOME",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2 · PENDAPATAN DISELARASKAN",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "ADD: BALANCING CHARGES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: CAJ IMBANGAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: CAPITAL ALLOWANCE",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: ELAUN MODAL",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "3 · STATUTORY INCOME (BUSINESS)",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: PREVIOUS YEARS’ BUSINESS LOSSES",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: KERUGIAN PERNIAGAAN TAHUN LEPAS",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: STATUTORY INCOME FROM OTHER SOURCES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PENDAPATAN BERKANUN DARIPADA SUMBER LAIN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "4 · AGGREGATE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "4 · PENDAPATAN AGREGAT",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: APPROVED DONATIONS",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TOLAK: DERMA DILULUSKAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "TOTAL / CHARGEABLE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "JUMLAH / PENDAPATAN BERCUKAI",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Tax at 24%",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Cukai pada 24%",
+          "",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Answer: tax computation",
+        "ms": "Jawapan: pengiraan cukai"
+       }
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -9174,13 +11036,13 @@
       },
       {
        "en": [
-        "EPF 528,000 against 19% × 2,400,000 = 456,000",
+        "EPF 528,000 against 19% × 2,400,000 = 456,000\n(528,000 − 2,400,000 × 19%)",
         "72,000",
         "",
         "Above 19% disallowed. Ref: ITA: employer EPF deduction limited to 19% (no PR in the folder)."
        ],
        "ms": [
-        "KWSP 528,000 melawan 19% × 2,400,000 = 456,000",
+        "KWSP 528,000 melawan 19% × 2,400,000 = 456,000\n(528,000 − 2,400,000 × 19%)",
         "72,000",
         "",
         "Melebihi 19% ditolak. Rujukan: ITA: caruman KWSP majikan dihadkan 19% (tiada PR dalam folder)."
@@ -9244,13 +11106,13 @@
       },
       {
        "en": [
-        "Interest: 40% of loan used to buy shares in KayuKraf",
+        "Interest: 40% of loan used to buy shares in KayuKraf\n(144,000 × 40%)",
         "57,600",
         "",
         "40% × 144,000: investment borrowing, no taxable income from it. Ref: ITA s33(1): no taxable income from the investment (no PR in the folder)."
        ],
        "ms": [
-        "Faedah: 40% pinjaman digunakan membeli saham KayuKraf",
+        "Faedah: 40% pinjaman digunakan membeli saham KayuKraf\n(144,000 × 40%)",
         "57,600",
         "",
         "40% × 144,000: pinjaman pelaburan, tiada pendapatan boleh cukai daripadanya. Rujukan: ITA s33(1): tiada pendapatan boleh cukai daripada pelaburan (tiada PR dalam folder)."
@@ -9370,13 +11232,13 @@
       },
       {
        "en": [
-        "Entertainment: dinners with suppliers 50,000",
+        "Entertainment: dinners with suppliers 50,000\n(50,000 × 50%)",
         "25,000",
         "",
         "Suppliers are not in the provisos: 50% disallowed. Ref: PR 4/2015 para 8, p. 8 and example on p. 9."
        ],
        "ms": [
-        "Keraian: makan malam pembekal 50,000",
+        "Keraian: makan malam pembekal 50,000\n(50,000 × 50%)",
         "25,000",
         "",
         "Pembekal tiada dalam proviso: 50% ditolak. Rujukan: PR 4/2015 para 8, m/s 8 dan contoh pada m/s 9."
@@ -9384,13 +11246,13 @@
       },
       {
        "en": [
-        "Lease rental: JXX1095 (2023 20,000; 2024 24,000; 2025 28,000)",
+        "Lease rental: JXX1095 (2023 20,000; 2024 24,000; 2025 28,000)\n(28,000 − (50,000 − 20,000 − 24,000))",
         "22,000",
         "",
         "Cost above RM150,000: cumulative limit RM50,000 (s39(1)(k)). 44,000 was allowed in 2023 and 2024, so only 6,000 is allowed in 2025 and 22,000 is added back. The lecturer’s sheet shows Nil. Ref: ITA s39(1)(k) (no PR in the folder)."
        ],
        "ms": [
-        "Sewa: JXX1095 (2023 20,000; 2024 24,000; 2025 28,000)",
+        "Sewa: JXX1095 (2023 20,000; 2024 24,000; 2025 28,000)\n(28,000 − (50,000 − 20,000 − 24,000))",
         "22,000",
         "",
         "Kos melebihi RM150,000: had kumulatif RM50,000 (s39(1)(k)). 44,000 dibenarkan pada 2023 dan 2024, jadi hanya 6,000 dibenarkan pada 2025 dan 22,000 ditambah balik. Lembaran pensyarah menunjukkan Nil. Rujukan: ITA s39(1)(k) (tiada PR dalam folder)."
@@ -9412,13 +11274,13 @@
       },
       {
        "en": [
-        "Lease rental: JWN3333 (2023 24,000; 2024 26,000; 2025 18,000)",
+        "Lease rental: JWN3333 (2023 24,000; 2024 26,000; 2025 18,000)\n(18,000 − (50,000 − 24,000 − 26,000))",
         "18,000",
         "",
         "50,000 was allowed in 2023 and 2024, which uses up the limit, so the whole 18,000 in 2025 is added back. The lecturer’s sheet shows Nil. Ref: ITA s39(1)(k) (no PR in the folder)."
        ],
        "ms": [
-        "Sewa: JWN3333 (2023 24,000; 2024 26,000; 2025 18,000)",
+        "Sewa: JWN3333 (2023 24,000; 2024 26,000; 2025 18,000)\n(18,000 − (50,000 − 24,000 − 26,000))",
         "18,000",
         "",
         "50,000 dibenarkan pada 2023 dan 2024 yang menghabiskan had, jadi keseluruhan 18,000 pada 2025 ditambah balik. Lembaran pensyarah menunjukkan Nil. Rujukan: ITA s39(1)(k) (tiada PR dalam folder)."
@@ -9468,13 +11330,13 @@
       },
       {
        "en": [
-        "Contribution: school library 110,000",
+        "Contribution: school library 110,000\n(110,000 − 100,000)",
         "10,000",
         "",
         "Allowed up to RM100,000 under s34(6)(g); excess 10,000 disallowed (as the lecturer). Ref: ITA s34(6)(g) (no PR in the folder)."
        ],
        "ms": [
-        "Sumbangan: perpustakaan sekolah 110,000",
+        "Sumbangan: perpustakaan sekolah 110,000\n(110,000 − 100,000)",
         "10,000",
         "",
         "Dibenarkan sehingga RM100,000 di bawah s34(6)(g); lebihan 10,000 ditolak (seperti pensyarah). Rujukan: ITA s34(6)(g) (tiada PR dalam folder)."
@@ -9483,18 +11345,22 @@
       {
        "en": [
         "Total",
-        "1,691,600",
-        "1,164,000",
+        "1,691,600\n(1,090,000 + 42,000 + 5,000 + 72,000 + 30,000 + 57,600 + 2,000 + 40,000 + 8,000 + 5,000 + 25,000 + 22,000 + 18,000 + 15,000 + 250,000 + 10,000)",
+        "1,164,000\n(795,000 + 300,000 + 66,000 + 3,000)",
         ""
        ],
        "ms": [
         "Jumlah",
-        "1,691,600",
-        "1,164,000",
+        "1,691,600\n(1,090,000 + 42,000 + 5,000 + 72,000 + 30,000 + 57,600 + 2,000 + 40,000 + 8,000 + 5,000 + 25,000 + 22,000 + 18,000 + 15,000 + 250,000 + 10,000)",
+        "1,164,000\n(795,000 + 300,000 + 66,000 + 3,000)",
         ""
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Working: treatment of each item",
+      "ms": "Kiraan sokongan: layanan setiap butiran"
+     }
     },
     {
      "k": "table",
@@ -9529,13 +11395,13 @@
       },
       {
        "en": [
-        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS\n(795,000 + 300,000 + 3,000)",
         "",
         "",
         "(1,098,000)"
        ],
        "ms": [
-        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN\n(795,000 + 300,000 + 3,000)",
         "",
         "",
         "(1,098,000)"
@@ -9585,13 +11451,13 @@
       },
       {
        "en": [
-        "ADD: NON-ALLOWABLE EXPENSES",
+        "ADD: NON-ALLOWABLE EXPENSES\n(1,090,000 + 42,000 + 5,000 + 72,000 + 30,000 + 57,600 + 2,000 + 40,000 + 8,000 + 5,000 + 25,000 + 22,000 + 18,000 + 15,000 + 250,000 + 10,000)",
         "",
         "",
         "1,691,600"
        ],
        "ms": [
-        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN\n(1,090,000 + 42,000 + 5,000 + 72,000 + 30,000 + 57,600 + 2,000 + 40,000 + 8,000 + 5,000 + 25,000 + 22,000 + 18,000 + 15,000 + 250,000 + 10,000)",
         "",
         "",
         "1,691,600"
@@ -9641,13 +11507,13 @@
       },
       {
        "en": [
-        "EPF 528,000 against 19% × 2,400,000 = 456,000",
+        "EPF 528,000 against 19% × 2,400,000 = 456,000\n(528,000 − 2,400,000 × 19%)",
         "72,000",
         "",
         ""
        ],
        "ms": [
-        "KWSP 528,000 melawan 19% × 2,400,000 = 456,000",
+        "KWSP 528,000 melawan 19% × 2,400,000 = 456,000\n(528,000 − 2,400,000 × 19%)",
         "72,000",
         "",
         ""
@@ -9669,13 +11535,13 @@
       },
       {
        "en": [
-        "Interest: 40% of loan used to buy shares in KayuKraf",
+        "Interest: 40% of loan used to buy shares in KayuKraf\n(144,000 × 40%)",
         "57,600",
         "",
         ""
        ],
        "ms": [
-        "Faedah: 40% pinjaman digunakan membeli saham KayuKraf",
+        "Faedah: 40% pinjaman digunakan membeli saham KayuKraf\n(144,000 × 40%)",
         "57,600",
         "",
         ""
@@ -9739,13 +11605,13 @@
       },
       {
        "en": [
-        "Entertainment: dinners with suppliers 50,000",
+        "Entertainment: dinners with suppliers 50,000\n(50,000 × 50%)",
         "25,000",
         "",
         ""
        ],
        "ms": [
-        "Keraian: makan malam pembekal 50,000",
+        "Keraian: makan malam pembekal 50,000\n(50,000 × 50%)",
         "25,000",
         "",
         ""
@@ -9753,13 +11619,13 @@
       },
       {
        "en": [
-        "Lease rental: JXX1095 (2023 20,000; 2024 24,000; 2025 28,000)",
+        "Lease rental: JXX1095 (2023 20,000; 2024 24,000; 2025 28,000)\n(28,000 − (50,000 − 20,000 − 24,000))",
         "22,000",
         "",
         ""
        ],
        "ms": [
-        "Sewa: JXX1095 (2023 20,000; 2024 24,000; 2025 28,000)",
+        "Sewa: JXX1095 (2023 20,000; 2024 24,000; 2025 28,000)\n(28,000 − (50,000 − 20,000 − 24,000))",
         "22,000",
         "",
         ""
@@ -9767,13 +11633,13 @@
       },
       {
        "en": [
-        "Lease rental: JWN3333 (2023 24,000; 2024 26,000; 2025 18,000)",
+        "Lease rental: JWN3333 (2023 24,000; 2024 26,000; 2025 18,000)\n(18,000 − (50,000 − 24,000 − 26,000))",
         "18,000",
         "",
         ""
        ],
        "ms": [
-        "Sewa: JWN3333 (2023 24,000; 2024 26,000; 2025 18,000)",
+        "Sewa: JWN3333 (2023 24,000; 2024 26,000; 2025 18,000)\n(18,000 − (50,000 − 24,000 − 26,000))",
         "18,000",
         "",
         ""
@@ -9809,13 +11675,13 @@
       },
       {
        "en": [
-        "Contribution: school library 110,000",
+        "Contribution: school library 110,000\n(110,000 − 100,000)",
         "10,000",
         "",
         ""
        ],
        "ms": [
-        "Sumbangan: perpustakaan sekolah 110,000",
+        "Sumbangan: perpustakaan sekolah 110,000\n(110,000 − 100,000)",
         "10,000",
         "",
         ""
@@ -10047,13 +11913,13 @@
       },
       {
        "en": [
-        "2 · ADJUSTED INCOME",
+        "2 · ADJUSTED INCOME\n(15,182,000 − 1,098,000 + 1,691,600 − 66,000)",
         "1,691,600",
         "1,164,000",
         "15,709,600"
        ],
        "ms": [
-        "2 · PENDAPATAN DISELARASKAN",
+        "2 · PENDAPATAN DISELARASKAN\n(15,182,000 − 1,098,000 + 1,691,600 − 66,000)",
         "1,691,600",
         "1,164,000",
         "15,709,600"
@@ -10089,13 +11955,13 @@
       },
       {
        "en": [
-        "LESS: CAPITAL ALLOWANCE",
+        "LESS: CAPITAL ALLOWANCE\n(25,000 + 120,000)",
         "",
         "",
         "(145,000)"
        ],
        "ms": [
-        "TOLAK: ELAUN MODAL",
+        "TOLAK: ELAUN MODAL\n(25,000 + 120,000)",
         "",
         "",
         "(145,000)"
@@ -10131,13 +11997,13 @@
       },
       {
        "en": [
-        "3 · STATUTORY INCOME (BUSINESS)",
+        "3 · STATUTORY INCOME (BUSINESS)\n(15,709,600 − 145,000)",
         "",
         "",
         "15,564,600"
        ],
        "ms": [
-        "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+        "3 · PENDAPATAN BERKANUN (PERNIAGAAN)\n(15,709,600 − 145,000)",
         "",
         "",
         "15,564,600"
@@ -10215,13 +12081,13 @@
       },
       {
        "en": [
-        "4 · AGGREGATE INCOME",
+        "4 · AGGREGATE INCOME\n(15,564,600 − 20,000 + 795,000)",
         "",
         "",
         "16,339,600"
        ],
        "ms": [
-        "4 · PENDAPATAN AGREGAT",
+        "4 · PENDAPATAN AGREGAT\n(15,564,600 − 20,000 + 795,000)",
         "",
         "",
         "16,339,600"
@@ -10313,13 +12179,13 @@
       },
       {
        "en": [
-        "Tax at 24% (paid-up capital RM2.9 million is above RM2.5 million, not SME)",
+        "Tax at 24% (paid-up capital RM2.9 million is above RM2.5 million, not SME)\n(16,339,600 × 24%)",
         "",
         "",
         "RM3,921,504.00"
        ],
        "ms": [
-        "Cukai pada 24% (modal berbayar RM2.9 juta melebihi RM2.5 juta, bukan PKS)",
+        "Cukai pada 24% (modal berbayar RM2.9 juta melebihi RM2.5 juta, bukan PKS)\n(16,339,600 × 24%)",
         "",
         "",
         "RM3,921,504.00"
@@ -10327,19 +12193,23 @@
       },
       {
        "en": [
-        "If the FTA is an approved institution, claim 15,000: tax falls by 3,600 to RM3,917,904.00",
+        "If the FTA is an approved institution, claim 15,000: tax falls by 3,600 (15,000 × 24%) to RM3,917,904.00",
         "",
         "",
         ""
        ],
        "ms": [
-        "Jika FTA institusi diluluskan, tuntut 15,000: cukai turun 3,600 kepada RM3,917,904.00",
+        "Jika FTA institusi diluluskan, tuntut 15,000: cukai turun 3,600 (15,000 × 24%) kepada RM3,917,904.00",
         "",
         "",
         ""
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Answer: tax computation",
+      "ms": "Jawapan: pengiraan cukai"
+     }
     },
     {
      "k": "calc",
@@ -11038,6 +12908,384 @@
      "ms": "Tiada jawapan pensyarah: ini jawapan saya. Penyata dalam RM’000 dan nota dalam RM (sepadan). Modal berbayar RM5 juta, jadi 24%. Elaun modal RM46,024,000 seperti diberi dalam soalan."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (total)"
+        ],
+        "ms": [
+         "Item",
+         "RM (+)",
+         "RM (-)",
+         "RM (jumlah)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "1 · Profit before tax",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "1 · Keuntungan sebelum cukai",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: NON-ALLOWABLE EXPENSES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: SPECIAL / FURTHER DEDUCTION (S34)",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: POTONGAN KHAS / TAMBAHAN (S34)",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ALLOWABLE EXPENSES: NO ADJUSTMENT",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "PERBELANJAAN DIBENARKAN: TIADA PELARASAN",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "2 · ADJUSTED INCOME",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2 · PENDAPATAN DISELARASKAN",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "ADD: BALANCING CHARGES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: CAJ IMBANGAN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: CAPITAL ALLOWANCE",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: ELAUN MODAL",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "3 · STATUTORY INCOME (BUSINESS)",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "LESS: PREVIOUS YEARS’ BUSINESS LOSSES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TOLAK: KERUGIAN PERNIAGAAN TAHUN LEPAS",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "ADD: STATUTORY INCOME FROM OTHER SOURCES",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "TAMBAH: PENDAPATAN BERKANUN DARIPADA SUMBER LAIN",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "4 · AGGREGATE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "4 · PENDAPATAN AGREGAT",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "Nil",
+          "",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "Nil",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "LESS: APPROVED DONATIONS",
+          "",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "TOLAK: DERMA DILULUSKAN",
+          "",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Each item",
+          "",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Setiap butiran",
+          "",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "TOTAL / CHARGEABLE INCOME",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "JUMLAH / PENDAPATAN BERCUKAI",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Tax at 24%",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Cukai pada 24%",
+          "",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Answer: tax computation",
+        "ms": "Jawapan: pengiraan cukai"
+       }
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -11056,13 +13304,13 @@
      "rows": [
       {
        "en": [
-        "Dividends: single tier 25,000 and foreign 20,000",
+        "Dividends: single tier 25,000 and foreign 20,000\n(25,000 + 20,000)",
         "",
         "45,000",
         "Exempt (single tier; foreign dividend received in Malaysia, P.U.(A) 235/2022, if its conditions are met). Ref: P.U.(A) 235/2022 (no PR in the folder)."
        ],
        "ms": [
-        "Dividen: satu peringkat 25,000 dan luar negara 20,000",
+        "Dividen: satu peringkat 25,000 dan luar negara 20,000\n(25,000 + 20,000)",
         "",
         "45,000",
         "Dikecualikan (satu peringkat; dividen luar negara diterima di Malaysia, P.U.(A) 235/2022, jika syarat dipenuhi). Rujukan: P.U.(A) 235/2022 (tiada PR dalam folder)."
@@ -11098,13 +13346,13 @@
       },
       {
        "en": [
-        "MD salary 384,000: EPF 84,000 against 19% = 72,960",
+        "MD salary 384,000: EPF 84,000 against 19% = 72,960\n(84,000 − 384,000 × 19%)",
         "11,040",
         "",
         "Above 19% disallowed. Ref: ITA: employer EPF deduction limited to 19% (no PR in the folder)."
        ],
        "ms": [
-        "Gaji PP 384,000: KWSP 84,000 melawan 19% = 72,960",
+        "Gaji PP 384,000: KWSP 84,000 melawan 19% = 72,960\n(84,000 − 384,000 × 19%)",
         "11,040",
         "",
         "Melebihi 19% ditolak. Rujukan: ITA: caruman KWSP majikan dihadkan 19% (tiada PR dalam folder)."
@@ -11168,13 +13416,13 @@
       },
       {
        "en": [
-        "Entertainment: existing customers 174,000",
+        "Entertainment: existing customers 174,000\n(174,000 × 50%)",
         "87,000",
         "",
         "50% disallowed. Ref: PR 4/2015 para 8, p. 8 and example on p. 9."
        ],
        "ms": [
-        "Keraian: pelanggan sedia ada 174,000",
+        "Keraian: pelanggan sedia ada 174,000\n(174,000 × 50%)",
         "87,000",
         "",
         "50% ditolak. Rujukan: PR 4/2015 para 8, m/s 8 dan contoh pada m/s 9."
@@ -11322,13 +13570,13 @@
       },
       {
        "en": [
-        "Lease: saloon car 150,000 (new cost 600,000)",
+        "Lease: saloon car 150,000 (new cost 600,000)\n(150,000 − 50,000)",
         "100,000",
         "",
         "Over RM50,000 disallowed (s39(1)(k)). Ref: ITA s39(1)(k) (no PR in the folder)."
        ],
        "ms": [
-        "Sewa: kereta saloon 150,000 (kos baharu 600,000)",
+        "Sewa: kereta saloon 150,000 (kos baharu 600,000)\n(150,000 − 50,000)",
         "100,000",
         "",
         "Melebihi RM50,000 ditolak (s39(1)(k)). Rujukan: ITA s39(1)(k) (tiada PR dalam folder)."
@@ -11477,18 +13725,22 @@
       {
        "en": [
         "Total",
-        "1,592,040",
-        "114,000",
+        "1,592,040\n(11,040 + 32,000 + 38,000 + 87,000 + 119,000 + 273,000 + 400,000 + 208,000 + 86,000 + 20,000 + 100,000 + 18,000 + 200,000)",
+        "114,000\n(45,000 + 40,000 + 29,000)",
         ""
        ],
        "ms": [
         "Jumlah",
-        "1,592,040",
-        "114,000",
+        "1,592,040\n(11,040 + 32,000 + 38,000 + 87,000 + 119,000 + 273,000 + 400,000 + 208,000 + 86,000 + 20,000 + 100,000 + 18,000 + 200,000)",
+        "114,000\n(45,000 + 40,000 + 29,000)",
         ""
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Working: treatment of each item",
+      "ms": "Kiraan sokongan: layanan setiap butiran"
+     }
     },
     {
      "k": "table",
@@ -11523,13 +13775,13 @@
       },
       {
        "en": [
-        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS",
+        "LESS: OTHER INCOME AND NON-BUSINESS ITEMS\n(45,000 + 40,000)",
         "",
         "",
         "(85,000)"
        ],
        "ms": [
-        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN",
+        "TOLAK: PENDAPATAN LAIN DAN ITEM BUKAN PERNIAGAAN\n(45,000 + 40,000)",
         "",
         "",
         "(85,000)"
@@ -11537,13 +13789,13 @@
       },
       {
        "en": [
-        "Dividends: single tier 25,000 and foreign 20,000",
+        "Dividends: single tier 25,000 and foreign 20,000\n(25,000 + 20,000)",
         "",
         "45,000",
         ""
        ],
        "ms": [
-        "Dividen: satu peringkat 25,000 dan luar negara 20,000",
+        "Dividen: satu peringkat 25,000 dan luar negara 20,000\n(25,000 + 20,000)",
         "",
         "45,000",
         ""
@@ -11565,13 +13817,13 @@
       },
       {
        "en": [
-        "ADD: NON-ALLOWABLE EXPENSES",
+        "ADD: NON-ALLOWABLE EXPENSES\n(11,040 + 32,000 + 38,000 + 87,000 + 119,000 + 273,000 + 400,000 + 208,000 + 86,000 + 20,000 + 100,000 + 18,000 + 200,000)",
         "",
         "",
         "1,592,040"
        ],
        "ms": [
-        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN",
+        "TAMBAH: PERBELANJAAN TIDAK DIBENARKAN\n(11,040 + 32,000 + 38,000 + 87,000 + 119,000 + 273,000 + 400,000 + 208,000 + 86,000 + 20,000 + 100,000 + 18,000 + 200,000)",
         "",
         "",
         "1,592,040"
@@ -11579,13 +13831,13 @@
       },
       {
        "en": [
-        "MD salary 384,000: EPF 84,000 against 19% = 72,960",
+        "MD salary 384,000: EPF 84,000 against 19% = 72,960\n(84,000 − 384,000 × 19%)",
         "11,040",
         "",
         ""
        ],
        "ms": [
-        "Gaji PP 384,000: KWSP 84,000 melawan 19% = 72,960",
+        "Gaji PP 384,000: KWSP 84,000 melawan 19% = 72,960\n(84,000 − 384,000 × 19%)",
         "11,040",
         "",
         ""
@@ -11621,13 +13873,13 @@
       },
       {
        "en": [
-        "Entertainment: existing customers 174,000",
+        "Entertainment: existing customers 174,000\n(174,000 × 50%)",
         "87,000",
         "",
         ""
        ],
        "ms": [
-        "Keraian: pelanggan sedia ada 174,000",
+        "Keraian: pelanggan sedia ada 174,000\n(174,000 × 50%)",
         "87,000",
         "",
         ""
@@ -11719,13 +13971,13 @@
       },
       {
        "en": [
-        "Lease: saloon car 150,000 (new cost 600,000)",
+        "Lease: saloon car 150,000 (new cost 600,000)\n(150,000 − 50,000)",
         "100,000",
         "",
         ""
        ],
        "ms": [
-        "Sewa: kereta saloon 150,000 (kos baharu 600,000)",
+        "Sewa: kereta saloon 150,000 (kos baharu 600,000)\n(150,000 − 50,000)",
         "100,000",
         "",
         ""
@@ -11999,13 +14251,13 @@
       },
       {
        "en": [
-        "2 · ADJUSTED INCOME",
+        "2 · ADJUSTED INCOME\n(232,850,000 − 85,000 + 1,592,040 − 29,000)",
         "1,592,040",
         "114,000",
         "234,328,040"
        ],
        "ms": [
-        "2 · PENDAPATAN DISELARASKAN",
+        "2 · PENDAPATAN DISELARASKAN\n(232,850,000 − 85,000 + 1,592,040 − 29,000)",
         "1,592,040",
         "114,000",
         "234,328,040"
@@ -12069,13 +14321,13 @@
       },
       {
        "en": [
-        "3 · STATUTORY INCOME (BUSINESS)",
+        "3 · STATUTORY INCOME (BUSINESS)\n(234,328,040 − 46,024,000)",
         "",
         "",
         "188,304,040"
        ],
        "ms": [
-        "3 · PENDAPATAN BERKANUN (PERNIAGAAN)",
+        "3 · PENDAPATAN BERKANUN (PERNIAGAAN)\n(234,328,040 − 46,024,000)",
         "",
         "",
         "188,304,040"
@@ -12167,13 +14419,13 @@
       },
       {
        "en": [
-        "4 · AGGREGATE INCOME",
+        "4 · AGGREGATE INCOME\n(188,304,040 + 40,000)",
         "",
         "",
         "188,344,040"
        ],
        "ms": [
-        "4 · PENDAPATAN AGREGAT",
+        "4 · PENDAPATAN AGREGAT\n(188,304,040 + 40,000)",
         "",
         "",
         "188,344,040"
@@ -12223,13 +14475,13 @@
       },
       {
        "en": [
-        "Donation: Johor State Government (within the 10% limit of 18,834,404)",
+        "Donation: Johor State Government (within the 10% limit of 18,834,404 (188,344,040 × 10%))",
         "",
         "200,000",
         ""
        ],
        "ms": [
-        "Derma: Kerajaan Negeri Johor (dalam had 10% iaitu 18,834,404)",
+        "Derma: Kerajaan Negeri Johor (dalam had 10% iaitu 18,834,404 (188,344,040 × 10%))",
         "",
         "200,000",
         ""
@@ -12251,13 +14503,13 @@
       },
       {
        "en": [
-        "TOTAL / CHARGEABLE INCOME",
+        "TOTAL / CHARGEABLE INCOME\n(188,344,040 − 200,000)",
         "",
         "",
         "188,144,040"
        ],
        "ms": [
-        "JUMLAH / PENDAPATAN BERCUKAI",
+        "JUMLAH / PENDAPATAN BERCUKAI\n(188,344,040 − 200,000)",
         "",
         "",
         "188,144,040"
@@ -12265,19 +14517,23 @@
       },
       {
        "en": [
-        "Tax at 24% (paid-up capital RM5 million, not SME)",
+        "Tax at 24% (paid-up capital RM5 million, not SME)\n(188,144,040 × 24%)",
         "",
         "",
         "RM45,154,569.60"
        ],
        "ms": [
-        "Cukai pada 24% (modal berbayar RM5 juta, bukan PKS)",
+        "Cukai pada 24% (modal berbayar RM5 juta, bukan PKS)\n(188,144,040 × 24%)",
         "",
         "",
         "RM45,154,569.60"
        ]
       }
-     ]
+     ],
+     "title": {
+      "en": "Answer: tax computation",
+      "ms": "Jawapan: pengiraan cukai"
+     }
     },
     {
      "k": "note",
@@ -13154,8 +15410,8 @@
    ],
    "a": 0,
    "e": {
-    "en": "22,500 + 76,500 + 336,000.",
-    "ms": "22,500 + 76,500 + 336,000."
+    "en": "22,500 + 76,500 + 336,000. 435,000 (150,000 × 15% + 450,000 × 17% + 1,400,000 × 24%).",
+    "ms": "22,500 + 76,500 + 336,000. 435,000 (150,000 × 15% + 450,000 × 17% + 1,400,000 × 24%)."
    }
   },
   {

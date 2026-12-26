@@ -379,6 +379,107 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "",
+         "RM"
+        ],
+        "ms": [
+         "",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Carrying amount",
+          "XX"
+         ],
+         "ms": [
+          "Amaun dibawa",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Tax base",
+          "XX"
+         ],
+         "ms": [
+          "Asas cukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Taxable temporary difference",
+          "XX"
+         ],
+         "ms": [
+          "Perbezaan sementara boleh dicukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Deferred tax liability",
+          "XX"
+         ],
+         "ms": [
+          "Liabiliti cukai tertunda",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Taxable income: XX + XX − XX",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan boleh cukai: XX + XX − XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Current tax",
+          "XX"
+         ],
+         "ms": [
+          "Cukai semasa",
+          "XX"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "je",
+       "title": "Tax entries, year 1",
+       "lines": [
+        [
+         "Dr",
+         "Income tax expense",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Income tax payable",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Deferred tax liability",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -414,11 +515,11 @@
       {
        "en": [
         "Taxable temporary difference",
-        "20,000"
+        "20,000\n(80,000 − 60,000)"
        ],
        "ms": [
         "Perbezaan sementara boleh dicukai",
-        "20,000"
+        "20,000\n(80,000 − 60,000)"
        ]
       },
       {
@@ -464,12 +565,12 @@
       ],
       [
        "Cr",
-       "Income tax payable",
+       "Income tax payable (180,000 × 24%)",
        "43,200"
       ],
       [
        "Cr",
-       "Deferred tax liability",
+       "Deferred tax liability (20,000 × 24%)",
        "4,800"
       ]
      ]
@@ -540,9 +641,143 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Carrying amount of liability 50,000; tax base 0 (50,000 − 50,000 future deductible); deductible temporary difference 50,000; DTA = 50,000 × 24% = RM12,000.",
-     "ms": "Amaun dibawa liabiliti 50,000; asas cukai 0 (50,000 − 50,000 boleh ditolak masa depan); perbezaan sementara boleh ditolak 50,000; DTA = 50,000 × 24% = RM12,000."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Carrying amount of the liability",
+          "XX"
+         ],
+         "ms": [
+          "Amaun bawaan liabiliti",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: tax base",
+          "XX"
+         ],
+         "ms": [
+          "Tolak: asas cukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Deductible temporary difference",
+          "XX"
+         ],
+         "ms": [
+          "Perbezaan sementara boleh ditolak",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Deferred tax asset at 24%",
+          "XX"
+         ],
+         "ms": [
+          "Aset cukai tertunda 24%",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Deductible difference and DTA",
+        "ms": "Perbezaan boleh ditolak dan DTA"
+       }
+      },
+      {
+       "k": "je",
+       "title": "Recognise the DTA",
+       "lines": [
+        [
+         "Dr",
+         "Deferred tax asset",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Income tax expense (deferred)",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Deductible difference and DTA",
+      "ms": "Perbezaan boleh ditolak dan DTA"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Carrying amount of the liability",
+        "50,000"
+       ],
+       "ms": [
+        "Amaun bawaan liabiliti",
+        "50,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: tax base",
+        "0"
+       ],
+       "ms": [
+        "Tolak: asas cukai",
+        "0"
+       ]
+      },
+      {
+       "en": [
+        "Deductible temporary difference\n(50,000 − 0)",
+        "50,000"
+       ],
+       "ms": [
+        "Perbezaan sementara boleh ditolak\n(50,000 − 0)",
+        "50,000"
+       ]
+      },
+      {
+       "en": [
+        "Deferred tax asset at 24%\n(50,000 × 24%)",
+        "12,000"
+       ],
+       "ms": [
+        "Aset cukai tertunda 24%\n(50,000 × 24%)",
+        "12,000"
+       ]
+      }
+     ]
     },
     {
      "k": "je",
@@ -550,7 +785,7 @@
      "lines": [
       [
        "Dr",
-       "Deferred tax asset",
+       "Deferred tax asset (50,000 × 24%)",
        "12,000"
       ],
       [
@@ -567,8 +802,8 @@
     },
     {
      "k": "calc",
-     "en": "Fines of RM5,000 are never deductible: taxable income is higher by 5,000 (extra current tax 1,200) but there is no deferred tax. The effective tax rate rises above 24%.",
-     "ms": "Denda RM5,000 tidak pernah boleh ditolak: pendapatan boleh cukai lebih tinggi 5,000 (cukai semasa tambahan 1,200) tetapi tiada cukai tertunda. Kadar cukai efektif naik melebihi 24%."
+     "en": "Fines of RM5,000 are never deductible: taxable income is higher by 5,000 (extra current tax 1,200 (5,000 × 24%)) but there is no deferred tax. The effective tax rate rises above 24%.",
+     "ms": "Denda RM5,000 tidak pernah boleh ditolak: pendapatan boleh cukai lebih tinggi 5,000 (cukai semasa tambahan 1,200 (5,000 × 24%)) tetapi tiada cukai tertunda. Kadar cukai efektif naik melebihi 24%."
     }
    ]
   },
@@ -703,6 +938,105 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Tax loss",
+          "XX"
+         ],
+         "ms": [
+          "Kerugian cukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Deferred tax asset at 24%",
+          "XX"
+         ],
+         "ms": [
+          "Aset cukai tertunda 24%",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "DTA on the tax loss",
+        "ms": "DTA atas kerugian cukai"
+       }
+      },
+      {
+       "k": "je",
+       "title": "Recognise the DTA on the tax loss",
+       "lines": [
+        [
+         "Dr",
+         "Deferred tax asset",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Income tax expense (deferred)",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "DTA on the tax loss",
+      "ms": "DTA atas kerugian cukai"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Tax loss",
+        "100,000"
+       ],
+       "ms": [
+        "Kerugian cukai",
+        "100,000"
+       ]
+      },
+      {
+       "en": [
+        "Deferred tax asset at 24%\n(100,000 × 24%)",
+        "24,000"
+       ],
+       "ms": [
+        "Aset cukai tertunda 24%\n(100,000 × 24%)",
+        "24,000"
+       ]
+      }
+     ]
+    },
+    {
      "k": "je",
      "title": "Recognise the DTA on the tax loss",
      "lines": [
@@ -813,9 +1147,152 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Carrying amount 900,000 < tax base 1,000,000 → taxable temporary difference 100,000 → DTL = 100,000 × 24% = RM24,000, charged to the equity component (equity 100,000 → 76,000), per MFRS 112 para 23.",
-     "ms": "Amaun dibawa 900,000 < asas cukai 1,000,000 → perbezaan sementara boleh dicukai 100,000 → DTL = 100,000 × 24% = RM24,000, dicajkan kepada komponen ekuiti (ekuiti 100,000 → 76,000), menurut MFRS 112 para 23."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Tax base",
+          "XX"
+         ],
+         "ms": [
+          "Asas cukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: carrying amount of the liability",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: amaun bawaan liabiliti",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Taxable temporary difference",
+          "XX"
+         ],
+         "ms": [
+          "Perbezaan sementara boleh cukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Deferred tax liability at 24%",
+          "XX"
+         ],
+         "ms": [
+          "Liabiliti cukai tertunda 24%",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Equity after the charge",
+          "XX"
+         ],
+         "ms": [
+          "Ekuiti selepas caj",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "DTL on the bond",
+        "ms": "DTL atas bon"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "DTL on the bond",
+      "ms": "DTL atas bon"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Tax base",
+        "1,000,000"
+       ],
+       "ms": [
+        "Asas cukai",
+        "1,000,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: carrying amount of the liability",
+        "(900,000)"
+       ],
+       "ms": [
+        "Tolak: amaun bawaan liabiliti",
+        "(900,000)"
+       ]
+      },
+      {
+       "en": [
+        "Taxable temporary difference\n(1,000,000 − 900,000)",
+        "100,000"
+       ],
+       "ms": [
+        "Perbezaan sementara boleh cukai\n(1,000,000 − 900,000)",
+        "100,000"
+       ]
+      },
+      {
+       "en": [
+        "Deferred tax liability at 24%\n(100,000 × 24%)",
+        "24,000"
+       ],
+       "ms": [
+        "Liabiliti cukai tertunda 24%\n(100,000 × 24%)",
+        "24,000"
+       ]
+      },
+      {
+       "en": [
+        "Equity after the charge\n(100,000 − 24,000)",
+        "76,000"
+       ],
+       "ms": [
+        "Ekuiti selepas caj\n(100,000 − 24,000)",
+        "76,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The DTL is charged to the equity component, not to profit or loss (MFRS 112 para 23).",
+     "ms": "DTL dicaj kepada komponen ekuiti, bukan untung rugi (MFRS 112 para 23)."
     },
     {
      "k": "note",
@@ -955,9 +1432,139 @@
      }
     },
     {
-     "k": "calc",
-     "en": "New DTL = 20,000 × 22% = 4,400. Reduce the DTL by 400: Dr Deferred tax liability 400; Cr Income tax expense 400.",
-     "ms": "DTL baharu = 20,000 × 22% = 4,400. Kurangkan DTL sebanyak 400: Dr Liabiliti cukai tertunda 400; Cr Belanja cukai pendapatan 400."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "DTL at 24%",
+          "XX"
+         ],
+         "ms": [
+          "DTL pada 24%",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: DTL at 22%",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: DTL pada 22%",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Reduction in DTL",
+          "XX"
+         ],
+         "ms": [
+          "Pengurangan DTL",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "DTL at the new rate",
+        "ms": "DTL pada kadar baharu"
+       }
+      },
+      {
+       "k": "je",
+       "title": "Remeasure the DTL",
+       "lines": [
+        [
+         "Dr",
+         "Deferred tax liability",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Income tax expense",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "DTL at the new rate",
+      "ms": "DTL pada kadar baharu"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "DTL at 24%\n(20,000 × 24%)",
+        "4,800"
+       ],
+       "ms": [
+        "DTL pada 24%\n(20,000 × 24%)",
+        "4,800"
+       ]
+      },
+      {
+       "en": [
+        "Less: DTL at 22%\n(20,000 × 22%)",
+        "(4,400)"
+       ],
+       "ms": [
+        "Tolak: DTL pada 22%\n(20,000 × 22%)",
+        "(4,400)"
+       ]
+      },
+      {
+       "en": [
+        "Reduction in DTL\n(4,800 − 4,400)",
+        "400"
+       ],
+       "ms": [
+        "Pengurangan DTL\n(4,800 − 4,400)",
+        "400"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "je",
+     "title": "Remeasure the DTL",
+     "lines": [
+      [
+       "Dr",
+       "Deferred tax liability (4,800 − 4,400)",
+       "400"
+      ],
+      [
+       "Cr",
+       "Income tax expense",
+       "400"
+      ]
+     ]
     }
    ]
   },
@@ -1031,11 +1638,11 @@
      ],
      "steps": {
       "en": [
-       "Two columns: DTL 12,000 and DTA 14,400",
+       "Two columns: DTL 12,000 (50,000 × 24%) and DTA 14,400 (60,000 × 24%)",
        "Net only if offsetting is allowed"
       ],
       "ms": [
-       "Dua lajur: DTL 12,000 dan DTA 14,400",
+       "Dua lajur: DTL 12,000 (50,000 × 24%) dan DTA 14,400 (60,000 × 24%)",
        "Bersihkan hanya jika offset dibenarkan"
       ]
      },
@@ -1049,9 +1656,219 @@
      }
     },
     {
-     "k": "calc",
-     "en": "DTL = (20,000 + 30,000) × 24% = RM12,000. DTA = (50,000 + 10,000) × 24% = RM14,400. Net DTA = RM2,400 if offsetting is allowed.",
-     "ms": "DTL = (20,000 + 30,000) × 24% = RM12,000. DTA = (50,000 + 10,000) × 24% = RM14,400. DTA bersih = RM2,400 jika pelarasan dibenarkan."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "Taxable",
+         "Deductible"
+        ],
+        "ms": [
+         "Butiran",
+         "Boleh cukai",
+         "Boleh ditolak"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Accelerated capital allowances",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Elaun modal dipercepat",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Revaluation of land",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Penilaian semula tanah",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Warranty provision",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Peruntukan waranti",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Doubtful debts allowance",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Elaun hutang ragu",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total difference",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah perbezaan",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Tax at 24%: DTL / DTA",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Cukai 24%: DTL / DTA",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Net DTA, if offsetting is allowed",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "DTA bersih, jika pengimbangan dibenarkan",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "DTL and DTA",
+        "ms": "DTL dan DTA"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "DTL and DTA",
+      "ms": "DTL dan DTA"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "Taxable",
+       "Deductible"
+      ],
+      "ms": [
+       "Butiran",
+       "Boleh cukai",
+       "Boleh ditolak"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Accelerated capital allowances",
+        "20,000",
+        ""
+       ],
+       "ms": [
+        "Elaun modal dipercepat",
+        "20,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Revaluation of land",
+        "30,000",
+        ""
+       ],
+       "ms": [
+        "Penilaian semula tanah",
+        "30,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Warranty provision",
+        "",
+        "50,000"
+       ],
+       "ms": [
+        "Peruntukan waranti",
+        "",
+        "50,000"
+       ]
+      },
+      {
+       "en": [
+        "Doubtful debts allowance",
+        "",
+        "10,000"
+       ],
+       "ms": [
+        "Elaun hutang ragu",
+        "",
+        "10,000"
+       ]
+      },
+      {
+       "en": [
+        "Total difference",
+        "50,000\n(20,000 + 30,000)",
+        "60,000\n(50,000 + 10,000)"
+       ],
+       "ms": [
+        "Jumlah perbezaan",
+        "50,000\n(20,000 + 30,000)",
+        "60,000\n(50,000 + 10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Tax at 24%: DTL / DTA",
+        "12,000\n(50,000 × 24%)",
+        "14,400\n(60,000 × 24%)"
+       ],
+       "ms": [
+        "Cukai 24%: DTL / DTA",
+        "12,000\n(50,000 × 24%)",
+        "14,400\n(60,000 × 24%)"
+       ]
+      },
+      {
+       "en": [
+        "Net DTA, if offsetting is allowed",
+        "",
+        "2,400\n(14,400 − 12,000)"
+       ],
+       "ms": [
+        "DTA bersih, jika pengimbangan dibenarkan",
+        "",
+        "2,400\n(14,400 − 12,000)"
+       ]
+      }
+     ]
     },
     {
      "k": "note",
@@ -1187,9 +2004,124 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Carrying amount (group) is RM20,000 lower than the tax base (buyer's cost) → deductible temporary difference 20,000 → DTA = 20,000 × 24% = RM4,800 (Dr Deferred tax asset; Cr Income tax expense, consolidation adjustment).",
-     "ms": "Amaun dibawa (kumpulan) RM20,000 lebih rendah daripada asas cukai (kos pembeli) → perbezaan sementara boleh ditolak 20,000 → DTA = 20,000 × 24% = RM4,800 (Dr Aset cukai tertunda; Cr Belanja cukai pendapatan, pelarasan penyatuan)."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Deductible temporary difference",
+          "XX"
+         ],
+         "ms": [
+          "Perbezaan sementara boleh ditolak",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Deferred tax asset at 24%",
+          "XX"
+         ],
+         "ms": [
+          "Aset cukai tertunda 24%",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "DTA on unrealised profit",
+        "ms": "DTA atas untung belum realisasi"
+       }
+      },
+      {
+       "k": "je",
+       "title": "Consolidation adjustment",
+       "lines": [
+        [
+         "Dr",
+         "Deferred tax asset",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Income tax expense",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "DTA on unrealised profit",
+      "ms": "DTA atas untung belum realisasi"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Deductible temporary difference",
+        "20,000"
+       ],
+       "ms": [
+        "Perbezaan sementara boleh ditolak",
+        "20,000"
+       ]
+      },
+      {
+       "en": [
+        "Deferred tax asset at 24%\n(20,000 × 24%)",
+        "4,800"
+       ],
+       "ms": [
+        "Aset cukai tertunda 24%\n(20,000 × 24%)",
+        "4,800"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "je",
+     "title": "Consolidation adjustment",
+     "lines": [
+      [
+       "Dr",
+       "Deferred tax asset (20,000 × 24%)",
+       "4,800"
+      ],
+      [
+       "Cr",
+       "Income tax expense",
+       "4,800"
+      ]
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The group’s carrying amount is RM20,000 lower than the tax base (the buyer’s cost).",
+     "ms": "Amaun bawaan kumpulan RM20,000 lebih rendah daripada asas cukai (kos pembeli)."
     }
    ]
   }
@@ -2220,14 +3152,14 @@
     "en": [
      "DTL at 22% = 80,000 × 22% = 17,600 (2)",
      "DTA at 22% = 50,000 × 22% = 11,000 (2)",
-     "DTL previously at 24% = 19,200 (1)",
+     "DTL previously at 24% = 19,200 (80,000 × 24%) (1)",
      "Reduction in DTL = 19,200 − 17,600 = 1,600 (1)",
      "Dr DTL 1,600; Cr Income tax expense 1,600 (profit or loss) (2)"
     ],
     "ms": [
      "DTL pada 22% = 80,000 × 22% = 17,600 (2)",
      "DTA pada 22% = 50,000 × 22% = 11,000 (2)",
-     "DTL sebelum ini pada 24% = 19,200 (1)",
+     "DTL sebelum ini pada 24% = 19,200 (80,000 × 24%) (1)",
      "Pengurangan DTL = 19,200 − 17,600 = 1,600 (1)",
      "Dr DTL 1,600; Cr Belanja cukai 1,600 (untung atau rugi) (2)"
     ]

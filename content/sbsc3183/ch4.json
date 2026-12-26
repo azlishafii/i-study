@@ -1441,6 +1441,218 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration paid / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan dibayar / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: stamp duty",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: duti setem",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: legal fees",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: yuran guaman",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: deposit forfeited",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: deposit dilucut hak",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Acquisition price (AP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pemerolehan (AP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: advertising",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: iklan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: agent fee",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: yuran ejen",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: exemption (RM10,000 or 10%, higher)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pengecualian (RM10,000 atau 10%, mana lebih tinggi)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain after exemption",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai selepas pengecualian",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "RPGT at XX% (XXth year)",
+          "XX"
+         ],
+         "ms": [
+          "RPGT pada XX% (tahun ke-XX)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
+    },
+    {
      "k": "p",
      "en": "Step 1: acquisition price",
      "ms": "Langkah 1: harga pemerolehan"
@@ -1500,11 +1712,11 @@
       },
       {
        "en": [
-        "Acquisition price (AP)",
+        "Acquisition price (AP)\n(100,000 + 6,000 + 3,000 − 10,000)",
         "99,000"
        ],
        "ms": [
-        "Harga pemerolehan (AP)",
+        "Harga pemerolehan (AP)\n(100,000 + 6,000 + 3,000 − 10,000)",
         "99,000"
        ]
       }
@@ -1560,11 +1772,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(600,000 − 4,000 − 12,000)",
         "584,000"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(600,000 − 4,000 − 12,000)",
         "584,000"
        ]
       }
@@ -1610,41 +1822,41 @@
       },
       {
        "en": [
-        "Chargeable gain",
+        "Chargeable gain\n(584,000 − 99,000)",
         "485,000"
        ],
        "ms": [
-        "Keuntungan bercukai",
+        "Keuntungan bercukai\n(584,000 − 99,000)",
         "485,000"
        ]
       },
       {
        "en": [
-        "Less: exemption (10,000 or 10% = 48,500, higher)",
+        "Less: exemption (10,000 or 10% × 485,000 = 48,500, higher)",
         "(48,500)"
        ],
        "ms": [
-        "Tolak: pengecualian (10,000 atau 10% = 48,500, yang lebih tinggi)",
+        "Tolak: pengecualian (10,000 atau 10% × 485,000 = 48,500, yang lebih tinggi)",
         "(48,500)"
        ]
       },
       {
        "en": [
-        "Chargeable gain after exemption",
+        "Chargeable gain after exemption\n(485,000 − 48,500)",
         "436,500"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian",
+        "Keuntungan bercukai selepas pengecualian\n(485,000 − 48,500)",
         "436,500"
        ]
       },
       {
        "en": [
-        "RPGT at 20% (4th year)",
+        "RPGT at 20% (4th year)\n(436,500 × 20%)",
         "87,300"
        ],
        "ms": [
-        "RPGT pada 20% (tahun ke-4)",
+        "RPGT pada 20% (tahun ke-4)\n(436,500 × 20%)",
         "87,300"
        ]
       }
@@ -1747,12 +1959,12 @@
      "steps": {
       "en": [
        "Test the 5 years first: it decides the AP",
-       "AP 500,000; DP 870,000",
+       "AP 500,000; DP 870,000 (900,000 − 30,000)",
        "370,000 − 37,000 = 333,000 × 15% = 49,950"
       ],
       "ms": [
        "Uji 5 tahun dahulu: ia menentukan AP",
-       "AP 500,000; DP 870,000",
+       "AP 500,000; DP 870,000 (900,000 − 30,000)",
        "370,000 − 37,000 = 333,000 × 15% = 49,950"
       ]
      },
@@ -1813,6 +2025,139 @@
      ]
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: kos sampingan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: exemption (RM10,000 or 10%, higher)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pengecualian (RM10,000 atau 10%, mana lebih tinggi)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain after exemption",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai selepas pengecualian",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "RPGT at XX% (XXth year)",
+          "XX"
+         ],
+         "ms": [
+          "RPGT pada XX% (tahun ke-XX)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
+    },
+    {
      "k": "p",
      "en": "Step 2: disposal price",
      "ms": "Langkah 2: harga pelupusan"
@@ -1852,11 +2197,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(900,000 − 30,000)",
         "870,000"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(900,000 − 30,000)",
         "870,000"
        ]
       }
@@ -1902,41 +2247,41 @@
       },
       {
        "en": [
-        "Chargeable gain",
+        "Chargeable gain\n(870,000 − 500,000)",
         "370,000"
        ],
        "ms": [
-        "Keuntungan bercukai",
+        "Keuntungan bercukai\n(870,000 − 500,000)",
         "370,000"
        ]
       },
       {
        "en": [
-        "Less: exemption (10,000 or 10% = 37,000, higher)",
+        "Less: exemption (10,000 or 10% × 370,000 = 37,000, higher)",
         "(37,000)"
        ],
        "ms": [
-        "Tolak: pengecualian (10,000 atau 10% = 37,000, yang lebih tinggi)",
+        "Tolak: pengecualian (10,000 atau 10% × 370,000 = 37,000, yang lebih tinggi)",
         "(37,000)"
        ]
       },
       {
        "en": [
-        "Chargeable gain after exemption",
+        "Chargeable gain after exemption\n(370,000 − 37,000)",
         "333,000"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian",
+        "Keuntungan bercukai selepas pengecualian\n(370,000 − 37,000)",
         "333,000"
        ]
       },
       {
        "en": [
-        "RPGT at 15% (5th year)",
+        "RPGT at 15% (5th year)\n(333,000 × 15%)",
         "49,950"
        ],
        "ms": [
-        "RPGT pada 15% (tahun ke-5)",
+        "RPGT pada 15% (tahun ke-5)\n(333,000 × 15%)",
         "49,950"
        ]
       }
@@ -2063,12 +2408,12 @@
      "steps": {
       "en": [
        "(a) 18 July 2022, because there is a written agreement",
-       "AP 332,000; DP 665,520",
+       "AP 332,000 (330,000 + 12,000 − 8,000 − 2,000); DP 665,520 (680,000 − 9,000 − 5,180 − 300)",
        "333,520 − 33,352 − 2,168 = 298,000 × 15% = 44,700"
       ],
       "ms": [
        "(a) 18 Julai 2022, kerana ada perjanjian bertulis",
-       "AP 332,000; DP 665,520",
+       "AP 332,000 (330,000 + 12,000 − 8,000 − 2,000); DP 665,520 (680,000 − 9,000 − 5,180 − 300)",
        "333,520 − 33,352 − 2,168 = 298,000 × 15% = 44,700"
       ]
      },
@@ -2092,6 +2437,248 @@
      "k": "p",
      "en": "(b) Computation",
      "ms": "(b) Pengiraan"
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration paid / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan dibayar / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: legal fees",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: yuran guaman",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: compensation for damage",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pampasan kerosakan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: insurance",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: insurans",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Acquisition price (AP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pemerolehan (AP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: legal fees to defend title",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: yuran guaman mempertahankan hak milik",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: agent commission",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: komisen ejen",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: tax agent fees",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: yuran ejen cukai",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: exemption (RM10,000 or 10%, higher)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pengecualian (RM10,000 atau 10%, mana lebih tinggi)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain after exemption",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai selepas pengecualian",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: allowable loss b/f",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: kerugian dibenarkan b/h",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain subject to RPGT",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan tertakluk kepada RPGT",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "RPGT at XX% (XXth year)",
+          "XX"
+         ],
+         "ms": [
+          "RPGT pada XX% (tahun ke-XX)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
     },
     {
      "k": "p",
@@ -2153,11 +2740,11 @@
       },
       {
        "en": [
-        "Acquisition price (AP)",
+        "Acquisition price (AP)\n(330,000 + 12,000 − 8,000 − 2,000)",
         "332,000"
        ],
        "ms": [
-        "Harga pemerolehan (AP)",
+        "Harga pemerolehan (AP)\n(330,000 + 12,000 − 8,000 − 2,000)",
         "332,000"
        ]
       }
@@ -2223,11 +2810,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(680,000 − 9,000 − 5,180 − 300)",
         "665,520"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(680,000 − 9,000 − 5,180 − 300)",
         "665,520"
        ]
       }
@@ -2273,31 +2860,31 @@
       },
       {
        "en": [
-        "Chargeable gain",
+        "Chargeable gain\n(665,520 − 332,000)",
         "333,520"
        ],
        "ms": [
-        "Keuntungan bercukai",
+        "Keuntungan bercukai\n(665,520 − 332,000)",
         "333,520"
        ]
       },
       {
        "en": [
-        "Less: exemption (10,000 or 10% = 33,352, higher)",
+        "Less: exemption (10,000 or 10% × 333,520 = 33,352, higher)",
         "(33,352)"
        ],
        "ms": [
-        "Tolak: pengecualian (10,000 atau 10% = 33,352, yang lebih tinggi)",
+        "Tolak: pengecualian (10,000 atau 10% × 333,520 = 33,352, yang lebih tinggi)",
         "(33,352)"
        ]
       },
       {
        "en": [
-        "Chargeable gain after exemption",
+        "Chargeable gain after exemption\n(333,520 − 33,352)",
         "300,168"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian",
+        "Keuntungan bercukai selepas pengecualian\n(333,520 − 33,352)",
         "300,168"
        ]
       },
@@ -2313,21 +2900,21 @@
       },
       {
        "en": [
-        "Chargeable gain subject to RPGT",
+        "Chargeable gain subject to RPGT\n(300,168 − 2,168)",
         "298,000"
        ],
        "ms": [
-        "Keuntungan tertakluk kepada RPGT",
+        "Keuntungan tertakluk kepada RPGT\n(300,168 − 2,168)",
         "298,000"
        ]
       },
       {
        "en": [
-        "RPGT at 15% (5th year)",
+        "RPGT at 15% (5th year)\n(298,000 × 15%)",
         "44,700"
        ],
        "ms": [
-        "RPGT pada 15% (tahun ke-5)",
+        "RPGT pada 15% (tahun ke-5)\n(298,000 × 15%)",
         "44,700"
        ]
       }
@@ -2590,6 +3177,218 @@
      "ms": "Supardi **bukan warganegara**, jadi peraturan hadiah antara pasangan tidak melindunginya. Hadiah itu ialah pelupusan pada nilai pasaran RM2,100,000. Sebagai bukan warganegara dia guna Bahagian III: 30% dalam tahun ke-4."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration paid / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan dibayar / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: stamp duty and lawyer fees",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: duti setem dan yuran peguam",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: compensation for damage",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pampasan kerosakan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Acquisition price (AP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pemerolehan (AP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: repainting",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: mengecat semula",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: kitchen expansion",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: membesarkan dapur",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: furniture and fittings",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: perabot dan kelengkapan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: exemption (RM10,000 or 10%, higher)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pengecualian (RM10,000 atau 10%, mana lebih tinggi)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain after exemption",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai selepas pengecualian",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "RPGT at XX% (XXth year)",
+          "XX"
+         ],
+         "ms": [
+          "RPGT pada XX% (tahun ke-XX)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
+    },
+    {
      "k": "p",
      "en": "Step 1: acquisition price",
      "ms": "Langkah 1: harga pemerolehan"
@@ -2639,11 +3438,11 @@
       },
       {
        "en": [
-        "Acquisition price (AP)",
+        "Acquisition price (AP)\n(500,000 + 5,500 − 23,000)",
         "482,500"
        ],
        "ms": [
-        "Harga pemerolehan (AP)",
+        "Harga pemerolehan (AP)\n(500,000 + 5,500 − 23,000)",
         "482,500"
        ]
       }
@@ -2709,11 +3508,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(2,100,000 − 1,200 − 19,000 − 10,000)",
         "2,069,800"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(2,100,000 − 1,200 − 19,000 − 10,000)",
         "2,069,800"
        ]
       }
@@ -2759,41 +3558,41 @@
       },
       {
        "en": [
-        "Chargeable gain",
+        "Chargeable gain\n(2,069,800 − 482,500)",
         "1,587,300"
        ],
        "ms": [
-        "Keuntungan bercukai",
+        "Keuntungan bercukai\n(2,069,800 − 482,500)",
         "1,587,300"
        ]
       },
       {
        "en": [
-        "Less: exemption (10,000 or 10% = 158,730, higher)",
+        "Less: exemption (10,000 or 10% × 1,587,300 = 158,730, higher)",
         "(158,730)"
        ],
        "ms": [
-        "Tolak: pengecualian (10,000 atau 10% = 158,730, yang lebih tinggi)",
+        "Tolak: pengecualian (10,000 atau 10% × 1,587,300 = 158,730, yang lebih tinggi)",
         "(158,730)"
        ]
       },
       {
        "en": [
-        "Chargeable gain after exemption",
+        "Chargeable gain after exemption\n(1,587,300 − 158,730)",
         "1,428,570"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian",
+        "Keuntungan bercukai selepas pengecualian\n(1,587,300 − 158,730)",
         "1,428,570"
        ]
       },
       {
        "en": [
-        "RPGT at 30% (4th year)",
+        "RPGT at 30% (4th year)\n(1,428,570 × 30%)",
         "428,571"
        ],
        "ms": [
-        "RPGT pada 30% (tahun ke-4)",
+        "RPGT pada 30% (tahun ke-4)\n(1,428,570 × 30%)",
         "428,571"
        ]
       }
@@ -2813,6 +3612,188 @@
      "k": "p",
      "en": "The gift was at market value, so Seha’s acquisition price starts at RM2,100,000 on 16 September 2025. The sale on 7 December 2025 is less than 3 months later: 1st year.",
      "ms": "Hadiah dibuat pada nilai pasaran, jadi harga pemerolehan Seha bermula pada RM2,100,000 pada 16 September 2025. Jualan pada 7 Disember 2025 kurang 3 bulan kemudian: tahun ke-1."
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration paid / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan dibayar / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: legal fees",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: yuran guaman",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Acquisition price (AP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pemerolehan (AP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: porch renovation",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: ubah suai anjung",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: exemption (RM10,000 or 10%, higher)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pengecualian (RM10,000 atau 10%, mana lebih tinggi)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain after exemption",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai selepas pengecualian",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "RPGT at XX% (XXth year)",
+          "XX"
+         ],
+         "ms": [
+          "RPGT pada XX% (tahun ke-XX)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
     },
     {
      "k": "p",
@@ -2854,11 +3835,11 @@
       },
       {
        "en": [
-        "Acquisition price (AP)",
+        "Acquisition price (AP)\n(2,100,000 + 61,000)",
         "2,161,000"
        ],
        "ms": [
-        "Harga pemerolehan (AP)",
+        "Harga pemerolehan (AP)\n(2,100,000 + 61,000)",
         "2,161,000"
        ]
       }
@@ -2904,11 +3885,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(2,200,000 − 10,000)",
         "2,190,000"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(2,200,000 − 10,000)",
         "2,190,000"
        ]
       }
@@ -2954,41 +3935,41 @@
       },
       {
        "en": [
-        "Chargeable gain",
+        "Chargeable gain\n(2,190,000 − 2,161,000)",
         "29,000"
        ],
        "ms": [
-        "Keuntungan bercukai",
+        "Keuntungan bercukai\n(2,190,000 − 2,161,000)",
         "29,000"
        ]
       },
       {
        "en": [
-        "Less: exemption (10,000 or 10% = 2,900, higher)",
+        "Less: exemption (10,000 or 10% × 29,000 = 2,900, higher)",
         "(10,000)"
        ],
        "ms": [
-        "Tolak: pengecualian (10,000 atau 10% = 2,900, yang lebih tinggi)",
+        "Tolak: pengecualian (10,000 atau 10% × 29,000 = 2,900, yang lebih tinggi)",
         "(10,000)"
        ]
       },
       {
        "en": [
-        "Chargeable gain after exemption",
+        "Chargeable gain after exemption\n(29,000 − 10,000)",
         "19,000"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian",
+        "Keuntungan bercukai selepas pengecualian\n(29,000 − 10,000)",
         "19,000"
        ]
       },
       {
        "en": [
-        "RPGT at 30% (1st year)",
+        "RPGT at 30% (1st year)\n(19,000 × 30%)",
         "5,700"
        ],
        "ms": [
-        "RPGT pada 30% (tahun ke-1)",
+        "RPGT pada 30% (tahun ke-1)\n(19,000 × 30%)",
         "5,700"
        ]
       }
@@ -3008,6 +3989,178 @@
      "k": "p",
      "en": "Consideration = 18,000 + 242,000 + 440,000 = RM700,000. Disposal date = agreement date, 2 July 2026.",
      "ms": "Balasan = 18,000 + 242,000 + 440,000 = RM700,000. Tarikh pelupusan = tarikh perjanjian, 2 Julai 2026."
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration paid / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan dibayar / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: deposit forfeited",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: deposit dilucut hak",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Acquisition price (AP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pemerolehan (AP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: legal and stamp duty",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: guaman dan duti setem",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: advertisement",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: iklan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Allowable loss",
+          "(XX)"
+         ],
+         "ms": [
+          "Kerugian dibenarkan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RPGT",
+          "XX"
+         ],
+         "ms": [
+          "RPGT",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
     },
     {
      "k": "p",
@@ -3049,11 +4202,11 @@
       },
       {
        "en": [
-        "Acquisition price (AP)",
+        "Acquisition price (AP)\n(2,200,000 − 10,000)",
         "2,190,000"
        ],
        "ms": [
-        "Harga pemerolehan (AP)",
+        "Harga pemerolehan (AP)\n(2,200,000 − 10,000)",
         "2,190,000"
        ]
       }
@@ -3109,11 +4262,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(700,000 − 7,500 − 2,000)",
         "690,500"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(700,000 − 7,500 − 2,000)",
         "690,500"
        ]
       }
@@ -3159,11 +4312,11 @@
       },
       {
        "en": [
-        "Allowable loss",
+        "Allowable loss\n(690,500 − 2,190,000)",
         "(1,499,500)"
        ],
        "ms": [
-        "Kerugian dibenarkan",
+        "Kerugian dibenarkan\n(690,500 − 2,190,000)",
         "(1,499,500)"
        ]
       },
@@ -3301,6 +4454,228 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration paid / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan dibayar / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: stamp duty",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: duti setem",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: deposit forfeited",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: deposit dilucut hak",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Acquisition price (AP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pemerolehan (AP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: renovation",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: ubah suai",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: legal fees to defend title",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: yuran guaman mempertahankan hak milik",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: valuation fee",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: yuran penilaian",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: brokerage fee",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: yuran broker",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: exemption (RM10,000 or 10%, higher)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pengecualian (RM10,000 atau 10%, mana lebih tinggi)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain after exemption",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai selepas pengecualian",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "RPGT at XX% (XXth year)",
+          "XX"
+         ],
+         "ms": [
+          "RPGT pada XX% (tahun ke-XX)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
+    },
+    {
      "k": "p",
      "en": "Step 1: acquisition price",
      "ms": "Langkah 1: harga pemerolehan"
@@ -3350,11 +4725,11 @@
       },
       {
        "en": [
-        "Acquisition price (AP)",
+        "Acquisition price (AP)\n(540,000 + 10,000 − 3,000)",
         "547,000"
        ],
        "ms": [
-        "Harga pemerolehan (AP)",
+        "Harga pemerolehan (AP)\n(540,000 + 10,000 − 3,000)",
         "547,000"
        ]
       }
@@ -3430,11 +4805,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(720,000 − 70,000 − 14,000 − 15,000 − 20,000)",
         "601,000"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(720,000 − 70,000 − 14,000 − 15,000 − 20,000)",
         "601,000"
        ]
       }
@@ -3480,41 +4855,41 @@
       },
       {
        "en": [
-        "Chargeable gain",
+        "Chargeable gain\n(601,000 − 547,000)",
         "54,000"
        ],
        "ms": [
-        "Keuntungan bercukai",
+        "Keuntungan bercukai\n(601,000 − 547,000)",
         "54,000"
        ]
       },
       {
        "en": [
-        "Less: exemption (10,000 or 10% = 5,400, higher)",
+        "Less: exemption (10,000 or 10% × 54,000 = 5,400, higher)",
         "(10,000)"
        ],
        "ms": [
-        "Tolak: pengecualian (10,000 atau 10% = 5,400, yang lebih tinggi)",
+        "Tolak: pengecualian (10,000 atau 10% × 54,000 = 5,400, yang lebih tinggi)",
         "(10,000)"
        ]
       },
       {
        "en": [
-        "Chargeable gain after exemption",
+        "Chargeable gain after exemption\n(54,000 − 10,000)",
         "44,000"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian",
+        "Keuntungan bercukai selepas pengecualian\n(54,000 − 10,000)",
         "44,000"
        ]
       },
       {
        "en": [
-        "RPGT at 15% (5th year)",
+        "RPGT at 15% (5th year)\n(44,000 × 15%)",
         "6,600"
        ],
        "ms": [
-        "RPGT pada 15% (tahun ke-5)",
+        "RPGT pada 15% (tahun ke-5)\n(44,000 × 15%)",
         "6,600"
        ]
       }
@@ -3776,6 +5151,76 @@
      "ms": "**RPGT: Nil.** Ini hadiah daripada ibu bapa kepada anak oleh pemberi warganegara, jadi tiada untung, tiada rugi. Untuk angka anak, kita masih perlu kos pemberi. Tanah pusaka: diperoleh pada 4 April 2018 pada nilai pasaran semasa pindah milik, bukan RM900,000 semasa kematian."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Market value on transfer, 4/4/2018",
+          "XX"
+         ],
+         "ms": [
+          "Nilai pasaran semasa pindah milik, 4/4/2018",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: compensation for damage",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pampasan kerosakan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Aila’s acquisition price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pemerolehan Aila",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: permitted expense, house built",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: perbelanjaan dibenarkan, rumah dibina",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Passes to Azzahra (gift within 5 years)",
+          "XX"
+         ],
+         "ms": [
+          "Dipindah kepada Azzahra (hadiah dalam 5 tahun)",
+          "XX"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -3810,11 +5255,11 @@
       },
       {
        "en": [
-        "Aila’s acquisition price",
+        "Aila’s acquisition price\n(1,000,000 − 500,000)",
         "500,000"
        ],
        "ms": [
-        "Harga pemerolehan Aila",
+        "Harga pemerolehan Aila\n(1,000,000 − 500,000)",
         "500,000"
        ]
       },
@@ -3830,11 +5275,11 @@
       },
       {
        "en": [
-        "Passes to Azzahra (gift within 5 years)",
+        "Passes to Azzahra (gift within 5 years)\n(500,000 + 800,000)",
         "1,300,000"
        ],
        "ms": [
-        "Dipindah kepada Azzahra (hadiah dalam 5 tahun)",
+        "Dipindah kepada Azzahra (hadiah dalam 5 tahun)\n(500,000 + 800,000)",
         "1,300,000"
        ]
       }
@@ -3891,6 +5336,139 @@
      ]
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: stamp duty",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: duti setem",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: exemption (RM10,000 or 10%, higher)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pengecualian (RM10,000 atau 10%, mana lebih tinggi)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Chargeable gain after exemption",
+          "XX"
+         ],
+         "ms": [
+          "Keuntungan bercukai selepas pengecualian",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "RPGT at XX% (XXth year)",
+          "XX"
+         ],
+         "ms": [
+          "RPGT pada XX% (tahun ke-XX)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
+    },
+    {
      "k": "p",
      "en": "Step 2: disposal price",
      "ms": "Langkah 2: harga pelupusan"
@@ -3930,11 +5508,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(2,800,000 − 8,499)",
         "2,791,501"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(2,800,000 − 8,499)",
         "2,791,501"
        ]
       }
@@ -3980,41 +5558,41 @@
       },
       {
        "en": [
-        "Chargeable gain",
+        "Chargeable gain\n(2,791,501 − 1,300,000)",
         "1,491,501"
        ],
        "ms": [
-        "Keuntungan bercukai",
+        "Keuntungan bercukai\n(2,791,501 − 1,300,000)",
         "1,491,501"
        ]
       },
       {
        "en": [
-        "Less: exemption (10,000 or 10% = 149,150.10, higher)",
+        "Less: exemption (10,000 or 10% × 1,491,501 = 149,150.10, higher)",
         "(149,150.10)"
        ],
        "ms": [
-        "Tolak: pengecualian (10,000 atau 10% = 149,150.10, yang lebih tinggi)",
+        "Tolak: pengecualian (10,000 atau 10% × 1,491,501 = 149,150.10, yang lebih tinggi)",
         "(149,150.10)"
        ]
       },
       {
        "en": [
-        "Chargeable gain after exemption",
+        "Chargeable gain after exemption\n(1,491,501 − 149,150.10)",
         "1,342,350.90"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian",
+        "Keuntungan bercukai selepas pengecualian\n(1,491,501 − 149,150.10)",
         "1,342,350.90"
        ]
       },
       {
        "en": [
-        "RPGT at 30% (3rd year)",
+        "RPGT at 30% (3rd year)\n(1,342,350.90 × 30%)",
         "402,705.27"
        ],
        "ms": [
-        "RPGT pada 30% (tahun ke-3)",
+        "RPGT pada 30% (tahun ke-3)\n(1,342,350.90 × 30%)",
         "402,705.27"
        ]
       }
@@ -4029,6 +5607,198 @@
      "k": "h",
      "en": "(c) Untaian Bhd.",
      "ms": "(c) Untaian Bhd."
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration paid / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan dibayar / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: deposit forfeited",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: deposit dilucut hak",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Acquisition price (AP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pemerolehan (AP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received / deemed (date)",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima / disifatkan (tarikh)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: renovation and extension",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: ubah suai dan pembesaran",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: advertisement",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: iklan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: valuation fee",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: yuran penilaian",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: broker fee",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: yuran broker",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price (DP)",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan (DP)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 2: disposal price",
+        "ms": "Langkah 2: harga pelupusan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Item",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: acquisition price",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: harga pemerolehan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Allowable loss",
+          "(XX)"
+         ],
+         "ms": [
+          "Kerugian dibenarkan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RPGT",
+          "XX"
+         ],
+         "ms": [
+          "RPGT",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Step 3: gain or loss and RPGT",
+        "ms": "Langkah 3: untung atau rugi dan RPGT"
+       }
+      }
+     ]
     },
     {
      "k": "p",
@@ -4070,11 +5840,11 @@
       },
       {
        "en": [
-        "Acquisition price (AP)",
+        "Acquisition price (AP)\n(2,800,000 − 6,000)",
         "2,794,000"
        ],
        "ms": [
-        "Harga pemerolehan (AP)",
+        "Harga pemerolehan (AP)\n(2,800,000 − 6,000)",
         "2,794,000"
        ]
       }
@@ -4150,11 +5920,11 @@
       },
       {
        "en": [
-        "Disposal price (DP)",
+        "Disposal price (DP)\n(678,500 − 67,850 − 1,764 − 9,092 − 20,355)",
         "579,439"
        ],
        "ms": [
-        "Harga pelupusan (DP)",
+        "Harga pelupusan (DP)\n(678,500 − 67,850 − 1,764 − 9,092 − 20,355)",
         "579,439"
        ]
       }
@@ -4200,11 +5970,11 @@
       },
       {
        "en": [
-        "Allowable loss",
+        "Allowable loss\n(579,439 − 2,794,000)",
         "(2,214,561)"
        ],
        "ms": [
-        "Kerugian dibenarkan",
+        "Kerugian dibenarkan\n(579,439 − 2,794,000)",
         "(2,214,561)"
        ]
       },
@@ -4776,8 +6546,8 @@
    ],
    "a": 2,
    "e": {
-    "en": "10% = 5,400, lower than 10,000. Example Q5.",
-    "ms": "10% = 5,400, lebih rendah daripada 10,000. Contoh Q5."
+    "en": "10% = 5,400, lower than 10,000. Example Q5. 5,400 (54,000 × 10%).",
+    "ms": "10% = 5,400, lebih rendah daripada 10,000. Contoh Q5. 5,400 (54,000 × 10%)."
    }
   },
   {
@@ -5350,14 +7120,14 @@
     "en": [
      "Acquisition price 540,000 + 10,000 − 3,000 = 547,000 (3)",
      "Disposal price 720,000 − 70,000 − 14,000 − 35,000 = 601,000 (4)",
-     "Chargeable gain 54,000 less exemption 10,000 = 44,000 (2)",
-     "5th year, 15%: RPGT 6,600 (1)"
+     "Chargeable gain 54,000 (601,000 − 547,000) less exemption 10,000 = 44,000 (54,000 − 10,000) (2)",
+     "5th year, 15%: RPGT 6,600 (44,000 × 15%) (1)"
     ],
     "ms": [
      "Harga pemerolehan 540,000 + 10,000 − 3,000 = 547,000 (3)",
      "Harga pelupusan 720,000 − 70,000 − 14,000 − 35,000 = 601,000 (4)",
-     "Keuntungan bercukai 54,000 tolak pengecualian 10,000 = 44,000 (2)",
-     "Tahun ke-5, 15%: RPGT 6,600 (1)"
+     "Keuntungan bercukai 54,000 (601,000 − 547,000) tolak pengecualian 10,000 = 44,000 (54,000 − 10,000) (2)",
+     "Tahun ke-5, 15%: RPGT 6,600 (44,000 × 15%) (1)"
     ]
    }
   }

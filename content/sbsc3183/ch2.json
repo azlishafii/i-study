@@ -541,36 +541,36 @@
        "en": [
         "YA2025: IA 10%",
         "",
-        "(106,224)"
+        "(106,224)\n(1,062,240 × 10%)"
        ],
        "ms": [
         "YA2025: IA 10%",
         "",
-        "(106,224)"
+        "(106,224)\n(1,062,240 × 10%)"
        ]
       },
       {
        "en": [
         "YA2025: AA 3%",
         "",
-        "(31,867)"
+        "(31,867)\n(1,062,240 × 3%)"
        ],
        "ms": [
         "YA2025: AA 3%",
         "",
-        "(31,867)"
+        "(31,867)\n(1,062,240 × 3%)"
        ]
       },
       {
        "en": [
         "Residual expenditure c/f",
         "",
-        "924,149"
+        "924,149\n(1,062,240 − 106,224 − 31,867)"
        ],
        "ms": [
         "Perbelanjaan baki c/h",
         "",
-        "924,149"
+        "924,149\n(1,062,240 − 106,224 − 31,867)"
        ]
       },
       {
@@ -685,8 +685,8 @@
     },
     {
      "k": "tip",
-     "en": "Cempedak Bhd (lecturer’s Q6): QBE 1,600,000 (2,800,000 − land 1,200,000; the 1/11 office is under 10% so the whole building qualifies). IA 160,000 + AA 48,000 in YA2020, then 4 × 48,000 (YA2021–24); RE 1,200,000. Sold in YA2025 for 3,750,000 − land 1,400,000 = 2,350,000. Excess 1,150,000, but the charge is limited to allowances given: 160,000 + 48,000 + 192,000 = RM400,000.",
-     "ms": "Cempedak Bhd (S6 pensyarah): QBE 1,600,000 (2,800,000 − tanah 1,200,000; pejabat 1/11 di bawah 10% jadi seluruh bangunan layak). IA 160,000 + AA 48,000 dalam YA2020, kemudian 4 × 48,000 (YA2021–24); RE 1,200,000. Dijual dalam YA2025 pada 3,750,000 − tanah 1,400,000 = 2,350,000. Lebihan 1,150,000, tetapi caj dihadkan kepada elaun diberi: 160,000 + 48,000 + 192,000 = RM400,000."
+     "en": "Cempedak Bhd (lecturer’s Q6): QBE 1,600,000 (2,800,000 − land 1,200,000; the 1/11 office is under 10% so the whole building qualifies). IA 160,000 (1,600,000 × 10%) + AA 48,000 (1,600,000 × 3%) in YA2020, then 4 × 48,000 (YA2021–24); RE 1,200,000 (1,600,000 − 160,000 − 5 × 48,000). Sold in YA2025 for 3,750,000 − land 1,400,000 = 2,350,000. Excess 1,150,000 (2,350,000 − 1,200,000), but the charge is limited to allowances given: 160,000 + 48,000 + 192,000 = RM400,000.",
+     "ms": "Cempedak Bhd (S6 pensyarah): QBE 1,600,000 (2,800,000 − tanah 1,200,000; pejabat 1/11 di bawah 10% jadi seluruh bangunan layak). IA 160,000 (1,600,000 × 10%) + AA 48,000 (1,600,000 × 3%) dalam YA2020, kemudian 4 × 48,000 (YA2021–24); RE 1,200,000 (1,600,000 − 160,000 − 5 × 48,000). Dijual dalam YA2025 pada 3,750,000 − tanah 1,400,000 = 2,350,000. Lebihan 1,150,000 (2,350,000 − 1,200,000), tetapi caj dihadkan kepada elaun diberi: 160,000 + 48,000 + 192,000 = RM400,000."
     },
     {
      "k": "h",
@@ -1007,9 +1007,482 @@
      "ms": "Bangunan siap 30.3.2025 dan akhir tahun 31 Mac, jadi ia digunakan dalam tempoh asas 1.4.2024–31.3.2025, iaitu YA2025."
     },
     {
-     "k": "calc",
-     "en": "QBE: legal and stamp duty (14,400 − 3,600 land) 10,800\n+ architect 18,600 + levelling and terracing 480,000 + piling and foundation 288,000\n+ wiring and plumbing 105,600 + internal roads 64,800 + construction 360,000 = RM1,327,800\nExcluded: land 1,200,000; land legal 3,600; demolition of the old factory 300,000 (an old industrial building, PR 3/2018 para 4.1.1 note (ii))\nNon-industrial part 20% (office and showroom) is above 10%, so QBE = 80% × 1,327,800 = RM1,062,240\n\nYA2025: IA 10% = 106,224; AA 3% = 31,867; RE = 1,062,240 − 138,091 = RM924,149\nYA2026: AA 3% = 31,867; RE = RM892,282",
-     "ms": "QBE: guaman dan duti setem (14,400 − 3,600 tanah) 10,800\n+ arkitek 18,600 + ratakan dan teres 480,000 + cerucuk dan asas 288,000\n+ pendawaian dan paip 105,600 + jalan dalaman 64,800 + pembinaan 360,000 = RM1,327,800\nDikecualikan: tanah 1,200,000; guaman tanah 3,600; perobohan kilang lama 300,000 (bangunan industri lama, PR 3/2018 para 4.1.1 nota (ii))\nBahagian bukan industri 20% (pejabat dan bilik pameran) melebihi 10%, jadi QBE = 80% × 1,327,800 = RM1,062,240\n\nYA2025: IA 10% = 106,224; AA 3% = 31,867; RE = 1,062,240 − 138,091 = RM924,149\nYA2026: AA 3% = 31,867; RE = RM892,282"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Legal and stamp duty, without the land part",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Guaman dan duti setem, tanpa bahagian tanah",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Architecture and planning",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Arkitek dan pelan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Levelling and terracing",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Ratakan dan teres",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Piling and foundation",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Cerucuk dan asas",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Wiring and plumbing",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pendawaian dan paip",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Internal roads",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Jalan dalaman",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Construction",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pembinaan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total cost",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah kos",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: non-industrial part 20%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: bahagian bukan industri 20%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Qualifying building expenditure (QBE)",
+        "ms": "Perbelanjaan bangunan layak (QBE)"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: Initial allowance (IA) 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "YA2025: Elaun permulaan (IA) 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2025: Annual allowance (AA) 3%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2025: Elaun tahunan (AA) 3%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Residual expenditure (RE) c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Baki perbelanjaan (RE) h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: AA 3%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2026: AA 3%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Industrial building allowance",
+        "ms": "Elaun bangunan industri"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Qualifying building expenditure (QBE)",
+      "ms": "Perbelanjaan bangunan layak (QBE)"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Legal and stamp duty, without the land part\n(14,400 − 3,600)",
+        "10,800",
+        ""
+       ],
+       "ms": [
+        "Guaman dan duti setem, tanpa bahagian tanah\n(14,400 − 3,600)",
+        "10,800",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Architecture and planning",
+        "18,600",
+        ""
+       ],
+       "ms": [
+        "Arkitek dan pelan",
+        "18,600",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Levelling and terracing",
+        "480,000",
+        ""
+       ],
+       "ms": [
+        "Ratakan dan teres",
+        "480,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Piling and foundation",
+        "288,000",
+        ""
+       ],
+       "ms": [
+        "Cerucuk dan asas",
+        "288,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Wiring and plumbing",
+        "105,600",
+        ""
+       ],
+       "ms": [
+        "Pendawaian dan paip",
+        "105,600",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Internal roads",
+        "64,800",
+        ""
+       ],
+       "ms": [
+        "Jalan dalaman",
+        "64,800",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Construction",
+        "360,000",
+        ""
+       ],
+       "ms": [
+        "Pembinaan",
+        "360,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total cost\n(10,800 + 18,600 + 480,000 + 288,000 + 105,600 + 64,800 + 360,000)",
+        "",
+        "1,327,800"
+       ],
+       "ms": [
+        "Jumlah kos\n(10,800 + 18,600 + 480,000 + 288,000 + 105,600 + 64,800 + 360,000)",
+        "",
+        "1,327,800"
+       ]
+      },
+      {
+       "en": [
+        "Less: non-industrial part 20%\n(1,327,800 × 20%)",
+        "",
+        "(265,560)"
+       ],
+       "ms": [
+        "Tolak: bahagian bukan industri 20%\n(1,327,800 × 20%)",
+        "",
+        "(265,560)"
+       ]
+      },
+      {
+       "en": [
+        "QBE\n(1,327,800 − 265,560)",
+        "",
+        "1,062,240"
+       ],
+       "ms": [
+        "QBE\n(1,327,800 − 265,560)",
+        "",
+        "1,062,240"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Industrial building allowance",
+      "ms": "Elaun bangunan industri"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE",
+        "",
+        "1,062,240"
+       ],
+       "ms": [
+        "QBE",
+        "",
+        "1,062,240"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: Initial allowance (IA) 10%\n(1,062,240 × 10%)",
+        "106,224",
+        ""
+       ],
+       "ms": [
+        "YA2025: Elaun permulaan (IA) 10%\n(1,062,240 × 10%)",
+        "106,224",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2025: Annual allowance (AA) 3%\n(1,062,240 × 3%) = 31,867; (106,224 + 31,867)",
+        "31,867",
+        "(138,091)"
+       ],
+       "ms": [
+        "YA2025: Elaun tahunan (AA) 3%\n(1,062,240 × 3%) = 31,867; (106,224 + 31,867)",
+        "31,867",
+        "(138,091)"
+       ]
+      },
+      {
+       "en": [
+        "Residual expenditure (RE) c/f\n(1,062,240 − 138,091)",
+        "",
+        "924,149"
+       ],
+       "ms": [
+        "Baki perbelanjaan (RE) h/b\n(1,062,240 − 138,091)",
+        "",
+        "924,149"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: AA 3%\n(1,062,240 × 3%)",
+        "",
+        "(31,867)"
+       ],
+       "ms": [
+        "YA2026: AA 3%\n(1,062,240 × 3%)",
+        "",
+        "(31,867)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(924,149 − 31,867)",
+        "",
+        "892,282"
+       ],
+       "ms": [
+        "RE h/b\n(924,149 − 31,867)",
+        "",
+        "892,282"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Excluded: land 1,200,000; land legal 3,600; demolition of the old factory 300,000 (an old industrial building, PR 3/2018 para 4.1.1 note (ii)). The office and showroom are 20%, above 10%, so that part is taken out.",
+     "ms": "Dikecualikan: tanah 1,200,000; guaman tanah 3,600; perobohan kilang lama 300,000 (bangunan industri lama, PR 3/2018 para 4.1.1 nota (ii)). Pejabat dan bilik pameran 20%, melebihi 10%, jadi bahagian itu dikeluarkan."
     },
     {
      "k": "note",
@@ -1426,9 +1899,267 @@
      ]
     },
     {
-     "k": "calc",
-     "en": "Total QBE = 3,825,000 + 200,000 + 900,000 + 400,000 = RM5,325,000\nIA 10% = RM532,500\nAA 3% = RM159,750\nTotal allowance YA2026 = RM692,250; RE = RM4,632,750",
-     "ms": "Jumlah QBE = 3,825,000 + 200,000 + 900,000 + 400,000 = RM5,325,000\nIA 10% = RM532,500\nAA 3% = RM159,750\nJumlah elaun YA2026 = RM692,250; RE = RM4,632,750"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "(a) Factory-cum-office",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "(a) Kilang dan pejabat",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "(b) Warehouse and workshop",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "(b) Gudang dan bengkel",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "(c) Employees’ quarters",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "(c) Kuarters pekerja",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Site preparation and machine",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Penyediaan tapak dan mesin",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah QBE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "AA 3%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "AA 3%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total allowance YA2026",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Jumlah elaun YA2026",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Industrial building allowance, YA2026",
+        "ms": "Elaun bangunan industri, YA2026"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Industrial building allowance, YA2026",
+      "ms": "Elaun bangunan industri, YA2026"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "(a) Factory-cum-office\n(4,500,000 × 85%)",
+        "3,825,000",
+        ""
+       ],
+       "ms": [
+        "(a) Kilang dan pejabat\n(4,500,000 × 85%)",
+        "3,825,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "(b) Warehouse and workshop",
+        "200,000",
+        ""
+       ],
+       "ms": [
+        "(b) Gudang dan bengkel",
+        "200,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "(c) Employees’ quarters",
+        "900,000",
+        ""
+       ],
+       "ms": [
+        "(c) Kuarters pekerja",
+        "900,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Site preparation and machine\n(310,000 + 90,000)",
+        "400,000",
+        ""
+       ],
+       "ms": [
+        "Penyediaan tapak dan mesin\n(310,000 + 90,000)",
+        "400,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total QBE\n(3,825,000 + 200,000 + 900,000 + 400,000)",
+        "",
+        "5,325,000"
+       ],
+       "ms": [
+        "Jumlah QBE\n(3,825,000 + 200,000 + 900,000 + 400,000)",
+        "",
+        "5,325,000"
+       ]
+      },
+      {
+       "en": [
+        "IA 10%\n(5,325,000 × 10%)",
+        "532,500",
+        ""
+       ],
+       "ms": [
+        "IA 10%\n(5,325,000 × 10%)",
+        "532,500",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "AA 3%\n(5,325,000 × 3%)",
+        "159,750",
+        ""
+       ],
+       "ms": [
+        "AA 3%\n(5,325,000 × 3%)",
+        "159,750",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total allowance YA2026\n(532,500 + 159,750)",
+        "",
+        "(692,250)"
+       ],
+       "ms": [
+        "Jumlah elaun YA2026\n(532,500 + 159,750)",
+        "",
+        "(692,250)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(5,325,000 − 692,250)",
+        "",
+        "4,632,750"
+       ],
+       "ms": [
+        "RE h/b\n(5,325,000 − 692,250)",
+        "",
+        "4,632,750"
+       ]
+      }
+     ]
     },
     {
      "k": "note",
@@ -1677,14 +2408,702 @@
      "ms": "Sunrise: akhir tahun 30 September; bangunan digunakan dari 1.1.2023, dalam tempoh asas 1.10.2022–30.9.2023 (YA2023). Dijual 1.2.2025, dalam tempoh asas 1.10.2024–30.9.2025 (YA2025). Hikari: akhir tahun 31 Disember, beli 1.2.2025 (YA2025)."
     },
     {
-     "k": "calc",
-     "en": "Sunrise QBE: demolition of abandoned houses 15,000 (not an industrial building, new building on the same site) + construction 975,000 + architect 35,500 + wiring and plumbing 45,000 + roads and drainage 64,500 = RM1,135,000\nExcluded: land 1,250,000 and land legal fee 10,500\nShowroom and office = 2/12 = 16.7%, above 10%, so QBE = 10/12 × 1,135,000 = RM945,833\n\nMachine 110,060 + installation 45,000 = 155,060; land preparation 30,000. Preparation 30,000 / aggregate 185,060 = 16%, not above 75%, so it is not QBE: claim plant allowances instead\n\nYA2023: IA 94,583 + AA 28,375; RE = 822,875\nYA2024: AA 28,375; RE = 794,500\nYA2025 (sold 1.2.2025): no AA. Disposal value 1,800,000 − 450,000 land = 1,350,000, above RE 794,500 by 555,500\nBalancing charge = the lower of 555,500 and the allowances given (94,583 + 28,375 + 28,375 = 151,333) = RM151,333",
-     "ms": "QBE Sunrise: perobohan rumah terbiar 15,000 (bukan bangunan industri, bangunan baharu di tapak sama) + pembinaan 975,000 + arkitek 35,500 + pendawaian dan paip 45,000 + jalan dan saliran 64,500 = RM1,135,000\nDikecualikan: tanah 1,250,000 dan fi guaman tanah 10,500\nBilik pameran dan pejabat = 2/12 = 16.7%, melebihi 10%, jadi QBE = 10/12 × 1,135,000 = RM945,833\n\nMesin 110,060 + pemasangan 45,000 = 155,060; penyediaan tanah 30,000. Penyediaan 30,000 / agregat 185,060 = 16%, tidak melebihi 75%, jadi bukan QBE: tuntut elaun loji\n\nYA2023: IA 94,583 + AA 28,375; RE = 822,875\nYA2024: AA 28,375; RE = 794,500\nYA2025 (dijual 1.2.2025): tiada AA. Nilai pelupusan 1,800,000 − tanah 450,000 = 1,350,000, melebihi RE 794,500 sebanyak 555,500\nCaj imbangan = yang lebih rendah antara 555,500 dan elaun diberi (94,583 + 28,375 + 28,375 = 151,333) = RM151,333"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Demolition of abandoned houses",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Perobohan rumah terbiar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Construction",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pembinaan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Architect fees",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Fi arkitek",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Wiring and plumbing",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pendawaian dan paip",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Internal roads and drainage",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Jalan dalaman dan saliran",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total cost",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah kos",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: showroom and office 2/12",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: bilik pameran dan pejabat 2/12",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Sunrise: QBE",
+        "ms": "Sunrise: QBE"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2023: IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "YA2023: IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2023: AA 3%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2023: AA 3%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2024: AA 3%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2024: AA 3%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: disposal value, without land",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "YA2025: nilai pelupusan, tanpa tanah",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Excess over RE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan atas RE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Allowances given",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Elaun diberi",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Balancing charge",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Caj imbangan",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Sunrise: allowances and balancing charge",
+        "ms": "Sunrise: elaun dan caj imbangan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE: price of the building, without land",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE: harga bangunan, tanpa tanah",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: AA 10%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2025: AA 10%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: AA 10%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2026: AA 10%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Hikari: allowances (lecturer’s rate: no IA, AA 10%)",
+        "ms": "Hikari: elaun (kadar pensyarah: tiada IA, AA 10%)"
+       }
+      }
+     ]
     },
     {
-     "k": "calc",
-     "en": "Hikari QBE = purchase price of the building RM1,350,000 (PR 3/2018 para 4.2.4)\nUsing the lecturer’s rate for a training centre (IA nil, AA 10%):\nYA2025: AA 135,000; RE = 1,215,000\nYA2026: AA 135,000; RE = RM1,080,000",
-     "ms": "QBE Hikari = harga belian bangunan RM1,350,000 (PR 3/2018 para 4.2.4)\nMenggunakan kadar pensyarah bagi pusat latihan (IA tiada, AA 10%):\nYA2025: AA 135,000; RE = 1,215,000\nYA2026: AA 135,000; RE = RM1,080,000"
+     "k": "table",
+     "title": {
+      "en": "Sunrise: QBE",
+      "ms": "Sunrise: QBE"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Demolition of abandoned houses",
+        "15,000",
+        ""
+       ],
+       "ms": [
+        "Perobohan rumah terbiar",
+        "15,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Construction",
+        "975,000",
+        ""
+       ],
+       "ms": [
+        "Pembinaan",
+        "975,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Architect fees",
+        "35,500",
+        ""
+       ],
+       "ms": [
+        "Fi arkitek",
+        "35,500",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Wiring and plumbing",
+        "45,000",
+        ""
+       ],
+       "ms": [
+        "Pendawaian dan paip",
+        "45,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Internal roads and drainage",
+        "64,500",
+        ""
+       ],
+       "ms": [
+        "Jalan dalaman dan saliran",
+        "64,500",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total cost\n(15,000 + 975,000 + 35,500 + 45,000 + 64,500)",
+        "",
+        "1,135,000"
+       ],
+       "ms": [
+        "Jumlah kos\n(15,000 + 975,000 + 35,500 + 45,000 + 64,500)",
+        "",
+        "1,135,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: showroom and office 2/12\n(1,135,000 × 2/12)",
+        "",
+        "(189,167)"
+       ],
+       "ms": [
+        "Tolak: bilik pameran dan pejabat 2/12\n(1,135,000 × 2/12)",
+        "",
+        "(189,167)"
+       ]
+      },
+      {
+       "en": [
+        "QBE\n(1,135,000 − 189,167)",
+        "",
+        "945,833"
+       ],
+       "ms": [
+        "QBE\n(1,135,000 − 189,167)",
+        "",
+        "945,833"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Sunrise: allowances and balancing charge",
+      "ms": "Sunrise: elaun dan caj imbangan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE",
+        "",
+        "945,833"
+       ],
+       "ms": [
+        "QBE",
+        "",
+        "945,833"
+       ]
+      },
+      {
+       "en": [
+        "YA2023: IA 10%\n(945,833 × 10%)",
+        "94,583",
+        ""
+       ],
+       "ms": [
+        "YA2023: IA 10%\n(945,833 × 10%)",
+        "94,583",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2023: AA 3%\n(945,833 × 3%) = 28,375; (94,583 + 28,375)",
+        "28,375",
+        "(122,958)"
+       ],
+       "ms": [
+        "YA2023: AA 3%\n(945,833 × 3%) = 28,375; (94,583 + 28,375)",
+        "28,375",
+        "(122,958)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(945,833 − 122,958)",
+        "",
+        "822,875"
+       ],
+       "ms": [
+        "RE h/b\n(945,833 − 122,958)",
+        "",
+        "822,875"
+       ]
+      },
+      {
+       "en": [
+        "YA2024: AA 3%\n(945,833 × 3%)",
+        "",
+        "(28,375)"
+       ],
+       "ms": [
+        "YA2024: AA 3%\n(945,833 × 3%)",
+        "",
+        "(28,375)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(822,875 − 28,375)",
+        "",
+        "794,500"
+       ],
+       "ms": [
+        "RE h/b\n(822,875 − 28,375)",
+        "",
+        "794,500"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: disposal value, without land\n(1,800,000 − 450,000)",
+        "",
+        "1,350,000"
+       ],
+       "ms": [
+        "YA2025: nilai pelupusan, tanpa tanah\n(1,800,000 − 450,000)",
+        "",
+        "1,350,000"
+       ]
+      },
+      {
+       "en": [
+        "Excess over RE\n(1,350,000 − 794,500)",
+        "",
+        "555,500"
+       ],
+       "ms": [
+        "Lebihan atas RE\n(1,350,000 − 794,500)",
+        "",
+        "555,500"
+       ]
+      },
+      {
+       "en": [
+        "Allowances given\n(94,583 + 28,375 + 28,375)",
+        "",
+        "151,333"
+       ],
+       "ms": [
+        "Elaun diberi\n(94,583 + 28,375 + 28,375)",
+        "",
+        "151,333"
+       ]
+      },
+      {
+       "en": [
+        "Balancing charge\n(lower of 555,500 and 151,333)",
+        "",
+        "151,333"
+       ],
+       "ms": [
+        "Caj imbangan\n(mana lebih rendah: 555,500 atau 151,333)",
+        "",
+        "151,333"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Demolition qualifies: the houses were not an industrial building and the new building is on the same site. Excluded: land 1,250,000 and its legal fee 10,500. Showroom and office are 16.7%, above 10%. No AA in the year of sale.",
+     "ms": "Perobohan layak: rumah itu bukan bangunan industri dan bangunan baharu di tapak sama. Dikecualikan: tanah 1,250,000 dan fi guamannya 10,500. Bilik pameran dan pejabat 16.7%, melebihi 10%. Tiada AA dalam tahun jualan."
+    },
+    {
+     "k": "note",
+     "en": "Machine test: land preparation 30,000 out of 185,060 (110,060 + 45,000 + 30,000) = 16%, not above 75%, so it is not QBE; claim plant allowances.",
+     "ms": "Ujian mesin: penyediaan tanah 30,000 daripada 185,060 (110,060 + 45,000 + 30,000) = 16%, tidak melebihi 75%, jadi bukan QBE; tuntut elaun loji."
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Hikari: allowances (lecturer’s rate: no IA, AA 10%)",
+      "ms": "Hikari: elaun (kadar pensyarah: tiada IA, AA 10%)"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE: price of the building, without land\n(1,800,000 − 450,000)",
+        "",
+        "1,350,000"
+       ],
+       "ms": [
+        "QBE: harga bangunan, tanpa tanah\n(1,800,000 − 450,000)",
+        "",
+        "1,350,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: AA 10%\n(1,350,000 × 10%)",
+        "",
+        "(135,000)"
+       ],
+       "ms": [
+        "YA2025: AA 10%\n(1,350,000 × 10%)",
+        "",
+        "(135,000)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(1,350,000 − 135,000)",
+        "",
+        "1,215,000"
+       ],
+       "ms": [
+        "RE h/b\n(1,350,000 − 135,000)",
+        "",
+        "1,215,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: AA 10%\n(1,350,000 × 10%)",
+        "",
+        "(135,000)"
+       ],
+       "ms": [
+        "YA2026: AA 10%\n(1,350,000 × 10%)",
+        "",
+        "(135,000)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(1,215,000 − 135,000)",
+        "",
+        "1,080,000"
+       ],
+       "ms": [
+        "RE h/b\n(1,215,000 − 135,000)",
+        "",
+        "1,080,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The buyer’s QBE is the purchase price of the building (PR 3/2018 para 4.2.4).",
+     "ms": "QBE pembeli ialah harga belian bangunan (PR 3/2018 para 4.2.4)."
     },
     {
      "k": "note",
@@ -1940,9 +3359,439 @@
      }
     },
     {
-     "k": "calc",
-     "en": "In use 1.6.2025 (YA2025, year end 31 December).\nQBE: contractor agreement legal 25,000 + architect and plan 30,000 + wiring and plumbing 70,000 + construction 2,225,000 + fixtures and fittings 40,000 = RM2,390,000\nExcluded: land 1,000,000; legal on land 65,000; demolition of the existing factory 45,000 (an old industrial building)\nAdministration 12% and the rented-out canteen (about 13%) are each above 10%, so only 75% qualifies: QBE = 75% × 2,390,000 = RM1,792,500\n\nYA2025: IA 179,250; AA 53,775; RE = 1,559,475\nYA2026: AA 53,775; RE = RM1,505,700\n\nThree-storey building bought July 2026 for RM3,000,000 and rented to an approved educational institution: USSB is not the business operator, so it cannot claim IBA (PR 3/2018 para 8.1.2, Example 8).",
-     "ms": "Digunakan 1.6.2025 (YA2025, akhir tahun 31 Disember).\nQBE: guaman perjanjian kontraktor 25,000 + arkitek dan pelan 30,000 + pendawaian dan paip 70,000 + pembinaan 2,225,000 + lekapan dan kelengkapan 40,000 = RM2,390,000\nDikecualikan: tanah 1,000,000; guaman tanah 65,000; perobohan kilang sedia ada 45,000 (bangunan industri lama)\nPentadbiran 12% dan kantin disewakan (kira-kira 13%) masing-masing melebihi 10%, jadi hanya 75% layak: QBE = 75% × 2,390,000 = RM1,792,500\n\nYA2025: IA 179,250; AA 53,775; RE = 1,559,475\nYA2026: AA 53,775; RE = RM1,505,700\n\nBangunan tiga tingkat dibeli Julai 2026 pada RM3,000,000 dan disewakan kepada institusi pendidikan diluluskan: USSB bukan pengendali perniagaan, jadi tidak boleh menuntut IBA (PR 3/2018 para 8.1.2, Contoh 8)."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Legal fees, agreement with the contractor",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Guaman, perjanjian dengan kontraktor",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Architect fees and plan",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Fi arkitek dan pelan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Wiring and plumbing",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pendawaian dan paip",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Construction",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pembinaan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Fixtures and fittings",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Lekapan dan kelengkapan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total cost",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah kos",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: administration and canteen 25%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pentadbiran dan kantin 25%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "QBE",
+        "ms": "QBE"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "YA2025: IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2025: AA 3%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2025: AA 3%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: AA 3%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2026: AA 3%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Industrial building allowance",
+        "ms": "Elaun bangunan industri"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "QBE",
+      "ms": "QBE"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Legal fees, agreement with the contractor",
+        "25,000",
+        ""
+       ],
+       "ms": [
+        "Guaman, perjanjian dengan kontraktor",
+        "25,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Architect fees and plan",
+        "30,000",
+        ""
+       ],
+       "ms": [
+        "Fi arkitek dan pelan",
+        "30,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Wiring and plumbing",
+        "70,000",
+        ""
+       ],
+       "ms": [
+        "Pendawaian dan paip",
+        "70,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Construction",
+        "2,225,000",
+        ""
+       ],
+       "ms": [
+        "Pembinaan",
+        "2,225,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Fixtures and fittings",
+        "40,000",
+        ""
+       ],
+       "ms": [
+        "Lekapan dan kelengkapan",
+        "40,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total cost\n(25,000 + 30,000 + 70,000 + 2,225,000 + 40,000)",
+        "",
+        "2,390,000"
+       ],
+       "ms": [
+        "Jumlah kos\n(25,000 + 30,000 + 70,000 + 2,225,000 + 40,000)",
+        "",
+        "2,390,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: administration and canteen 25%\n(2,390,000 × 25%)",
+        "",
+        "(597,500)"
+       ],
+       "ms": [
+        "Tolak: pentadbiran dan kantin 25%\n(2,390,000 × 25%)",
+        "",
+        "(597,500)"
+       ]
+      },
+      {
+       "en": [
+        "QBE\n(2,390,000 − 597,500)",
+        "",
+        "1,792,500"
+       ],
+       "ms": [
+        "QBE\n(2,390,000 − 597,500)",
+        "",
+        "1,792,500"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Industrial building allowance",
+      "ms": "Elaun bangunan industri"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE",
+        "",
+        "1,792,500"
+       ],
+       "ms": [
+        "QBE",
+        "",
+        "1,792,500"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: IA 10%\n(1,792,500 × 10%)",
+        "179,250",
+        ""
+       ],
+       "ms": [
+        "YA2025: IA 10%\n(1,792,500 × 10%)",
+        "179,250",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2025: AA 3%\n(1,792,500 × 3%) = 53,775; (179,250 + 53,775)",
+        "53,775",
+        "(233,025)"
+       ],
+       "ms": [
+        "YA2025: AA 3%\n(1,792,500 × 3%) = 53,775; (179,250 + 53,775)",
+        "53,775",
+        "(233,025)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(1,792,500 − 233,025)",
+        "",
+        "1,559,475"
+       ],
+       "ms": [
+        "RE h/b\n(1,792,500 − 233,025)",
+        "",
+        "1,559,475"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: AA 3%\n(1,792,500 × 3%)",
+        "",
+        "(53,775)"
+       ],
+       "ms": [
+        "YA2026: AA 3%\n(1,792,500 × 3%)",
+        "",
+        "(53,775)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(1,559,475 − 53,775)",
+        "",
+        "1,505,700"
+       ],
+       "ms": [
+        "RE h/b\n(1,559,475 − 53,775)",
+        "",
+        "1,505,700"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "In use from 1.6.2025 (YA2025, year end 31 December). Excluded: land 1,000,000; legal on land 65,000; demolition of the existing factory 45,000 (an old industrial building). Administration 12% and the rented-out canteen (about 13%) are each above 10%, so only 75% qualifies.",
+     "ms": "Digunakan dari 1.6.2025 (YA2025, akhir tahun 31 Disember). Dikecualikan: tanah 1,000,000; guaman tanah 65,000; perobohan kilang sedia ada 45,000 (bangunan industri lama). Pentadbiran 12% dan kantin disewakan (kira-kira 13%) masing-masing melebihi 10%, jadi hanya 75% layak."
+    },
+    {
+     "k": "note",
+     "en": "Three-storey building bought July 2026 for RM3,000,000 and rented to an approved educational institution: USSB is not the business operator, so it cannot claim IBA (PR 3/2018 para 8.1.2, Example 8).",
+     "ms": "Bangunan tiga tingkat dibeli Julai 2026 pada RM3,000,000 dan disewakan kepada institusi pendidikan diluluskan: USSB bukan pengendali perniagaan, jadi tidak boleh menuntut IBA (PR 3/2018 para 8.1.2, Contoh 8)."
     },
     {
      "k": "p",
@@ -2078,9 +3927,487 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Year end 31 March. Cempedak: completed 1.11.2019 is YA2020 (1.4.2019–31.3.2020). Sold 1.2.2025 is YA2025.\nQBE = 2,800,000 − land 1,200,000 = 1,600,000 (office 1/11 = 9.1%, within 10%, so the whole building qualifies)\nYA2020: IA 160,000 + AA 48,000; RE = 1,392,000\nYA2021–2024: AA 48,000 × 4 = 192,000; RE = 1,200,000\nYA2025: disposal value 3,750,000 − 1,400,000 = 2,350,000; excess 1,150,000; allowances given 400,000\nBalancing charge = RM400,000 (the lower)\n\nNangka (YA2025): QBE = purchase price of the building RM2,350,000; IA 10% = 235,000; AA 3% = 70,500; RE = 2,044,500\nYA2026: AA 3% = 70,500; RE = RM1,974,000\nThe RM140,000 warehouse extension was completed 2.5.2026, which is in the basis period 1.4.2026–31.3.2027 (YA2027), so nothing for YA2026.",
-     "ms": "Akhir tahun 31 Mac. Cempedak: siap 1.11.2019 ialah YA2020 (1.4.2019–31.3.2020). Dijual 1.2.2025 ialah YA2025.\nQBE = 2,800,000 − tanah 1,200,000 = 1,600,000 (pejabat 1/11 = 9.1%, dalam 10%, jadi seluruh bangunan layak)\nYA2020: IA 160,000 + AA 48,000; RE = 1,392,000\nYA2021–2024: AA 48,000 × 4 = 192,000; RE = 1,200,000\nYA2025: nilai pelupusan 3,750,000 − 1,400,000 = 2,350,000; lebihan 1,150,000; elaun diberi 400,000\nCaj imbangan = RM400,000 (yang lebih rendah)\n\nNangka (YA2025): QBE = harga belian bangunan RM2,350,000; IA 10% = 235,000; AA 3% = 70,500; RE = 2,044,500\nYA2026: AA 3% = 70,500; RE = RM1,974,000\nSambungan gudang RM140,000 siap 2.5.2026, iaitu dalam tempoh asas 1.4.2026–31.3.2027 (YA2027), jadi tiada untuk YA2026."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE: cost without land",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE: kos tanpa tanah",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2020: IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "YA2020: IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2020: AA 3%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2020: AA 3%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2021 to YA2024: AA 3% × 4",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2021 hingga YA2024: AA 3% × 4",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: disposal value, without land",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "YA2025: nilai pelupusan, tanpa tanah",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Excess over RE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan atas RE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Allowances given",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Elaun diberi",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Balancing charge",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Caj imbangan",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Cempedak: allowances and balancing charge",
+        "ms": "Cempedak: elaun dan caj imbangan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE: price of the building",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE: harga bangunan",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "YA2025: IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2025: AA 3%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2025: AA 3%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: AA 3%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2026: AA 3%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Nangka: allowances",
+        "ms": "Nangka: elaun"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Cempedak: allowances and balancing charge",
+      "ms": "Cempedak: elaun dan caj imbangan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE: cost without land\n(2,800,000 − 1,200,000)",
+        "",
+        "1,600,000"
+       ],
+       "ms": [
+        "QBE: kos tanpa tanah\n(2,800,000 − 1,200,000)",
+        "",
+        "1,600,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2020: IA 10%\n(1,600,000 × 10%)",
+        "160,000",
+        ""
+       ],
+       "ms": [
+        "YA2020: IA 10%\n(1,600,000 × 10%)",
+        "160,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2020: AA 3%\n(1,600,000 × 3%) = 48,000; (160,000 + 48,000)",
+        "48,000",
+        "(208,000)"
+       ],
+       "ms": [
+        "YA2020: AA 3%\n(1,600,000 × 3%) = 48,000; (160,000 + 48,000)",
+        "48,000",
+        "(208,000)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(1,600,000 − 208,000)",
+        "",
+        "1,392,000"
+       ],
+       "ms": [
+        "RE h/b\n(1,600,000 − 208,000)",
+        "",
+        "1,392,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2021 to YA2024: AA 3% × 4\n(48,000 × 4)",
+        "",
+        "(192,000)"
+       ],
+       "ms": [
+        "YA2021 hingga YA2024: AA 3% × 4\n(48,000 × 4)",
+        "",
+        "(192,000)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(1,392,000 − 192,000)",
+        "",
+        "1,200,000"
+       ],
+       "ms": [
+        "RE h/b\n(1,392,000 − 192,000)",
+        "",
+        "1,200,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: disposal value, without land\n(3,750,000 − 1,400,000)",
+        "",
+        "2,350,000"
+       ],
+       "ms": [
+        "YA2025: nilai pelupusan, tanpa tanah\n(3,750,000 − 1,400,000)",
+        "",
+        "2,350,000"
+       ]
+      },
+      {
+       "en": [
+        "Excess over RE\n(2,350,000 − 1,200,000)",
+        "",
+        "1,150,000"
+       ],
+       "ms": [
+        "Lebihan atas RE\n(2,350,000 − 1,200,000)",
+        "",
+        "1,150,000"
+       ]
+      },
+      {
+       "en": [
+        "Allowances given\n(208,000 + 192,000)",
+        "",
+        "400,000"
+       ],
+       "ms": [
+        "Elaun diberi\n(208,000 + 192,000)",
+        "",
+        "400,000"
+       ]
+      },
+      {
+       "en": [
+        "Balancing charge\n(lower of 1,150,000 and 400,000)",
+        "",
+        "400,000"
+       ],
+       "ms": [
+        "Caj imbangan\n(mana lebih rendah: 1,150,000 atau 400,000)",
+        "",
+        "400,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Nangka: allowances",
+      "ms": "Nangka: elaun"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE: price of the building\n(3,750,000 − 1,400,000)",
+        "",
+        "2,350,000"
+       ],
+       "ms": [
+        "QBE: harga bangunan\n(3,750,000 − 1,400,000)",
+        "",
+        "2,350,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: IA 10%\n(2,350,000 × 10%)",
+        "235,000",
+        ""
+       ],
+       "ms": [
+        "YA2025: IA 10%\n(2,350,000 × 10%)",
+        "235,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2025: AA 3%\n(2,350,000 × 3%) = 70,500; (235,000 + 70,500)",
+        "70,500",
+        "(305,500)"
+       ],
+       "ms": [
+        "YA2025: AA 3%\n(2,350,000 × 3%) = 70,500; (235,000 + 70,500)",
+        "70,500",
+        "(305,500)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(2,350,000 − 305,500)",
+        "",
+        "2,044,500"
+       ],
+       "ms": [
+        "RE h/b\n(2,350,000 − 305,500)",
+        "",
+        "2,044,500"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: AA 3%\n(2,350,000 × 3%)",
+        "",
+        "(70,500)"
+       ],
+       "ms": [
+        "YA2026: AA 3%\n(2,350,000 × 3%)",
+        "",
+        "(70,500)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(2,044,500 − 70,500)",
+        "",
+        "1,974,000"
+       ],
+       "ms": [
+        "RE h/b\n(2,044,500 − 70,500)",
+        "",
+        "1,974,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Year end 31 March. Completed 1.11.2019 is YA2020 (1.4.2019–31.3.2020); sold 1.2.2025 is YA2025. The office is 1/11 = 9.1%, within 10%, so the whole building qualifies.",
+     "ms": "Akhir tahun 31 Mac. Siap 1.11.2019 ialah YA2020 (1.4.2019–31.3.2020); dijual 1.2.2025 ialah YA2025. Pejabat 1/11 = 9.1%, dalam 10%, jadi seluruh bangunan layak."
+    },
+    {
+     "k": "note",
+     "en": "The RM140,000 warehouse extension was completed 2.5.2026, in the basis period 1.4.2026–31.3.2027 (YA2027), so nothing for YA2026.",
+     "ms": "Sambungan gudang RM140,000 siap 2.5.2026, dalam tempoh asas 1.4.2026–31.3.2027 (YA2027), jadi tiada untuk YA2026."
     },
     {
      "k": "note",
@@ -2282,9 +4609,721 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Remedy (year end 30 June): in use 17.4.2022, in basis period 1.7.2021–30.6.2022 (YA2022). Licensed private hospital, para 37A.\nQBE before exclusion: legal on the building 5,000 + levelling 20,000 + Block A 565,000 + canteen and staff room 30,000 + R&D lab 25,000 = RM645,000. (Land 175,000 and land legal 5,000 are out.)\nOffice and mini shop = 1/6 of the hospital block = 94,167 (about 14.6% of 645,000), above 10%, so it is excluded: QBE = 645,000 − 94,167 = RM550,833\n\nYA2022: IA 55,083; AA 16,525; RE = 479,225\nYA2023 and YA2024: AA 16,525 × 2 = 33,050; RE = 446,175\nYA2025 (sold 16.3.2025, basis period 1.7.2024–30.6.2025): no AA. Disposal value 1,000,000 − 200,000 land = 800,000, above RE by 353,825; allowances given 55,083 + 49,575 = 104,658\nBalancing charge = RM104,658\n\nCare Maternity (year end 31 July): purchase 16.3.2025 is in basis period 1.8.2024–31.7.2025 (YA2025).\nQBE = purchase price of the building RM800,000\nYA2025: IA 80,000 + AA 24,000; RE = 696,000\nYA2026: AA 24,000; RE = RM672,000",
-     "ms": "Remedy (akhir tahun 30 Jun): digunakan 17.4.2022, dalam tempoh asas 1.7.2021–30.6.2022 (YA2022). Hospital swasta berlesen, para 37A.\nQBE sebelum pengecualian: guaman bangunan 5,000 + ratakan 20,000 + Blok A 565,000 + kantin dan bilik staf 30,000 + makmal R&D 25,000 = RM645,000. (Tanah 175,000 dan guaman tanah 5,000 dikecualikan.)\nPejabat dan kedai mini = 1/6 blok hospital = 94,167 (kira-kira 14.6% daripada 645,000), melebihi 10%, jadi dikecualikan: QBE = 645,000 − 94,167 = RM550,833\n\nYA2022: IA 55,083; AA 16,525; RE = 479,225\nYA2023 dan YA2024: AA 16,525 × 2 = 33,050; RE = 446,175\nYA2025 (dijual 16.3.2025, tempoh asas 1.7.2024–30.6.2025): tiada AA. Nilai pelupusan 1,000,000 − tanah 200,000 = 800,000, melebihi RE sebanyak 353,825; elaun diberi 55,083 + 49,575 = 104,658\nCaj imbangan = RM104,658\n\nCare Maternity (akhir tahun 31 Julai): belian 16.3.2025 dalam tempoh asas 1.8.2024–31.7.2025 (YA2025).\nQBE = harga belian bangunan RM800,000\nYA2025: IA 80,000 + AA 24,000; RE = 696,000\nYA2026: AA 24,000; RE = RM672,000"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Legal fees on the building",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Guaman bangunan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Levelling",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Ratakan tanah",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Hospital building (Block A)",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Bangunan hospital (Blok A)",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Canteen and staff room (Block B)",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Kantin dan bilik staf (Blok B)",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "R&D laboratory (Block C)",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Makmal R&D (Blok C)",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total cost",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah kos",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: office and mini shop, 1/6 of Block A",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pejabat dan kedai mini, 1/6 Blok A",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Remedy: QBE",
+        "ms": "Remedy: QBE"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2022: IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "YA2022: IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2022: AA 3%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2022: AA 3%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2023 and YA2024: AA 3% × 2",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2023 dan YA2024: AA 3% × 2",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: disposal value, without land",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "YA2025: nilai pelupusan, tanpa tanah",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Excess over RE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan atas RE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Allowances given",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Elaun diberi",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Balancing charge",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Caj imbangan",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Remedy: allowances and balancing charge",
+        "ms": "Remedy: elaun dan caj imbangan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE: price of the building",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE: harga bangunan",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "YA2025: IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2025: AA 3%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2025: AA 3%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: AA 3%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2026: AA 3%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Care Maternity: allowances",
+        "ms": "Care Maternity: elaun"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Remedy: QBE",
+      "ms": "Remedy: QBE"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Legal fees on the building",
+        "5,000",
+        ""
+       ],
+       "ms": [
+        "Guaman bangunan",
+        "5,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Levelling",
+        "20,000",
+        ""
+       ],
+       "ms": [
+        "Ratakan tanah",
+        "20,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Hospital building (Block A)",
+        "565,000",
+        ""
+       ],
+       "ms": [
+        "Bangunan hospital (Blok A)",
+        "565,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Canteen and staff room (Block B)",
+        "30,000",
+        ""
+       ],
+       "ms": [
+        "Kantin dan bilik staf (Blok B)",
+        "30,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "R&D laboratory (Block C)",
+        "25,000",
+        ""
+       ],
+       "ms": [
+        "Makmal R&D (Blok C)",
+        "25,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total cost\n(5,000 + 20,000 + 565,000 + 30,000 + 25,000)",
+        "",
+        "645,000"
+       ],
+       "ms": [
+        "Jumlah kos\n(5,000 + 20,000 + 565,000 + 30,000 + 25,000)",
+        "",
+        "645,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: office and mini shop, 1/6 of Block A\n(565,000 × 1/6)",
+        "",
+        "(94,167)"
+       ],
+       "ms": [
+        "Tolak: pejabat dan kedai mini, 1/6 Blok A\n(565,000 × 1/6)",
+        "",
+        "(94,167)"
+       ]
+      },
+      {
+       "en": [
+        "QBE\n(645,000 − 94,167)",
+        "",
+        "550,833"
+       ],
+       "ms": [
+        "QBE\n(645,000 − 94,167)",
+        "",
+        "550,833"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Remedy: allowances and balancing charge",
+      "ms": "Remedy: elaun dan caj imbangan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE",
+        "",
+        "550,833"
+       ],
+       "ms": [
+        "QBE",
+        "",
+        "550,833"
+       ]
+      },
+      {
+       "en": [
+        "YA2022: IA 10%\n(550,833 × 10%)",
+        "55,083",
+        ""
+       ],
+       "ms": [
+        "YA2022: IA 10%\n(550,833 × 10%)",
+        "55,083",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2022: AA 3%\n(550,833 × 3%) = 16,525; (55,083 + 16,525)",
+        "16,525",
+        "(71,608)"
+       ],
+       "ms": [
+        "YA2022: AA 3%\n(550,833 × 3%) = 16,525; (55,083 + 16,525)",
+        "16,525",
+        "(71,608)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(550,833 − 71,608)",
+        "",
+        "479,225"
+       ],
+       "ms": [
+        "RE h/b\n(550,833 − 71,608)",
+        "",
+        "479,225"
+       ]
+      },
+      {
+       "en": [
+        "YA2023 and YA2024: AA 3% × 2\n(16,525 × 2)",
+        "",
+        "(33,050)"
+       ],
+       "ms": [
+        "YA2023 dan YA2024: AA 3% × 2\n(16,525 × 2)",
+        "",
+        "(33,050)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(479,225 − 33,050)",
+        "",
+        "446,175"
+       ],
+       "ms": [
+        "RE h/b\n(479,225 − 33,050)",
+        "",
+        "446,175"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: disposal value, without land\n(1,000,000 − 200,000)",
+        "",
+        "800,000"
+       ],
+       "ms": [
+        "YA2025: nilai pelupusan, tanpa tanah\n(1,000,000 − 200,000)",
+        "",
+        "800,000"
+       ]
+      },
+      {
+       "en": [
+        "Excess over RE\n(800,000 − 446,175)",
+        "",
+        "353,825"
+       ],
+       "ms": [
+        "Lebihan atas RE\n(800,000 − 446,175)",
+        "",
+        "353,825"
+       ]
+      },
+      {
+       "en": [
+        "Allowances given\n(71,608 + 33,050)",
+        "",
+        "104,658"
+       ],
+       "ms": [
+        "Elaun diberi\n(71,608 + 33,050)",
+        "",
+        "104,658"
+       ]
+      },
+      {
+       "en": [
+        "Balancing charge\n(lower of 353,825 and 104,658)",
+        "",
+        "104,658"
+       ],
+       "ms": [
+        "Caj imbangan\n(mana lebih rendah: 353,825 atau 104,658)",
+        "",
+        "104,658"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Care Maternity: allowances",
+      "ms": "Care Maternity: elaun"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE: price of the building\n(1,000,000 − 200,000)",
+        "",
+        "800,000"
+       ],
+       "ms": [
+        "QBE: harga bangunan\n(1,000,000 − 200,000)",
+        "",
+        "800,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: IA 10%\n(800,000 × 10%)",
+        "80,000",
+        ""
+       ],
+       "ms": [
+        "YA2025: IA 10%\n(800,000 × 10%)",
+        "80,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2025: AA 3%\n(800,000 × 3%) = 24,000; (80,000 + 24,000)",
+        "24,000",
+        "(104,000)"
+       ],
+       "ms": [
+        "YA2025: AA 3%\n(800,000 × 3%) = 24,000; (80,000 + 24,000)",
+        "24,000",
+        "(104,000)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(800,000 − 104,000)",
+        "",
+        "696,000"
+       ],
+       "ms": [
+        "RE h/b\n(800,000 − 104,000)",
+        "",
+        "696,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: AA 3%\n(800,000 × 3%)",
+        "",
+        "(24,000)"
+       ],
+       "ms": [
+        "YA2026: AA 3%\n(800,000 × 3%)",
+        "",
+        "(24,000)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(696,000 − 24,000)",
+        "",
+        "672,000"
+       ],
+       "ms": [
+        "RE h/b\n(696,000 − 24,000)",
+        "",
+        "672,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Remedy (year end 30 June): in use 17.4.2022 is YA2022; sold 16.3.2025 is YA2025, no AA that year. Licensed private hospital, para 37A. Land 175,000 and land legal 5,000 are out. The office and mini shop are about 14.6% of 645,000, above 10%.",
+     "ms": "Remedy (akhir tahun 30 Jun): digunakan 17.4.2022 ialah YA2022; dijual 16.3.2025 ialah YA2025, tiada AA tahun itu. Hospital swasta berlesen, para 37A. Tanah 175,000 dan guaman tanah 5,000 dikecualikan. Pejabat dan kedai mini kira-kira 14.6% daripada 645,000, melebihi 10%."
+    },
+    {
+     "k": "note",
+     "en": "Care Maternity (year end 31 July): bought 16.3.2025, in basis period 1.8.2024–31.7.2025 (YA2025).",
+     "ms": "Care Maternity (akhir tahun 31 Julai): dibeli 16.3.2025, dalam tempoh asas 1.8.2024–31.7.2025 (YA2025)."
     },
     {
      "k": "note",
@@ -2594,14 +5633,606 @@
      "ms": "Jawapan pensyarah bagi Q8 ialah salinan lembaran Remedy, jadi ini pengiraan saya sendiri. Akhir tahun 31 Disember: YA2025 = 1.1.2025–31.12.2025; YA2026 = 1.1.2026–31.12.2026."
     },
     {
-     "k": "calc",
-     "en": "(a) YA2025\nAir-conditioner business\n- Factory 1,500,000: the showroom 105,000 is 7%, within 10%, so the whole building qualifies. AA 3% = 45,000 (IA was given in YA2022)\n- Office extension 151,000: wholly non-industrial, not QBE: nil\n- Machine 75,000 + site preparation 225,000 = 300,000. Preparation is exactly 75%, not above 75%, so it is not QBE; claim plant allowances on 300,000 (assuming general rates IA 20%, AA 14%): 60,000 + 42,000 = 102,000\nElectric fan business\n- Factory 100,000: AA 3% = 3,000\n- Replacing the whole cement floor with tiles, 45,000: an improvement (capital), qualifying as an alteration to an industrial building: IA 4,500 + AA 1,350 = 5,850\nTotal IBA YA2025 = 45,000 + 3,000 + 5,850 = RM53,850; plant allowances = RM102,000",
-     "ms": "(a) YA2025\nPerniagaan penyaman udara\n- Kilang 1,500,000: bilik pameran 105,000 ialah 7%, dalam 10%, jadi seluruh bangunan layak. AA 3% = 45,000 (IA diberi dalam YA2022)\n- Sambungan pejabat 151,000: sepenuhnya bukan industri, bukan QBE: tiada\n- Mesin 75,000 + penyediaan tapak 225,000 = 300,000. Penyediaan tepat 75%, tidak melebihi 75%, jadi bukan QBE; tuntut elaun loji atas 300,000 (andaian kadar am IA 20%, AA 14%): 60,000 + 42,000 = 102,000\nPerniagaan kipas elektrik\n- Kilang 100,000: AA 3% = 3,000\n- Menggantikan seluruh lapisan lantai simen dengan jubin, 45,000: penambahbaikan (modal), layak sebagai ubahan bangunan industri: IA 4,500 + AA 1,350 = 5,850\nJumlah IBA YA2025 = 45,000 + 3,000 + 5,850 = RM53,850; elaun loji = RM102,000"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "IBA (RM)",
+         "Plant (RM)"
+        ],
+        "ms": [
+         "Butiran",
+         "IBA (RM)",
+         "Loji (RM)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Air-conditioner: factory, AA 3%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Penyaman udara: kilang, AA 3%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Air-conditioner: office extension",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Penyaman udara: sambungan pejabat",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Air-conditioner: machine and site, IA 20%",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Penyaman udara: mesin dan tapak, IA 20%",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Air-conditioner: machine and site, AA 14%",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Penyaman udara: mesin dan tapak, AA 14%",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Electric fan: factory, AA 3%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Kipas elektrik: kilang, AA 3%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Electric fan: new floor, IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Kipas elektrik: lantai baharu, IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Electric fan: new floor, AA 3%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Kipas elektrik: lantai baharu, AA 3%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(a) YA2025: allowances",
+        "ms": "(a) YA2025: elaun"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Adjusted income",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan diselaraskan",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: IBA on the factory",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Tolak: IBA kilang",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Less: plant AA 14%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: AA loji 14%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Statutory income",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan berkanun",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) YA2026: air-conditioner business",
+        "ms": "(b) YA2026: perniagaan penyaman udara"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "QBE",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Less: allowances given",
+          "(XX)",
+          ""
+         ],
+         "ms": [
+          "Tolak: elaun diberi",
+          "(XX)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "RE",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "RE",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Less: disposal value, without land",
+          "(XX)",
+          ""
+         ],
+         "ms": [
+          "Tolak: nilai pelupusan, tanpa tanah",
+          "(XX)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Adjusted income",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan diselaraskan",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: balancing allowance",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: elaun imbangan",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Statutory income",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan berkanun",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) YA2026: electric fan business",
+        "ms": "(b) YA2026: perniagaan kipas elektrik"
+       }
+      }
+     ]
     },
     {
-     "k": "calc",
-     "en": "(b) YA2026\nAir-conditioner business: adjusted income 236,000\n− IBA on the factory 45,000 − plant AA 14% × 300,000 = 42,000\nStatutory income = RM149,000\n\nElectric fan business: factory sold 3.3.2026 for 250,000 − land 140,000 = 110,000\nQBE 100,000 + 45,000 = 145,000; allowances given: 10,000 + 3,000 × 4 (YA2022–25) + 5,850 = 27,850; RE = 117,150\nSale below RE: balancing allowance = 117,150 − 110,000 = 7,150 (no AA in the year of sale)\nStatutory income = 34,000 − 7,150 = RM26,850",
-     "ms": "(b) YA2026\nPerniagaan penyaman udara: pendapatan diselaraskan 236,000\n− IBA kilang 45,000 − AA loji 14% × 300,000 = 42,000\nPendapatan berkanun = RM149,000\n\nPerniagaan kipas elektrik: kilang dijual 3.3.2026 pada 250,000 − tanah 140,000 = 110,000\nQBE 100,000 + 45,000 = 145,000; elaun diberi: 10,000 + 3,000 × 4 (YA2022–25) + 5,850 = 27,850; RE = 117,150\nJualan di bawah RE: elaun imbangan = 117,150 − 110,000 = 7,150 (tiada AA dalam tahun jualan)\nPendapatan berkanun = 34,000 − 7,150 = RM26,850"
+     "k": "table",
+     "title": {
+      "en": "(a) YA2025: allowances",
+      "ms": "(a) YA2025: elaun"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "IBA (RM)",
+       "Plant (RM)"
+      ],
+      "ms": [
+       "Butiran",
+       "IBA (RM)",
+       "Loji (RM)"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Air-conditioner: factory, AA 3%",
+        "45,000\n(1,500,000 × 3%)",
+        ""
+       ],
+       "ms": [
+        "Penyaman udara: kilang, AA 3%",
+        "45,000\n(1,500,000 × 3%)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Air-conditioner: office extension",
+        "Nil",
+        ""
+       ],
+       "ms": [
+        "Penyaman udara: sambungan pejabat",
+        "Nil",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Air-conditioner: machine and site, IA 20%",
+        "",
+        "60,000\n(300,000 × 20%)"
+       ],
+       "ms": [
+        "Penyaman udara: mesin dan tapak, IA 20%",
+        "",
+        "60,000\n(300,000 × 20%)"
+       ]
+      },
+      {
+       "en": [
+        "Air-conditioner: machine and site, AA 14%",
+        "",
+        "42,000\n(300,000 × 14%)"
+       ],
+       "ms": [
+        "Penyaman udara: mesin dan tapak, AA 14%",
+        "",
+        "42,000\n(300,000 × 14%)"
+       ]
+      },
+      {
+       "en": [
+        "Electric fan: factory, AA 3%",
+        "3,000\n(100,000 × 3%)",
+        ""
+       ],
+       "ms": [
+        "Kipas elektrik: kilang, AA 3%",
+        "3,000\n(100,000 × 3%)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Electric fan: new floor, IA 10%",
+        "4,500\n(45,000 × 10%)",
+        ""
+       ],
+       "ms": [
+        "Kipas elektrik: lantai baharu, IA 10%",
+        "4,500\n(45,000 × 10%)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Electric fan: new floor, AA 3%",
+        "1,350\n(45,000 × 3%)",
+        ""
+       ],
+       "ms": [
+        "Kipas elektrik: lantai baharu, AA 3%",
+        "1,350\n(45,000 × 3%)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total",
+        "53,850\n(45,000 + 3,000 + 4,500 + 1,350)",
+        "102,000\n(60,000 + 42,000)"
+       ],
+       "ms": [
+        "Jumlah",
+        "53,850\n(45,000 + 3,000 + 4,500 + 1,350)",
+        "102,000\n(60,000 + 42,000)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The showroom 105,000 is 7% (105,000 ÷ 1,500,000), within 10%, so the whole factory qualifies; its IA was given in YA2022. The office extension 151,000 is wholly non-industrial.",
+     "ms": "Bilik pameran 105,000 ialah 7% (105,000 ÷ 1,500,000), dalam 10%, jadi seluruh kilang layak; IA diberi dalam YA2022. Sambungan pejabat 151,000 sepenuhnya bukan industri."
+    },
+    {
+     "k": "note",
+     "en": "Machine 75,000 + site 225,000 = 300,000. Preparation is exactly 75%, not above 75%, so it is not QBE: claim plant allowances (assuming general rates IA 20%, AA 14%). Replacing the whole floor is an improvement, so it qualifies as an alteration.",
+     "ms": "Mesin 75,000 + tapak 225,000 = 300,000. Penyediaan tepat 75%, tidak melebihi 75%, jadi bukan QBE: tuntut elaun loji (andaian kadar am IA 20%, AA 14%). Menggantikan seluruh lantai ialah penambahbaikan, jadi layak sebagai ubahan."
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(b) YA2026: air-conditioner business",
+      "ms": "(b) YA2026: perniagaan penyaman udara"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Adjusted income",
+        "",
+        "236,000"
+       ],
+       "ms": [
+        "Pendapatan diselaraskan",
+        "",
+        "236,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: IBA on the factory\n(1,500,000 × 3%)",
+        "45,000",
+        ""
+       ],
+       "ms": [
+        "Tolak: IBA kilang\n(1,500,000 × 3%)",
+        "45,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Less: plant AA 14%\n(300,000 × 14%) = 42,000; (45,000 + 42,000)",
+        "42,000",
+        "(87,000)"
+       ],
+       "ms": [
+        "Tolak: AA loji 14%\n(300,000 × 14%) = 42,000; (45,000 + 42,000)",
+        "42,000",
+        "(87,000)"
+       ]
+      },
+      {
+       "en": [
+        "Statutory income\n(236,000 − 87,000)",
+        "",
+        "149,000"
+       ],
+       "ms": [
+        "Pendapatan berkanun\n(236,000 − 87,000)",
+        "",
+        "149,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(b) YA2026: electric fan business",
+      "ms": "(b) YA2026: perniagaan kipas elektrik"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "QBE\n(100,000 + 45,000)",
+        "145,000",
+        ""
+       ],
+       "ms": [
+        "QBE\n(100,000 + 45,000)",
+        "145,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Less: allowances given\n(100,000 × 10% + 3,000 × 4 + 5,850)",
+        "(27,850)",
+        ""
+       ],
+       "ms": [
+        "Tolak: elaun diberi\n(100,000 × 10% + 3,000 × 4 + 5,850)",
+        "(27,850)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "RE\n(145,000 − 27,850)",
+        "117,150",
+        ""
+       ],
+       "ms": [
+        "RE\n(145,000 − 27,850)",
+        "117,150",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Less: disposal value, without land\n(250,000 − 140,000)",
+        "(110,000)",
+        ""
+       ],
+       "ms": [
+        "Tolak: nilai pelupusan, tanpa tanah\n(250,000 − 140,000)",
+        "(110,000)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Adjusted income",
+        "",
+        "34,000"
+       ],
+       "ms": [
+        "Pendapatan diselaraskan",
+        "",
+        "34,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: balancing allowance\n(117,150 − 110,000)",
+        "",
+        "(7,150)"
+       ],
+       "ms": [
+        "Tolak: elaun imbangan\n(117,150 − 110,000)",
+        "",
+        "(7,150)"
+       ]
+      },
+      {
+       "en": [
+        "Statutory income\n(34,000 − 7,150)",
+        "",
+        "26,850"
+       ],
+       "ms": [
+        "Pendapatan berkanun\n(34,000 − 7,150)",
+        "",
+        "26,850"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Factory sold 3.3.2026 below RE, so it is a balancing allowance; no AA in the year of sale. Allowances given cover YA2022 to YA2025.",
+     "ms": "Kilang dijual 3.3.2026 di bawah RE, jadi ia elaun imbangan; tiada AA dalam tahun jualan. Elaun diberi meliputi YA2022 hingga YA2025."
     },
     {
      "k": "note",
@@ -2734,9 +6365,301 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Year end 30 June. The building is used from April 2025, in basis period 1.7.2024–30.6.2025 (YA2025).\nQBE: building cost 2,850,000 (land 5,000,000 excluded)\nSales/administration office 41,250 / 275,000 = 15%, above 10%, so QBE = 85% × 2,850,000 = RM2,422,500\nYA2025: IA 242,250; AA 72,675; RE = 2,107,575\n\nSold May 2026 (YA2026, basis period 1.7.2025–30.6.2026) for RM3,500,000 (taken as the price of the building): no AA in YA2026\nDisposal value 3,500,000 is above RE 2,107,575 by 1,392,425; allowances given 314,925\nBalancing charge = RM314,925\n\nThe three-storey building bought June 2026 and rented to an educational institution: SMMI is not the business operator, so no IBA (PR 3/2018 para 8.1.2).",
-     "ms": "Akhir tahun 30 Jun. Bangunan digunakan dari April 2025, dalam tempoh asas 1.7.2024–30.6.2025 (YA2025).\nQBE: kos bangunan 2,850,000 (tanah 5,000,000 dikecualikan)\nPejabat jualan/pentadbiran 41,250 / 275,000 = 15%, melebihi 10%, jadi QBE = 85% × 2,850,000 = RM2,422,500\nYA2025: IA 242,250; AA 72,675; RE = 2,107,575\n\nDijual Mei 2026 (YA2026, tempoh asas 1.7.2025–30.6.2026) pada RM3,500,000 (diambil sebagai harga bangunan): tiada AA dalam YA2026\nNilai pelupusan 3,500,000 melebihi RE 2,107,575 sebanyak 1,392,425; elaun diberi 314,925\nCaj imbangan = RM314,925\n\nBangunan tiga tingkat dibeli Jun 2026 dan disewakan kepada institusi pendidikan: SMMI bukan pengendali perniagaan, jadi tiada IBA (PR 3/2018 para 8.1.2)."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Building cost",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Kos bangunan",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: sales/administration office 15%",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pejabat jualan/pentadbiran 15%",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "YA2025: IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "YA2025: AA 3%",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "YA2025: AA 3%",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: disposal value",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "YA2026: nilai pelupusan",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Excess over RE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan atas RE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Allowances given",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Elaun diberi",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Balancing charge",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Caj imbangan",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Allowances and balancing charge",
+        "ms": "Elaun dan caj imbangan"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Allowances and balancing charge",
+      "ms": "Elaun dan caj imbangan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Building cost",
+        "",
+        "2,850,000"
+       ],
+       "ms": [
+        "Kos bangunan",
+        "",
+        "2,850,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: sales/administration office 15%\n(2,850,000 × 15%)",
+        "",
+        "(427,500)"
+       ],
+       "ms": [
+        "Tolak: pejabat jualan/pentadbiran 15%\n(2,850,000 × 15%)",
+        "",
+        "(427,500)"
+       ]
+      },
+      {
+       "en": [
+        "QBE\n(2,850,000 − 427,500)",
+        "",
+        "2,422,500"
+       ],
+       "ms": [
+        "QBE\n(2,850,000 − 427,500)",
+        "",
+        "2,422,500"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: IA 10%\n(2,422,500 × 10%)",
+        "242,250",
+        ""
+       ],
+       "ms": [
+        "YA2025: IA 10%\n(2,422,500 × 10%)",
+        "242,250",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "YA2025: AA 3%\n(2,422,500 × 3%) = 72,675; (242,250 + 72,675)",
+        "72,675",
+        "(314,925)"
+       ],
+       "ms": [
+        "YA2025: AA 3%\n(2,422,500 × 3%) = 72,675; (242,250 + 72,675)",
+        "72,675",
+        "(314,925)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(2,422,500 − 314,925)",
+        "",
+        "2,107,575"
+       ],
+       "ms": [
+        "RE h/b\n(2,422,500 − 314,925)",
+        "",
+        "2,107,575"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: disposal value",
+        "",
+        "3,500,000"
+       ],
+       "ms": [
+        "YA2026: nilai pelupusan",
+        "",
+        "3,500,000"
+       ]
+      },
+      {
+       "en": [
+        "Excess over RE\n(3,500,000 − 2,107,575)",
+        "",
+        "1,392,425"
+       ],
+       "ms": [
+        "Lebihan atas RE\n(3,500,000 − 2,107,575)",
+        "",
+        "1,392,425"
+       ]
+      },
+      {
+       "en": [
+        "Allowances given\n(242,250 + 72,675)",
+        "",
+        "314,925"
+       ],
+       "ms": [
+        "Elaun diberi\n(242,250 + 72,675)",
+        "",
+        "314,925"
+       ]
+      },
+      {
+       "en": [
+        "Balancing charge\n(lower of 1,392,425 and 314,925)",
+        "",
+        "314,925"
+       ],
+       "ms": [
+        "Caj imbangan\n(mana lebih rendah: 1,392,425 atau 314,925)",
+        "",
+        "314,925"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Year end 30 June. Used from April 2025 is YA2025; sold May 2026 is YA2026, no AA that year (3,500,000 is taken as the price of the building). Land 5,000,000 is excluded. The office is 41,250 ÷ 275,000 = 15%, above 10%.",
+     "ms": "Akhir tahun 30 Jun. Digunakan dari April 2025 ialah YA2025; dijual Mei 2026 ialah YA2026, tiada AA tahun itu (3,500,000 diambil sebagai harga bangunan). Tanah 5,000,000 dikecualikan. Pejabat 41,250 ÷ 275,000 = 15%, melebihi 10%."
+    },
+    {
+     "k": "note",
+     "en": "The three-storey building bought June 2026 and rented to an educational institution: SMMI is not the business operator, so no IBA (PR 3/2018 para 8.1.2).",
+     "ms": "Bangunan tiga tingkat dibeli Jun 2026 dan disewakan kepada institusi pendidikan: SMMI bukan pengendali perniagaan, jadi tiada IBA (PR 3/2018 para 8.1.2)."
     },
     {
      "k": "p",
@@ -2898,13 +6821,13 @@
      "steps": {
       "en": [
        "Two costs out, three costs in",
-       "QBE = RM7,070,000",
-       "IA 10% + AA 3% = RM919,100"
+       "QBE = RM7,070,000 (410,000 + 6,300,000 + 360,000)",
+       "IA 10% + AA 3% = RM919,100 (7,070,000 × 13%)"
       ],
       "ms": [
        "Dua kos keluar, tiga kos masuk",
-       "QBE = RM7,070,000",
-       "IA 10% + AA 3% = RM919,100"
+       "QBE = RM7,070,000 (410,000 + 6,300,000 + 360,000)",
+       "IA 10% + AA 3% = RM919,100 (7,070,000 × 13%)"
       ]
      },
      "score": {
@@ -2917,9 +6840,248 @@
      }
     },
     {
-     "k": "calc",
-     "en": "QBE: demolition of the car showroom 410,000 (a showroom is not an industrial building, and the new factory is on the same site) + factory 6,300,000 + warehouse 360,000 = RM7,070,000\nExcluded: land 560,000 and stamp duty on the land 10,000\nThe warehouse is within the factory curtilage and stores the company’s goods, so it is an industrial building; the 20% area is not a non-industrial part, so the 10% rule does not remove it\n\nIA 10% = RM707,000\nAA 3% = RM212,100\nTotal YA2026 = RM919,100; RE = RM6,150,900",
-     "ms": "QBE: perobohan bilik pameran kereta 410,000 (bilik pameran bukan bangunan industri, dan kilang baharu di tapak sama) + kilang 6,300,000 + gudang 360,000 = RM7,070,000\nDikecualikan: tanah 560,000 dan duti setem tanah 10,000\nGudang berada dalam kawasan kilang dan menyimpan barang syarikat, jadi ia bangunan industri; keluasan 20% bukan bahagian bukan industri, jadi petua 10% tidak mengecualikannya\n\nIA 10% = RM707,000\nAA 3% = RM212,100\nJumlah YA2026 = RM919,100; RE = RM6,150,900"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Demolition of the car showroom",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Perobohan bilik pameran kereta",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Factory",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Kilang",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Warehouse",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Gudang",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total QBE",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah QBE",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "IA 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "IA 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "AA 3%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "AA 3%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total allowance YA2026",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Jumlah elaun YA2026",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "RE c/f",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "RE h/b",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Industrial building allowance, YA2026",
+        "ms": "Elaun bangunan industri, YA2026"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Industrial building allowance, YA2026",
+      "ms": "Elaun bangunan industri, YA2026"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Demolition of the car showroom",
+        "410,000",
+        ""
+       ],
+       "ms": [
+        "Perobohan bilik pameran kereta",
+        "410,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Factory",
+        "6,300,000",
+        ""
+       ],
+       "ms": [
+        "Kilang",
+        "6,300,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Warehouse",
+        "360,000",
+        ""
+       ],
+       "ms": [
+        "Gudang",
+        "360,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total QBE\n(410,000 + 6,300,000 + 360,000)",
+        "",
+        "7,070,000"
+       ],
+       "ms": [
+        "Jumlah QBE\n(410,000 + 6,300,000 + 360,000)",
+        "",
+        "7,070,000"
+       ]
+      },
+      {
+       "en": [
+        "IA 10%\n(7,070,000 × 10%)",
+        "707,000",
+        ""
+       ],
+       "ms": [
+        "IA 10%\n(7,070,000 × 10%)",
+        "707,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "AA 3%\n(7,070,000 × 3%)",
+        "212,100",
+        ""
+       ],
+       "ms": [
+        "AA 3%\n(7,070,000 × 3%)",
+        "212,100",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total allowance YA2026\n(707,000 + 212,100)",
+        "",
+        "(919,100)"
+       ],
+       "ms": [
+        "Jumlah elaun YA2026\n(707,000 + 212,100)",
+        "",
+        "(919,100)"
+       ]
+      },
+      {
+       "en": [
+        "RE c/f\n(7,070,000 − 919,100)",
+        "",
+        "6,150,900"
+       ],
+       "ms": [
+        "RE h/b\n(7,070,000 − 919,100)",
+        "",
+        "6,150,900"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Demolition qualifies: a showroom is not an industrial building, and the new factory is on the same site. Excluded: land 560,000 and stamp duty on the land 10,000. The warehouse is within the factory curtilage and stores the company’s goods, so it is an industrial building; the 10% rule does not remove its 20% area.",
+     "ms": "Perobohan layak: bilik pameran bukan bangunan industri, dan kilang baharu di tapak sama. Dikecualikan: tanah 560,000 dan duti setem tanah 10,000. Gudang berada dalam kawasan kilang dan menyimpan barang syarikat, jadi ia bangunan industri; petua 10% tidak mengecualikan keluasan 20% itu."
     }
    ]
   },
@@ -3053,6 +7215,231 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "QBE (RM)",
+         "Reason"
+        ],
+        "ms": [
+         "Item",
+         "RM",
+         "PBL (RM)",
+         "Sebab"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Land",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "Tanah",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Stamp duty on the land",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "Duti setem tanah",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Demolition of the car showroom",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "Roboh bilik pameran kereta",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Factory building",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "Bangunan kilang",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Warehouse in the same curtilage",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "Gudang dalam curtilage sama",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "QBE: factory",
+          "",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "PBL: kilang",
+          "",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "QBE: warehouse",
+          "",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "PBL: gudang",
+          "",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Total",
+          "XX",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Jumlah",
+          "XX",
+          "XX",
+          ""
+         ]
+        }
+       ]
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "Factory (RM)",
+         "Warehouse (RM)",
+         "Total (RM)"
+        ],
+        "ms": [
+         "Item",
+         "Kilang (RM)",
+         "Gudang (RM)",
+         "Jumlah (RM)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "QBE",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "PBL",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Initial allowance 10%",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Elaun permulaan 10%",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Annual allowance 3%",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Elaun tahunan 3%",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total IBA, YA2025",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah IBA, YA2025",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Residual expenditure c/f",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Perbelanjaan baki dibawa ke hadapan",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -3170,14 +7557,14 @@
       {
        "en": [
         "Total",
-        "7,640,000",
-        "7,070,000",
+        "7,640,000\n(560,000 + 10,000 + 410,000 + 6,300,000 + 360,000)",
+        "7,070,000\n(6,710,000 + 360,000)",
         ""
        ],
        "ms": [
         "Jumlah",
-        "7,640,000",
-        "7,070,000",
+        "7,640,000\n(560,000 + 10,000 + 410,000 + 6,300,000 + 360,000)",
+        "7,070,000\n(6,710,000 + 360,000)",
         ""
        ]
       }
@@ -3203,71 +7590,71 @@
       {
        "en": [
         "QBE",
-        "6,710,000",
+        "6,710,000\n(410,000 + 6,300,000)",
         "360,000",
-        "7,070,000"
+        "7,070,000\n(6,710,000 + 360,000)"
        ],
        "ms": [
         "PBL",
-        "6,710,000",
+        "6,710,000\n(410,000 + 6,300,000)",
         "360,000",
-        "7,070,000"
+        "7,070,000\n(6,710,000 + 360,000)"
        ]
       },
       {
        "en": [
         "Initial allowance 10%",
-        "671,000",
-        "36,000",
-        "707,000"
+        "671,000\n(6,710,000 × 10%)",
+        "36,000\n(360,000 × 10%)",
+        "707,000\n(671,000 + 36,000)"
        ],
        "ms": [
         "Elaun permulaan 10%",
-        "671,000",
-        "36,000",
-        "707,000"
+        "671,000\n(6,710,000 × 10%)",
+        "36,000\n(360,000 × 10%)",
+        "707,000\n(671,000 + 36,000)"
        ]
       },
       {
        "en": [
         "Annual allowance 3%",
-        "201,300",
-        "10,800",
-        "212,100"
+        "201,300\n(6,710,000 × 3%)",
+        "10,800\n(360,000 × 3%)",
+        "212,100\n(201,300 + 10,800)"
        ],
        "ms": [
         "Elaun tahunan 3%",
-        "201,300",
-        "10,800",
-        "212,100"
+        "201,300\n(6,710,000 × 3%)",
+        "10,800\n(360,000 × 3%)",
+        "212,100\n(201,300 + 10,800)"
        ]
       },
       {
        "en": [
         "Total IBA, YA2025",
-        "872,300",
-        "46,800",
-        "919,100"
+        "872,300\n(671,000 + 201,300)",
+        "46,800\n(36,000 + 10,800)",
+        "919,100\n(707,000 + 212,100)"
        ],
        "ms": [
         "Jumlah IBA, YA2025",
-        "872,300",
-        "46,800",
-        "919,100"
+        "872,300\n(671,000 + 201,300)",
+        "46,800\n(36,000 + 10,800)",
+        "919,100\n(707,000 + 212,100)"
        ]
       },
       {
        "en": [
         "Residual expenditure c/f",
-        "5,837,700",
-        "313,200",
-        "6,150,900"
+        "5,837,700\n(6,710,000 − 872,300)",
+        "313,200\n(360,000 − 46,800)",
+        "6,150,900\n(7,070,000 − 919,100)"
        ],
        "ms": [
         "Perbelanjaan baki dibawa ke hadapan",
-        "5,837,700",
-        "313,200",
-        "6,150,900"
+        "5,837,700\n(6,710,000 − 872,300)",
+        "313,200\n(360,000 − 46,800)",
+        "6,150,900\n(7,070,000 − 919,100)"
        ]
       }
      ]
@@ -3842,8 +8229,8 @@
    ],
    "a": 1,
    "e": {
-    "en": "Per the answer sheet.",
-    "ms": "Mengikut lembaran jawapan."
+    "en": "Per the answer sheet. 135,000 (1,350,000 × 10%).",
+    "ms": "Mengikut lembaran jawapan. 135,000 (1,350,000 × 10%)."
    }
   },
   {

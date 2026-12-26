@@ -351,9 +351,283 @@
      }
     },
     {
-     "k": "calc",
-     "en": "PV = 10,000 × (1/1.08 + 1/1.08² + 1/1.08³) = 10,000 × 2.5771 = RM25,771.",
-     "ms": "PV = 10,000 × (1/1.08 + 1/1.08² + 1/1.08³) = 10,000 × 2.5771 = RM25,771."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Annual payment",
+          "XX"
+         ],
+         "ms": [
+          "Bayaran tahunan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Lease liability, factor 2.5771",
+          "XX"
+         ],
+         "ms": [
+          "Liabiliti pajakan, faktor 2.5771",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Initial lease liability",
+        "ms": "Liabiliti pajakan awal"
+       }
+      },
+      {
+       "k": "je",
+       "title": "1 Jan 20x1: commencement",
+       "lines": [
+        [
+         "Dr",
+         "Right-of-use asset",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Lease liability",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Year",
+         "Opening liability",
+         "Interest 8%",
+         "Payment",
+         "Closing liability"
+        ],
+        "ms": [
+         "Tahun",
+         "Liabiliti awal",
+         "Faedah 8%",
+         "Bayaran",
+         "Liabiliti akhir"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "20x1",
+          "XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ],
+         "ms": [
+          "20x1",
+          "XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "20x2",
+          "XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ],
+         "ms": [
+          "20x2",
+          "XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "20x3",
+          "XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ],
+         "ms": [
+          "20x3",
+          "XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "je",
+       "title": "31 Dec 20x1: payment",
+       "lines": [
+        [
+         "Dr",
+         "Interest expense",
+         "XX"
+        ],
+        [
+         "Dr",
+         "Lease liability",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Bank",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "31 Dec 20x1: depreciation",
+       "lines": [
+        [
+         "Dr",
+         "Depreciation expense",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Accumulated depreciation: ROU asset",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Lease liability",
+          "XX"
+         ],
+         "ms": [
+          "Liabiliti pajakan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: prepaid at commencement",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: prabayar pada permulaan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: initial direct costs",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: kos langsung awal",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: incentive received",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: insentif diterima",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Right-of-use asset",
+          "XX"
+         ],
+         "ms": [
+          "Aset hak guna",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Extra: right-of-use asset with other costs",
+        "ms": "Tambahan: aset hak guna dengan kos lain"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Initial lease liability",
+      "ms": "Liabiliti pajakan awal"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Annual payment",
+        "10,000"
+       ],
+       "ms": [
+        "Bayaran tahunan",
+        "10,000"
+       ]
+      },
+      {
+       "en": [
+        "Lease liability, factor 2.5771\n(10,000 × 2.5771)",
+        "25,771"
+       ],
+       "ms": [
+        "Liabiliti pajakan, faktor 2.5771\n(10,000 × 2.5771)",
+        "25,771"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Factor for 3 years at 8% = 1/1.08 + 1/1.08² + 1/1.08³ = 2.5771.",
+     "ms": "Faktor 3 tahun pada 8% = 1/1.08 + 1/1.08² + 1/1.08³ = 2.5771."
     },
     {
      "k": "je",
@@ -361,7 +635,7 @@
      "lines": [
       [
        "Dr",
-       "Right-of-use asset",
+       "Right-of-use asset (10,000 × 2.5771)",
        "25,771"
       ],
       [
@@ -394,48 +668,48 @@
        "en": [
         "20x1",
         "25,771",
-        "2,062",
+        "2,062\n(25,771 × 8%)",
         "(10,000)",
-        "17,833"
+        "17,833\n(25,771 + 2,062 − 10,000)"
        ],
        "ms": [
         "20x1",
         "25,771",
-        "2,062",
+        "2,062\n(25,771 × 8%)",
         "(10,000)",
-        "17,833"
+        "17,833\n(25,771 + 2,062 − 10,000)"
        ]
       },
       {
        "en": [
         "20x2",
         "17,833",
-        "1,427",
+        "1,427\n(17,833 × 8%)",
         "(10,000)",
-        "9,260"
+        "9,260\n(17,833 + 1,427 − 10,000)"
        ],
        "ms": [
         "20x2",
         "17,833",
-        "1,427",
+        "1,427\n(17,833 × 8%)",
         "(10,000)",
-        "9,260"
+        "9,260\n(17,833 + 1,427 − 10,000)"
        ]
       },
       {
        "en": [
         "20x3",
         "9,260",
-        "740",
+        "740\n(10,000 − 9,260)",
         "(10,000)",
-        "0"
+        "0\n(9,260 + 740 − 10,000)"
        ],
        "ms": [
         "20x3",
         "9,260",
-        "740",
+        "740\n(10,000 − 9,260)",
         "(10,000)",
-        "0"
+        "0\n(9,260 + 740 − 10,000)"
        ]
       }
      ]
@@ -446,12 +720,12 @@
      "lines": [
       [
        "Dr",
-       "Interest expense",
+       "Interest expense (25,771 × 8%)",
        "2,062"
       ],
       [
        "Dr",
-       "Lease liability",
+       "Lease liability (10,000 − 2,062)",
        "7,938"
       ],
       [
@@ -483,9 +757,73 @@
      "ms": "Faedah tahun 3 (740) ialah angka pelaras supaya liabiliti berakhir sifar (pembundaran). Jumlah faedah = 3 × 10,000 − 25,771 = 4,229 (= 2,062 + 1,427 + 740). P/L tahun 1 = faedah 2,062 + susut nilai 8,590 = 10,652, lebih tinggi daripada sewa 10,000 layanan pajakan operasi lama (belanja dimuka)."
     },
     {
-     "k": "calc",
-     "en": "If the lessee also prepaid RM2,000 at commencement, paid initial direct costs of RM1,000 and received a RM500 incentive: ROU asset = 25,771 + 2,000 + 1,000 − 500 = RM28,271 (the liability stays RM25,771).",
-     "ms": "Jika lessee juga bayar dahulu RM2,000 pada permulaan, bayar kos langsung awal RM1,000 dan terima insentif RM500: aset ROU = 25,771 + 2,000 + 1,000 − 500 = RM28,271 (liabiliti kekal RM25,771)."
+     "k": "table",
+     "title": {
+      "en": "Extra: right-of-use asset with other costs",
+      "ms": "Tambahan: aset hak guna dengan kos lain"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Lease liability",
+        "25,771"
+       ],
+       "ms": [
+        "Liabiliti pajakan",
+        "25,771"
+       ]
+      },
+      {
+       "en": [
+        "Add: prepaid at commencement",
+        "2,000"
+       ],
+       "ms": [
+        "Tambah: prabayar pada permulaan",
+        "2,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: initial direct costs",
+        "1,000"
+       ],
+       "ms": [
+        "Tambah: kos langsung awal",
+        "1,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: incentive received",
+        "(500)"
+       ],
+       "ms": [
+        "Tolak: insentif diterima",
+        "(500)"
+       ]
+      },
+      {
+       "en": [
+        "Right-of-use asset\n(25,771 + 2,000 + 1,000 − 500)",
+        "28,271"
+       ],
+       "ms": [
+        "Aset hak guna\n(25,771 + 2,000 + 1,000 − 500)",
+        "28,271"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -886,9 +1224,195 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Revenue = lower of 100,000 and 95,000 = 95,000. Cost of sales = 80,000 − 5,000 = 75,000. Selling profit = 20,000. Net investment (receivable) = 95,000 + 5,000 = 100,000.",
-     "ms": "Hasil = lebih rendah antara 100,000 dan 95,000 = 95,000. Kos jualan = 80,000 − 5,000 = 75,000. Untung jualan = 20,000. Pelaburan bersih (belum terima) = 95,000 + 5,000 = 100,000."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Revenue",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Hasil",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Asset cost",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Kos aset",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Less: PV of unguaranteed residual",
+          "(XX)",
+          ""
+         ],
+         "ms": [
+          "Tolak: PV nilai sisa tidak dijamin",
+          "(XX)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Cost of sales",
+          "",
+          "(XX)"
+         ],
+         "ms": [
+          "Kos jualan",
+          "",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Selling profit",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Untung jualan",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Net investment (receivable)",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pelaburan bersih (belum terima)",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Dealer lessor: selling profit",
+        "ms": "Pemberi pajak peniaga: untung jualan"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Dealer lessor: selling profit",
+      "ms": "Pemberi pajak peniaga: untung jualan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Revenue\n(lower of 100,000 and 95,000)",
+        "",
+        "95,000"
+       ],
+       "ms": [
+        "Hasil\n(mana lebih rendah: 100,000 atau 95,000)",
+        "",
+        "95,000"
+       ]
+      },
+      {
+       "en": [
+        "Asset cost",
+        "80,000",
+        ""
+       ],
+       "ms": [
+        "Kos aset",
+        "80,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Less: PV of unguaranteed residual",
+        "(5,000)",
+        ""
+       ],
+       "ms": [
+        "Tolak: PV nilai sisa tidak dijamin",
+        "(5,000)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Cost of sales\n(80,000 − 5,000)",
+        "",
+        "(75,000)"
+       ],
+       "ms": [
+        "Kos jualan\n(80,000 − 5,000)",
+        "",
+        "(75,000)"
+       ]
+      },
+      {
+       "en": [
+        "Selling profit\n(95,000 − 75,000)",
+        "",
+        "20,000"
+       ],
+       "ms": [
+        "Untung jualan\n(95,000 − 75,000)",
+        "",
+        "20,000"
+       ]
+      },
+      {
+       "en": [
+        "Net investment (receivable)\n(95,000 + 5,000)",
+        "",
+        "100,000"
+       ],
+       "ms": [
+        "Pelaburan bersih (belum terima)\n(95,000 + 5,000)",
+        "",
+        "100,000"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1021,9 +1545,158 @@
      }
     },
     {
-     "k": "calc",
-     "en": "ROU asset = 800,000 × 300,000/1,000,000 = 240,000. Total gain = 1,000,000 − 800,000 = 200,000. Gain on rights transferred = 200,000 × (1,000,000 − 300,000)/1,000,000 = 140,000.",
-     "ms": "Aset ROU = 800,000 × 300,000/1,000,000 = 240,000. Jumlah untung = 1,000,000 − 800,000 = 200,000. Untung atas hak dipindahkan = 200,000 × (1,000,000 − 300,000)/1,000,000 = 140,000."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Right-of-use asset",
+          "XX"
+         ],
+         "ms": [
+          "Aset hak guna",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total gain",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah untung",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Gain on rights transferred",
+          "XX"
+         ],
+         "ms": [
+          "Untung atas hak dipindahkan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Gain not recognised",
+          "XX"
+         ],
+         "ms": [
+          "Untung tidak diiktiraf",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Sale and leaseback workings",
+        "ms": "Kiraan jual dan pajak balik"
+       }
+      },
+      {
+       "k": "je",
+       "title": "Sale and leaseback (seller-lessee)",
+       "lines": [
+        [
+         "Dr",
+         "Bank",
+         "XX"
+        ],
+        [
+         "Dr",
+         "Right-of-use asset",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Asset (carrying amount)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Lease liability",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Gain on rights transferred (P/L)",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Sale and leaseback workings",
+      "ms": "Kiraan jual dan pajak balik"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Right-of-use asset\n(800,000 × 300,000/1,000,000)",
+        "240,000"
+       ],
+       "ms": [
+        "Aset hak guna\n(800,000 × 300,000/1,000,000)",
+        "240,000"
+       ]
+      },
+      {
+       "en": [
+        "Total gain\n(1,000,000 − 800,000)",
+        "200,000"
+       ],
+       "ms": [
+        "Jumlah untung\n(1,000,000 − 800,000)",
+        "200,000"
+       ]
+      },
+      {
+       "en": [
+        "Gain on rights transferred\n(200,000 × 700,000/1,000,000)",
+        "140,000"
+       ],
+       "ms": [
+        "Untung atas hak dipindahkan\n(200,000 × 700,000/1,000,000)",
+        "140,000"
+       ]
+      },
+      {
+       "en": [
+        "Gain not recognised\n(200,000 − 140,000)",
+        "60,000"
+       ],
+       "ms": [
+        "Untung tidak diiktiraf\n(200,000 − 140,000)",
+        "60,000"
+       ]
+      }
+     ]
     },
     {
      "k": "je",
@@ -1036,7 +1709,7 @@
       ],
       [
        "Dr",
-       "Right-of-use asset",
+       "Right-of-use asset (800,000 × 300,000/1,000,000)",
        "240,000"
       ],
       [
@@ -1051,7 +1724,7 @@
       ],
       [
        "Cr",
-       "Gain on rights transferred (P/L)",
+       "Gain on rights transferred (P/L) (200,000 × 700,000/1,000,000)",
        "140,000"
       ]
      ]
@@ -2145,7 +2818,7 @@
     "en": [
      "Transfer is a sale under MFRS 15, so derecognise the asset (1)",
      "ROU asset = 800,000 × 300,000/1,000,000 = 240,000 (2)",
-     "Total gain = 200,000; gain on rights transferred = 200,000 × 70% = 140,000 (2)",
+     "Total gain = 200,000 (1,000,000 − 800,000); gain on rights transferred = 200,000 × 70% = 140,000 (2)",
      "Dr Bank 1,000,000; Dr ROU asset 240,000 (1)",
      "Cr Asset 800,000; Cr Lease liability 300,000; Cr Gain 140,000 (1)",
      "Remaining 60,000 gain is not recognised (relates to the right of use retained) (1)"
@@ -2153,7 +2826,7 @@
     "ms": [
      "Pemindahan ialah jualan di bawah MFRS 15, jadi nyahiktiraf aset (1)",
      "Aset ROU = 800,000 × 300,000/1,000,000 = 240,000 (2)",
-     "Jumlah untung = 200,000; untung atas hak dipindahkan = 200,000 × 70% = 140,000 (2)",
+     "Jumlah untung = 200,000 (1,000,000 − 800,000); untung atas hak dipindahkan = 200,000 × 70% = 140,000 (2)",
      "Dr Bank 1,000,000; Dr Aset ROU 240,000 (1)",
      "Cr Aset 800,000; Cr Liabiliti pajakan 300,000; Cr Untung 140,000 (1)",
      "Baki untung 60,000 tidak diiktiraf (berkaitan hak guna dikekalkan) (1)"

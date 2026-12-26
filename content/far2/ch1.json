@@ -312,12 +312,12 @@
       "en": [
        "Start with each cost in the list and accept or reject it",
        "Deduct the 2,000 and 15,000",
-       "Total: RM348,000"
+       "Total: RM348,000 (300,000 + 50,000 − 2,000 − 15,000 + 12,000 + 3,000)"
       ],
       "ms": [
        "Mula dengan setiap kos dalam senarai: terima atau tolak",
        "Tolak 2,000 dan 15,000",
-       "Jumlah: RM348,000"
+       "Jumlah: RM348,000 (300,000 + 50,000 − 2,000 − 15,000 + 12,000 + 3,000)"
       ]
      },
      "score": {
@@ -328,6 +328,96 @@
        "Namakan setiap kos yang ditolak dan beri sebab"
       ]
      }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "",
+         "RM"
+        ],
+        "ms": [
+         "",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Contractors' costs",
+          "XX"
+         ],
+         "ms": [
+          "Kos kontraktor",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Direct materials and labour",
+          "XX"
+         ],
+         "ms": [
+          "Bahan dan buruh langsung",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: internal profit",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: keuntungan dalaman",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: labour inefficiencies",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: ketidakcekapan buruh",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Technical overheads",
+          "XX"
+         ],
+         "ms": [
+          "Overhed teknikal",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Interest on financing the construction",
+          "XX"
+         ],
+         "ms": [
+          "Faedah pembiayaan pembinaan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Cost of the building",
+          "XX"
+         ],
+         "ms": [
+          "Kos bangunan",
+          "XX"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "k": "table",
@@ -405,19 +495,19 @@
       {
        "en": [
         "Cost of the building",
-        "348,000"
+        "348,000\n(300,000 + 50,000 − 2,000 − 15,000 + 12,000 + 3,000)"
        ],
        "ms": [
         "Kos bangunan",
-        "348,000"
+        "348,000\n(300,000 + 50,000 − 2,000 − 15,000 + 12,000 + 3,000)"
        ]
       }
      ]
     },
     {
-     "k": "calc",
-     "en": "300,000 + (50,000 − 2,000 − 15,000) + 12,000 + 3,000 = RM348,000. General admin overheads (RM8,000) are not capitalised.",
-     "ms": "300,000 + (50,000 − 2,000 − 15,000) + 12,000 + 3,000 = RM348,000. Overhed pentadbiran am (RM8,000) tidak dikapitalkan."
+     "k": "note",
+     "en": "General admin overheads (RM8,000) are not capitalised.",
+     "ms": "Overhed pentadbiran am (RM8,000) tidak dimodalkan."
     },
     {
      "k": "tip",
@@ -543,6 +633,131 @@
      "ms": "2018: perbelanjaan purata wajaran (daripada slide)"
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Date",
+         "Calculation",
+         "RM"
+        ],
+        "ms": [
+         "Tarikh",
+         "Pengiraan",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "2 Jan 2018",
+          "…",
+          "XX"
+         ],
+         "ms": [
+          "2 Jan 2018",
+          "…",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "30 Apr 2018",
+          "…",
+          "XX"
+         ],
+         "ms": [
+          "30 Apr 2018",
+          "…",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "1 Sep 2018",
+          "…",
+          "XX"
+         ],
+         "ms": [
+          "1 Sep 2018",
+          "…",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Weighted-average expenditure 2018",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Perbelanjaan purata wajaran 2018",
+          "",
+          "XX"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Weighted-average expenditure",
+          "XX"
+         ],
+         "ms": [
+          "Perbelanjaan purata wajaran",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Interest at 10% (specific loan)",
+          "XX"
+         ],
+         "ms": [
+          "Faedah 10% (pinjaman khusus)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Interest to capitalise, 2018",
+        "ms": "Faedah dimodalkan, 2018"
+       }
+      },
+      {
+       "k": "je",
+       "title": "2018: capitalise the interest",
+       "lines": [
+        [
+         "Dr",
+         "PPE (construction in progress)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Interest expense",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -597,20 +812,70 @@
        "en": [
         "Weighted-average expenditure 2018",
         "",
-        "650,000"
+        "650,000\n(150,000 + 400,000 + 100,000)"
        ],
        "ms": [
         "Perbelanjaan purata wajaran 2018",
         "",
-        "650,000"
+        "650,000\n(150,000 + 400,000 + 100,000)"
        ]
       }
      ]
     },
     {
-     "k": "calc",
-     "en": "2018 interest capitalised = 650,000 × 10% (specific loan) = RM65,000. Dr PPE (construction in progress) 65,000; Cr Interest expense 65,000.",
-     "ms": "Faedah dikapitalkan 2018 = 650,000 × 10% (pinjaman khusus) = RM65,000. Dr PPE (kerja dalam pelaksanaan) 65,000; Cr Belanja faedah 65,000."
+     "k": "table",
+     "title": {
+      "en": "Interest to capitalise, 2018",
+      "ms": "Faedah dimodalkan, 2018"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Weighted-average expenditure",
+        "650,000"
+       ],
+       "ms": [
+        "Perbelanjaan purata wajaran",
+        "650,000"
+       ]
+      },
+      {
+       "en": [
+        "Interest at 10% (specific loan)\n(650,000 × 10%)",
+        "65,000"
+       ],
+       "ms": [
+        "Faedah 10% (pinjaman khusus)\n(650,000 × 10%)",
+        "65,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "je",
+     "title": "2018: capitalise the interest",
+     "lines": [
+      [
+       "Dr",
+       "PPE (construction in progress) (650,000 × 10%)",
+       "65,000"
+      ],
+      [
+       "Cr",
+       "Interest expense",
+       "65,000"
+      ]
+     ]
     },
     {
      "k": "note",
@@ -717,9 +982,178 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Book value given up = 500,000 − 300,000 = 200,000. Cost of new = FV given up 250,000 + cash 30,000 = RM280,000. Gain = 250,000 − 200,000 = RM50,000.",
-     "ms": "Nilai buku diserahkan = 500,000 − 300,000 = 200,000. Kos baharu = FV diserahkan 250,000 + tunai 30,000 = RM280,000. Untung = 250,000 − 200,000 = RM50,000."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Fair value given up",
+          "XX"
+         ],
+         "ms": [
+          "Nilai saksama diserahkan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: cash paid",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: tunai dibayar",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Cost of the new equipment",
+          "XX"
+         ],
+         "ms": [
+          "Kos peralatan baharu",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Book value given up",
+          "XX"
+         ],
+         "ms": [
+          "Nilai buku diserahkan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Gain on exchange",
+          "XX"
+         ],
+         "ms": [
+          "Untung pertukaran",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) Cost of the new equipment and gain",
+        "ms": "(b) Kos peralatan baharu dan untung"
+       }
+      },
+      {
+       "k": "je",
+       "title": "Journal entry",
+       "lines": [
+        [
+         "Dr",
+         "New equipment",
+         "XX"
+        ],
+        [
+         "Dr",
+         "Accumulated depreciation (old equipment)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Bank",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Old equipment (cost)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Gain on exchange (P/L)",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(b) Cost of the new equipment and gain",
+      "ms": "(b) Kos peralatan baharu dan untung"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Fair value given up",
+        "250,000"
+       ],
+       "ms": [
+        "Nilai saksama diserahkan",
+        "250,000"
+       ]
+      },
+      {
+       "en": [
+        "Add: cash paid",
+        "30,000"
+       ],
+       "ms": [
+        "Tambah: tunai dibayar",
+        "30,000"
+       ]
+      },
+      {
+       "en": [
+        "Cost of the new equipment\n(250,000 + 30,000)",
+        "280,000"
+       ],
+       "ms": [
+        "Kos peralatan baharu\n(250,000 + 30,000)",
+        "280,000"
+       ]
+      },
+      {
+       "en": [
+        "Book value given up\n(500,000 − 300,000)",
+        "200,000"
+       ],
+       "ms": [
+        "Nilai buku diserahkan\n(500,000 − 300,000)",
+        "200,000"
+       ]
+      },
+      {
+       "en": [
+        "Gain on exchange\n(250,000 − 200,000)",
+        "50,000"
+       ],
+       "ms": [
+        "Untung pertukaran\n(250,000 − 200,000)",
+        "50,000"
+       ]
+      }
+     ]
     },
     {
      "k": "je",
@@ -727,7 +1161,7 @@
      "lines": [
       [
        "Dr",
-       "New equipment",
+       "New equipment (250,000 + 30,000)",
        "280,000"
       ],
       [
@@ -747,7 +1181,7 @@
       ],
       [
        "Cr",
-       "Gain on exchange (P/L)",
+       "Gain on exchange (P/L) (250,000 − 200,000)",
        "50,000"
       ]
      ]
@@ -911,6 +1345,92 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "je",
+       "title": "(a) Impairment entry",
+       "lines": [
+        [
+         "Dr",
+         "Impairment loss (P/L)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Accumulated impairment loss",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "(b) Carrying value",
+         "RM"
+        ],
+        "ms": [
+         "(b) Nilai dibawa",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Cost",
+          "XX"
+         ],
+         "ms": [
+          "Kos",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: accumulated depreciation",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: susut nilai terkumpul",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Book value before impairment",
+          "XX"
+         ],
+         "ms": [
+          "Nilai buku sebelum rosot nilai",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: accumulated impairment loss",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: rosot nilai terkumpul",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Carrying value",
+          "XX"
+         ],
+         "ms": [
+          "Nilai dibawa",
+          "XX"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
      "k": "je",
      "title": "(a) Impairment entry",
      "lines": [
@@ -962,11 +1482,11 @@
       {
        "en": [
         "Book value before impairment",
-        "130,000"
+        "130,000\n(200,000 − 70,000)"
        ],
        "ms": [
         "Nilai buku sebelum rosot nilai",
-        "130,000"
+        "130,000\n(200,000 − 70,000)"
        ]
       },
       {
@@ -982,11 +1502,11 @@
       {
        "en": [
         "Carrying value",
-        "80,000"
+        "80,000\n(130,000 − 50,000)"
        ],
        "ms": [
         "Nilai dibawa",
-        "80,000"
+        "80,000\n(130,000 − 50,000)"
        ]
       }
      ]
@@ -1087,9 +1607,139 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Revaluation surplus = 450,000 − 400,000 = RM50,000 (OCI). Dr Building 50,000; Cr Revaluation surplus (OCI) 50,000.",
-     "ms": "Lebihan penilaian semula = 450,000 − 400,000 = RM50,000 (OCI). Dr Bangunan 50,000; Cr Lebihan penilaian semula (OCI) 50,000."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Fair value",
+          "XX"
+         ],
+         "ms": [
+          "Nilai saksama",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: carrying amount",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: amaun bawaan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Revaluation surplus (OCI)",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan penilaian semula (OCI)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Revaluation surplus",
+        "ms": "Lebihan penilaian semula"
+       }
+      },
+      {
+       "k": "je",
+       "title": "Revaluation",
+       "lines": [
+        [
+         "Dr",
+         "Building",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Revaluation surplus (OCI)",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Revaluation surplus",
+      "ms": "Lebihan penilaian semula"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Fair value",
+        "450,000"
+       ],
+       "ms": [
+        "Nilai saksama",
+        "450,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: carrying amount\n(500,000 − 100,000)",
+        "(400,000)"
+       ],
+       "ms": [
+        "Tolak: amaun bawaan\n(500,000 − 100,000)",
+        "(400,000)"
+       ]
+      },
+      {
+       "en": [
+        "Revaluation surplus (OCI)\n(450,000 − 400,000)",
+        "50,000"
+       ],
+       "ms": [
+        "Lebihan penilaian semula (OCI)\n(450,000 − 400,000)",
+        "50,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "je",
+     "title": "Revaluation",
+     "lines": [
+      [
+       "Dr",
+       "Building (450,000 − 400,000)",
+       "50,000"
+      ],
+      [
+       "Cr",
+       "Revaluation surplus (OCI)",
+       "50,000"
+      ]
+     ]
     },
     {
      "k": "tip",

@@ -52,3 +52,8 @@ Write them in the section's `ref` as `Slides 2–5` or `Slides 1, 3–9`; the ap
 ## Flows
 
 `{id, icon, title, sub, start, nodes:{n1:{q,y,n}}, results:{r1:{c:"good|warn|info", t, d}}}` where every `y`/`n` is a node or result id.
+
+## Computation answers
+
+- Give answers as a `table` (optional `title: {en, ms}`), not as a sentence. Put the calculation of every total in `( )` after a line break in the same cell: `"Total QBE\n(410,000 + 360,000)"` or `"8,000\n(40,000 × 20%)"`. It is shown small under the text.
+- Before the first answer table of a question put `{"k":"fmt","tables":[...]}`: the same tables and journal entries, same columns, with every amount as `XX`.

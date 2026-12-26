@@ -749,9 +749,264 @@
      }
     },
     {
-     "k": "calc",
-     "en": "FVLCTS: 1 Jan = (500−20)×100 = 48,000 · 31 Dec = (560−22)×100 = 53,800 · Harvest = (600−25)×100 = 57,500",
-     "ms": "FVLCTS: 1 Jan = (500−20)×100 = 48,000 · 31 Dis = (560−22)×100 = 53,800 · Tuai = (600−25)×100 = 57,500"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "1 Jan 20x1",
+         "31 Dec 20x1",
+         "30 Jun 20x2"
+        ],
+        "ms": [
+         "Butiran",
+         "1 Jan 20x1",
+         "31 Dis 20x1",
+         "30 Jun 20x2"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Fair value per lamb",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Nilai saksama seekor",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: costs to sell",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: kos jualan",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "FVLCTS per lamb",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "FVLCTS seekor",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "FVLCTS, 100 lambs",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "FVLCTS, 100 ekor",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Gain in P/L",
+          "",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Untung dalam P/L",
+          "",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "FVLCTS of 100 lambs",
+        "ms": "FVLCTS 100 ekor anak biri-biri"
+       }
+      },
+      {
+       "k": "je",
+       "title": "1 Jan 20x1 — purchase",
+       "lines": [
+        [
+         "Dr",
+         "Biological asset (FVLCTS)",
+         "XX"
+        ],
+        [
+         "Dr",
+         "Loss on initial recognition (P/L)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Bank",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "31 Dec 20x1 — change in FVLCTS",
+       "lines": [
+        [
+         "Dr",
+         "Biological asset",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Gain from change in FVLCTS (P/L)",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "30 Jun 20x2 — remeasure to harvest date",
+       "lines": [
+        [
+         "Dr",
+         "Biological asset",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Gain from change in FVLCTS (P/L)",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "30 Jun 20x2 — harvest: transfer to inventory (MFRS 102)",
+       "lines": [
+        [
+         "Dr",
+         "Inventories – carcasses",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Biological asset",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "FVLCTS of 100 lambs",
+      "ms": "FVLCTS 100 ekor anak biri-biri"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "1 Jan 20x1",
+       "31 Dec 20x1",
+       "30 Jun 20x2"
+      ],
+      "ms": [
+       "Butiran",
+       "1 Jan 20x1",
+       "31 Dis 20x1",
+       "30 Jun 20x2"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Fair value per lamb",
+        "500",
+        "560",
+        "600"
+       ],
+       "ms": [
+        "Nilai saksama seekor",
+        "500",
+        "560",
+        "600"
+       ]
+      },
+      {
+       "en": [
+        "Less: costs to sell",
+        "(20)",
+        "(22)",
+        "(25)"
+       ],
+       "ms": [
+        "Tolak: kos jualan",
+        "(20)",
+        "(22)",
+        "(25)"
+       ]
+      },
+      {
+       "en": [
+        "FVLCTS per lamb",
+        "480\n(500 − 20)",
+        "538\n(560 − 22)",
+        "575\n(600 − 25)"
+       ],
+       "ms": [
+        "FVLCTS seekor",
+        "480\n(500 − 20)",
+        "538\n(560 − 22)",
+        "575\n(600 − 25)"
+       ]
+      },
+      {
+       "en": [
+        "FVLCTS, 100 lambs",
+        "48,000\n(480 × 100)",
+        "53,800\n(538 × 100)",
+        "57,500\n(575 × 100)"
+       ],
+       "ms": [
+        "FVLCTS, 100 ekor",
+        "48,000\n(480 × 100)",
+        "53,800\n(538 × 100)",
+        "57,500\n(575 × 100)"
+       ]
+      },
+      {
+       "en": [
+        "Gain in P/L",
+        "",
+        "5,800\n(53,800 − 48,000)",
+        "3,700\n(57,500 − 53,800)"
+       ],
+       "ms": [
+        "Untung dalam P/L",
+        "",
+        "5,800\n(53,800 − 48,000)",
+        "3,700\n(57,500 − 53,800)"
+       ]
+      }
+     ]
     },
     {
      "k": "je",
@@ -759,12 +1014,12 @@
      "lines": [
       [
        "Dr",
-       "Biological asset (FVLCTS)",
+       "Biological asset (FVLCTS) ((500 − 20) × 100)",
        "48,000"
       ],
       [
        "Dr",
-       "Loss on initial recognition (P/L)",
+       "Loss on initial recognition (P/L) (50,000 − 48,000)",
        "2,000"
       ],
       [

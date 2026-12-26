@@ -390,6 +390,48 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "je",
+       "title": "Option 1: at cost (1 Jan 2019)",
+       "lines": [
+        [
+         "Dr",
+         "Licence",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Cash",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "Option 2: at fair value (1 Jan 2019)",
+       "lines": [
+        [
+         "Dr",
+         "Licence",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Cash",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Deferred revenue (grant)",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
      "k": "je",
      "title": "Option 1: at cost (1 Jan 2019)",
      "lines": [
@@ -421,8 +463,8 @@
       ],
       [
        "Cr",
-       "Deferred revenue (grant)",
-       "990,000"
+       "Deferred revenue (grant) (1,000,000 − 110,000)",
+       "890,000"
       ]
      ]
     },
@@ -432,9 +474,119 @@
      "ms": "31 Dis 2019 (pilihan nilai saksama)"
     },
     {
-     "k": "calc",
-     "en": "Amortisation = 1,000,000 ÷ 15 = RM66,667. Revenue recognised = 990,000 ÷ 15 = RM66,000.",
-     "ms": "Pelunasan = 1,000,000 ÷ 15 = RM66,667. Hasil diiktiraf = 990,000 ÷ 15 = RM66,000."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "(a) Amortisation of the licence",
+          "XX"
+         ],
+         "ms": [
+          "(a) Pelunasan lesen",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(b) Revenue recognised",
+          "XX"
+         ],
+         "ms": [
+          "(b) Hasil diiktiraf",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Year 1 amounts",
+        "ms": "Amaun tahun 1"
+       }
+      },
+      {
+       "k": "je",
+       "title": "(a) Amortisation",
+       "lines": [
+        [
+         "Dr",
+         "Amortisation expense",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Accumulated amortisation",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "(b) Release of deferred revenue",
+       "lines": [
+        [
+         "Dr",
+         "Deferred revenue",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Revenue / grant income",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Year 1 amounts",
+      "ms": "Amaun tahun 1"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "(a) Amortisation of the licence\n(1,000,000 ÷ 15)",
+        "66,667"
+       ],
+       "ms": [
+        "(a) Pelunasan lesen\n(1,000,000 ÷ 15)",
+        "66,667"
+       ]
+      },
+      {
+       "en": [
+        "(b) Revenue recognised\n(890,000 ÷ 15)",
+        "59,333"
+       ],
+       "ms": [
+        "(b) Hasil diiktiraf\n(890,000 ÷ 15)",
+        "59,333"
+       ]
+      }
+     ]
     },
     {
      "k": "je",
@@ -442,7 +594,7 @@
      "lines": [
       [
        "Dr",
-       "Amortisation expense",
+       "Amortisation expense (1,000,000 ÷ 15)",
        "66,667"
       ],
       [
@@ -458,20 +610,20 @@
      "lines": [
       [
        "Dr",
-       "Deferred revenue",
-       "66,000"
+       "Deferred revenue (890,000 ÷ 15)",
+       "59,333"
       ],
       [
        "Cr",
        "Revenue / grant income",
-       "66,000"
+       "59,333"
       ]
      ]
     },
     {
      "k": "tip",
-     "en": "At 31 Dec 2019: licence carrying amount = 1,000,000 − 66,667 = 933,333; deferred revenue balance = 990,000 − 66,000 = 924,000.",
-     "ms": "Pada 31 Dis 2019: amaun dibawa lesen = 1,000,000 − 66,667 = 933,333; baki hasil tertunda = 990,000 − 66,000 = 924,000."
+     "en": "At 31 Dec 2019: licence carrying amount = 1,000,000 − 66,667 = 933,333; deferred revenue balance = 890,000 − 59,333 = 830,667. Check: Dr 1,000,000 = Cr 110,000 + 890,000. An earlier version of this note showed 990,000, which does not balance; compare the RM110,000 with your slide.",
+     "ms": "Pada 31 Dis 2019: amaun dibawa lesen = 1,000,000 − 66,667 = 933,333; baki hasil tertunda = 890,000 − 59,333 = 830,667. Semak: Dr 1,000,000 = Cr 110,000 + 890,000. Versi lama nota ini menunjukkan 990,000, yang tidak seimbang; bandingkan RM110,000 dengan slaid anda."
     }
    ]
   },
@@ -787,9 +939,132 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Years 1–2: 300,000 ÷ 5 = 60,000 a year. Carrying amount after 2 years = 300,000 − 120,000 = 180,000. From year 3 (prospective): 180,000 ÷ 2 = RM90,000 a year. Prior years are NOT restated.",
-     "ms": "Tahun 1–2: 300,000 ÷ 5 = 60,000 setahun. Amaun dibawa selepas 2 tahun = 300,000 − 120,000 = 180,000. Dari tahun 3 (prospektif): 180,000 ÷ 2 = RM90,000 setahun. Tahun lalu TIDAK dinyatakan semula."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Cost",
+          "XX"
+         ],
+         "ms": [
+          "Kos",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: amortisation, years 1 and 2",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: pelunasan, tahun 1 dan 2",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Carrying amount after 2 years",
+          "XX"
+         ],
+         "ms": [
+          "Amaun bawaan selepas 2 tahun",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Amortisation from year 3, a year",
+          "XX"
+         ],
+         "ms": [
+          "Pelunasan dari tahun 3, setahun",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Amortisation after the change",
+        "ms": "Pelunasan selepas perubahan"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Amortisation after the change",
+      "ms": "Pelunasan selepas perubahan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Cost",
+        "300,000"
+       ],
+       "ms": [
+        "Kos",
+        "300,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: amortisation, years 1 and 2\n(300,000 ÷ 5 × 2)",
+        "(120,000)"
+       ],
+       "ms": [
+        "Tolak: pelunasan, tahun 1 dan 2\n(300,000 ÷ 5 × 2)",
+        "(120,000)"
+       ]
+      },
+      {
+       "en": [
+        "Carrying amount after 2 years\n(300,000 − 120,000)",
+        "180,000"
+       ],
+       "ms": [
+        "Amaun bawaan selepas 2 tahun\n(300,000 − 120,000)",
+        "180,000"
+       ]
+      },
+      {
+       "en": [
+        "Amortisation from year 3, a year\n(180,000 ÷ 2)",
+        "90,000"
+       ],
+       "ms": [
+        "Pelunasan dari tahun 3, setahun\n(180,000 ÷ 2)",
+        "90,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The change is prospective: prior years are NOT restated.",
+     "ms": "Perubahan ini prospektif: tahun terdahulu TIDAK dinyatakan semula."
     }
    ]
   },
@@ -1121,8 +1396,8 @@
     "ms": "Jurnal lesen pada nilai saksama (FV 1,000,000; yuran 110,000)"
    },
    "a": {
-    "en": "Dr Licence 1,000,000; Cr Cash 110,000; Cr Deferred revenue 990,000.",
-    "ms": "Dr Lesen 1,000,000; Cr Tunai 110,000; Cr Hasil tertunda 990,000."
+    "en": "Dr Licence 1,000,000; Cr Cash 110,000; Cr Deferred revenue 890,000.",
+    "ms": "Dr Lesen 1,000,000; Cr Tunai 110,000; Cr Hasil tertunda 890,000."
    }
   },
   {
@@ -1472,10 +1747,10 @@
     "RM110,000",
     "RM890,000"
    ],
-   "a": 0,
+   "a": 3,
    "e": {
-    "en": "Dr Licence 1,000,000; Cr Cash 110,000; Cr Deferred revenue 990,000.",
-    "ms": "Dr Lesen 1,000,000; Cr Tunai 110,000; Cr Hasil tertunda 990,000."
+    "en": "Dr Licence 1,000,000; Cr Cash 110,000; Cr Deferred revenue 890,000.",
+    "ms": "Dr Lesen 1,000,000; Cr Tunai 110,000; Cr Hasil tertunda 890,000."
    }
   },
   {
@@ -1501,19 +1776,19 @@
    "id": "q11",
    "t": "grant",
    "q": {
-    "en": "Same licence (deferred revenue RM990,000, 15 years). Revenue recognised in year 1 is:",
-    "ms": "Lesen sama (hasil tertunda RM990,000, 15 tahun). Hasil diiktiraf tahun 1:"
+    "en": "Same licence (deferred revenue RM890,000, 15 years). Revenue recognised in year 1 is:",
+    "ms": "Lesen sama (hasil tertunda RM890,000, 15 tahun). Hasil diiktiraf tahun 1:"
    },
    "o": [
     "RM99,000",
     "RM66,667",
-    "RM66,000",
+    "RM59,333",
     "RM110,000"
    ],
    "a": 2,
    "e": {
-    "en": "990,000 ÷ 15 = 66,000.",
-    "ms": "990,000 ÷ 15 = 66,000."
+    "en": "890,000 ÷ 15 = 59,333.",
+    "ms": "890,000 ÷ 15 = 59,333."
    }
   },
   {

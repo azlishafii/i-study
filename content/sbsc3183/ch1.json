@@ -1546,9 +1546,207 @@
      "ms": "Anggaran asal RM880,000, disemak kepada RM600,000 pada bulan ke-6 dengan kelulusan LHDN. Cukai sebenar RM890,000."
     },
     {
-     "k": "calc",
-     "en": "(i) Difference = 890,000 − 600,000 = RM290,000\nSafe margin = 30% × 890,000 = RM267,000\nExcess = 290,000 − 267,000 = RM23,000\nPenalty = 10% × 23,000 = RM2,300\nTotal due = RM890,000 + RM2,300 = RM892,300, i.e. RM292,300 after the RM600,000 instalments",
-     "ms": "(i) Beza = 890,000 − 600,000 = RM290,000\nHad selamat = 30% × 890,000 = RM267,000\nLebihan = 290,000 − 267,000 = RM23,000\nPenalti = 10% × 23,000 = RM2,300\nJumlah perlu dibayar = RM890,000 + RM2,300 = RM892,300, iaitu RM292,300 selepas ansuran RM600,000"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Actual tax payable",
+          "XX"
+         ],
+         "ms": [
+          "Cukai sebenar perlu dibayar",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: revised estimate",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: anggaran disemak",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Difference",
+          "XX"
+         ],
+         "ms": [
+          "Beza",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: 30% safe margin",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: had selamat 30%",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Excess",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Penalty at 10%",
+          "XX"
+         ],
+         "ms": [
+          "Penalti 10%",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total due",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah perlu dibayar",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Balance after the instalments",
+          "XX"
+         ],
+         "ms": [
+          "Baki selepas ansuran",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(i) Penalty on under-estimated tax",
+        "ms": "(i) Penalti anggaran cukai terkurang"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(i) Penalty on under-estimated tax",
+      "ms": "(i) Penalti anggaran cukai terkurang"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Actual tax payable",
+        "890,000"
+       ],
+       "ms": [
+        "Cukai sebenar perlu dibayar",
+        "890,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: revised estimate",
+        "(600,000)"
+       ],
+       "ms": [
+        "Tolak: anggaran disemak",
+        "(600,000)"
+       ]
+      },
+      {
+       "en": [
+        "Difference\n(890,000 − 600,000)",
+        "290,000"
+       ],
+       "ms": [
+        "Beza\n(890,000 − 600,000)",
+        "290,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: 30% safe margin\n(890,000 × 30%)",
+        "(267,000)"
+       ],
+       "ms": [
+        "Tolak: had selamat 30%\n(890,000 × 30%)",
+        "(267,000)"
+       ]
+      },
+      {
+       "en": [
+        "Excess\n(290,000 − 267,000)",
+        "23,000"
+       ],
+       "ms": [
+        "Lebihan\n(290,000 − 267,000)",
+        "23,000"
+       ]
+      },
+      {
+       "en": [
+        "Penalty at 10%\n(23,000 × 10%)",
+        "2,300"
+       ],
+       "ms": [
+        "Penalti 10%\n(23,000 × 10%)",
+        "2,300"
+       ]
+      },
+      {
+       "en": [
+        "Total due\n(890,000 + 2,300)",
+        "892,300"
+       ],
+       "ms": [
+        "Jumlah perlu dibayar\n(890,000 + 2,300)",
+        "892,300"
+       ]
+      },
+      {
+       "en": [
+        "Balance after the instalments\n(892,300 − 600,000)",
+        "292,300"
+       ],
+       "ms": [
+        "Baki selepas ansuran\n(892,300 − 600,000)",
+        "292,300"
+       ]
+      }
+     ]
     },
     {
      "k": "p",
@@ -2952,8 +3150,8 @@
    ],
    "a": 2,
    "e": {
-    "en": "85% of the revised estimate (PR 4/2025 Example 1).",
-    "ms": "85% daripada anggaran disemak (PR 4/2025 Contoh 1)."
+    "en": "85% of the revised estimate (PR 4/2025 Example 1). 170,000 (200,000 × 85%).",
+    "ms": "85% daripada anggaran disemak (PR 4/2025 Contoh 1). 170,000 (200,000 × 85%)."
    }
   },
   {

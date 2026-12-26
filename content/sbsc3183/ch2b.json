@@ -267,8 +267,8 @@
     },
     {
      "k": "tip",
-     "en": "BioBloom Farm: YA2023 = mill 30,000 + clearing 5,000 + planting 4,000 = RM39,000. YA2024 adds bridge 30,000, shed 1,200 and worker accommodation 28,000, so the total is RM98,200 (the mill, clearing and planting continue at the same amounts).",
-     "ms": "BioBloom Farm: YA2023 = kilang 30,000 + pembersihan 5,000 + penanaman 4,000 = RM39,000. YA2024 menambah jambatan 30,000, bangsal 1,200 dan penginapan pekerja 28,000, jadi jumlahnya RM98,200 (kilang, pembersihan dan penanaman diteruskan pada amaun sama)."
+     "en": "BioBloom Farm: YA2023 = mill 30,000 + clearing 5,000 + planting 4,000 = RM39,000. YA2024 adds bridge 30,000, shed 1,200 and worker accommodation 28,000, so the total is RM98,200 (39,000 + 30,000 + 1,200 + 28,000) (the mill, clearing and planting continue at the same amounts).",
+     "ms": "BioBloom Farm: YA2023 = kilang 30,000 + pembersihan 5,000 + penanaman 4,000 = RM39,000. YA2024 menambah jambatan 30,000, bangsal 1,200 dan penginapan pekerja 28,000, jadi jumlahnya RM98,200 (39,000 + 30,000 + 1,200 + 28,000) (kilang, pembersihan dan penanaman diteruskan pada amaun sama)."
     }
    ]
   },
@@ -318,8 +318,8 @@
     },
     {
      "k": "tip",
-     "en": "Hijau Sdn Bhd (lecturer’s Q9): 3 of 6 worker quarters (20% of RM40,000 = RM8,000 a year) sold on 30.9.2026, year end 31 Dec. Days from 1 Jan to 30 Sep = 273, so transmitter’s YA2026 allowance on those units = 273/365 × 8,000 = RM5,984, leaving RM2,016 for the buyer if the buyer’s year-end gives the remainder in that YA.",
-     "ms": "Hijau Sdn Bhd (S9 pensyarah): 3 daripada 6 kuarters pekerja (20% × RM40,000 = RM8,000 setahun) dijual pada 30.9.2026, akhir tahun 31 Dis. Hari dari 1 Jan hingga 30 Sep = 273, jadi elaun YA2026 pemindah atas unit itu = 273/365 × 8,000 = RM5,984, meninggalkan RM2,016 untuk pembeli jika akhir tahun pembeli memberi baki dalam YA itu."
+     "en": "Hijau Sdn Bhd (lecturer’s Q9): 3 of 6 worker quarters (20% of RM40,000 = RM8,000 a year) sold on 30.9.2026, year end 31 Dec. Days from 1 Jan to 30 Sep = 273, so transmitter’s YA2026 allowance on those units = 273/365 × 8,000 = RM5,984, leaving RM2,016 (8,000 − 5,984) for the buyer if the buyer’s year-end gives the remainder in that YA.",
+     "ms": "Hijau Sdn Bhd (S9 pensyarah): 3 daripada 6 kuarters pekerja (20% × RM40,000 = RM8,000 setahun) dijual pada 30.9.2026, akhir tahun 31 Dis. Hari dari 1 Jan hingga 30 Sep = 273, jadi elaun YA2026 pemindah atas unit itu = 273/365 × 8,000 = RM5,984, meninggalkan RM2,016 (8,000 − 5,984) untuk pembeli jika akhir tahun pembeli memberi baki dalam YA itu."
     },
     {
      "k": "note",
@@ -750,6 +750,239 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "Reason"
+        ],
+        "ms": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "Sebab"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "(i) Land XX",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(i) Tanah XX",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "(ii) Mill XX (10%)",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(ii) Kilang XX (10%)",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "(iii) Clearing XX (50%)",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(iii) Pembersihan XX (50%)",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "(iv) Planting XX (50%)",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(iv) Penanaman XX (50%)",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "(v) Bridge XX (50%)",
+          "",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(v) Jambatan XX (50%)",
+          "",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "(vi) Shed XX (10%)",
+          "",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(vi) Bangsal XX (10%)",
+          "",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "(vii) Worker accommodation XX (20%)",
+          "",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(vii) Penginapan pekerja XX (20%)",
+          "",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "(viii) Manager’s house in town",
+          "",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(viii) Rumah pengurus di bandar",
+          "",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "(ix) Replanting XX",
+          "",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "(ix) Penanaman semula XX",
+          "",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "Total",
+          "XX",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Jumlah",
+          "XX",
+          "XX",
+          ""
+         ]
+        }
+       ]
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "YA2023: allowance 10%",
+          "XX"
+         ],
+         "ms": [
+          "YA2023: elaun 10%",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2024: allowance 10%",
+          "XX"
+         ],
+         "ms": [
+          "YA2024: elaun 10%",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: allowance 10%",
+          "XX"
+         ],
+         "ms": [
+          "YA2025: elaun 10%",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: allowance to 10.1.2026",
+          "XX"
+         ],
+         "ms": [
+          "YA2026: elaun hingga 10.1.2026",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Agriculture charge",
+          "XX"
+         ],
+         "ms": [
+          "Caj pertanian",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) Agriculture charge on the mill",
+        "ms": "(b) Caj pertanian atas kilang"
+       }
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -783,42 +1016,42 @@
       {
        "en": [
         "(ii) Mill 300,000 (10%)",
-        "30,000",
-        "30,000",
+        "30,000\n(300,000 × 10%)",
+        "30,000\n(300,000 × 10%)",
         "Farm building"
        ],
        "ms": [
         "(ii) Kilang 300,000 (10%)",
-        "30,000",
-        "30,000",
+        "30,000\n(300,000 × 10%)",
+        "30,000\n(300,000 × 10%)",
         "Bangunan ladang"
        ]
       },
       {
        "en": [
         "(iii) Clearing 10,000 (50%)",
-        "5,000",
-        "5,000",
+        "5,000\n(10,000 × 50%)",
+        "5,000\n(10,000 × 50%)",
         "Two years at 50%"
        ],
        "ms": [
         "(iii) Pembersihan 10,000 (50%)",
-        "5,000",
-        "5,000",
+        "5,000\n(10,000 × 50%)",
+        "5,000\n(10,000 × 50%)",
         "Dua tahun pada 50%"
        ]
       },
       {
        "en": [
         "(iv) Planting 8,000 (50%)",
-        "4,000",
-        "4,000",
+        "4,000\n(8,000 × 50%)",
+        "4,000\n(8,000 × 50%)",
         "New planting"
        ],
        "ms": [
         "(iv) Penanaman 8,000 (50%)",
-        "4,000",
-        "4,000",
+        "4,000\n(8,000 × 50%)",
+        "4,000\n(8,000 × 50%)",
         "Penanaman baharu"
        ]
       },
@@ -826,13 +1059,13 @@
        "en": [
         "(v) Bridge 60,000 (50%)",
         "",
-        "30,000",
+        "30,000\n(60,000 × 50%)",
         "Incurred in 2024"
        ],
        "ms": [
         "(v) Jambatan 60,000 (50%)",
         "",
-        "30,000",
+        "30,000\n(60,000 × 50%)",
         "Ditanggung pada 2024"
        ]
       },
@@ -840,13 +1073,13 @@
        "en": [
         "(vi) Shed 12,000 (10%)",
         "",
-        "1,200",
+        "1,200\n(12,000 × 10%)",
         "Farm building"
        ],
        "ms": [
         "(vi) Bangsal 12,000 (10%)",
         "",
-        "1,200",
+        "1,200\n(12,000 × 10%)",
         "Bangunan ladang"
        ]
       },
@@ -854,13 +1087,13 @@
        "en": [
         "(vii) Worker accommodation 140,000 (20%)",
         "",
-        "28,000",
+        "28,000\n(140,000 × 20%)",
         "On the farm"
        ],
        "ms": [
         "(vii) Penginapan pekerja 140,000 (20%)",
         "",
-        "28,000",
+        "28,000\n(140,000 × 20%)",
         "Di ladang"
        ]
       },
@@ -895,23 +1128,92 @@
       {
        "en": [
         "Total",
-        "39,000",
-        "98,200",
+        "39,000\n(30,000 + 5,000 + 4,000)",
+        "98,200\n(30,000 + 5,000 + 4,000 + 30,000 + 1,200 + 28,000)",
         ""
        ],
        "ms": [
         "Jumlah",
-        "39,000",
-        "98,200",
+        "39,000\n(30,000 + 5,000 + 4,000)",
+        "98,200\n(30,000 + 5,000 + 4,000 + 30,000 + 1,200 + 28,000)",
         ""
        ]
       }
      ]
     },
     {
-     "k": "calc",
-     "en": "(b) Mill sold 10.1.2026 (within 5 years of 2023). YA2026 allowance to BBF = 10/365 × 30,000 = 822\nCharge = 30,000 + 30,000 + 30,000 + 822 = RM90,822 (the RM180,000 price is not used)\n(c) Sold in 2030: more than 5 years after the 2023 expenditure, so no charge.",
-     "ms": "(b) Kilang dijual 10.1.2026 (dalam 5 tahun daripada 2023). Elaun YA2026 kepada BBF = 10/365 × 30,000 = 822\nCaj = 30,000 + 30,000 + 30,000 + 822 = RM90,822 (harga RM180,000 tidak digunakan)\n(c) Dijual 2030: lebih 5 tahun selepas perbelanjaan 2023, jadi tiada caj."
+     "k": "table",
+     "title": {
+      "en": "(b) Agriculture charge on the mill",
+      "ms": "(b) Caj pertanian atas kilang"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "YA2023: allowance 10%\n(300,000 × 10%)",
+        "30,000"
+       ],
+       "ms": [
+        "YA2023: elaun 10%\n(300,000 × 10%)",
+        "30,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2024: allowance 10%\n(300,000 × 10%)",
+        "30,000"
+       ],
+       "ms": [
+        "YA2024: elaun 10%\n(300,000 × 10%)",
+        "30,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: allowance 10%\n(300,000 × 10%)",
+        "30,000"
+       ],
+       "ms": [
+        "YA2025: elaun 10%\n(300,000 × 10%)",
+        "30,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: allowance to 10.1.2026\n(30,000 × 10/365)",
+        "822"
+       ],
+       "ms": [
+        "YA2026: elaun hingga 10.1.2026\n(30,000 × 10/365)",
+        "822"
+       ]
+      },
+      {
+       "en": [
+        "Agriculture charge\n(30,000 + 30,000 + 30,000 + 822)",
+        "90,822"
+       ],
+       "ms": [
+        "Caj pertanian\n(30,000 + 30,000 + 30,000 + 822)",
+        "90,822"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Sold within 5 years of 2023, so a charge arises; the RM180,000 price is not used. (c) Sold in 2030: more than 5 years after the 2023 expenditure, so no charge.",
+     "ms": "Dijual dalam 5 tahun daripada 2023, jadi caj timbul; harga RM180,000 tidak digunakan. (c) Dijual 2030: lebih 5 tahun selepas perbelanjaan 2023, jadi tiada caj."
     },
     {
      "k": "note",
@@ -1215,9 +1517,544 @@
      ]
     },
     {
-     "k": "calc",
-     "en": "Charge on the sale in YA2023 (all assets within 5 years; the prices are ignored):\nPlanting 35,500 + office (3,000 + 504.11 = 3,504.11) + quarters (24,000 + 6,049.32 = 30,049.32) = RM69,053.43 if not spread\n\nWith the election (equal share over the YAs in which allowances were given):\nPlanting 35,500 / 2 YAs (2019, 2020) = 17,750 each\nOffice 3,504.11 / 4 YAs (2020–2023) = 876.03 each\nQuarters 30,049.32 / 3 YAs (2021–2023) = 10,016.44 each\nYA2019: 17,750; YA2020: 18,626.03; YA2021: 10,892.47; YA2022: 10,892.47; YA2023: 10,892.47\n\nTESB (YA2023): office 1,000 − 504.11 = 495.89; quarters 12,000 − 6,049.32 = 5,950.68; planting nil (allowances already used up)\nYA2024 to YA2026: office 1,000 a year; quarters 12,000 in YA2024 and YA2025, nil in YA2026 (its 5 years end YA2025). The price TESB paid is ignored.",
-     "ms": "Caj atas jualan dalam YA2023 (semua aset dalam 5 tahun; harga diabaikan):\nPenanaman 35,500 + pejabat (3,000 + 504.11 = 3,504.11) + kuarters (24,000 + 6,049.32 = 30,049.32) = RM69,053.43 jika tidak disebar\n\nDengan pilihan (bahagian sama rata ke atas YA yang elaun diberi):\nPenanaman 35,500 / 2 YA (2019, 2020) = 17,750 setiap satu\nPejabat 3,504.11 / 4 YA (2020–2023) = 876.03 setiap satu\nKuarters 30,049.32 / 3 YA (2021–2023) = 10,016.44 setiap satu\nYA2019: 17,750; YA2020: 18,626.03; YA2021: 10,892.47; YA2022: 10,892.47; YA2023: 10,892.47\n\nTESB (YA2023): pejabat 1,000 − 504.11 = 495.89; kuarters 12,000 − 6,049.32 = 5,950.68; penanaman tiada (elaun sudah habis)\nYA2024 hingga YA2026: pejabat 1,000 setahun; kuarters 12,000 pada YA2024 dan YA2025, tiada pada YA2026 (5 tahunnya tamat YA2025). Harga yang TESB bayar diabaikan."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2019",
+         "YA2020",
+         "YA2021",
+         "YA2022",
+         "YA2023",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2019",
+         "YA2020",
+         "YA2021",
+         "YA2022",
+         "YA2023",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Planting 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Penanaman 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Estate office 10%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pejabat estet 10%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Quarters 20%",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kuarters 20%",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Charge with no election",
+          "",
+          "",
+          "",
+          "",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Caj tanpa pilihan",
+          "",
+          "",
+          "",
+          "",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "SPSB: allowances by YA",
+        "ms": "SPSB: elaun mengikut YA"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2019",
+         "YA2020",
+         "YA2021",
+         "YA2022",
+         "YA2023"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2019",
+         "YA2020",
+         "YA2021",
+         "YA2022",
+         "YA2023"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Planting, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "Penanaman, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Estate office, over 4 YAs",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pejabat estet, atas 4 YA",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Quarters, over 3 YAs",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kuarters, atas 3 YA",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total charge",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah caj",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "With the election: charge spread by YA",
+        "ms": "Dengan pilihan: caj disebar mengikut YA"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Estate office",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pejabat estet",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Quarters",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kuarters",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "TESB (the buyer): allowances",
+        "ms": "TESB (pembeli): elaun"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "SPSB: allowances by YA",
+      "ms": "SPSB: elaun mengikut YA"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2019",
+       "YA2020",
+       "YA2021",
+       "YA2022",
+       "YA2023",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2019",
+       "YA2020",
+       "YA2021",
+       "YA2022",
+       "YA2023",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Planting 50%",
+        "17,750\n(35,500 × 50%)",
+        "17,750\n(35,500 × 50%)",
+        "",
+        "",
+        "",
+        "35,500\n(17,750 + 17,750)"
+       ],
+       "ms": [
+        "Penanaman 50%",
+        "17,750\n(35,500 × 50%)",
+        "17,750\n(35,500 × 50%)",
+        "",
+        "",
+        "",
+        "35,500\n(17,750 + 17,750)"
+       ]
+      },
+      {
+       "en": [
+        "Estate office 10%",
+        "",
+        "1,000\n(10,000 × 10%)",
+        "1,000\n(10,000 × 10%)",
+        "1,000\n(10,000 × 10%)",
+        "504.11\n(1,000 × 184/365)",
+        "3,504.11\n(1,000 × 3 + 504.11)"
+       ],
+       "ms": [
+        "Pejabat estet 10%",
+        "",
+        "1,000\n(10,000 × 10%)",
+        "1,000\n(10,000 × 10%)",
+        "1,000\n(10,000 × 10%)",
+        "504.11\n(1,000 × 184/365)",
+        "3,504.11\n(1,000 × 3 + 504.11)"
+       ]
+      },
+      {
+       "en": [
+        "Quarters 20%",
+        "",
+        "",
+        "12,000\n(60,000 × 20%)",
+        "12,000\n(60,000 × 20%)",
+        "6,049.32\n(12,000 × 184/365)",
+        "30,049.32\n(12,000 × 2 + 6,049.32)"
+       ],
+       "ms": [
+        "Kuarters 20%",
+        "",
+        "",
+        "12,000\n(60,000 × 20%)",
+        "12,000\n(60,000 × 20%)",
+        "6,049.32\n(12,000 × 184/365)",
+        "30,049.32\n(12,000 × 2 + 6,049.32)"
+       ]
+      },
+      {
+       "en": [
+        "Charge with no election",
+        "",
+        "",
+        "",
+        "",
+        "69,053.43\n(35,500 + 3,504.11 + 30,049.32)",
+        "69,053.43"
+       ],
+       "ms": [
+        "Caj tanpa pilihan",
+        "",
+        "",
+        "",
+        "",
+        "69,053.43\n(35,500 + 3,504.11 + 30,049.32)",
+        "69,053.43"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "With the election: charge spread by YA",
+      "ms": "Dengan pilihan: caj disebar mengikut YA"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2019",
+       "YA2020",
+       "YA2021",
+       "YA2022",
+       "YA2023"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2019",
+       "YA2020",
+       "YA2021",
+       "YA2022",
+       "YA2023"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Planting, over 2 YAs",
+        "17,750\n(35,500 ÷ 2)",
+        "17,750\n(35,500 ÷ 2)",
+        "",
+        "",
+        ""
+       ],
+       "ms": [
+        "Penanaman, atas 2 YA",
+        "17,750\n(35,500 ÷ 2)",
+        "17,750\n(35,500 ÷ 2)",
+        "",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Estate office, over 4 YAs",
+        "",
+        "876.03\n(3,504.11 ÷ 4)",
+        "876.03\n(3,504.11 ÷ 4)",
+        "876.03\n(3,504.11 ÷ 4)",
+        "876.03\n(3,504.11 ÷ 4)"
+       ],
+       "ms": [
+        "Pejabat estet, atas 4 YA",
+        "",
+        "876.03\n(3,504.11 ÷ 4)",
+        "876.03\n(3,504.11 ÷ 4)",
+        "876.03\n(3,504.11 ÷ 4)",
+        "876.03\n(3,504.11 ÷ 4)"
+       ]
+      },
+      {
+       "en": [
+        "Quarters, over 3 YAs",
+        "",
+        "",
+        "10,016.44\n(30,049.32 ÷ 3)",
+        "10,016.44\n(30,049.32 ÷ 3)",
+        "10,016.44\n(30,049.32 ÷ 3)"
+       ],
+       "ms": [
+        "Kuarters, atas 3 YA",
+        "",
+        "",
+        "10,016.44\n(30,049.32 ÷ 3)",
+        "10,016.44\n(30,049.32 ÷ 3)",
+        "10,016.44\n(30,049.32 ÷ 3)"
+       ]
+      },
+      {
+       "en": [
+        "Total charge",
+        "17,750",
+        "18,626.03\n(17,750 + 876.03)",
+        "10,892.47\n(876.03 + 10,016.44)",
+        "10,892.47\n(876.03 + 10,016.44)",
+        "10,892.47\n(876.03 + 10,016.44)"
+       ],
+       "ms": [
+        "Jumlah caj",
+        "17,750",
+        "18,626.03\n(17,750 + 876.03)",
+        "10,892.47\n(876.03 + 10,016.44)",
+        "10,892.47\n(876.03 + 10,016.44)",
+        "10,892.47\n(876.03 + 10,016.44)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "TESB (the buyer): allowances",
+      "ms": "TESB (pembeli): elaun"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Estate office",
+        "495.89\n(1,000 − 504.11)",
+        "1,000",
+        "1,000",
+        "1,000"
+       ],
+       "ms": [
+        "Pejabat estet",
+        "495.89\n(1,000 − 504.11)",
+        "1,000",
+        "1,000",
+        "1,000"
+       ]
+      },
+      {
+       "en": [
+        "Quarters",
+        "5,950.68\n(12,000 − 6,049.32)",
+        "12,000",
+        "12,000",
+        "Nil"
+       ],
+       "ms": [
+        "Kuarters",
+        "5,950.68\n(12,000 − 6,049.32)",
+        "12,000",
+        "12,000",
+        "Nil"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "All assets are sold within 5 years; the prices are ignored. Planting gives TESB nothing because its allowances are used up. The quarters’ 5 years end in YA2025.",
+     "ms": "Semua aset dijual dalam 5 tahun; harga diabaikan. Penanaman tiada untuk TESB kerana elaunnya sudah habis. Tempoh 5 tahun kuarters tamat pada YA2025."
     },
     {
      "k": "h",
@@ -1518,6 +2355,331 @@
      "ms": "Tiada jawapan pensyarah. Akhir tahun 31 Mac: Julai 2023 dan Februari 2024 jatuh dalam YA2024 (1.4.2023–31.3.2024); Februari 2025 dalam YA2025. Pelupusan Februari 2026 dalam YA2026 (1.4.2025–31.3.2026); saya ambil 28.2.2026, jadi hari dari 1.4.2025 ialah 334."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Clearing, planting and roads 50%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pembersihan, penanaman dan jalan 50%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Fruit sorting building 10%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Bangunan sortir buah 10%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Workers’ accommodation 20%",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Penginapan pekerja 20%",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Office 10%, sold",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pejabat 10%, dijual",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Administration accommodation 20%, sold",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Penginapan pentadbiran 20%, dijual",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(a) Agriculture allowance, YA2026",
+        "ms": "(a) Elaun pertanian, YA2026"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Adjusted income",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan diselaraskan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: agriculture allowance",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: elaun pertanian",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Statutory income before any charge",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan berkanun sebelum caj",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) Statutory income, YA2026",
+        "ms": "(b) Pendapatan berkanun, YA2026"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Office: allowances given",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pejabat: elaun diberi",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Accommodation: allowances given",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Penginapan: elaun diberi",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total charge",
+          "",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah caj",
+          "",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "With election: office, 3 YAs",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Dengan pilihan: pejabat, 3 YA",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "With election: accommodation, 2 YAs",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Dengan pilihan: penginapan, 2 YA",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Charge with election",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Caj dengan pilihan",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(c) Agriculture charge",
+        "ms": "(c) Caj pertanian"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "No election",
+         "With election"
+        ],
+        "ms": [
+         "Butiran",
+         "Tanpa pilihan",
+         "Dengan pilihan"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Statutory income before the charge",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan berkanun sebelum caj",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Add: agriculture charge",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: caj pertanian",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Statutory income",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan berkanun",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(c) Statutory income after the charge, YA2026",
+        "ms": "(c) Pendapatan berkanun selepas caj, YA2026"
+       }
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -1643,9 +2805,329 @@
      ]
     },
     {
-     "k": "calc",
-     "en": "(a) YA2026 agriculture allowance\n50% items (clearing, planting, roads): fully claimed in YA2024 and YA2025: nil\nFruit sorting building: 10% × 100,000 = 10,000\nWorkers’ accommodation: 20% × 650,000 = 130,000 (third year)\nOffice (sold): 334/365 × 6,200 = 5,673.42\nAdministration accommodation (sold): 334/365 × 30,000 = 27,452.05\nTotal = RM173,125.47\n\n(b) Statutory income YA2026 = adjusted income 563,000 − 173,125.47 = RM389,874.53, before any charge\n\n(c) Charge (disposal within 5 years):\nOffice: 6,200 + 6,200 + 5,673.42 = 18,073.42\nAdministration accommodation: 30,000 + 27,452.05 = 57,452.05\nTotal charge = RM75,525.47. Without the election it all falls in YA2026, so statutory income would be RM465,400.00\n\nWith the election: office 18,073.42 / 3 YAs (2024–2026) = 6,024.47; accommodation 57,452.05 / 2 YAs (2025–2026) = 28,726.03\nYA2024: 6,024.47; YA2025: 34,750.50; YA2026: 34,750.50\nYA2026 statutory income = 389,874.53 + 34,750.50 = RM424,625.03 (YA2024 and YA2025 are reassessed)",
-     "ms": "(a) Elaun pertanian YA2026\nItem 50% (pembersihan, penanaman, jalan): dituntut sepenuhnya dalam YA2024 dan YA2025: tiada\nBangunan sortir buah: 10% × 100,000 = 10,000\nPenginapan pekerja: 20% × 650,000 = 130,000 (tahun ketiga)\nPejabat (dijual): 334/365 × 6,200 = 5,673.42\nPenginapan pentadbiran (dijual): 334/365 × 30,000 = 27,452.05\nJumlah = RM173,125.47\n\n(b) Pendapatan berkanun YA2026 = pendapatan diselaraskan 563,000 − 173,125.47 = RM389,874.53, sebelum sebarang caj\n\n(c) Caj (pelupusan dalam 5 tahun):\nPejabat: 6,200 + 6,200 + 5,673.42 = 18,073.42\nPenginapan pentadbiran: 30,000 + 27,452.05 = 57,452.05\nJumlah caj = RM75,525.47. Tanpa pilihan semuanya jatuh dalam YA2026, jadi pendapatan berkanun ialah RM465,400.00\n\nDengan pilihan: pejabat 18,073.42 / 3 YA (2024–2026) = 6,024.47; penginapan 57,452.05 / 2 YA (2025–2026) = 28,726.03\nYA2024: 6,024.47; YA2025: 34,750.50; YA2026: 34,750.50\nPendapatan berkanun YA2026 = 389,874.53 + 34,750.50 = RM424,625.03 (YA2024 dan YA2025 ditaksir semula)"
+     "k": "table",
+     "title": {
+      "en": "(a) Agriculture allowance, YA2026",
+      "ms": "(a) Elaun pertanian, YA2026"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Clearing, planting and roads 50%",
+        "Nil",
+        ""
+       ],
+       "ms": [
+        "Pembersihan, penanaman dan jalan 50%",
+        "Nil",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Fruit sorting building 10%\n(100,000 × 10%)",
+        "10,000",
+        ""
+       ],
+       "ms": [
+        "Bangunan sortir buah 10%\n(100,000 × 10%)",
+        "10,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Workers’ accommodation 20%\n(650,000 × 20%)",
+        "130,000",
+        ""
+       ],
+       "ms": [
+        "Penginapan pekerja 20%\n(650,000 × 20%)",
+        "130,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Office 10%, sold\n(62,000 × 10% × 334/365)",
+        "5,673.42",
+        ""
+       ],
+       "ms": [
+        "Pejabat 10%, dijual\n(62,000 × 10% × 334/365)",
+        "5,673.42",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Administration accommodation 20%, sold\n(150,000 × 20% × 334/365)",
+        "27,452.05",
+        ""
+       ],
+       "ms": [
+        "Penginapan pentadbiran 20%, dijual\n(150,000 × 20% × 334/365)",
+        "27,452.05",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total allowance\n(10,000 + 130,000 + 5,673.42 + 27,452.05)",
+        "",
+        "173,125.47"
+       ],
+       "ms": [
+        "Jumlah elaun\n(10,000 + 130,000 + 5,673.42 + 27,452.05)",
+        "",
+        "173,125.47"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(b) Statutory income, YA2026",
+      "ms": "(b) Pendapatan berkanun, YA2026"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Adjusted income",
+        "563,000"
+       ],
+       "ms": [
+        "Pendapatan diselaraskan",
+        "563,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: agriculture allowance",
+        "(173,125.47)"
+       ],
+       "ms": [
+        "Tolak: elaun pertanian",
+        "(173,125.47)"
+       ]
+      },
+      {
+       "en": [
+        "Statutory income before any charge\n(563,000 − 173,125.47)",
+        "389,874.53"
+       ],
+       "ms": [
+        "Pendapatan berkanun sebelum caj\n(563,000 − 173,125.47)",
+        "389,874.53"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(c) Agriculture charge",
+      "ms": "(c) Caj pertanian"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Office: allowances given",
+        "6,200\n(62,000 × 10%)",
+        "6,200\n(62,000 × 10%)",
+        "5,673.42\n(6,200 × 334/365)",
+        "18,073.42\n(6,200 + 6,200 + 5,673.42)"
+       ],
+       "ms": [
+        "Pejabat: elaun diberi",
+        "6,200\n(62,000 × 10%)",
+        "6,200\n(62,000 × 10%)",
+        "5,673.42\n(6,200 × 334/365)",
+        "18,073.42\n(6,200 + 6,200 + 5,673.42)"
+       ]
+      },
+      {
+       "en": [
+        "Accommodation: allowances given",
+        "",
+        "30,000\n(150,000 × 20%)",
+        "27,452.05\n(30,000 × 334/365)",
+        "57,452.05\n(30,000 + 27,452.05)"
+       ],
+       "ms": [
+        "Penginapan: elaun diberi",
+        "",
+        "30,000\n(150,000 × 20%)",
+        "27,452.05\n(30,000 × 334/365)",
+        "57,452.05\n(30,000 + 27,452.05)"
+       ]
+      },
+      {
+       "en": [
+        "Total charge",
+        "",
+        "",
+        "",
+        "75,525.47\n(18,073.42 + 57,452.05)"
+       ],
+       "ms": [
+        "Jumlah caj",
+        "",
+        "",
+        "",
+        "75,525.47\n(18,073.42 + 57,452.05)"
+       ]
+      },
+      {
+       "en": [
+        "With election: office, 3 YAs",
+        "6,024.47\n(18,073.42 ÷ 3)",
+        "6,024.47\n(18,073.42 ÷ 3)",
+        "6,024.47\n(18,073.42 ÷ 3)",
+        "18,073.42"
+       ],
+       "ms": [
+        "Dengan pilihan: pejabat, 3 YA",
+        "6,024.47\n(18,073.42 ÷ 3)",
+        "6,024.47\n(18,073.42 ÷ 3)",
+        "6,024.47\n(18,073.42 ÷ 3)",
+        "18,073.42"
+       ]
+      },
+      {
+       "en": [
+        "With election: accommodation, 2 YAs",
+        "",
+        "28,726.03\n(57,452.05 ÷ 2)",
+        "28,726.03\n(57,452.05 ÷ 2)",
+        "57,452.05"
+       ],
+       "ms": [
+        "Dengan pilihan: penginapan, 2 YA",
+        "",
+        "28,726.03\n(57,452.05 ÷ 2)",
+        "28,726.03\n(57,452.05 ÷ 2)",
+        "57,452.05"
+       ]
+      },
+      {
+       "en": [
+        "Charge with election",
+        "6,024.47",
+        "34,750.50\n(6,024.47 + 28,726.03)",
+        "34,750.50\n(6,024.47 + 28,726.03)",
+        "75,525.47\n(18,073.42 + 57,452.05)"
+       ],
+       "ms": [
+        "Caj dengan pilihan",
+        "6,024.47",
+        "34,750.50\n(6,024.47 + 28,726.03)",
+        "34,750.50\n(6,024.47 + 28,726.03)",
+        "75,525.47\n(18,073.42 + 57,452.05)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(c) Statutory income after the charge, YA2026",
+      "ms": "(c) Pendapatan berkanun selepas caj, YA2026"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "No election",
+       "With election"
+      ],
+      "ms": [
+       "Butiran",
+       "Tanpa pilihan",
+       "Dengan pilihan"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Statutory income before the charge",
+        "389,874.53",
+        "389,874.53"
+       ],
+       "ms": [
+        "Pendapatan berkanun sebelum caj",
+        "389,874.53",
+        "389,874.53"
+       ]
+      },
+      {
+       "en": [
+        "Add: agriculture charge",
+        "75,525.47",
+        "34,750.50"
+       ],
+       "ms": [
+        "Tambah: caj pertanian",
+        "75,525.47",
+        "34,750.50"
+       ]
+      },
+      {
+       "en": [
+        "Statutory income",
+        "465,400.00\n(389,874.53 + 75,525.47)",
+        "424,625.03\n(389,874.53 + 34,750.50)"
+       ],
+       "ms": [
+        "Pendapatan berkanun",
+        "465,400.00\n(389,874.53 + 75,525.47)",
+        "424,625.03\n(389,874.53 + 34,750.50)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The 50% items were fully claimed in YA2024 and YA2025. Workers’ accommodation is in its third year. With the election, YA2024 and YA2025 are reassessed.",
+     "ms": "Item 50% dituntut sepenuhnya dalam YA2024 dan YA2025. Penginapan pekerja dalam tahun ketiga. Dengan pilihan, YA2024 dan YA2025 ditaksir semula."
     },
     {
      "k": "note",
@@ -1881,6 +3363,233 @@
      "ms": "Maroon akhir tahun 30 Jun; dijual 29.7.2025 dalam YA2026 (1.7.2025–30.6.2026), jadi 29 hari. Violet akhir tahun 31 Disember: jualan jatuh dalam TP 1.1.2025–31.12.2025, iaitu YA2025, YA yang berbeza."
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Clearing 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pembersihan 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Seedlings 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Anak benih 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Workers’ container 20%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kontena pekerja 20%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Office container 10%",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kontena pejabat 10%",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Maroon: allowances by YA",
+        "ms": "Maroon: elaun mengikut YA"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Clearing, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Pembersihan, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Seedlings, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Anak benih, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Workers’ container, over 3 YAs",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kontena pekerja, atas 3 YA",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Office container, over 2 YAs",
+          "",
+          "",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kontena pejabat, atas 2 YA",
+          "",
+          "",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total charge",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah caj",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) Charge with the election",
+        "ms": "(b) Caj dengan pilihan"
+       }
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -1982,9 +3691,236 @@
      ]
     },
     {
-     "k": "calc",
-     "en": "(b) Charge (sold within 5 years; the RM640,000 price is ignored):\nClearing 35,000 + seedlings 28,000 + workers’ container (8,000 + 8,000 + 635.62 = 16,635.62) + office container (2,400 + 190.68 = 2,590.68) = RM82,226.30\nWith the election, each item over its own number of YAs:\nYA2023: 17,500 + 14,000 = 31,500\nYA2024: 17,500 + 14,000 + 5,545.21 = 37,045.21\nYA2025: 5,545.21 + 1,295.34 = 6,840.55\nYA2026: 5,545.21 + 1,295.34 = 6,840.55\n\nViolet: different YA from Maroon’s, so the balance of YA2025 is disregarded (PR 1/2016 para 7.2): YA2025 nil. For YA2026 I also give nil, because that year’s balance belongs to Maroon’s apportionment. From YA2027 Violet takes the remaining annual allowances: 8,000 (container for workers, to YA2028) and 2,400 (office).",
-     "ms": "(b) Caj (dijual dalam 5 tahun; harga RM640,000 diabaikan):\nPembersihan 35,000 + anak benih 28,000 + kontena pekerja (8,000 + 8,000 + 635.62 = 16,635.62) + kontena pejabat (2,400 + 190.68 = 2,590.68) = RM82,226.30\nDengan pilihan, setiap item atas bilangan YA sendiri:\nYA2023: 17,500 + 14,000 = 31,500\nYA2024: 17,500 + 14,000 + 5,545.21 = 37,045.21\nYA2025: 5,545.21 + 1,295.34 = 6,840.55\nYA2026: 5,545.21 + 1,295.34 = 6,840.55\n\nViolet: YA berbeza daripada Maroon, jadi baki YA2025 diabaikan (PR 1/2016 para 7.2): YA2025 tiada. Bagi YA2026 saya juga beri tiada, kerana baki tahun itu milik pengagihan Maroon. Dari YA2027 Violet mengambil baki elaun tahunan: 8,000 (kontena pekerja, hingga YA2028) dan 2,400 (pejabat)."
+     "k": "table",
+     "title": {
+      "en": "Maroon: allowances by YA",
+      "ms": "Maroon: elaun mengikut YA"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Clearing 50%",
+        "17,500\n(35,000 × 50%)",
+        "17,500\n(35,000 × 50%)",
+        "",
+        "",
+        "35,000\n(17,500 + 17,500)"
+       ],
+       "ms": [
+        "Pembersihan 50%",
+        "17,500\n(35,000 × 50%)",
+        "17,500\n(35,000 × 50%)",
+        "",
+        "",
+        "35,000\n(17,500 + 17,500)"
+       ]
+      },
+      {
+       "en": [
+        "Seedlings 50%",
+        "14,000\n(28,000 × 50%)",
+        "14,000\n(28,000 × 50%)",
+        "",
+        "",
+        "28,000\n(14,000 + 14,000)"
+       ],
+       "ms": [
+        "Anak benih 50%",
+        "14,000\n(28,000 × 50%)",
+        "14,000\n(28,000 × 50%)",
+        "",
+        "",
+        "28,000\n(14,000 + 14,000)"
+       ]
+      },
+      {
+       "en": [
+        "Workers’ container 20%",
+        "",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "635.62\n(8,000 × 29/365)",
+        "16,635.62\n(8,000 + 8,000 + 635.62)"
+       ],
+       "ms": [
+        "Kontena pekerja 20%",
+        "",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "635.62\n(8,000 × 29/365)",
+        "16,635.62\n(8,000 + 8,000 + 635.62)"
+       ]
+      },
+      {
+       "en": [
+        "Office container 10%",
+        "",
+        "",
+        "2,400\n(24,000 × 10%)",
+        "190.68\n(2,400 × 29/365)",
+        "2,590.68\n(2,400 + 190.68)"
+       ],
+       "ms": [
+        "Kontena pejabat 10%",
+        "",
+        "",
+        "2,400\n(24,000 × 10%)",
+        "190.68\n(2,400 × 29/365)",
+        "2,590.68\n(2,400 + 190.68)"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance",
+        "31,500\n(17,500 + 14,000)",
+        "39,500\n(17,500 + 14,000 + 8,000)",
+        "10,400\n(8,000 + 2,400)",
+        "826.30\n(635.62 + 190.68)",
+        "82,226.30\n(35,000 + 28,000 + 16,635.62 + 2,590.68)"
+       ],
+       "ms": [
+        "Jumlah elaun",
+        "31,500\n(17,500 + 14,000)",
+        "39,500\n(17,500 + 14,000 + 8,000)",
+        "10,400\n(8,000 + 2,400)",
+        "826.30\n(635.62 + 190.68)",
+        "82,226.30\n(35,000 + 28,000 + 16,635.62 + 2,590.68)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(b) Charge with the election",
+      "ms": "(b) Caj dengan pilihan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Clearing, over 2 YAs",
+        "17,500\n(35,000 ÷ 2)",
+        "17,500\n(35,000 ÷ 2)",
+        "",
+        ""
+       ],
+       "ms": [
+        "Pembersihan, atas 2 YA",
+        "17,500\n(35,000 ÷ 2)",
+        "17,500\n(35,000 ÷ 2)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Seedlings, over 2 YAs",
+        "14,000\n(28,000 ÷ 2)",
+        "14,000\n(28,000 ÷ 2)",
+        "",
+        ""
+       ],
+       "ms": [
+        "Anak benih, atas 2 YA",
+        "14,000\n(28,000 ÷ 2)",
+        "14,000\n(28,000 ÷ 2)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Workers’ container, over 3 YAs",
+        "",
+        "5,545.21\n(16,635.62 ÷ 3)",
+        "5,545.21\n(16,635.62 ÷ 3)",
+        "5,545.21\n(16,635.62 ÷ 3)"
+       ],
+       "ms": [
+        "Kontena pekerja, atas 3 YA",
+        "",
+        "5,545.21\n(16,635.62 ÷ 3)",
+        "5,545.21\n(16,635.62 ÷ 3)",
+        "5,545.21\n(16,635.62 ÷ 3)"
+       ]
+      },
+      {
+       "en": [
+        "Office container, over 2 YAs",
+        "",
+        "",
+        "1,295.34\n(2,590.68 ÷ 2)",
+        "1,295.34\n(2,590.68 ÷ 2)"
+       ],
+       "ms": [
+        "Kontena pejabat, atas 2 YA",
+        "",
+        "",
+        "1,295.34\n(2,590.68 ÷ 2)",
+        "1,295.34\n(2,590.68 ÷ 2)"
+       ]
+      },
+      {
+       "en": [
+        "Total charge",
+        "31,500\n(17,500 + 14,000)",
+        "37,045.21\n(17,500 + 14,000 + 5,545.21)",
+        "6,840.55\n(5,545.21 + 1,295.34)",
+        "6,840.55\n(5,545.21 + 1,295.34)"
+       ],
+       "ms": [
+        "Jumlah caj",
+        "31,500\n(17,500 + 14,000)",
+        "37,045.21\n(17,500 + 14,000 + 5,545.21)",
+        "6,840.55\n(5,545.21 + 1,295.34)",
+        "6,840.55\n(5,545.21 + 1,295.34)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Sold within 5 years, so the charge equals all allowances given; the RM640,000 price is ignored.",
+     "ms": "Dijual dalam 5 tahun, jadi caj sama dengan semua elaun diberi; harga RM640,000 diabaikan."
+    },
+    {
+     "k": "note",
+     "en": "Violet: different YA from Maroon’s, so the balance of YA2025 is disregarded (PR 1/2016 para 7.2): YA2025 nil. For YA2026 I also give nil, because that year’s balance belongs to Maroon’s apportionment. From YA2027 Violet takes the remaining annual allowances: 8,000 (container for workers, to YA2028) and 2,400 (office).",
+     "ms": "Violet: YA berbeza daripada Maroon, jadi baki YA2025 diabaikan (PR 1/2016 para 7.2): YA2025 tiada. Bagi YA2026 saya juga beri tiada, kerana baki tahun itu milik pengagihan Maroon. Dari YA2027 Violet mengambil baki elaun tahunan: 8,000 (kontena pekerja, hingga YA2028) dan 2,400 (pejabat)."
     },
     {
      "k": "note",
@@ -2256,14 +4192,576 @@
      "ms": "Tiada jawapan pensyarah. Lai Lai akhir tahun 30 Jun; dijual 21.8.2025 dalam YA2026 (52 hari dari 1.7.2025). Bye Bye akhir tahun 31 Disember: jualan dalam YA2025 mereka, YA yang berbeza."
     },
     {
-     "k": "calc",
-     "en": "Qualifying: clearing 16,000 (YA2023, 50% = 8,000 × 2); seedling and fertilizing 7,000 (YA2023, 3,500 × 2); quarters 20,000 (6.7.2023, YA2024, 20% = 4,000); store 10,000 (25.11.2023, YA2024, 10% = 1,000). Land 500,000 does not qualify.\n\nLai Lai allowances (a)\nYA2023: 8,000 + 3,500 = 11,500\nYA2024: 8,000 + 3,500 + 4,000 + 1,000 = 16,500\nYA2025: 4,000 + 1,000 = 5,000\nYA2026: quarters 52/365 × 4,000 = 569.86; store 52/365 × 1,000 = 142.47; total 712.33\nCharge YA2026 (no election) = 16,000 + 7,000 + (4,000 + 4,000 + 569.86) + (1,000 + 1,000 + 142.47) = RM33,712.33\n\n(b) Bye Bye: its sale year is YA2025, different from Lai Lai’s YA2026, so the balance is disregarded: nil for YA2025 and YA2026. From YA2027 it claims quarters 4,000 (to YA2028) and store 1,000 a year.",
-     "ms": "Layak: pembersihan 16,000 (YA2023, 50% = 8,000 × 2); anak benih dan baja 7,000 (YA2023, 3,500 × 2); kuarters 20,000 (6.7.2023, YA2024, 20% = 4,000); stor 10,000 (25.11.2023, YA2024, 10% = 1,000). Tanah 500,000 tidak layak.\n\nElaun Lai Lai (a)\nYA2023: 8,000 + 3,500 = 11,500\nYA2024: 8,000 + 3,500 + 4,000 + 1,000 = 16,500\nYA2025: 4,000 + 1,000 = 5,000\nYA2026: kuarters 52/365 × 4,000 = 569.86; stor 52/365 × 1,000 = 142.47; jumlah 712.33\nCaj YA2026 (tanpa pilihan) = 16,000 + 7,000 + (4,000 + 4,000 + 569.86) + (1,000 + 1,000 + 142.47) = RM33,712.33\n\n(b) Bye Bye: tahun jualan ialah YA2025, berbeza daripada YA2026 Lai Lai, jadi baki diabaikan: tiada bagi YA2025 dan YA2026. Dari YA2027 ia menuntut kuarters 4,000 (hingga YA2028) dan stor 1,000 setahun."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Clearing 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pembersihan 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Seedling and fertilizing 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Anak benih dan baja 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Quarters 20%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kuarters 20%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Store 10%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Stor 10%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Charge, no election",
+          "",
+          "",
+          "",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Caj, tanpa pilihan",
+          "",
+          "",
+          "",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(a) Lai Lai: allowances and charge",
+        "ms": "(a) Lai Lai: elaun dan caj"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Adjusted income/(loss)",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "Pendapatan/(kerugian) diselaraskan",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Less: agriculture allowance",
+          "(XX)",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: elaun pertanian",
+          "(XX)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Add: agriculture charge",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: caj pertanian",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Statutory income / business (loss)",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "Pendapatan berkanun / (kerugian) perniagaan",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Add: fixed deposit income",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Tambah: pendapatan deposit tetap",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: current year loss",
+          "XX",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: kerugian tahun semasa",
+          "XX",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Aggregate income",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pendapatan agregat",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: approved donation",
+          "(XX)",
+          "XX"
+         ],
+         "ms": [
+          "Tolak: derma diluluskan",
+          "(XX)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total income",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah pendapatan",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Loss carried forward",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kerugian dibawa ke hadapan",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(c) Total income",
+        "ms": "(c) Jumlah pendapatan"
+       }
+      }
+     ]
     },
     {
-     "k": "calc",
-     "en": "(c) Total income\nYA2025: adjusted income 123,000 − allowance 5,000 = statutory income 118,000; + fixed deposit income 10,000 = aggregate income 128,000; − donation 4,000 (within 10% of 128,000 = 12,800) = total income RM124,000\n\nYA2026: adjusted loss (48,000) − allowance 712.33 + charge 33,712.33 = business loss (15,000)\nThe loss is set off against the deposit income 12,000, so aggregate income = nil; unabsorbed loss 3,000 is carried forward\nThe donation 6,000 cannot be deducted (no aggregate income) and is lost\nTotal income = RM nil",
-     "ms": "(c) Jumlah pendapatan\nYA2025: pendapatan diselaraskan 123,000 − elaun 5,000 = pendapatan berkanun 118,000; + pendapatan deposit tetap 10,000 = pendapatan agregat 128,000; − derma 4,000 (dalam 10% daripada 128,000 = 12,800) = jumlah pendapatan RM124,000\n\nYA2026: kerugian diselaraskan (48,000) − elaun 712.33 + caj 33,712.33 = kerugian perniagaan (15,000)\nKerugian ditolak daripada pendapatan deposit 12,000, jadi pendapatan agregat = nil; kerugian tidak terserap 3,000 dibawa ke hadapan\nDerma 6,000 tidak boleh ditolak (tiada pendapatan agregat) dan hilang\nJumlah pendapatan = RM nil"
+     "k": "table",
+     "title": {
+      "en": "(a) Lai Lai: allowances and charge",
+      "ms": "(a) Lai Lai: elaun dan caj"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Clearing 50%",
+        "8,000\n(16,000 × 50%)",
+        "8,000\n(16,000 × 50%)",
+        "",
+        "",
+        "16,000\n(8,000 + 8,000)"
+       ],
+       "ms": [
+        "Pembersihan 50%",
+        "8,000\n(16,000 × 50%)",
+        "8,000\n(16,000 × 50%)",
+        "",
+        "",
+        "16,000\n(8,000 + 8,000)"
+       ]
+      },
+      {
+       "en": [
+        "Seedling and fertilizing 50%",
+        "3,500\n(7,000 × 50%)",
+        "3,500\n(7,000 × 50%)",
+        "",
+        "",
+        "7,000\n(3,500 + 3,500)"
+       ],
+       "ms": [
+        "Anak benih dan baja 50%",
+        "3,500\n(7,000 × 50%)",
+        "3,500\n(7,000 × 50%)",
+        "",
+        "",
+        "7,000\n(3,500 + 3,500)"
+       ]
+      },
+      {
+       "en": [
+        "Quarters 20%",
+        "",
+        "4,000\n(20,000 × 20%)",
+        "4,000\n(20,000 × 20%)",
+        "569.86\n(4,000 × 52/365)",
+        "8,569.86\n(4,000 + 4,000 + 569.86)"
+       ],
+       "ms": [
+        "Kuarters 20%",
+        "",
+        "4,000\n(20,000 × 20%)",
+        "4,000\n(20,000 × 20%)",
+        "569.86\n(4,000 × 52/365)",
+        "8,569.86\n(4,000 + 4,000 + 569.86)"
+       ]
+      },
+      {
+       "en": [
+        "Store 10%",
+        "",
+        "1,000\n(10,000 × 10%)",
+        "1,000\n(10,000 × 10%)",
+        "142.47\n(1,000 × 52/365)",
+        "2,142.47\n(1,000 + 1,000 + 142.47)"
+       ],
+       "ms": [
+        "Stor 10%",
+        "",
+        "1,000\n(10,000 × 10%)",
+        "1,000\n(10,000 × 10%)",
+        "142.47\n(1,000 × 52/365)",
+        "2,142.47\n(1,000 + 1,000 + 142.47)"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance",
+        "11,500\n(8,000 + 3,500)",
+        "16,500\n(8,000 + 3,500 + 4,000 + 1,000)",
+        "5,000\n(4,000 + 1,000)",
+        "712.33\n(569.86 + 142.47)",
+        "33,712.33\n(16,000 + 7,000 + 8,569.86 + 2,142.47)"
+       ],
+       "ms": [
+        "Jumlah elaun",
+        "11,500\n(8,000 + 3,500)",
+        "16,500\n(8,000 + 3,500 + 4,000 + 1,000)",
+        "5,000\n(4,000 + 1,000)",
+        "712.33\n(569.86 + 142.47)",
+        "33,712.33\n(16,000 + 7,000 + 8,569.86 + 2,142.47)"
+       ]
+      },
+      {
+       "en": [
+        "Charge, no election",
+        "",
+        "",
+        "",
+        "33,712.33\n(16,000 + 7,000 + 8,569.86 + 2,142.47)",
+        "33,712.33"
+       ],
+       "ms": [
+        "Caj, tanpa pilihan",
+        "",
+        "",
+        "",
+        "33,712.33\n(16,000 + 7,000 + 8,569.86 + 2,142.47)",
+        "33,712.33"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Clearing and seedling fall in YA2023; quarters (6.7.2023) and store (25.11.2023) in YA2024. Land 500,000 does not qualify.",
+     "ms": "Pembersihan dan anak benih jatuh dalam YA2023; kuarters (6.7.2023) dan stor (25.11.2023) dalam YA2024. Tanah 500,000 tidak layak."
+    },
+    {
+     "k": "note",
+     "en": "(b) Bye Bye: its sale year is YA2025, different from Lai Lai’s YA2026, so the balance is disregarded: nil for YA2025 and YA2026. From YA2027 it claims quarters 4,000 (to YA2028) and store 1,000 a year.",
+     "ms": "(b) Bye Bye: tahun jualan ialah YA2025, berbeza daripada YA2026 Lai Lai, jadi baki diabaikan: tiada bagi YA2025 dan YA2026. Dari YA2027 ia menuntut kuarters 4,000 (hingga YA2028) dan stor 1,000 setahun."
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(c) Total income",
+      "ms": "(c) Jumlah pendapatan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Adjusted income/(loss)",
+        "123,000",
+        "(48,000)"
+       ],
+       "ms": [
+        "Pendapatan/(kerugian) diselaraskan",
+        "123,000",
+        "(48,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: agriculture allowance",
+        "(5,000)",
+        "(712.33)"
+       ],
+       "ms": [
+        "Tolak: elaun pertanian",
+        "(5,000)",
+        "(712.33)"
+       ]
+      },
+      {
+       "en": [
+        "Add: agriculture charge",
+        "Nil",
+        "33,712.33"
+       ],
+       "ms": [
+        "Tambah: caj pertanian",
+        "Nil",
+        "33,712.33"
+       ]
+      },
+      {
+       "en": [
+        "Statutory income / business (loss)",
+        "118,000\n(123,000 − 5,000)",
+        "(15,000)\n(−48,000 − 712.33 + 33,712.33)"
+       ],
+       "ms": [
+        "Pendapatan berkanun / (kerugian) perniagaan",
+        "118,000\n(123,000 − 5,000)",
+        "(15,000)\n(−48,000 − 712.33 + 33,712.33)"
+       ]
+      },
+      {
+       "en": [
+        "Add: fixed deposit income",
+        "10,000",
+        "12,000"
+       ],
+       "ms": [
+        "Tambah: pendapatan deposit tetap",
+        "10,000",
+        "12,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: current year loss",
+        "Nil",
+        "(12,000)"
+       ],
+       "ms": [
+        "Tolak: kerugian tahun semasa",
+        "Nil",
+        "(12,000)"
+       ]
+      },
+      {
+       "en": [
+        "Aggregate income",
+        "128,000\n(118,000 + 10,000)",
+        "Nil"
+       ],
+       "ms": [
+        "Pendapatan agregat",
+        "128,000\n(118,000 + 10,000)",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: approved donation",
+        "(4,000)",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: derma diluluskan",
+        "(4,000)",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Total income",
+        "124,000\n(128,000 − 4,000)",
+        "Nil"
+       ],
+       "ms": [
+        "Jumlah pendapatan",
+        "124,000\n(128,000 − 4,000)",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Loss carried forward",
+        "Nil",
+        "3,000\n(15,000 − 12,000)"
+       ],
+       "ms": [
+        "Kerugian dibawa ke hadapan",
+        "Nil",
+        "3,000\n(15,000 − 12,000)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The YA2025 donation 4,000 is within the 10% limit (128,000 × 10% = 12,800). In YA2026 only 12,000 of the loss can be set off, and the donation 6,000 is lost because there is no aggregate income.",
+     "ms": "Derma YA2025 4,000 dalam had 10% (128,000 × 10% = 12,800). Dalam YA2026 hanya 12,000 kerugian boleh ditolak, dan derma 6,000 hilang kerana tiada pendapatan agregat."
     },
     {
      "k": "h",
@@ -2416,9 +4914,357 @@
      "ms": "Enam kuarters berharga RM80,000 digunakan dari 1.9.2023 (akhir tahun 31 Disember). Pada 30.9.2026 tiga unit dijual pada RM40,000. Elaun 20% setahun; setiap tiga unit berharga 40,000, jadi 8,000 setahun. Hari 1.1.2026–30.9.2026 = 273."
     },
     {
-     "k": "calc",
-     "en": "(i) Allowances: YA2023, 2024, 2025: 16,000 each (20% × 80,000)\nYA2026: 3 units kept 8,000 + 3 units sold 273/365 × 8,000 = 5,984 = RM13,984\n\n(ii) The sale is within 5 years, so a charge arises on the 3 units sold. No election: 8,000 × 3 + 5,984 = RM29,984 in YA2026 (the RM40,000 price is ignored)\n\n(iii) With the election: 29,984 / 4 YAs (2023–2026) = RM7,496 in each of YA2023, 2024, 2025 and 2026\n\n(iv) Rose / Ria:\n(a) Year end 30 June: BP 1.7.2025–30.6.2026 ends before the 30.9.2026 purchase, so nil for YA2026. The purchase falls in its YA2027, a different YA from HSB’s YA2026, so under PR 1/2016 para 7.2 the 92-day balance (2,016) is disregarded\n(b) Year end 30 November: BP 1.12.2025–30.11.2026 is YA2026, the same as HSB, so Rose takes the rest of the year: 8,000 − 5,984 = RM2,016",
-     "ms": "(i) Elaun: YA2023, 2024, 2025: 16,000 setiap satu (20% × 80,000)\nYA2026: 3 unit disimpan 8,000 + 3 unit dijual 273/365 × 8,000 = 5,984 = RM13,984\n\n(ii) Jualan dalam 5 tahun, jadi caj timbul atas 3 unit dijual. Tanpa pilihan: 8,000 × 3 + 5,984 = RM29,984 dalam YA2026 (harga RM40,000 diabaikan)\n\n(iii) Dengan pilihan: 29,984 / 4 YA (2023–2026) = RM7,496 dalam setiap YA2023, 2024, 2025 dan 2026\n\n(iv) Rose / Ria:\n(a) Akhir tahun 30 Jun: TP 1.7.2025–30.6.2026 tamat sebelum belian 30.9.2026, jadi tiada bagi YA2026. Belian jatuh dalam YA2027 mereka, YA berbeza daripada YA2026 HSB, jadi di bawah PR 1/2016 para 7.2 baki 92 hari (2,016) diabaikan\n(b) Akhir tahun 30 November: TP 1.12.2025–30.11.2026 ialah YA2026, sama seperti HSB, jadi Rose mengambil baki tahun itu: 8,000 − 5,984 = RM2,016"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "3 units kept 20%",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "3 unit disimpan 20%",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "3 units sold 20%",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "3 unit dijual 20%",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(i) Allowances by YA",
+        "ms": "(i) Elaun mengikut YA"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "(ii) No election",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "(ii) Tanpa pilihan",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(iii) With the election",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "(iii) Dengan pilihan",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(ii) and (iii) Charge on the 3 units sold",
+        "ms": "(ii) dan (iii) Caj atas 3 unit dijual"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "(a) Year end 30 June",
+          "XX"
+         ],
+         "ms": [
+          "(a) Akhir tahun 30 Jun",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(b) Year end 30 November",
+          "XX"
+         ],
+         "ms": [
+          "(b) Akhir tahun 30 November",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(iv) Rose / Ria: allowance YA2026",
+        "ms": "(iv) Rose / Ria: elaun YA2026"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(i) Allowances by YA",
+      "ms": "(i) Elaun mengikut YA"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "3 units kept 20%",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)"
+       ],
+       "ms": [
+        "3 unit disimpan 20%",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)"
+       ]
+      },
+      {
+       "en": [
+        "3 units sold 20%",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "5,984\n(8,000 × 273/365)"
+       ],
+       "ms": [
+        "3 unit dijual 20%",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "8,000\n(40,000 × 20%)",
+        "5,984\n(8,000 × 273/365)"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance",
+        "16,000\n(8,000 + 8,000)",
+        "16,000\n(8,000 + 8,000)",
+        "16,000\n(8,000 + 8,000)",
+        "13,984\n(8,000 + 5,984)"
+       ],
+       "ms": [
+        "Jumlah elaun",
+        "16,000\n(8,000 + 8,000)",
+        "16,000\n(8,000 + 8,000)",
+        "16,000\n(8,000 + 8,000)",
+        "13,984\n(8,000 + 5,984)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(ii) and (iii) Charge on the 3 units sold",
+      "ms": "(ii) dan (iii) Caj atas 3 unit dijual"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "(ii) No election",
+        "Nil",
+        "Nil",
+        "Nil",
+        "29,984\n(8,000 × 3 + 5,984)"
+       ],
+       "ms": [
+        "(ii) Tanpa pilihan",
+        "Nil",
+        "Nil",
+        "Nil",
+        "29,984\n(8,000 × 3 + 5,984)"
+       ]
+      },
+      {
+       "en": [
+        "(iii) With the election",
+        "7,496\n(29,984 ÷ 4)",
+        "7,496\n(29,984 ÷ 4)",
+        "7,496\n(29,984 ÷ 4)",
+        "7,496\n(29,984 ÷ 4)"
+       ],
+       "ms": [
+        "(iii) Dengan pilihan",
+        "7,496\n(29,984 ÷ 4)",
+        "7,496\n(29,984 ÷ 4)",
+        "7,496\n(29,984 ÷ 4)",
+        "7,496\n(29,984 ÷ 4)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(iv) Rose / Ria: allowance YA2026",
+      "ms": "(iv) Rose / Ria: elaun YA2026"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "(a) Year end 30 June",
+        "Nil"
+       ],
+       "ms": [
+        "(a) Akhir tahun 30 Jun",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "(b) Year end 30 November\n(8,000 − 5,984)",
+        "2,016"
+       ],
+       "ms": [
+        "(b) Akhir tahun 30 November\n(8,000 − 5,984)",
+        "2,016"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The sale is within 5 years, so a charge arises on the 3 units sold; the RM40,000 price is ignored.",
+     "ms": "Jualan dalam 5 tahun, jadi caj timbul atas 3 unit dijual; harga RM40,000 diabaikan."
+    },
+    {
+     "k": "note",
+     "en": "(iv)(a) BP 1.7.2025–30.6.2026 ends before the 30.9.2026 purchase. The purchase falls in its YA2027, a different YA from HSB’s YA2026, so under PR 1/2016 para 7.2 the 92-day balance (2,016) is disregarded. (b) BP 1.12.2025–30.11.2026 is YA2026, the same as HSB, so Rose takes the rest of the year.",
+     "ms": "(iv)(a) TP 1.7.2025–30.6.2026 tamat sebelum belian 30.9.2026. Belian jatuh dalam YA2027 mereka, YA berbeza daripada YA2026 HSB, jadi di bawah PR 1/2016 para 7.2 baki 92 hari (2,016) diabaikan. (b) TP 1.12.2025–30.11.2026 ialah YA2026, sama seperti HSB, jadi Rose mengambil baki tahun itu."
     },
     {
      "k": "note",
@@ -2723,9 +5569,601 @@
      ]
     },
     {
-     "k": "calc",
-     "en": "Charge on the office, YA2025: 12,000 + 12,000 + 4,964.38 = 28,964.38\nCharge on the plantation, YA2026: clearing 200,000 + planting 350,000 + quarters (17,000 + 17,000 + 4,191.78 = 38,191.78) = 588,191.78\n(The sale prices are ignored; all sales are within 5 years.)\n\n(1) With the election: each item is spread over the YAs in which allowances were given\nOffice 28,964.38 / 3 YAs (2023–2025) = 9,654.79 in YA2023, YA2024, YA2025\nClearing 100,000 in YA2022 and YA2023\nPlanting 175,000 in YA2023 and YA2024\nQuarters 38,191.78 / 3 YAs (2024–2026) = 12,730.59 in YA2024, YA2025, YA2026\n\n(2) No election: YA2025 charge 28,964.38; YA2026 charge 588,191.78\n\nStar Farm (year end 31 January): the office bought 30.4.2025 falls in its BP 1.2.2025–31.1.2026 (YA2026), a different YA from Dusun’s YA2025, so the balance is disregarded: nil up to YA2026. The plantation bought 28.2.2026 falls in its YA2027, beyond the question.",
-     "ms": "Caj atas pejabat, YA2025: 12,000 + 12,000 + 4,964.38 = 28,964.38\nCaj atas ladang, YA2026: pembersihan 200,000 + penanaman 350,000 + kuarters (17,000 + 17,000 + 4,191.78 = 38,191.78) = 588,191.78\n(Harga jualan diabaikan; semua jualan dalam 5 tahun.)\n\n(1) Dengan pilihan: setiap item disebar atas YA yang elaun diberi\nPejabat 28,964.38 / 3 YA (2023–2025) = 9,654.79 dalam YA2023, YA2024, YA2025\nPembersihan 100,000 dalam YA2022 dan YA2023\nPenanaman 175,000 dalam YA2023 dan YA2024\nKuarters 38,191.78 / 3 YA (2024–2026) = 12,730.59 dalam YA2024, YA2025, YA2026\n\n(2) Tanpa pilihan: caj YA2025 28,964.38; caj YA2026 588,191.78\n\nStar Farm (akhir tahun 31 Januari): pejabat dibeli 30.4.2025 jatuh dalam TP 1.2.2025–31.1.2026 (YA2026), YA berbeza daripada YA2025 Dusun, jadi baki diabaikan: tiada hingga YA2026. Ladang dibeli 28.2.2026 jatuh dalam YA2027, di luar soalan."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Clearing 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pembersihan 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Office 10%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pejabat 10%",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Planting 50%",
+          "",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Penanaman 50%",
+          "",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Quarters 20%",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kuarters 20%",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Dusun Baik: allowances by YA",
+        "ms": "Dusun Baik: elaun mengikut YA"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2022",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Clearing, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          "",
+          ""
+         ],
+         "ms": [
+          "Pembersihan, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Office, over 3 YAs",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pejabat, atas 3 YA",
+          "",
+          "XX",
+          "XX",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Planting, over 2 YAs",
+          "",
+          "XX",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Penanaman, atas 2 YA",
+          "",
+          "XX",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Quarters, over 3 YAs",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kuarters, atas 3 YA",
+          "",
+          "",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total charge",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah caj",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(1) Charge with the election",
+        "ms": "(1) Caj dengan pilihan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Office",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Pejabat",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Clearing, planting and quarters",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pembersihan, penanaman dan kuarters",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(2) Charge with no election",
+        "ms": "(2) Caj tanpa pilihan"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Dusun Baik: allowances by YA",
+      "ms": "Dusun Baik: elaun mengikut YA"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Clearing 50%",
+        "100,000\n(200,000 × 50%)",
+        "100,000\n(200,000 × 50%)",
+        "",
+        "",
+        "",
+        "200,000\n(100,000 + 100,000)"
+       ],
+       "ms": [
+        "Pembersihan 50%",
+        "100,000\n(200,000 × 50%)",
+        "100,000\n(200,000 × 50%)",
+        "",
+        "",
+        "",
+        "200,000\n(100,000 + 100,000)"
+       ]
+      },
+      {
+       "en": [
+        "Office 10%",
+        "",
+        "12,000\n(120,000 × 10%)",
+        "12,000\n(120,000 × 10%)",
+        "4,964.38\n(12,000 × 151/365)",
+        "",
+        "28,964.38\n(12,000 + 12,000 + 4,964.38)"
+       ],
+       "ms": [
+        "Pejabat 10%",
+        "",
+        "12,000\n(120,000 × 10%)",
+        "12,000\n(120,000 × 10%)",
+        "4,964.38\n(12,000 × 151/365)",
+        "",
+        "28,964.38\n(12,000 + 12,000 + 4,964.38)"
+       ]
+      },
+      {
+       "en": [
+        "Planting 50%",
+        "",
+        "175,000\n(350,000 × 50%)",
+        "175,000\n(350,000 × 50%)",
+        "",
+        "",
+        "350,000\n(175,000 + 175,000)"
+       ],
+       "ms": [
+        "Penanaman 50%",
+        "",
+        "175,000\n(350,000 × 50%)",
+        "175,000\n(350,000 × 50%)",
+        "",
+        "",
+        "350,000\n(175,000 + 175,000)"
+       ]
+      },
+      {
+       "en": [
+        "Quarters 20%",
+        "",
+        "",
+        "17,000\n(85,000 × 20%)",
+        "17,000\n(85,000 × 20%)",
+        "4,191.78\n(17,000 × 90/365)",
+        "38,191.78\n(17,000 + 17,000 + 4,191.78)"
+       ],
+       "ms": [
+        "Kuarters 20%",
+        "",
+        "",
+        "17,000\n(85,000 × 20%)",
+        "17,000\n(85,000 × 20%)",
+        "4,191.78\n(17,000 × 90/365)",
+        "38,191.78\n(17,000 + 17,000 + 4,191.78)"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance",
+        "100,000",
+        "287,000\n(100,000 + 12,000 + 175,000)",
+        "204,000\n(12,000 + 175,000 + 17,000)",
+        "21,964.38\n(4,964.38 + 17,000)",
+        "4,191.78",
+        "617,156.16\n(200,000 + 28,964.38 + 350,000 + 38,191.78)"
+       ],
+       "ms": [
+        "Jumlah elaun",
+        "100,000",
+        "287,000\n(100,000 + 12,000 + 175,000)",
+        "204,000\n(12,000 + 175,000 + 17,000)",
+        "21,964.38\n(4,964.38 + 17,000)",
+        "4,191.78",
+        "617,156.16\n(200,000 + 28,964.38 + 350,000 + 38,191.78)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(1) Charge with the election",
+      "ms": "(1) Caj dengan pilihan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2022",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Clearing, over 2 YAs",
+        "100,000\n(200,000 ÷ 2)",
+        "100,000\n(200,000 ÷ 2)",
+        "",
+        "",
+        ""
+       ],
+       "ms": [
+        "Pembersihan, atas 2 YA",
+        "100,000\n(200,000 ÷ 2)",
+        "100,000\n(200,000 ÷ 2)",
+        "",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Office, over 3 YAs",
+        "",
+        "9,654.79\n(28,964.38 ÷ 3)",
+        "9,654.79\n(28,964.38 ÷ 3)",
+        "9,654.79\n(28,964.38 ÷ 3)",
+        ""
+       ],
+       "ms": [
+        "Pejabat, atas 3 YA",
+        "",
+        "9,654.79\n(28,964.38 ÷ 3)",
+        "9,654.79\n(28,964.38 ÷ 3)",
+        "9,654.79\n(28,964.38 ÷ 3)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Planting, over 2 YAs",
+        "",
+        "175,000\n(350,000 ÷ 2)",
+        "175,000\n(350,000 ÷ 2)",
+        "",
+        ""
+       ],
+       "ms": [
+        "Penanaman, atas 2 YA",
+        "",
+        "175,000\n(350,000 ÷ 2)",
+        "175,000\n(350,000 ÷ 2)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Quarters, over 3 YAs",
+        "",
+        "",
+        "12,730.59\n(38,191.78 ÷ 3)",
+        "12,730.59\n(38,191.78 ÷ 3)",
+        "12,730.59\n(38,191.78 ÷ 3)"
+       ],
+       "ms": [
+        "Kuarters, atas 3 YA",
+        "",
+        "",
+        "12,730.59\n(38,191.78 ÷ 3)",
+        "12,730.59\n(38,191.78 ÷ 3)",
+        "12,730.59\n(38,191.78 ÷ 3)"
+       ]
+      },
+      {
+       "en": [
+        "Total charge",
+        "100,000",
+        "284,654.79\n(100,000 + 9,654.79 + 175,000)",
+        "197,385.38\n(9,654.79 + 175,000 + 12,730.59)",
+        "22,385.38\n(9,654.79 + 12,730.59)",
+        "12,730.59"
+       ],
+       "ms": [
+        "Jumlah caj",
+        "100,000",
+        "284,654.79\n(100,000 + 9,654.79 + 175,000)",
+        "197,385.38\n(9,654.79 + 175,000 + 12,730.59)",
+        "22,385.38\n(9,654.79 + 12,730.59)",
+        "12,730.59"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(2) Charge with no election",
+      "ms": "(2) Caj tanpa pilihan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Office",
+        "28,964.38\n(12,000 + 12,000 + 4,964.38)",
+        ""
+       ],
+       "ms": [
+        "Pejabat",
+        "28,964.38\n(12,000 + 12,000 + 4,964.38)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Clearing, planting and quarters",
+        "",
+        "588,191.78\n(200,000 + 350,000 + 38,191.78)"
+       ],
+       "ms": [
+        "Pembersihan, penanaman dan kuarters",
+        "",
+        "588,191.78\n(200,000 + 350,000 + 38,191.78)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "The sale prices are ignored; all sales are within 5 years.",
+     "ms": "Harga jualan diabaikan; semua jualan dalam 5 tahun."
+    },
+    {
+     "k": "note",
+     "en": "Star Farm (year end 31 January): the office bought 30.4.2025 falls in its BP 1.2.2025–31.1.2026 (YA2026), a different YA from Dusun’s YA2025, so the balance is disregarded: nil up to YA2026. The plantation bought 28.2.2026 falls in its YA2027, beyond the question.",
+     "ms": "Star Farm (akhir tahun 31 Januari): pejabat dibeli 30.4.2025 jatuh dalam TP 1.2.2025–31.1.2026 (YA2026), YA berbeza daripada YA2025 Dusun, jadi baki diabaikan: tiada hingga YA2026. Ladang dibeli 28.2.2026 jatuh dalam YA2027, di luar soalan."
     },
     {
      "k": "note",
@@ -2911,9 +6349,370 @@
      "ms": "Perbelanjaan dalam tahun berakhir 30.9.2024 (YA2024). Dijual 31.7.2026 dalam YA2026 (1.10.2025–30.9.2026): hari 1.10.2025–31.7.2026 = 304. Lembaran tidak memasukkan penanaman; anak benih layak sebagai penanaman baharu, jadi saya masukkan."
     },
     {
-     "k": "calc",
-     "en": "Land clearing 100,000 (50%): 50,000 in YA2024 and YA2025\nPlanting 240,000 (50%): 120,000 in YA2024 and YA2025\nWarehouse 60,000 (10%): 6,000 in YA2024 and YA2025; YA2026 304/365 × 6,000 = 4,997.26\n\nCharge (within 5 years; price 650,000 ignored): 100,000 + 240,000 + (6,000 + 6,000 + 4,997.26 = 16,997.26) = RM356,997.26\nWith the election: clearing 50,000 and planting 120,000 in each of YA2024 and YA2025; warehouse 16,997.26 / 3 YAs = 5,665.75 in YA2024, YA2025, YA2026\nYA2024 and YA2025: charge 175,665.75 each; YA2026: charge 5,665.75, allowance 4,997.26",
-     "ms": "Pembersihan tanah 100,000 (50%): 50,000 dalam YA2024 dan YA2025\nPenanaman 240,000 (50%): 120,000 dalam YA2024 dan YA2025\nGudang 60,000 (10%): 6,000 dalam YA2024 dan YA2025; YA2026 304/365 × 6,000 = 4,997.26\n\nCaj (dalam 5 tahun; harga 650,000 diabaikan): 100,000 + 240,000 + (6,000 + 6,000 + 4,997.26 = 16,997.26) = RM356,997.26\nDengan pilihan: pembersihan 50,000 dan penanaman 120,000 dalam setiap YA2024 dan YA2025; gudang 16,997.26 / 3 YA = 5,665.75 dalam YA2024, YA2025, YA2026\nYA2024 dan YA2025: caj 175,665.75 setiap satu; YA2026: caj 5,665.75, elaun 4,997.26"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Land clearing 50%",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pembersihan tanah 50%",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "New planting 50%",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Penanaman baharu 50%",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Warehouse 10%",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Gudang 10%",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Allowances by YA",
+        "ms": "Elaun mengikut YA"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Land clearing, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Pembersihan tanah, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "New planting, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Penanaman baharu, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Warehouse, over 3 YAs",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Gudang, atas 3 YA",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total charge",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah caj",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Charge with the election",
+        "ms": "Caj dengan pilihan"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Allowances by YA",
+      "ms": "Elaun mengikut YA"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Land clearing 50%",
+        "50,000\n(100,000 × 50%)",
+        "50,000\n(100,000 × 50%)",
+        "",
+        "100,000\n(50,000 + 50,000)"
+       ],
+       "ms": [
+        "Pembersihan tanah 50%",
+        "50,000\n(100,000 × 50%)",
+        "50,000\n(100,000 × 50%)",
+        "",
+        "100,000\n(50,000 + 50,000)"
+       ]
+      },
+      {
+       "en": [
+        "New planting 50%",
+        "120,000\n(240,000 × 50%)",
+        "120,000\n(240,000 × 50%)",
+        "",
+        "240,000\n(120,000 + 120,000)"
+       ],
+       "ms": [
+        "Penanaman baharu 50%",
+        "120,000\n(240,000 × 50%)",
+        "120,000\n(240,000 × 50%)",
+        "",
+        "240,000\n(120,000 + 120,000)"
+       ]
+      },
+      {
+       "en": [
+        "Warehouse 10%",
+        "6,000\n(60,000 × 10%)",
+        "6,000\n(60,000 × 10%)",
+        "4,997.26\n(6,000 × 304/365)",
+        "16,997.26\n(6,000 + 6,000 + 4,997.26)"
+       ],
+       "ms": [
+        "Gudang 10%",
+        "6,000\n(60,000 × 10%)",
+        "6,000\n(60,000 × 10%)",
+        "4,997.26\n(6,000 × 304/365)",
+        "16,997.26\n(6,000 + 6,000 + 4,997.26)"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance",
+        "176,000\n(50,000 + 120,000 + 6,000)",
+        "176,000\n(50,000 + 120,000 + 6,000)",
+        "4,997.26",
+        "356,997.26\n(100,000 + 240,000 + 16,997.26)"
+       ],
+       "ms": [
+        "Jumlah elaun",
+        "176,000\n(50,000 + 120,000 + 6,000)",
+        "176,000\n(50,000 + 120,000 + 6,000)",
+        "4,997.26",
+        "356,997.26\n(100,000 + 240,000 + 16,997.26)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Charge with the election",
+      "ms": "Caj dengan pilihan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Land clearing, over 2 YAs",
+        "50,000\n(100,000 ÷ 2)",
+        "50,000\n(100,000 ÷ 2)",
+        "",
+        "100,000"
+       ],
+       "ms": [
+        "Pembersihan tanah, atas 2 YA",
+        "50,000\n(100,000 ÷ 2)",
+        "50,000\n(100,000 ÷ 2)",
+        "",
+        "100,000"
+       ]
+      },
+      {
+       "en": [
+        "New planting, over 2 YAs",
+        "120,000\n(240,000 ÷ 2)",
+        "120,000\n(240,000 ÷ 2)",
+        "",
+        "240,000"
+       ],
+       "ms": [
+        "Penanaman baharu, atas 2 YA",
+        "120,000\n(240,000 ÷ 2)",
+        "120,000\n(240,000 ÷ 2)",
+        "",
+        "240,000"
+       ]
+      },
+      {
+       "en": [
+        "Warehouse, over 3 YAs",
+        "5,665.75\n(16,997.26 ÷ 3)",
+        "5,665.75\n(16,997.26 ÷ 3)",
+        "5,665.75\n(16,997.26 ÷ 3)",
+        "16,997.26"
+       ],
+       "ms": [
+        "Gudang, atas 3 YA",
+        "5,665.75\n(16,997.26 ÷ 3)",
+        "5,665.75\n(16,997.26 ÷ 3)",
+        "5,665.75\n(16,997.26 ÷ 3)",
+        "16,997.26"
+       ]
+      },
+      {
+       "en": [
+        "Total charge",
+        "175,665.75\n(50,000 + 120,000 + 5,665.75)",
+        "175,665.75\n(50,000 + 120,000 + 5,665.75)",
+        "5,665.75",
+        "356,997.26\n(100,000 + 240,000 + 16,997.26)"
+       ],
+       "ms": [
+        "Jumlah caj",
+        "175,665.75\n(50,000 + 120,000 + 5,665.75)",
+        "175,665.75\n(50,000 + 120,000 + 5,665.75)",
+        "5,665.75",
+        "356,997.26\n(100,000 + 240,000 + 16,997.26)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Sold within 5 years, so the charge equals all allowances given; the price 650,000 is ignored.",
+     "ms": "Dijual dalam 5 tahun, jadi caj sama dengan semua elaun diberi; harga 650,000 diabaikan."
     },
     {
      "k": "note",
@@ -3247,13 +7046,1172 @@
     },
     {
      "k": "p",
-     "en": "No lecturer answer. Year end 31 July. (i) MMB’s factory extension: costs that qualify are architect fees for the extension 10,000, legal fees for approval 20,000, interior design 10,000 and construction 570,000 = 610,000; the land and the architect fees for the land are excluded. The showroom is 15% of the area, above 10%, so only 85% qualifies: 518,500. The two living blocks cost 480,000 together, and I assume 240,000 each; the block for clerical and administrative staff does not qualify (para 42(2)), so 240,000.",
-     "ms": "Tiada jawapan pensyarah. Akhir tahun 31 Julai. (i) Sambungan kilang MMB: kos layak ialah fi arkitek sambungan 10,000, fi guaman kelulusan 20,000, reka bentuk dalaman 10,000 dan pembinaan 570,000 = 610,000; tanah dan fi arkitek tanah dikecualikan. Bilik pameran 15% keluasan, melebihi 10%, jadi hanya 85% layak: 518,500. Dua blok kediaman berharga 480,000 bersama, dan saya andaikan 240,000 setiap satu; blok untuk kakitangan perkeranian dan pentadbiran tidak layak (para 42(2)), jadi 240,000."
+     "en": "No lecturer answer. Year end 31 July. (i) MMB’s factory extension: costs that qualify are architect fees for the extension 10,000, legal fees for approval 20,000, interior design 10,000 and construction 570,000 = 610,000; the land and the architect fees for the land are excluded. The showroom is 15% of the area, above 10%, so only 85% qualifies: 518,500 (610,000 × 85%). The two living blocks cost 480,000 together, and I assume 240,000 each; the block for clerical and administrative staff does not qualify (para 42(2)), so 240,000.",
+     "ms": "Tiada jawapan pensyarah. Akhir tahun 31 Julai. (i) Sambungan kilang MMB: kos layak ialah fi arkitek sambungan 10,000, fi guaman kelulusan 20,000, reka bentuk dalaman 10,000 dan pembinaan 570,000 = 610,000; tanah dan fi arkitek tanah dikecualikan. Bilik pameran 15% keluasan, melebihi 10%, jadi hanya 85% layak: 518,500 (610,000 × 85%). Dua blok kediaman berharga 480,000 bersama, dan saya andaikan 240,000 setiap satu; blok untuk kakitangan perkeranian dan pentadbiran tidak layak (para 42(2)), jadi 240,000."
     },
     {
-     "k": "calc",
-     "en": "MMB IBA (YA2023 = 1.8.2022–31.7.2023)\nExtension: QBE 518,500; IA 51,850; AA 15,555\nQuarters for operators: QBE 240,000; IA 24,000; AA 7,200\nYA2023: 51,850 + 15,555 + 24,000 + 7,200 = 98,605\nYA2024 and YA2025: AA 15,555 + 7,200 = 22,755 each\nYA2026 (1.8.2025–31.7.2026): extended factory sold 2.12.2025 for 1,500,000 − 400,000 land = 1,100,000; no AA that year. Allowances given on the extension = 51,850 + 15,555 × 3 = 98,515, residual 419,985, so the sale price is above the residual and the balancing charge is the allowances given: RM98,515\nThe quarters were not said to be sold: AA 7,200 continues only if still used; if the business has ceased, treat them as disposed and compute a balancing adjustment\n\n(ii)(a) MESB agriculture allowances (YA2023 = 1.8.2022–31.7.2023)\nTerracing 100,000 (50%), roads 155,000 (50%), planting 268,000 (50%): 50,000 + 77,500 + 134,000 = 261,500 in YA2023 and YA2024\nLabour accommodation 200,000 (20%) = 40,000: YA2023–2025; YA2026 sold 16.9.2025: 47/365 × 40,000 = 5,150.68\nWarehouse 80,000 (10%) = 8,000: YA2023–2025; YA2026: 47/365 × 8,000 = 1,030.14\nRoad repair 45,000 (6.7.2025): revenue deduction, nil\nTotal allowances: YA2023 309,500; YA2024 309,500; YA2025 48,000; YA2026 6,180.82\nCharge = all allowances given = 673,180.82. With the election it is divided by the number of YAs for each item (terracing, roads, planting over 2 YAs; accommodation and warehouse over 4 YAs):\nYA2023 and YA2024: 50,000 + 77,500 + 134,000 + 31,287.67 + 6,257.53 = 299,045.20 each\nYA2025 and YA2026: 31,287.67 + 6,257.53 = 37,545.20 each\n\n(ii)(b) RTB (assumed to have a 31 July year end, so the same YA2026 as MESB): accommodation 40,000 − 5,150.68 = 34,849.32; warehouse 8,000 − 1,030.14 = 6,969.86; the 50% items are used up. From YA2027: accommodation 40,000 (last year) and warehouse 8,000 a year to YA2032.\n\n(iii) Without the election: the whole RM673,180.82 is taxed in YA2026 alone.",
-     "ms": "IBA MMB (YA2023 = 1.8.2022–31.7.2023)\nSambungan: QBE 518,500; IA 51,850; AA 15,555\nKuarters pengendali: QBE 240,000; IA 24,000; AA 7,200\nYA2023: 51,850 + 15,555 + 24,000 + 7,200 = 98,605\nYA2024 dan YA2025: AA 15,555 + 7,200 = 22,755 setiap satu\nYA2026 (1.8.2025–31.7.2026): kilang diperluas dijual 2.12.2025 pada 1,500,000 − tanah 400,000 = 1,100,000; tiada AA tahun itu. Elaun diberi atas sambungan = 51,850 + 15,555 × 3 = 98,515, baki 419,985, jadi harga jualan melebihi baki dan caj imbangan ialah elaun diberi: RM98,515\nKuarters tidak dinyatakan dijual: AA 7,200 berterusan hanya jika masih digunakan; jika perniagaan telah berhenti, anggap dilupuskan dan kira pelarasan imbangan\n\n(ii)(a) Elaun pertanian MESB (YA2023 = 1.8.2022–31.7.2023)\nTeres 100,000 (50%), jalan 155,000 (50%), penanaman 268,000 (50%): 50,000 + 77,500 + 134,000 = 261,500 dalam YA2023 dan YA2024\nPenginapan buruh 200,000 (20%) = 40,000: YA2023–2025; YA2026 dijual 16.9.2025: 47/365 × 40,000 = 5,150.68\nGudang 80,000 (10%) = 8,000: YA2023–2025; YA2026: 47/365 × 8,000 = 1,030.14\nPembaikan jalan 45,000 (6.7.2025): potongan hasil, tiada\nJumlah elaun: YA2023 309,500; YA2024 309,500; YA2025 48,000; YA2026 6,180.82\nCaj = semua elaun diberi = 673,180.82. Dengan pilihan ia dibahagi dengan bilangan YA bagi setiap item (teres, jalan, penanaman atas 2 YA; penginapan dan gudang atas 4 YA):\nYA2023 dan YA2024: 50,000 + 77,500 + 134,000 + 31,287.67 + 6,257.53 = 299,045.20 setiap satu\nYA2025 dan YA2026: 31,287.67 + 6,257.53 = 37,545.20 setiap satu\n\n(ii)(b) RTB (andaian akhir tahun 31 Julai, jadi YA2026 sama dengan MESB): penginapan 40,000 − 5,150.68 = 34,849.32; gudang 8,000 − 1,030.14 = 6,969.86; item 50% sudah habis. Dari YA2027: penginapan 40,000 (tahun terakhir) dan gudang 8,000 setahun hingga YA2032.\n\n(iii) Tanpa pilihan: seluruh RM673,180.82 dicukai dalam YA2026 sahaja."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "Extension (RM)",
+         "Quarters (RM)"
+        ],
+        "ms": [
+         "Butiran",
+         "Sambungan (RM)",
+         "Kuarters (RM)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Architect fees, extension",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Fi arkitek, sambungan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Legal fees, approval",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Fi guaman, kelulusan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Interior design",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Reka bentuk dalaman",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Construction",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pembinaan",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total cost",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah kos",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: showroom 15%",
+          "(XX)",
+          ""
+         ],
+         "ms": [
+          "Tolak: bilik pameran 15%",
+          "(XX)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "QBE",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "QBE",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(i) MMB: QBE",
+        "ms": "(i) MMB: QBE"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Extension: IA 10%",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Sambungan: IA 10%",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Extension: AA 3%",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Sambungan: AA 3%",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Quarters: IA 10%",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Kuarters: IA 10%",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Quarters: AA 3%",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Kuarters: AA 3%",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total IBA",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah IBA",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(i) MMB: industrial building allowance",
+        "ms": "(i) MMB: elaun bangunan industri"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Disposal value, without land",
+          "XX"
+         ],
+         "ms": [
+          "Nilai pelupusan, tanpa tanah",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: RE",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: RE",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Excess over RE",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan atas RE",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Allowances given",
+          "XX"
+         ],
+         "ms": [
+          "Elaun diberi",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Balancing charge",
+          "XX"
+         ],
+         "ms": [
+          "Caj imbangan",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(i) MMB: balancing charge on the extension, YA2026",
+        "ms": "(i) MMB: caj imbangan atas sambungan, YA2026"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Total"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Terracing 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Teres 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Roads 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jalan 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Planting 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Penanaman 50%",
+          "XX",
+          "XX",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Labour accommodation 20%",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Penginapan buruh 20%",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Warehouse 10%",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Gudang 10%",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(ii)(a) MESB: agriculture allowance",
+        "ms": "(ii)(a) MESB: elaun pertanian"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ],
+        "ms": [
+         "Butiran",
+         "YA2023",
+         "YA2024",
+         "YA2025",
+         "YA2026"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Terracing, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Teres, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Roads, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Jalan, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Planting, over 2 YAs",
+          "XX",
+          "XX",
+          "",
+          ""
+         ],
+         "ms": [
+          "Penanaman, atas 2 YA",
+          "XX",
+          "XX",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Accommodation, over 4 YAs",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Penginapan, atas 4 YA",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Warehouse, over 4 YAs",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Gudang, atas 4 YA",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total charge",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah caj",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(ii)(a) MESB: charge with the election",
+        "ms": "(ii)(a) MESB: caj dengan pilihan"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Labour accommodation",
+          "XX"
+         ],
+         "ms": [
+          "Penginapan buruh",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Warehouse",
+          "XX"
+         ],
+         "ms": [
+          "Gudang",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total allowance",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah elaun",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(ii)(b) RTB (the buyer): allowance YA2026",
+        "ms": "(ii)(b) RTB (pembeli): elaun YA2026"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(i) MMB: QBE",
+      "ms": "(i) MMB: QBE"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "Extension (RM)",
+       "Quarters (RM)"
+      ],
+      "ms": [
+       "Butiran",
+       "Sambungan (RM)",
+       "Kuarters (RM)"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Architect fees, extension",
+        "10,000",
+        ""
+       ],
+       "ms": [
+        "Fi arkitek, sambungan",
+        "10,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Legal fees, approval",
+        "20,000",
+        ""
+       ],
+       "ms": [
+        "Fi guaman, kelulusan",
+        "20,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Interior design",
+        "10,000",
+        ""
+       ],
+       "ms": [
+        "Reka bentuk dalaman",
+        "10,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Construction",
+        "570,000",
+        "240,000\n(480,000 ÷ 2)"
+       ],
+       "ms": [
+        "Pembinaan",
+        "570,000",
+        "240,000\n(480,000 ÷ 2)"
+       ]
+      },
+      {
+       "en": [
+        "Total cost",
+        "610,000\n(10,000 + 20,000 + 10,000 + 570,000)",
+        "240,000"
+       ],
+       "ms": [
+        "Jumlah kos",
+        "610,000\n(10,000 + 20,000 + 10,000 + 570,000)",
+        "240,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: showroom 15%",
+        "(91,500)\n(610,000 × 15%)",
+        ""
+       ],
+       "ms": [
+        "Tolak: bilik pameran 15%",
+        "(91,500)\n(610,000 × 15%)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "QBE",
+        "518,500\n(610,000 − 91,500)",
+        "240,000"
+       ],
+       "ms": [
+        "QBE",
+        "518,500\n(610,000 − 91,500)",
+        "240,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(i) MMB: industrial building allowance",
+      "ms": "(i) MMB: elaun bangunan industri"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Extension: IA 10%",
+        "51,850\n(518,500 × 10%)",
+        "",
+        ""
+       ],
+       "ms": [
+        "Sambungan: IA 10%",
+        "51,850\n(518,500 × 10%)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Extension: AA 3%",
+        "15,555\n(518,500 × 3%)",
+        "15,555\n(518,500 × 3%)",
+        "15,555\n(518,500 × 3%)"
+       ],
+       "ms": [
+        "Sambungan: AA 3%",
+        "15,555\n(518,500 × 3%)",
+        "15,555\n(518,500 × 3%)",
+        "15,555\n(518,500 × 3%)"
+       ]
+      },
+      {
+       "en": [
+        "Quarters: IA 10%",
+        "24,000\n(240,000 × 10%)",
+        "",
+        ""
+       ],
+       "ms": [
+        "Kuarters: IA 10%",
+        "24,000\n(240,000 × 10%)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Quarters: AA 3%",
+        "7,200\n(240,000 × 3%)",
+        "7,200\n(240,000 × 3%)",
+        "7,200\n(240,000 × 3%)"
+       ],
+       "ms": [
+        "Kuarters: AA 3%",
+        "7,200\n(240,000 × 3%)",
+        "7,200\n(240,000 × 3%)",
+        "7,200\n(240,000 × 3%)"
+       ]
+      },
+      {
+       "en": [
+        "Total IBA",
+        "98,605\n(51,850 + 15,555 + 24,000 + 7,200)",
+        "22,755\n(15,555 + 7,200)",
+        "22,755\n(15,555 + 7,200)"
+       ],
+       "ms": [
+        "Jumlah IBA",
+        "98,605\n(51,850 + 15,555 + 24,000 + 7,200)",
+        "22,755\n(15,555 + 7,200)",
+        "22,755\n(15,555 + 7,200)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(i) MMB: balancing charge on the extension, YA2026",
+      "ms": "(i) MMB: caj imbangan atas sambungan, YA2026"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Disposal value, without land\n(1,500,000 − 400,000)",
+        "1,100,000"
+       ],
+       "ms": [
+        "Nilai pelupusan, tanpa tanah\n(1,500,000 − 400,000)",
+        "1,100,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: RE\n(518,500 − 98,515)",
+        "(419,985)"
+       ],
+       "ms": [
+        "Tolak: RE\n(518,500 − 98,515)",
+        "(419,985)"
+       ]
+      },
+      {
+       "en": [
+        "Excess over RE\n(1,100,000 − 419,985)",
+        "680,015"
+       ],
+       "ms": [
+        "Lebihan atas RE\n(1,100,000 − 419,985)",
+        "680,015"
+       ]
+      },
+      {
+       "en": [
+        "Allowances given\n(51,850 + 15,555 × 3)",
+        "98,515"
+       ],
+       "ms": [
+        "Elaun diberi\n(51,850 + 15,555 × 3)",
+        "98,515"
+       ]
+      },
+      {
+       "en": [
+        "Balancing charge\n(lower of 680,015 and 98,515)",
+        "98,515"
+       ],
+       "ms": [
+        "Caj imbangan\n(mana lebih rendah: 680,015 atau 98,515)",
+        "98,515"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(ii)(a) MESB: agriculture allowance",
+      "ms": "(ii)(a) MESB: elaun pertanian"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Total"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Terracing 50%",
+        "50,000\n(100,000 × 50%)",
+        "50,000\n(100,000 × 50%)",
+        "",
+        "",
+        "100,000\n(50,000 + 50,000)"
+       ],
+       "ms": [
+        "Teres 50%",
+        "50,000\n(100,000 × 50%)",
+        "50,000\n(100,000 × 50%)",
+        "",
+        "",
+        "100,000\n(50,000 + 50,000)"
+       ]
+      },
+      {
+       "en": [
+        "Roads 50%",
+        "77,500\n(155,000 × 50%)",
+        "77,500\n(155,000 × 50%)",
+        "",
+        "",
+        "155,000\n(77,500 + 77,500)"
+       ],
+       "ms": [
+        "Jalan 50%",
+        "77,500\n(155,000 × 50%)",
+        "77,500\n(155,000 × 50%)",
+        "",
+        "",
+        "155,000\n(77,500 + 77,500)"
+       ]
+      },
+      {
+       "en": [
+        "Planting 50%",
+        "134,000\n(268,000 × 50%)",
+        "134,000\n(268,000 × 50%)",
+        "",
+        "",
+        "268,000\n(134,000 + 134,000)"
+       ],
+       "ms": [
+        "Penanaman 50%",
+        "134,000\n(268,000 × 50%)",
+        "134,000\n(268,000 × 50%)",
+        "",
+        "",
+        "268,000\n(134,000 + 134,000)"
+       ]
+      },
+      {
+       "en": [
+        "Labour accommodation 20%",
+        "40,000\n(200,000 × 20%)",
+        "40,000\n(200,000 × 20%)",
+        "40,000\n(200,000 × 20%)",
+        "5,150.68\n(40,000 × 47/365)",
+        "125,150.68\n(40,000 × 3 + 5,150.68)"
+       ],
+       "ms": [
+        "Penginapan buruh 20%",
+        "40,000\n(200,000 × 20%)",
+        "40,000\n(200,000 × 20%)",
+        "40,000\n(200,000 × 20%)",
+        "5,150.68\n(40,000 × 47/365)",
+        "125,150.68\n(40,000 × 3 + 5,150.68)"
+       ]
+      },
+      {
+       "en": [
+        "Warehouse 10%",
+        "8,000\n(80,000 × 10%)",
+        "8,000\n(80,000 × 10%)",
+        "8,000\n(80,000 × 10%)",
+        "1,030.14\n(8,000 × 47/365)",
+        "25,030.14\n(8,000 × 3 + 1,030.14)"
+       ],
+       "ms": [
+        "Gudang 10%",
+        "8,000\n(80,000 × 10%)",
+        "8,000\n(80,000 × 10%)",
+        "8,000\n(80,000 × 10%)",
+        "1,030.14\n(8,000 × 47/365)",
+        "25,030.14\n(8,000 × 3 + 1,030.14)"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance",
+        "309,500\n(50,000 + 77,500 + 134,000 + 40,000 + 8,000)",
+        "309,500\n(50,000 + 77,500 + 134,000 + 40,000 + 8,000)",
+        "48,000\n(40,000 + 8,000)",
+        "6,180.82\n(5,150.68 + 1,030.14)",
+        "673,180.82\n(309,500 + 309,500 + 48,000 + 6,180.82)"
+       ],
+       "ms": [
+        "Jumlah elaun",
+        "309,500\n(50,000 + 77,500 + 134,000 + 40,000 + 8,000)",
+        "309,500\n(50,000 + 77,500 + 134,000 + 40,000 + 8,000)",
+        "48,000\n(40,000 + 8,000)",
+        "6,180.82\n(5,150.68 + 1,030.14)",
+        "673,180.82\n(309,500 + 309,500 + 48,000 + 6,180.82)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(ii)(a) MESB: charge with the election",
+      "ms": "(ii)(a) MESB: caj dengan pilihan"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ],
+      "ms": [
+       "Butiran",
+       "YA2023",
+       "YA2024",
+       "YA2025",
+       "YA2026"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Terracing, over 2 YAs",
+        "50,000\n(100,000 ÷ 2)",
+        "50,000\n(100,000 ÷ 2)",
+        "",
+        ""
+       ],
+       "ms": [
+        "Teres, atas 2 YA",
+        "50,000\n(100,000 ÷ 2)",
+        "50,000\n(100,000 ÷ 2)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Roads, over 2 YAs",
+        "77,500\n(155,000 ÷ 2)",
+        "77,500\n(155,000 ÷ 2)",
+        "",
+        ""
+       ],
+       "ms": [
+        "Jalan, atas 2 YA",
+        "77,500\n(155,000 ÷ 2)",
+        "77,500\n(155,000 ÷ 2)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Planting, over 2 YAs",
+        "134,000\n(268,000 ÷ 2)",
+        "134,000\n(268,000 ÷ 2)",
+        "",
+        ""
+       ],
+       "ms": [
+        "Penanaman, atas 2 YA",
+        "134,000\n(268,000 ÷ 2)",
+        "134,000\n(268,000 ÷ 2)",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Accommodation, over 4 YAs",
+        "31,287.67\n(125,150.68 ÷ 4)",
+        "31,287.67\n(125,150.68 ÷ 4)",
+        "31,287.67\n(125,150.68 ÷ 4)",
+        "31,287.67\n(125,150.68 ÷ 4)"
+       ],
+       "ms": [
+        "Penginapan, atas 4 YA",
+        "31,287.67\n(125,150.68 ÷ 4)",
+        "31,287.67\n(125,150.68 ÷ 4)",
+        "31,287.67\n(125,150.68 ÷ 4)",
+        "31,287.67\n(125,150.68 ÷ 4)"
+       ]
+      },
+      {
+       "en": [
+        "Warehouse, over 4 YAs",
+        "6,257.53\n(25,030.14 ÷ 4)",
+        "6,257.53\n(25,030.14 ÷ 4)",
+        "6,257.53\n(25,030.14 ÷ 4)",
+        "6,257.53\n(25,030.14 ÷ 4)"
+       ],
+       "ms": [
+        "Gudang, atas 4 YA",
+        "6,257.53\n(25,030.14 ÷ 4)",
+        "6,257.53\n(25,030.14 ÷ 4)",
+        "6,257.53\n(25,030.14 ÷ 4)",
+        "6,257.53\n(25,030.14 ÷ 4)"
+       ]
+      },
+      {
+       "en": [
+        "Total charge",
+        "299,045.20\n(50,000 + 77,500 + 134,000 + 31,287.67 + 6,257.53)",
+        "299,045.20\n(50,000 + 77,500 + 134,000 + 31,287.67 + 6,257.53)",
+        "37,545.20\n(31,287.67 + 6,257.53)",
+        "37,545.20\n(31,287.67 + 6,257.53)"
+       ],
+       "ms": [
+        "Jumlah caj",
+        "299,045.20\n(50,000 + 77,500 + 134,000 + 31,287.67 + 6,257.53)",
+        "299,045.20\n(50,000 + 77,500 + 134,000 + 31,287.67 + 6,257.53)",
+        "37,545.20\n(31,287.67 + 6,257.53)",
+        "37,545.20\n(31,287.67 + 6,257.53)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "(ii)(b) RTB (the buyer): allowance YA2026",
+      "ms": "(ii)(b) RTB (pembeli): elaun YA2026"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Labour accommodation\n(40,000 − 5,150.68)",
+        "34,849.32"
+       ],
+       "ms": [
+        "Penginapan buruh\n(40,000 − 5,150.68)",
+        "34,849.32"
+       ]
+      },
+      {
+       "en": [
+        "Warehouse\n(8,000 − 1,030.14)",
+        "6,969.86"
+       ],
+       "ms": [
+        "Gudang\n(8,000 − 1,030.14)",
+        "6,969.86"
+       ]
+      },
+      {
+       "en": [
+        "Total allowance\n(34,849.32 + 6,969.86)",
+        "41,819.18"
+       ],
+       "ms": [
+        "Jumlah elaun\n(34,849.32 + 6,969.86)",
+        "41,819.18"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "YA2023 = 1.8.2022–31.7.2023. The extended factory was sold 2.12.2025 (YA2026), so no AA that year. The quarters were not said to be sold: AA 7,200 continues only if still used; if the business has ceased, treat them as disposed and compute a balancing adjustment.",
+     "ms": "YA2023 = 1.8.2022–31.7.2023. Kilang diperluas dijual 2.12.2025 (YA2026), jadi tiada AA tahun itu. Kuarters tidak dinyatakan dijual: AA 7,200 berterusan hanya jika masih digunakan; jika perniagaan telah berhenti, anggap dilupuskan dan kira pelarasan imbangan."
+    },
+    {
+     "k": "note",
+     "en": "MESB sold on 16.9.2025 (YA2026). Road repair 45,000 (6.7.2025) is a revenue deduction, not an allowance. (iii) Without the election, the whole RM673,180.82 is taxed in YA2026 alone.",
+     "ms": "MESB menjual pada 16.9.2025 (YA2026). Pembaikan jalan 45,000 (6.7.2025) ialah potongan hasil, bukan elaun. (iii) Tanpa pilihan, seluruh RM673,180.82 dicukai dalam YA2026 sahaja."
+    },
+    {
+     "k": "note",
+     "en": "RTB is assumed to have a 31 July year end, so the same YA2026 as MESB; the 50% items are used up. From YA2027: accommodation 40,000 (last year) and warehouse 8,000 a year to YA2032.",
+     "ms": "RTB diandaikan akhir tahun 31 Julai, jadi YA2026 sama dengan MESB; item 50% sudah habis. Dari YA2027: penginapan 40,000 (tahun terakhir) dan gudang 8,000 setahun hingga YA2032."
     },
     {
      "k": "note",
@@ -3379,13 +8337,13 @@
      "steps": {
       "en": [
        "12,000 a year; YA2026 = 90/365 × 12,000 = 2,958.90",
-       "Charge = 26,958.90",
+       "Charge = 26,958.90 (12,000 + 12,000 + 2,958.90)",
        "(i) ÷ 3 = 8,986.30 a year; (ii) all in YA2026",
        "Buyer: 9,041.10, then 12,000"
       ],
       "ms": [
        "12,000 setahun; YA2026 = 90/365 × 12,000 = 2,958.90",
-       "Caj = 26,958.90",
+       "Caj = 26,958.90 (12,000 + 12,000 + 2,958.90)",
        "(i) ÷ 3 = 8,986.30 setahun; (ii) semua dalam YA2026",
        "Pembeli: 9,041.10, kemudian 12,000"
       ]
@@ -3409,14 +8367,232 @@
      "ms": "Pejabat estet ialah bangunan ladang: 10% × 120,000 = RM12,000 setahun, bermula YA2024 (digunakan dalam tempoh asas, akhir tahun 31 Disember). Ia dijual pada 31.3.2026, dalam 5 tahun daripada perbelanjaan, maka caj timbul ke atas Choco sama dengan semua elaun diberi; harga RM88,000 diabaikan. Elaun YA2026 dibahagi masa hingga tarikh pelupusan, termasuk hari pelupusan: 1 Jan hingga 31 Mac 2026 = 90 hari, jadi 90/365 × 12,000 = RM2,958.90."
     },
     {
-     "k": "calc",
-     "en": "Charge = 12,000 + 12,000 + 2,958.90 = RM26,958.90\nWith the para 27 election: 26,958.90 ÷ 3 YAs (2024, 2025, 2026) = RM8,986.30 in each year",
-     "ms": "Caj = 12,000 + 12,000 + 2,958.90 = RM26,958.90\nDengan pilihan para 27: 26,958.90 ÷ 3 YA (2024, 2025, 2026) = RM8,986.30 setiap tahun"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "YA2024: allowance 10%",
+          "XX"
+         ],
+         "ms": [
+          "YA2024: elaun 10%",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2025: allowance 10%",
+          "XX"
+         ],
+         "ms": [
+          "YA2025: elaun 10%",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "YA2026: allowance to 31.3.2026",
+          "XX"
+         ],
+         "ms": [
+          "YA2026: elaun hingga 31.3.2026",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Agriculture charge",
+          "XX"
+         ],
+         "ms": [
+          "Caj pertanian",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "With the para 27 election, each of 3 YAs",
+          "XX"
+         ],
+         "ms": [
+          "Dengan pilihan para 27, setiap satu 3 YA",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Agriculture charge",
+        "ms": "Caj pertanian"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Agriculture charge",
+      "ms": "Caj pertanian"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "YA2024: allowance 10%\n(120,000 × 10%)",
+        "12,000"
+       ],
+       "ms": [
+        "YA2024: elaun 10%\n(120,000 × 10%)",
+        "12,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2025: allowance 10%\n(120,000 × 10%)",
+        "12,000"
+       ],
+       "ms": [
+        "YA2025: elaun 10%\n(120,000 × 10%)",
+        "12,000"
+       ]
+      },
+      {
+       "en": [
+        "YA2026: allowance to 31.3.2026\n(12,000 × 90/365)",
+        "2,958.90"
+       ],
+       "ms": [
+        "YA2026: elaun hingga 31.3.2026\n(12,000 × 90/365)",
+        "2,958.90"
+       ]
+      },
+      {
+       "en": [
+        "Agriculture charge\n(12,000 + 12,000 + 2,958.90)",
+        "26,958.90"
+       ],
+       "ms": [
+        "Caj pertanian\n(12,000 + 12,000 + 2,958.90)",
+        "26,958.90"
+       ]
+      },
+      {
+       "en": [
+        "With the para 27 election, each of 3 YAs\n(26,958.90 ÷ 3)",
+        "8,986.30"
+       ],
+       "ms": [
+        "Dengan pilihan para 27, setiap satu 3 YA\n(26,958.90 ÷ 3)",
+        "8,986.30"
+       ]
+      }
+     ]
     },
     {
      "k": "h",
      "en": "(i) With the para 27 election: Choco Farm",
      "ms": "(i) Dengan pilihan para 27: Choco Farm"
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "YA",
+         "Allowance",
+         "Charge (spread)",
+         "Net"
+        ],
+        "ms": [
+         "YA",
+         "Elaun",
+         "Caj (disebar)",
+         "Bersih"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "2024",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2024",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2025",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2025",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2026",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2026",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2027",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2027",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "k": "table",
@@ -3438,43 +8614,43 @@
       {
        "en": [
         "2024",
-        "12,000.00",
-        "8,986.30",
-        "3,013.70 allowance"
+        "12,000.00\n(120,000 × 10%)",
+        "8,986.30\n(26,958.90 ÷ 3)",
+        "3,013.70 allowance\n(12,000 − 8,986.30)"
        ],
        "ms": [
         "2024",
-        "12,000.00",
-        "8,986.30",
-        "3,013.70 elaun"
+        "12,000.00\n(120,000 × 10%)",
+        "8,986.30\n(26,958.90 ÷ 3)",
+        "3,013.70 elaun\n(12,000 − 8,986.30)"
        ]
       },
       {
        "en": [
         "2025",
-        "12,000.00",
-        "8,986.30",
-        "3,013.70 allowance"
+        "12,000.00\n(120,000 × 10%)",
+        "8,986.30\n(26,958.90 ÷ 3)",
+        "3,013.70 allowance\n(12,000 − 8,986.30)"
        ],
        "ms": [
         "2025",
-        "12,000.00",
-        "8,986.30",
-        "3,013.70 elaun"
+        "12,000.00\n(120,000 × 10%)",
+        "8,986.30\n(26,958.90 ÷ 3)",
+        "3,013.70 elaun\n(12,000 − 8,986.30)"
        ]
       },
       {
        "en": [
         "2026",
-        "2,958.90",
-        "8,986.30",
-        "6,027.40 net charge"
+        "2,958.90\n(12,000 × 90/365)",
+        "8,986.30\n(26,958.90 ÷ 3)",
+        "6,027.40 net charge\n(8,986.30 − 2,958.90)"
        ],
        "ms": [
         "2026",
-        "2,958.90",
-        "8,986.30",
-        "6,027.40 caj bersih"
+        "2,958.90\n(12,000 × 90/365)",
+        "8,986.30\n(26,958.90 ÷ 3)",
+        "6,027.40 caj bersih\n(8,986.30 − 2,958.90)"
        ]
       },
       {
@@ -3499,6 +8675,86 @@
      "ms": "(ii) Tanpa pilihan: Choco Farm"
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "YA",
+         "Allowance",
+         "Charge",
+         "Net"
+        ],
+        "ms": [
+         "YA",
+         "Elaun",
+         "Caj",
+         "Bersih"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "2024",
+          "XX",
+          "",
+          "…"
+         ],
+         "ms": [
+          "2024",
+          "XX",
+          "",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2025",
+          "XX",
+          "",
+          "…"
+         ],
+         "ms": [
+          "2025",
+          "XX",
+          "",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2026",
+          "XX",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2026",
+          "XX",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2027",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "2027",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -3518,13 +8774,13 @@
       {
        "en": [
         "2024",
-        "12,000.00",
+        "12,000.00\n(120,000 × 10%)",
         "",
         "12,000.00 allowance"
        ],
        "ms": [
         "2024",
-        "12,000.00",
+        "12,000.00\n(120,000 × 10%)",
         "",
         "12,000.00 elaun"
        ]
@@ -3532,13 +8788,13 @@
       {
        "en": [
         "2025",
-        "12,000.00",
+        "12,000.00\n(120,000 × 10%)",
         "",
         "12,000.00 allowance"
        ],
        "ms": [
         "2025",
-        "12,000.00",
+        "12,000.00\n(120,000 × 10%)",
         "",
         "12,000.00 elaun"
        ]
@@ -3546,15 +8802,15 @@
       {
        "en": [
         "2026",
-        "2,958.90",
-        "26,958.90",
-        "24,000.00 net charge"
+        "2,958.90\n(12,000 × 90/365)",
+        "26,958.90\n(12,000 + 12,000 + 2,958.90)",
+        "24,000.00 net charge\n(26,958.90 − 2,958.90)"
        ],
        "ms": [
         "2026",
-        "2,958.90",
-        "26,958.90",
-        "24,000.00 caj bersih"
+        "2,958.90\n(12,000 × 90/365)",
+        "26,958.90\n(12,000 + 12,000 + 2,958.90)",
+        "24,000.00 caj bersih\n(26,958.90 − 2,958.90)"
        ]
       },
       {
@@ -3577,6 +8833,76 @@
      "k": "h",
      "en": "Sweet Farm (the buyer): same in both cases",
      "ms": "Sweet Farm (pembeli): sama dalam kedua-dua kes"
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "YA",
+         "Allowance",
+         "Reason"
+        ],
+        "ms": [
+         "YA",
+         "Elaun",
+         "Sebab"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "2024",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2024",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2025",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2025",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2026",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2026",
+          "XX",
+          "…"
+         ]
+        },
+        {
+         "en": [
+          "2027",
+          "XX",
+          "…"
+         ],
+         "ms": [
+          "2027",
+          "XX",
+          "…"
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "k": "table",
@@ -3632,12 +8958,12 @@
       {
        "en": [
         "2027",
-        "12,000.00",
+        "12,000.00\n(120,000 × 10%)",
         "A full year of 10% of the original cost"
        ],
        "ms": [
         "2027",
-        "12,000.00",
+        "12,000.00\n(120,000 × 10%)",
         "Setahun penuh 10% daripada kos asal"
        ]
       }
@@ -4278,13 +9604,13 @@
    "pts": {
     "en": [
      "When a charge arises (2)",
-     "Computation RM90,822 (2)",
+     "Computation RM90,822 (30,000 × 3 + 822) (2)",
      "Effect of election (1)",
      "No charge after 5 years (1)"
     ],
     "ms": [
      "Bila caj timbul (2)",
-     "Pengiraan RM90,822 (2)",
+     "Pengiraan RM90,822 (30,000 × 3 + 822) (2)",
      "Kesan pilihan (1)",
      "Tiada caj selepas 5 tahun (1)"
     ]

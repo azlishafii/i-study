@@ -496,11 +496,11 @@
      ],
      "steps": {
       "en": [
-       "RA = 1,000,000; loss = 800,000",
+       "RA = 1,000,000; loss = 800,000 (1,800,000 − 1,000,000)",
        "Split the loss: revaluation surplus first, the rest to P/L"
       ],
       "ms": [
-       "RA = 1,000,000; kerugian = 800,000",
+       "RA = 1,000,000; kerugian = 800,000 (1,800,000 − 1,000,000)",
        "Pecahkan kerugian: surplus penilaian dahulu, baki ke P/L"
       ]
      },
@@ -514,9 +514,160 @@
      }
     },
     {
-     "k": "calc",
-     "en": "RA = higher of 1,000,000 and 800,000 = RM1,000,000. CA 1,800,000 > RA → impairment loss = RM800,000.",
-     "ms": "RA = lebih tinggi antara 1,000,000 dan 800,000 = RM1,000,000. CA 1,800,000 > RA → kerugian rosot nilai = RM800,000."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Carrying amount",
+          "XX"
+         ],
+         "ms": [
+          "Amaun bawaan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: recoverable amount",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: amaun boleh pulih",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Impairment loss",
+          "XX"
+         ],
+         "ms": [
+          "Kerugian rosot nilai",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Impairment loss, 2019",
+        "ms": "Kerugian rosot nilai, 2019"
+       }
+      },
+      {
+       "k": "je",
+       "title": "2015: purchase",
+       "lines": [
+        [
+         "Dr",
+         "Property",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Bank",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "2017: revaluation",
+       "lines": [
+        [
+         "Dr",
+         "Property",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Revaluation surplus (OCI)",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "2019: impairment of a revalued asset",
+       "lines": [
+        [
+         "Dr",
+         "Revaluation surplus",
+         "XX"
+        ],
+        [
+         "Dr",
+         "Impairment loss (P/L)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Property",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Impairment loss, 2019",
+      "ms": "Kerugian rosot nilai, 2019"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Carrying amount",
+        "1,800,000"
+       ],
+       "ms": [
+        "Amaun bawaan",
+        "1,800,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: recoverable amount\n(higher of 1,000,000 and 800,000)",
+        "(1,000,000)"
+       ],
+       "ms": [
+        "Tolak: amaun boleh pulih\n(mana lebih tinggi: 1,000,000 atau 800,000)",
+        "(1,000,000)"
+       ]
+      },
+      {
+       "en": [
+        "Impairment loss\n(1,800,000 − 1,000,000)",
+        "800,000"
+       ],
+       "ms": [
+        "Kerugian rosot nilai\n(1,800,000 − 1,000,000)",
+        "800,000"
+       ]
+      }
+     ]
     },
     {
      "k": "je",
@@ -540,7 +691,7 @@
      "lines": [
       [
        "Dr",
-       "Property",
+       "Property (1,800,000 − 1,200,000)",
        "600,000"
       ],
       [
@@ -561,12 +712,12 @@
       ],
       [
        "Dr",
-       "Impairment loss (P/L)",
+       "Impairment loss (P/L) (800,000 − 600,000)",
        "200,000"
       ],
       [
        "Cr",
-       "Property",
+       "Property (1,800,000 − 1,000,000)",
        "800,000"
       ]
      ]
@@ -719,11 +870,11 @@
      "steps": {
       "en": [
        "VIU = 164,000 + 14,260 = 178,260",
-       "RA = higher = 178,260; loss 21,740"
+       "RA = higher = 178,260; loss 21,740 (200,000 − 178,260)"
       ],
       "ms": [
        "VIU = 164,000 + 14,260 = 178,260",
-       "RA = lebih tinggi = 178,260; kerugian 21,740"
+       "RA = lebih tinggi = 178,260; kerugian 21,740 (200,000 − 178,260)"
       ]
      },
      "score": {
@@ -734,6 +885,92 @@
        "Dua faktor berbeza: tunjuk setiap satu pada baris sendiri"
       ]
      }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Step",
+         "Calculation",
+         "RM"
+        ],
+        "ms": [
+         "Langkah",
+         "Pengiraan",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "VIU",
+          "…",
+          "XX"
+         ],
+         "ms": [
+          "VIU",
+          "…",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "FVLCD",
+          "…",
+          "XX"
+         ],
+         "ms": [
+          "FVLCD",
+          "…",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Recoverable amount",
+          "…",
+          "XX"
+         ],
+         "ms": [
+          "Amaun boleh pulih",
+          "…",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Impairment loss",
+          "…",
+          "XX"
+         ],
+         "ms": [
+          "Kerugian rosot nilai",
+          "…",
+          "XX"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "je",
+       "title": "Impairment (cost model)",
+       "lines": [
+        [
+         "Dr",
+         "Impairment loss (P/L)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Accumulated impairment loss",
+         "XX"
+        ]
+       ]
+      }
+     ]
     },
     {
      "k": "table",
@@ -806,7 +1043,7 @@
      "lines": [
       [
        "Dr",
-       "Impairment loss (P/L)",
+       "Impairment loss (P/L) (200,000 − 178,260)",
        "21,740"
       ],
       [
@@ -964,6 +1201,107 @@
      }
     },
     {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "(RM million)",
+         "Goodwill",
+         "Identifiable assets",
+         "Total"
+        ],
+        "ms": [
+         "(RM juta)",
+         "Muhibah",
+         "Aset boleh dikenal pasti",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Carrying amount",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Amaun dibawa",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Recoverable amount",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Amaun boleh pulih",
+          "",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Impairment loss",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ],
+         "ms": [
+          "Kerugian rosot nilai",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "After impairment",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Selepas rosot nilai",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "je",
+       "title": "Entry (RM million)",
+       "lines": [
+        [
+         "Dr",
+         "Impairment loss (P/L)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Goodwill",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Assets (pro rata)",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
      "k": "table",
      "head": {
       "en": [
@@ -985,13 +1323,13 @@
         "Carrying amount",
         "100",
         "380",
-        "480"
+        "480\n(100 + 380)"
        ],
        "ms": [
         "Amaun dibawa",
         "100",
         "380",
-        "480"
+        "480\n(100 + 380)"
        ]
       },
       {
@@ -1012,28 +1350,28 @@
        "en": [
         "Impairment loss",
         "(100)",
-        "(30)",
-        "(130)"
+        "(30)\n(130 − 100)",
+        "(130)\n(480 − 350)"
        ],
        "ms": [
         "Kerugian rosot nilai",
         "(100)",
-        "(30)",
-        "(130)"
+        "(30)\n(130 − 100)",
+        "(130)\n(480 − 350)"
        ]
       },
       {
        "en": [
         "After impairment",
-        "0",
-        "350",
-        "350"
+        "0\n(100 − 100)",
+        "350\n(380 − 30)",
+        "350\n(480 − 130)"
        ],
        "ms": [
         "Selepas rosot nilai",
-        "0",
-        "350",
-        "350"
+        "0\n(100 − 100)",
+        "350\n(380 − 30)",
+        "350\n(480 − 130)"
        ]
       }
      ]
@@ -1123,9 +1461,160 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Total CA 550 − RA 450 = loss 100. Goodwill absorbs 50 (to 0). The remaining 50 is shared pro rata: A = 50 × 300/500 = 30; B = 50 × 200/500 = 20. After: A 270, B 180 (total 450).",
-     "ms": "Jumlah CA 550 − RA 450 = kerugian 100. Muhibah menyerap 50 (kepada 0). Baki 50 dikongsi pro rata: A = 50 × 300/500 = 30; B = 50 × 200/500 = 20. Selepas: A 270, B 180 (jumlah 450)."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "(RM million)",
+         "Goodwill",
+         "A",
+         "B",
+         "Total"
+        ],
+        "ms": [
+         "(RM juta)",
+         "Muhibah",
+         "A",
+         "B",
+         "Jumlah"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Carrying amount",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Amaun bawaan",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Impairment loss",
+          "(XX)",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ],
+         "ms": [
+          "Kerugian rosot nilai",
+          "(XX)",
+          "(XX)",
+          "(XX)",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "After impairment",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Selepas rosot nilai",
+          "XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Allocating the loss (RM million)",
+        "ms": "Agihan kerugian (RM juta)"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Allocating the loss (RM million)",
+      "ms": "Agihan kerugian (RM juta)"
+     },
+     "head": {
+      "en": [
+       "(RM million)",
+       "Goodwill",
+       "A",
+       "B",
+       "Total"
+      ],
+      "ms": [
+       "(RM juta)",
+       "Muhibah",
+       "A",
+       "B",
+       "Jumlah"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Carrying amount",
+        "50",
+        "300",
+        "200",
+        "550\n(50 + 300 + 200)"
+       ],
+       "ms": [
+        "Amaun bawaan",
+        "50",
+        "300",
+        "200",
+        "550\n(50 + 300 + 200)"
+       ]
+      },
+      {
+       "en": [
+        "Impairment loss",
+        "(50)",
+        "(30)\n(50 × 300/500)",
+        "(20)\n(50 × 200/500)",
+        "(100)\n(550 − 450)"
+       ],
+       "ms": [
+        "Kerugian rosot nilai",
+        "(50)",
+        "(30)\n(50 × 300/500)",
+        "(20)\n(50 × 200/500)",
+        "(100)\n(550 − 450)"
+       ]
+      },
+      {
+       "en": [
+        "After impairment",
+        "0",
+        "270\n(300 − 30)",
+        "180\n(200 − 20)",
+        "450\n(550 − 100)"
+       ],
+       "ms": [
+        "Selepas rosot nilai",
+        "0",
+        "270\n(300 − 30)",
+        "180\n(200 − 20)",
+        "450\n(550 − 100)"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "Goodwill absorbs the loss first (50, to 0). Only the remaining 50 is shared pro rata.",
+     "ms": "Muhibah menanggung kerugian dahulu (50, menjadi 0). Hanya baki 50 dikongsi secara pro rata."
     }
    ]
   },
@@ -1209,9 +1698,168 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Increase = 1,500,000 − 1,000,000 = 500,000. The reversal in profit or loss cannot exceed the earlier P/L charge of RM200,000; the other RM300,000 goes to the revaluation surplus.",
-     "ms": "Kenaikan = 1,500,000 − 1,000,000 = 500,000. Pembalikan dalam untung atau rugi tidak boleh melebihi caj P/L terdahulu RM200,000; baki RM300,000 ke lebihan penilaian semula."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Recoverable amount",
+          "XX"
+         ],
+         "ms": [
+          "Amaun boleh pulih",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: carrying amount",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: amaun bawaan",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Increase",
+          "XX"
+         ],
+         "ms": [
+          "Kenaikan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Profit or loss, up to the earlier charge",
+          "XX"
+         ],
+         "ms": [
+          "Untung rugi, setakat caj terdahulu",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Revaluation surplus (OCI)",
+          "XX"
+         ],
+         "ms": [
+          "Lebihan penilaian semula (OCI)",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Reversal: revalued asset",
+        "ms": "Pembalikan: aset dinilai semula"
+       }
+      },
+      {
+       "k": "je",
+       "title": "Reversal (revalued asset)",
+       "lines": [
+        [
+         "Dr",
+         "Property",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Reversal of impairment loss (P/L)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Revaluation surplus (OCI)",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Reversal: revalued asset",
+      "ms": "Pembalikan: aset dinilai semula"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Recoverable amount",
+        "1,500,000"
+       ],
+       "ms": [
+        "Amaun boleh pulih",
+        "1,500,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: carrying amount",
+        "(1,000,000)"
+       ],
+       "ms": [
+        "Tolak: amaun bawaan",
+        "(1,000,000)"
+       ]
+      },
+      {
+       "en": [
+        "Increase\n(1,500,000 − 1,000,000)",
+        "500,000"
+       ],
+       "ms": [
+        "Kenaikan\n(1,500,000 − 1,000,000)",
+        "500,000"
+       ]
+      },
+      {
+       "en": [
+        "Profit or loss, up to the earlier charge",
+        "200,000"
+       ],
+       "ms": [
+        "Untung rugi, setakat caj terdahulu",
+        "200,000"
+       ]
+      },
+      {
+       "en": [
+        "Revaluation surplus (OCI)\n(500,000 − 200,000)",
+        "300,000"
+       ],
+       "ms": [
+        "Lebihan penilaian semula (OCI)\n(500,000 − 200,000)",
+        "300,000"
+       ]
+      }
+     ]
     },
     {
      "k": "je",
@@ -1219,7 +1867,7 @@
      "lines": [
       [
        "Dr",
-       "Property",
+       "Property (1,500,000 − 1,000,000)",
        "500,000"
       ],
       [
@@ -1229,7 +1877,7 @@
       ],
       [
        "Cr",
-       "Revaluation surplus (OCI)",
+       "Revaluation surplus (OCI) (500,000 − 200,000)",
        "300,000"
       ]
      ]
@@ -1300,9 +1948,147 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Ceiling: CA without impairment at end of year 3 = 100,000 − 3 × 20,000 = 40,000. Reversal = 40,000 − 26,667 = RM13,333 (not 50,000 − 26,667).",
-     "ms": "Had: CA tanpa rosot nilai pada akhir tahun 3 = 100,000 − 3 × 20,000 = 40,000. Pembalikan = 40,000 − 26,667 = RM13,333 (bukan 50,000 − 26,667)."
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Cost",
+          "XX"
+         ],
+         "ms": [
+          "Kos",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: depreciation without impairment, 3 years",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: susut nilai tanpa rosot nilai, 3 tahun",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Ceiling",
+          "XX"
+         ],
+         "ms": [
+          "Had maksimum",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: carrying amount, end of year 3",
+          "(XX)"
+         ],
+         "ms": [
+          "Tolak: amaun bawaan, akhir tahun 3",
+          "(XX)"
+         ]
+        },
+        {
+         "en": [
+          "Reversal",
+          "XX"
+         ],
+         "ms": [
+          "Pembalikan",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Reversal: cost model",
+        "ms": "Pembalikan: model kos"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Reversal: cost model",
+      "ms": "Pembalikan: model kos"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Cost",
+        "100,000"
+       ],
+       "ms": [
+        "Kos",
+        "100,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: depreciation without impairment, 3 years\n(100,000 ÷ 5 × 3)",
+        "(60,000)"
+       ],
+       "ms": [
+        "Tolak: susut nilai tanpa rosot nilai, 3 tahun\n(100,000 ÷ 5 × 3)",
+        "(60,000)"
+       ]
+      },
+      {
+       "en": [
+        "Ceiling\n(100,000 − 60,000)",
+        "40,000"
+       ],
+       "ms": [
+        "Had maksimum\n(100,000 − 60,000)",
+        "40,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: carrying amount, end of year 3\n(40,000 − 40,000 ÷ 3)",
+        "(26,667)"
+       ],
+       "ms": [
+        "Tolak: amaun bawaan, akhir tahun 3\n(40,000 − 40,000 ÷ 3)",
+        "(26,667)"
+       ]
+      },
+      {
+       "en": [
+        "Reversal\n(40,000 − 26,667)",
+        "13,333"
+       ],
+       "ms": [
+        "Pembalikan\n(40,000 − 26,667)",
+        "13,333"
+       ]
+      }
+     ]
     },
     {
      "k": "note",
@@ -2344,7 +3130,7 @@
      "FVLCD 100,000 < CA 120,000, so compute VIU (1)",
      "PV of inflows 30,000 × 3.3121 = 99,363 (2)",
      "PV of disposal 10,000 × 0.7350 = 7,350 (1)",
-     "VIU = 106,713 (1)",
+     "VIU = 106,713 (99,363 + 7,350) (1)",
      "RA = higher of 100,000 and 106,713 = 106,713 (1)",
      "Impairment loss = 120,000 − 106,713 = 13,287 (1)",
      "Dr Impairment loss 13,287; Cr Accumulated impairment loss 13,287 (1)"
@@ -2353,7 +3139,7 @@
      "FVLCD 100,000 < CA 120,000, jadi kira VIU (1)",
      "PV aliran masuk 30,000 × 3.3121 = 99,363 (2)",
      "PV pelupusan 10,000 × 0.7350 = 7,350 (1)",
-     "VIU = 106,713 (1)",
+     "VIU = 106,713 (99,363 + 7,350) (1)",
      "RA = lebih tinggi antara 100,000 dan 106,713 = 106,713 (1)",
      "Kerugian rosot nilai = 120,000 − 106,713 = 13,287 (1)",
      "Dr Kerugian rosot nilai 13,287; Cr Rosot nilai terkumpul 13,287 (1)"

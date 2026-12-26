@@ -52,7 +52,7 @@ const at = (b, i) => ({ en: b.en[i], ms: (b.ms || b.en)[i] });
 
 const isResult = (b) => b.k === 'table' && b.rows.length > 2 && b.head.en.length === 2 && /item|layout/i.test(b.head.en[0]) && /rm/i.test(b.head.en[1]);
 /* with 3+ columns every value keeps its column name, otherwise "30% · 30%" says nothing */
-function rowText(r, head) { return (L) => { const hd = head && (head[L] || head.en), c = (r[L] || r.en).map((x, i) => x.trim() ? (hd && hd.length > 2 && i && hd[i].trim() ? escT(hd[i]) + ' = ' : '') + escT(x) : '').filter(Boolean); return c.length > 1 ? '**' + c[0] + '**: ' + c.slice(1).join(' · ') : c[0] || ''; }; }
+function rowText(r, head) { return (L) => { const hd = head && (head[L] || head.en), c = (r[L] || r.en).map(x => x.split('\n')[0]).map((x, i) => x.trim() ? (hd && hd.length > 2 && i && hd[i].trim() ? escT(hd[i]) + ' = ' : '') + escT(x) : '').filter(Boolean); return c.length > 1 ? '**' + c[0] + '**: ' + c.slice(1).join(' · ') : c[0] || ''; }; }
 
 function leavesOf(blocks) {
   // a worked question: the map shows its numbered clues (or the reading steps), the rest is in the full note
@@ -100,7 +100,7 @@ const N = { plan: { en: 'What the question wants', ms: 'Apa soalan nak' }, coach
 function build(s) {
   const groups = [], stickies = []; let cur = { title: null, blocks: [] };
   s.blocks.forEach(b => {
-    if (b.k === 'info') return; // already a summary, stays in the full notes
+    if (b.k === 'info' || b.k === 'fmt') return; // already a summary, stays in the full notes
     if (b.k === 'h' || b.k === 'h2') { groups.push(cur); cur = { title: b, blocks: [] }; }
     else if (b.k === 'tip') stickies.push(b);
     else if (b.k === 'note' && !cur.title) stickies.push(b);
@@ -133,7 +133,7 @@ function build(s) {
       else if (b.k === 'coach') mk(N.coach, { icon: '🔍' });
       else if (b.k === 'calc') mk(N.calc, { icon: '🧮' });
       else if (b.k === 'je') mk({ en: escT(b.title), ms: escT(b.title) }, { icon: '📒' });
-      else if (b.k === 'table') { const h = (l) => { const a = (b.head[l] || b.head.en).filter(x => x.trim()), k = a.filter(x => !/^\(?[+−-]?\)?\s*RM\b/.test(x)); return (k.length ? k : a).slice(0, 3).map(escT).join(' → '); }; mk({ en: h('en'), ms: h('ms') }); }
+      else if (b.k === 'table') { const h = (l) => { const a = (b.head[l] || b.head.en).filter(x => x.trim()), k = a.filter(x => !/^\(?[+−-]?\)?\s*RM\b/.test(x)); if (b.title) return escT(b.title[l]); return (k.length ? k : a).slice(0, 3).map(escT).join(' → '); }; mk({ en: h('en'), ms: h('ms') }); }
     });
   });
   branches.forEach((b, i) => { if (!b.icon) b.icon = iconFor(clean(b.title.en).replace(/\((slides?|table|figure)[^)]*\)/gi, ''), b.leaves.map(l => l.en).join(' '), i); });

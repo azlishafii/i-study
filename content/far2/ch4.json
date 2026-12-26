@@ -531,9 +531,159 @@
      }
     },
     {
-     "k": "calc",
-     "en": "Depreciation = (100,000,000 − 0) ÷ 50 = RM2,000,000 per year",
-     "ms": "Susut nilai = (100,000,000 − 0) ÷ 50 = RM2,000,000 setahun"
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Cost",
+          "XX"
+         ],
+         "ms": [
+          "Kos",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: residual value",
+          "XX"
+         ],
+         "ms": [
+          "Tolak: nilai sisa",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Depreciation a year",
+          "XX"
+         ],
+         "ms": [
+          "Susut nilai setahun",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Carrying amount, 31 Dec 20x1",
+          "XX"
+         ],
+         "ms": [
+          "Amaun bawaan, 31 Dis 20x1",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Depreciation, 20x1",
+        "ms": "Susut nilai, 20x1"
+       }
+      },
+      {
+       "k": "je",
+       "title": "1 Jan 20x1",
+       "lines": [
+        [
+         "Dr",
+         "Investment Property",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Bank",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "31 Dec 20x1",
+       "lines": [
+        [
+         "Dr",
+         "Depreciation expense",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Accumulated depreciation",
+         "XX"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "title": {
+      "en": "Depreciation, 20x1",
+      "ms": "Susut nilai, 20x1"
+     },
+     "head": {
+      "en": [
+       "Item",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Cost",
+        "100,000,000"
+       ],
+       "ms": [
+        "Kos",
+        "100,000,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: residual value",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: nilai sisa",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Depreciation a year\n(100,000,000 ÷ 50)",
+        "2,000,000"
+       ],
+       "ms": [
+        "Susut nilai setahun\n(100,000,000 ÷ 50)",
+        "2,000,000"
+       ]
+      },
+      {
+       "en": [
+        "Carrying amount, 31 Dec 20x1\n(100,000,000 − 2,000,000)",
+        "98,000,000"
+       ],
+       "ms": [
+        "Amaun bawaan, 31 Dis 20x1\n(100,000,000 − 2,000,000)",
+        "98,000,000"
+       ]
+      }
+     ]
     },
     {
      "k": "je",
@@ -557,7 +707,7 @@
      "lines": [
       [
        "Dr",
-       "Depreciation expense",
+       "Depreciation expense (100,000,000 ÷ 50)",
        "2,000,000"
       ],
       [
@@ -658,6 +808,59 @@
        "Untung dan rugi ke P/L, bukan OCI: nyatakan"
       ]
      }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "je",
+       "title": "1 Jan 20x1",
+       "lines": [
+        [
+         "Dr",
+         "Investment Property",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Bank",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "31 Dec 20x1 — FV gain",
+       "lines": [
+        [
+         "Dr",
+         "Investment Property",
+         "XX"
+        ],
+        [
+         "Cr",
+         "FV gain on investment property (P/L)",
+         "XX"
+        ]
+       ]
+      },
+      {
+       "k": "je",
+       "title": "31 Dec 20x2 — FV loss",
+       "lines": [
+        [
+         "Dr",
+         "FV loss on investment property (P/L)",
+         "XX"
+        ],
+        [
+         "Cr",
+         "Investment Property",
+         "XX"
+        ]
+       ]
+      }
+     ]
     },
     {
      "k": "je",

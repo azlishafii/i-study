@@ -309,3 +309,10 @@ mark.hl.ask { background: #86efac; } mark.hl.ask sup { color: #14532d; }
 #art ul > li, #art ol > li { display: list-item; list-style: disc; margin-left: 1.2rem; }
 #art li::before { content: none; }
 .coach .picks li { padding: .2rem 0; } .coach .picks li::before { content: none; }
+
+/* answer format with XX, and the calculation in ( ) under an amount */
+.fx { display: block; margin-top: .15rem; font-weight: 500; font-size: .82em; line-height: 1.4; color: #0f766e; overflow-wrap: anywhere; }
+.dark .fx { color: #5eead4; }
+.tt { margin: .9rem 0 .4rem; font-weight: 700; }
+.coach.fmt { border-color: #38bdf8; border-style: dashed; background: #f3faff; }
+.dark .coach.fmt { background: #0b1a26; border-color: #0369a1; }

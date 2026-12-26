@@ -65,7 +65,7 @@ async function loadLib() {
 }
 
 /* ----------------------------------------------------------- validation */
-const KINDS = { p: 's', h: 's', h2: 's', tip: 's', note: 's', ex: 's', calc: 's', ul: 'a', flow: 'a', table: 't', je: 'j', coach: 'c', plan: 'p' };
+const KINDS = { p: 's', h: 's', h2: 's', tip: 's', note: 's', ex: 's', calc: 's', ul: 'a', flow: 'a', table: 't', je: 'j', coach: 'c', plan: 'p', fmt: 'f' };
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,23}$/;
 function validate(o) {
   const E = [], err = (p, m) => E.push(p + ': ' + m);
@@ -102,6 +102,7 @@ function validate(o) {
       if (!isO(b) || !(b.k in KINDS)) return err(q + '.k', 'must be one of: ' + Object.keys(KINDS).join(', '));
       const kind = KINDS[b.k];
       if (kind === 's' || kind === 'a') bi(b, q, kind);
+      else if (kind === 'f') { if (!Array.isArray(b.tables) || !b.tables.length || b.tables.some(t => !isO(t) || !['table', 'je'].includes(t.k))) err(q + '.tables', 'must be an array of table or je blocks'); }
       else if (kind === 'p') {
         bi(b, q, 's'); if (b.req !== undefined) bi(b.req, q + '.req', 's'); if (b.list !== undefined) bi(b.list, q + '.list', 'a');
         if (b.keys !== undefined && !Array.isArray(b.keys)) err(q + '.keys', 'must be an array of {q,en,ms}');
@@ -468,6 +469,11 @@ function renderBlock(b) {
       const mk = (l) => `<ol class="steps">${l.map(i => `<li>${md(i)}</li>`).join('')}</ol>`;
       return n ? `<div class="blk">${mk(n)}</div>` : `<div class="blk en">${mk(b.en)}</div><div class="blk ms">${mk(b.ms)}</div>`;
     }
+    case 'fmt': { // the answer layout first: same tables and columns as the answer, amounts as XX (English only in dual mode, as in the exam)
+      const lang = S.lang; if (lang === 'dual') S.lang = 'en';
+      const body = b.tables.map(renderBlock).join(''); S.lang = lang;
+      return `<div class="coach fmt"><h4>📐 ${T('Set out the format first', 'Buat format jawapan dahulu')}</h4>${body}<p class="want">⬇️ ${T('Then fill in the amounts, in the same columns', 'Kemudian isi amaun, dalam lajur yang sama')}</p></div>`;
+    }
     case 'plan': return `<div class="coach plan">${stepH(1, 'Read the question first', 'Baca soalan dahulu')}
       ${b.req ? askBox(b.req, b.keys) : (b.keys || []).length ? `<ul class="co-a">${b.keys.map(k => `<li><span><mark class="hl ask">${esc(S.lang === 'ms' ? k.q.ms : k.q.en)}</mark> ${two(k.en, k.ms)}</span></li>`).join('')}</ul>` : ''}
       <p class="want"><b>🎯 ${T('The question wants', 'Soalan nak')}:</b> ${two(b.en, b.ms)}</p>
@@ -502,8 +508,9 @@ function renderBlock(b) {
     }
     case 'je': return`<div class="je"><div class="jt">${esc(b.title)}</div>${b.lines.map(l => `<div class="jl ${l[0] === 'Cr' ? 'cr' : ''}"><span>${l[0]}</span><span>${esc(l[1])}</span><span>${l[2]}</span></div>`).join('')}</div>`;
     case 'table': {
-      const mkT = (L) => `<div class="tw"><table><thead><tr>${b.head[L].map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r[L].map((c, i) => `<${i ? 'td' : 'th'}>${hl(esc(c))}</${i ? 'td' : 'th'}>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-      const sameT = same(b.head.en, b.head.ms) && same(b.rows.map(r => r.en), b.rows.map(r => r.ms));
+      const cell = (c) => { const [a, ...f] = c.split('\n'); return hl(esc(a)) + (f.length ? `<small class="fx">${esc(f.join(' '))}</small>` : ''); }; // "436,500\n(485,000 − 48,500)": the calculation goes under the amount
+      const mkT = (L) => `${b.title ? `<div class="tt">${esc(b.title[L])}</div>` : ''}<div class="tw"><table><thead><tr>${b.head[L].map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r[L].map((c, i) => `<${i ? 'td' : 'th'}>${cell(c)}</${i ? 'td' : 'th'}>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      const sameT = same(b.head.en, b.head.ms) && (!b.title || b.title.en === b.title.ms) && same(b.rows.map(r => r.en), b.rows.map(r => r.ms));
       return S.lang === 'en' || (S.lang === 'dual' && sameT) ? mkT('en') : S.lang === 'ms' ? mkT('ms') : `<div class="en">${mkT('en')}</div><div class="ms">${mkT('ms')}</div>`;
     }
   }
