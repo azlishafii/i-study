@@ -1,7 +1,7 @@
 /** Tailwind v3. Compile with: npm run build:css  (output tailwind.css is committed) */
 module.exports = {
   darkMode: 'class',
-  content: ['./index.html', './app.js', './tools-far2.js'],
+  content: ['./index.html', './app.js', './tools-far2.js', './vocab.js'],
   theme: {
     extend: {
       fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] },

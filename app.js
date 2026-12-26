@@ -6,7 +6,7 @@
 
 /* ---------------------------------------------------------------- state */
 const KEY = 'istudy.v1', UKEY = 'istudy.user.v1';
-const defaults = { ch: '', subj: '', lang: 'dual', theme: 'auto', read: {}, cards: {}, q: {}, sa: {}, exams: [], day: {}, goal: 20 };
+const defaults = { ch: '', subj: '', lang: 'dual', theme: 'auto', read: {}, cards: {}, q: {}, sa: {}, exams: [], day: {}, goal: 20, vocab: [{ w: 'contemplating', k: 'contemplate', m: 'mempertimbangkan, memikirkan (untuk membuat sesuatu)' }] };
 const S = Object.assign({}, defaults);
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); return true; } catch (e) { return false; } };
@@ -261,6 +261,7 @@ function renderCrumb(c, p) {
   const el = $('#crumb'); if (!el) return;
   let t = 'Dashboard';
   if (ROUTE === 'subject') { const sj = LIB.subjects.find(x => x.id === (p && p[1])) || curSubject(); t = sj ? `${esc(sj.code)} · ${esc(subjName(sj))}` : t; }
+  else if (ROUTE === 'vocab') t = '🔤 Vocabulary EN–BM';
   else if (ROUTE === 'lib') t = '📚 ' + u('lib');
   else if (c) t = `${esc(c.subj.code)} › ${c.num < 999 ? 'Ch ' + chNo(c) + ' · ' : ''}${esc(S.lang === 'ms' ? c.title.ms : c.title.en)}`;
   el.innerHTML = t;
@@ -278,6 +279,7 @@ function renderSidebar(c) {
       ${open ? `<div class="mt-1 space-y-0.5">${chs || `<div class="py-1.5 pl-9 pr-2 text-[13px] italic text-slate-500">${T('No chapters yet', 'Belum ada chapter')}</div>`}<a href="#/lib/${esc(sj.id)}" class="nav-chap !text-teal-300"><span class="w-9 flex-none text-center">＋</span><span>${T('Add chapter', 'Tambah chapter')}</span></a></div>` : ''}</div>`;
   };
   nav.innerHTML = `<a href="#/dashboard" class="nav-link ${ROUTE === 'dashboard' ? 'on' : ''}"><span class="text-lg">🏠</span><span class="grow">Dashboard</span></a>
+    <a href="#/vocab" class="nav-link ${ROUTE === 'vocab' ? 'on' : ''}"><span class="text-lg">🔤</span><span class="grow">Vocabulary EN–BM</span></a>
     <p class="px-3 pb-1 pt-4 text-[11px] font-semibold uppercase tracking-wider text-slate-500">${T('Subjects', 'Subjek')}</p>${LIB.subjects.map(item).join('')}`;
 }
 const drawer = { open: () => { $('#sidebar').classList.remove('-translate-x-full'); $('#backdrop').classList.remove('hidden'); }, };
@@ -359,6 +361,7 @@ routes.dashboard = function (v) {
     <div class="stat"><span>🃏 ${T('Cards due', 'Kad perlu ulang')}</span><b>${st.due}</b></div>
     <div class="stat"><span>✅ ${T('Quiz accuracy', 'Ketepatan kuiz')}</span><b>${st.acc === null ? '–' : st.acc + '%'}</b></div>
   </div>
+  <a class="vrow !mt-3" href="#/vocab"><span class="text-2xl">🔤</span><span class="grow"><b>Vocabulary EN–BM</b><span class="vmean">${S.vocab.length} ${T('words', 'perkataan')}</span></span><span class="vgo">→</span></a>
 
   <div class="mt-6 grid gap-6 lg:grid-cols-3">
     <section class="card !my-0 lg:col-span-2"><h2>${T('Activity this week', 'Aktiviti minggu ini')}</h2>${weekBars()}</section>
@@ -927,6 +930,7 @@ async function init() {
   view().innerHTML = '<p class="muted">Loading…</p>';
   try { await loadLib(); }
   catch (e) { view().innerHTML = `<div class="card"><h2>⚠️ Could not load content</h2><p>${esc(e.message)}</p><p class="muted"><small>i-Study must be opened from a web address (e.g. Netlify or a local server), not by double-clicking index.html. If you are offline, open the app once online first so it can save itself.</small></p></div>`; }
+  if (window.IS_VOCAB) window.IS_VOCAB({ S, LIB, save, render, routes, $, esc });
   window.addEventListener('hashchange', render);
   // Home Screen apps (iPad/iPhone) have no browser refresh button
   document.querySelectorAll('[data-refresh]').forEach(b => { b.onclick = async () => {

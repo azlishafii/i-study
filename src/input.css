@@ -316,3 +316,35 @@ mark.hl.ask { background: #86efac; } mark.hl.ask sup { color: #14532d; }
 .tt { margin: .9rem 0 .4rem; font-weight: 700; }
 .coach.fmt { border-color: #38bdf8; border-style: dashed; background: #f3faff; }
 .dark .coach.fmt { background: #0b1a26; border-color: #0369a1; }
+
+/* ------------------------------------------------ vocabulary (vocab.js) */
+.vbub { position: absolute; z-index: 60; width: max-content; max-width: min(300px, calc(100vw - 16px)); padding: 10px 12px; border-radius: 14px; background: #0f172a; color: #fff; font-size: .9rem; line-height: 1.4; box-shadow: 0 10px 30px rgb(2 6 23 / .35); outline: 1px solid rgb(255 255 255 / .18); }
+.vbub::after { content: ''; position: absolute; left: var(--ax, 50%); bottom: -6px; width: 12px; height: 12px; margin-left: -6px; background: inherit; transform: rotate(45deg); }
+.vbub.under::after { bottom: auto; top: -6px; }
+.vbub p { margin: 0; }
+.vbub .vw { font-size: .8rem; font-weight: 700; color: #94a3b8; }
+.vbub .vm { font-size: 1.05rem; font-weight: 700; color: #fde047; }
+.vbub .vq { margin-top: 6px; font-size: .85rem; }
+.vbub .vq a { color: #7dd3fc; }
+.vbub .vok { margin-top: 4px; font-size: .85rem; color: #86efac; }
+.vbub .vin { width: 100%; margin-top: 4px; padding: 8px 10px; border-radius: 8px; font-size: 16px; color: #0f172a; background: #fff; }
+.vbub .va { display: flex; gap: 8px; margin-top: 8px; }
+.vb { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 14px; border-radius: 10px; font-weight: 700; color: #fff; background: rgb(255 255 255 / .16); text-decoration: none; cursor: pointer; }
+.vb.pri { background: #0d9488; }
+.vrow { display: flex; align-items: center; gap: 12px; margin: 8px 0; padding: 12px 16px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px #e2e8f0; color: #0f172a; text-decoration: none; }
+.vrow b { display: block; }
+.vmean { font-size: .9rem; color: #64748b; }
+.vgo { flex: none; font-size: .85rem; font-weight: 600; color: #0f766e; }
+.dark .vrow { background: #0f172a; box-shadow: 0 0 0 1px #1e293b; color: #f1f5f9; }
+.dark .vmean { color: #94a3b8; } .dark .vgo { color: #5eead4; }
+.vbig { margin: 4px 0 8px; font-size: 1.25rem; font-weight: 700; color: #6d28d9; } .dark .vbig { color: #c4b5fd; }
+.vlist { list-style: decimal; padding-left: 1.4rem; }
+.vlist .vex { margin: 0 0 14px; } .vex p { margin: 0; }
+.vex .vea { font-weight: 600; } .vex .vem { color: #6d28d9; } .dark .vex .vem { color: #c4b5fd; }
+.vsrc { font-size: .8rem; color: #64748b; text-decoration: underline; cursor: pointer; } .dark .vsrc { color: #94a3b8; }
+.vhl { padding: 0 .15em; border-radius: 4px; color: #1c1917; background: #fde047; }
+::highlight(vocab) { text-decoration: underline dotted #7c3aed 2px; }
+/* a word on a button or link opens with press and hold, so no system menu there; an answered option lets the tap through */
+#view a, #view button, #view summary { -webkit-touch-callout: none; }
+#view button, #view summary { -webkit-user-select: none; user-select: none; }
+.opt:disabled { pointer-events: none; }

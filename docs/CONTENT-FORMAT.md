@@ -58,3 +58,14 @@ Write them in the section's `ref` as `Slides 2–5` or `Slides 1, 3–9`; the ap
 
 - Give answers as a `table` (optional `title: {en, ms}`), not as a sentence. Put the calculation of every total in `( )` after a line break in the same cell: `"Total QBE\n(410,000 + 360,000)"` or `"8,000\n(40,000 × 20%)"`. It is shown small under the text.
 - Before the first answer table of a question put `{"k":"fmt","tables":[...]}`: the same tables and journal entries, same columns, with every amount as `XX`.
+
+## Vocabulary dictionary (`content/vocab.json`)
+
+Used by `vocab.js` (tap a word → Malay meaning above it). Not a chapter. Words saved by the user live in the app state (`S.vocab`) and are part of the backup.
+
+| Key | Content |
+|---|---|
+| `d` | base word → Malay meaning, e.g. `"allowance": "elaun"`. Forms ending in -s, -ed, -ing, -ly, -er are found from the base word; add a form of its own only when its meaning differs (`accounting`). |
+| `irr` | irregular form → base word, e.g. `"paid": "pay"` |
+| `stop` | words that are never looked up (the, of, is …) |
+| `x` | optional extra page content per base word: `pos`, `forms`, `use`, `syn`, `ex` (list of `[English sentence, Malay sentence]`) |
