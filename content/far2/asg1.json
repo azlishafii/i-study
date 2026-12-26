@@ -39,8 +39,73 @@
    "blocks": [
     {
      "k": "ex",
-     "en": "\"Lembaga Tabung Haji faced a severe financial and governance crisis between 2014 and 2018, characterized by asset-liability deficits, inflated profit distributions (hibah), and high-risk investments.\" Discuss the root causes of Tabung Haji's asset impairment and liquidity issues.",
-     "ms": "\"Lembaga Tabung Haji menghadapi krisis kewangan dan tadbir urus yang teruk antara 2014 dan 2018, dicirikan oleh defisit aset-liabiliti, pengagihan keuntungan (hibah) yang dibesarkan, dan pelaburan berisiko tinggi.\" Bincangkan punca utama rosot nilai aset dan isu kecairan Tabung Haji."
+     "en": "\"Lembaga Tabung Haji faced a severe financial and governance crisis between 2014 and 2018, characterized by ==1|asset-liability deficits==, ==2|inflated profit distributions (hibah)==, and ==3|high-risk investments==.\" ==4|Discuss the root causes== of Tabung Haji's ==5|asset impairment and liquidity issues==.",
+     "ms": "\"Lembaga Tabung Haji menghadapi krisis kewangan dan tadbir urus yang teruk antara 2014 dan 2018, dicirikan oleh ==1|defisit aset-liabiliti==, ==2|pengagihan keuntungan (hibah) yang dibesarkan==, dan ==3|pelaburan berisiko tinggi==.\" ==4|Bincangkan punca utama== ==5|rosot nilai aset dan isu kecairan== Tabung Haji."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "asset-liability deficits",
+        "ms": "defisit aset-liabiliti"
+       },
+       "en": "First issue: assets below liabilities",
+       "ms": "Isu pertama: aset kurang daripada liabiliti"
+      },
+      {
+       "q": {
+        "en": "inflated profit distributions (hibah)",
+        "ms": "pengagihan keuntungan (hibah) yang dibesarkan"
+       },
+       "en": "Second issue: cash paid out beyond real profit",
+       "ms": "Isu kedua: tunai dibayar melebihi untung sebenar"
+      },
+      {
+       "q": {
+        "en": "high-risk investments",
+        "ms": "pelaburan berisiko tinggi"
+       },
+       "en": "Third issue: source of the impairment",
+       "ms": "Isu ketiga: punca rosot nilai"
+      },
+      {
+       "q": {
+        "en": "Discuss the root causes",
+        "ms": "Bincangkan punca utama"
+       },
+       "en": "Causes, not a story: explain **why**",
+       "ms": "Punca, bukan cerita: terangkan **kenapa**"
+      },
+      {
+       "q": {
+        "en": "asset impairment and liquidity issues",
+        "ms": "rosot nilai aset dan isu kecairan"
+       },
+       "en": "Two results: cover both",
+       "ms": "Dua kesan: jawab kedua-duanya"
+      }
+     ],
+     "steps": {
+      "en": [
+       "One heading for each cause",
+       "In each: fact → MFRS principle → effect on impairment or liquidity"
+      ],
+      "ms": [
+       "Satu tajuk bagi setiap punca",
+       "Dalam setiap satu: fakta → prinsip MFRS → kesan pada rosot nilai atau kecairan"
+      ]
+     },
+     "score": {
+      "en": [
+       "Use figures from a cited source, never from memory",
+       "Link every cause back to the question’s words"
+      ],
+      "ms": [
+       "Guna angka daripada sumber yang dipetik, bukan daripada ingatan",
+       "Kaitkan setiap punca dengan perkataan soalan"
+      ]
+     }
     },
     {
      "k": "ul",

@@ -244,8 +244,73 @@
    "blocks": [
     {
      "k": "ex",
-     "en": "A storage company built a small building. Costs: contractors RM300,000; direct materials and labour RM50,000; technical overheads RM12,000; general admin overheads RM8,000; interest on construction financing RM3,000 (total RM373,000). The company bought RM50,000 of materials but only RM48,000 was used; a disease disrupted foreign labour costing a further RM15,000. Determine the cost to capitalise.",
-     "ms": "Syarikat penyimpanan membina sebuah bangunan kecil. Kos: kontraktor RM300,000; bahan dan buruh langsung RM50,000; overhed teknikal RM12,000; overhed pentadbiran am RM8,000; faedah pembiayaan pembinaan RM3,000 (jumlah RM373,000). Syarikat beli bahan RM50,000 tetapi hanya RM48,000 digunakan; penyakit mengganggu buruh asing dengan kos tambahan RM15,000. Tentukan kos untuk dikapitalkan."
+     "en": "A storage company built a small building. Costs: contractors RM300,000; direct materials and labour RM50,000; technical overheads RM12,000; ==1|general admin overheads RM8,000==; ==2|interest on construction financing RM3,000== (total RM373,000). The company bought RM50,000 of materials but ==3|only RM48,000 was used==; a disease disrupted foreign labour ==4|costing a further RM15,000==. ==5|Determine the cost to capitalise==.",
+     "ms": "Syarikat penyimpanan membina sebuah bangunan kecil. Kos: kontraktor RM300,000; bahan dan buruh langsung RM50,000; overhed teknikal RM12,000; ==1|overhed pentadbiran am RM8,000==; ==2|faedah pembiayaan pembinaan RM3,000== (jumlah RM373,000). Syarikat beli bahan RM50,000 tetapi ==3|hanya RM48,000 digunakan==; penyakit mengganggu buruh asing dengan ==4|kos tambahan RM15,000==. ==5|Tentukan kos untuk dikapitalkan==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "general admin overheads RM8,000",
+        "ms": "overhed pentadbiran am RM8,000"
+       },
+       "en": "Never capitalised",
+       "ms": "Tidak pernah dipermodalkan"
+      },
+      {
+       "q": {
+        "en": "interest on construction financing RM3,000",
+        "ms": "faedah pembiayaan pembinaan RM3,000"
+       },
+       "en": "Capitalised (MFRS 123)",
+       "ms": "Dipermodalkan (MFRS 123)"
+      },
+      {
+       "q": {
+        "en": "only RM48,000 was used",
+        "ms": "hanya RM48,000 digunakan"
+       },
+       "en": "Take out 2,000",
+       "ms": "Keluarkan 2,000"
+      },
+      {
+       "q": {
+        "en": "costing a further RM15,000",
+        "ms": "kos tambahan RM15,000"
+       },
+       "en": "Abnormal inefficiency: take out",
+       "ms": "Ketidakcekapan luar biasa: keluarkan"
+      },
+      {
+       "q": {
+        "en": "Determine the cost to capitalise",
+        "ms": "Tentukan kos untuk dikapitalkan"
+       },
+       "en": "One final figure is needed",
+       "ms": "Satu angka akhir diperlukan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Start with each cost in the list and accept or reject it",
+       "Deduct the 2,000 and 15,000",
+       "Total: RM348,000"
+      ],
+      "ms": [
+       "Mula dengan setiap kos dalam senarai: terima atau tolak",
+       "Tolak 2,000 dan 15,000",
+       "Jumlah: RM348,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Name each rejected cost and give the reason"
+      ],
+      "ms": [
+       "Namakan setiap kos yang ditolak dan beri sebab"
+      ]
+     }
     },
     {
      "k": "table",
@@ -368,8 +433,75 @@
     },
     {
      "k": "ex",
-     "en": "Precious Metal built manufacturing equipment for its own use from 2 Jan 2018, completed 30 Jun 2019. It borrowed RM1,000,000 at 10% on 1 Jan 2016 to finance the project. Payments to contractors: 2 Jan 2018 RM150,000; 30 Apr 2018 RM600,000; 1 Sep 2018 RM300,000; 28 Feb 2019 RM360,000; 30 Apr 2019 RM150,000. Other debt: RM1,000,000 9% notes; RM2,000,000 12% bonds. Year-end 31 December. Required: interest capitalised for 2018 and 2019.",
-     "ms": "Precious Metal membina peralatan pengilangan untuk guna sendiri dari 2 Jan 2018, siap 30 Jun 2019. Ia pinjam RM1,000,000 pada 10% pada 1 Jan 2016 untuk membiayai projek. Bayaran kepada kontraktor: 2 Jan 2018 RM150,000; 30 Apr 2018 RM600,000; 1 Sep 2018 RM300,000; 28 Feb 2019 RM360,000; 30 Apr 2019 RM150,000. Hutang lain: nota 9% RM1,000,000; bon 12% RM2,000,000. Tahun kewangan berakhir 31 Disember. Dikehendaki: faedah dikapitalkan bagi 2018 dan 2019."
+     "en": "Precious Metal built manufacturing equipment for its own use from 2 Jan 2018, ==1|completed 30 Jun 2019==. It borrowed ==2|RM1,000,000 at 10%== ==3|on 1 Jan 2016== to finance the project. Payments to contractors: 2 Jan 2018 RM150,000; ==4|30 Apr 2018 RM600,000==; 1 Sep 2018 RM300,000; 28 Feb 2019 RM360,000; 30 Apr 2019 RM150,000. ==5|Other debt==: RM1,000,000 9% notes; RM2,000,000 12% bonds. Year-end 31 December. Required: interest capitalised for 2018 and 2019.",
+     "ms": "Precious Metal membina peralatan pengilangan untuk guna sendiri dari 2 Jan 2018, ==1|siap 30 Jun 2019==. Ia pinjam ==2|RM1,000,000 pada 10%== ==3|pada 1 Jan 2016== untuk membiayai projek. Bayaran kepada kontraktor: 2 Jan 2018 RM150,000; ==4|30 Apr 2018 RM600,000==; 1 Sep 2018 RM300,000; 28 Feb 2019 RM360,000; 30 Apr 2019 RM150,000. ==5|Hutang lain==: nota 9% RM1,000,000; bon 12% RM2,000,000. Tahun kewangan berakhir 31 Disember. Dikehendaki: faedah dikapitalkan bagi 2018 dan 2019."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "completed 30 Jun 2019",
+        "ms": "siap 30 Jun 2019"
+       },
+       "en": "Capitalisation stops here: 6 months in 2019",
+       "ms": "Permodalan berhenti di sini: 6 bulan pada 2019"
+      },
+      {
+       "q": {
+        "en": "RM1,000,000 at 10%",
+        "ms": "RM1,000,000 pada 10%"
+       },
+       "en": "The specific loan: use it first",
+       "ms": "Pinjaman khusus: guna dahulu"
+      },
+      {
+       "q": {
+        "en": "on 1 Jan 2016",
+        "ms": "pada 1 Jan 2016"
+       },
+       "en": "A trap: capitalise from 2 Jan 2018, when the spending starts",
+       "ms": "Perangkap: permodalan dari 2 Jan 2018, apabila belanja bermula"
+      },
+      {
+       "q": {
+        "en": "30 Apr 2018 RM600,000",
+        "ms": "30 Apr 2018 RM600,000"
+       },
+       "en": "8 of 12 months",
+       "ms": "8 daripada 12 bulan"
+      },
+      {
+       "q": {
+        "en": "Other debt",
+        "ms": "Hutang lain"
+       },
+       "en": "General debt: only for spending above the specific loan",
+       "ms": "Hutang am: hanya bagi belanja melebihi pinjaman khusus"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Weight each payment by months left in the year",
+       "Below 1,000,000: specific rate only. Above it: average rate on the excess",
+       "Do 2018 and 2019 separately"
+      ],
+      "ms": [
+       "Timbang setiap bayaran ikut baki bulan dalam tahun",
+       "Bawah 1,000,000: kadar khusus sahaja. Melebihinya: kadar purata atas lebihan",
+       "Buat 2018 dan 2019 secara berasingan"
+      ]
+     },
+     "score": {
+      "en": [
+       "Check that capitalised interest does not exceed the actual interest",
+       "Show the months fraction for every payment"
+      ],
+      "ms": [
+       "Semak faedah dipermodalkan tidak melebihi faedah sebenar",
+       "Tunjuk pecahan bulan bagi setiap bayaran"
+      ]
+     }
     },
     {
      "k": "h",
@@ -475,8 +607,65 @@
     },
     {
      "k": "ex",
-     "en": "Excellent Eyes trades in laser equipment (cost RM500,000, accumulated depreciation RM300,000, fair value RM250,000) for newer equipment and pays RM30,000 cash. (a) Does the exchange have commercial substance? (b) Cost of the new equipment? (c) Journal entry.",
-     "ms": "Excellent Eyes menukar peralatan laser (kos RM500,000, susut nilai terkumpul RM300,000, nilai saksama RM250,000) dengan peralatan lebih baharu dan bayar tunai RM30,000. (a) Adakah pertukaran ada substansi komersial? (b) Kos peralatan baharu? (c) Jurnal."
+     "en": "Excellent Eyes trades in laser equipment (==1|cost RM500,000==, accumulated depreciation RM300,000, ==2|fair value RM250,000==) for newer equipment and ==3|pays RM30,000 cash==. (a) Does the exchange have ==4|commercial substance==? (b) Cost of the new equipment? (c) Journal entry.",
+     "ms": "Excellent Eyes menukar peralatan laser (==1|kos RM500,000==, susut nilai terkumpul RM300,000, ==2|nilai saksama RM250,000==) dengan peralatan lebih baharu dan ==3|bayar tunai RM30,000==. (a) Adakah pertukaran ada ==4|substansi komersial==? (b) Kos peralatan baharu? (c) Jurnal."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "cost RM500,000",
+        "ms": "kos RM500,000"
+       },
+       "en": "With accumulated depreciation: book value 200,000",
+       "ms": "Dengan susut nilai terkumpul: nilai buku 200,000"
+      },
+      {
+       "q": {
+        "en": "fair value RM250,000",
+        "ms": "nilai saksama RM250,000"
+       },
+       "en": "The base for the new cost, not the book value",
+       "ms": "Asas kos baharu, bukan nilai buku"
+      },
+      {
+       "q": {
+        "en": "pays RM30,000 cash",
+        "ms": "bayar tunai RM30,000"
+       },
+       "en": "Paid: add. If received, deduct",
+       "ms": "Dibayar: tambah. Kalau diterima, tolak"
+      },
+      {
+       "q": {
+        "en": "commercial substance",
+        "ms": "substansi komersial"
+       },
+       "en": "Yes → fair value and a gain",
+       "ms": "Ya → nilai saksama dan ada untung"
+      }
+     ],
+     "steps": {
+      "en": [
+       "(a) Decide, with a reason about cash flows",
+       "(b) 250,000 + 30,000 = 280,000",
+       "(c) Remove cost and depreciation, record cash, gain 50,000"
+      ],
+      "ms": [
+       "(a) Buat keputusan, dengan sebab tentang aliran tunai",
+       "(b) 250,000 + 30,000 = 280,000",
+       "(c) Keluarkan kos dan susut nilai, rekod tunai, untung 50,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Check that Dr = Cr (580,000)"
+      ],
+      "ms": [
+       "Semak Dr = Cr (580,000)"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -609,8 +798,53 @@
     },
     {
      "k": "ex",
-     "en": "Example 1.8: Suave Manufacturing uses the cost model. A plant (original cost RM200,000, accumulated depreciation RM70,000) has an impairment loss of RM50,000. (a) Journal entry. (b) Carrying value after impairment.",
-     "ms": "Contoh 1.8: Suave Manufacturing guna model kos. Sebuah loji (kos asal RM200,000, susut nilai terkumpul RM70,000) ada kerugian rosot nilai RM50,000. (a) Jurnal. (b) Nilai dibawa selepas rosot nilai."
+     "en": "Example 1.8: Suave Manufacturing uses the ==1|cost model==. A plant (original cost RM200,000, ==2|accumulated depreciation RM70,000==) has an ==3|impairment loss of RM50,000==. (a) Journal entry. (b) Carrying value after impairment.",
+     "ms": "Contoh 1.8: Suave Manufacturing guna ==1|model kos==. Sebuah loji (kos asal RM200,000, ==2|susut nilai terkumpul RM70,000==) ada ==3|kerugian rosot nilai RM50,000==. (a) Jurnal. (b) Nilai dibawa selepas rosot nilai."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "cost model",
+        "ms": "model kos"
+       },
+       "en": "The loss goes to profit or loss, not to a surplus",
+       "ms": "Kerugian ke untung rugi, bukan ke surplus"
+      },
+      {
+       "q": {
+        "en": "accumulated depreciation RM70,000",
+        "ms": "susut nilai terkumpul RM70,000"
+       },
+       "en": "Book value 130,000 first",
+       "ms": "Nilai buku 130,000 dahulu"
+      },
+      {
+       "q": {
+        "en": "impairment loss of RM50,000",
+        "ms": "kerugian rosot nilai RM50,000"
+       },
+       "en": "Already given: do not calculate it again",
+       "ms": "Sudah diberi: jangan kira semula"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Entry, then the table: cost − depreciation − impairment = 80,000"
+      ],
+      "ms": [
+       "Jurnal, kemudian jadual: kos − susut nilai − rosot nilai = 80,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Keep accumulated depreciation and accumulated impairment on separate lines"
+      ],
+      "ms": [
+       "Asingkan baris susut nilai terkumpul dan rosot nilai terkumpul"
+      ]
+     }
     },
     {
      "k": "je",
@@ -733,8 +967,45 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers): a building has cost RM500,000 and accumulated depreciation RM100,000 (carrying amount RM400,000). Fair value is RM450,000.",
-     "ms": "Latihan (nombor sendiri): sebuah bangunan kos RM500,000 dan susut nilai terkumpul RM100,000 (amaun dibawa RM400,000). Nilai saksama RM450,000."
+     "en": "Practice (own numbers): a building has cost RM500,000 and accumulated depreciation RM100,000 (==1|carrying amount RM400,000==). ==2|Fair value is RM450,000==.",
+     "ms": "Latihan (nombor sendiri): sebuah bangunan kos RM500,000 dan susut nilai terkumpul RM100,000 (==1|amaun dibawa RM400,000==). ==2|Nilai saksama RM450,000==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "carrying amount RM400,000",
+        "ms": "amaun dibawa RM400,000"
+       },
+       "en": "Compare fair value with this, not with the cost",
+       "ms": "Banding nilai saksama dengan ini, bukan dengan kos"
+      },
+      {
+       "q": {
+        "en": "Fair value is RM450,000",
+        "ms": "Nilai saksama RM450,000"
+       },
+       "en": "Higher: a surplus of 50,000 to OCI",
+       "ms": "Lebih tinggi: surplus 50,000 ke OCI"
+      }
+     ],
+     "steps": {
+      "en": [
+       "450,000 − 400,000 = 50,000, then the entry"
+      ],
+      "ms": [
+       "450,000 − 400,000 = 50,000, kemudian jurnal"
+      ]
+     },
+     "score": {
+      "en": [
+       "Say OCI, and that it is a separate part of equity"
+      ],
+      "ms": [
+       "Sebut OCI, dan ia bahagian ekuiti yang berasingan"
+      ]
+     }
     },
     {
      "k": "calc",

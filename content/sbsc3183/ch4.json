@@ -1297,14 +1297,122 @@
      "ms": "Daripada Example_RPGT.pdf (6 soalan). Pensyarah beri jawapan untuk Q1, Q3, Q4(b) dan Q6; Q2, Q4(a) dan Q5 jawapan saya. Saya kira semula setiap jawapan. Q3 dan Q4 Seha sepadan dengan lembaran. Saya betulkan tiga: **Q4 Supardi** dan **Q4 CCSB** (perolehan semula ditambah, sepatutnya ditolak) dan **Q6 Azzahra** (harga pemerolehan). Angka lembaran ditunjukkan setiap kali, jadi sahkan dengan pensyarah sebelum ujian."
     },
     {
+     "k": "coach",
+     "steps": {
+      "en": [
+       "Identify the **disposer**: citizen or PR, company, or foreigner. This picks the rate table",
+       "Mark the two **agreement dates** and count the years",
+       "Sort each cost: buying (AP), or selling and improving (DP)",
+       "Look for money received (compensation, insurance, forfeited deposit): deduct it from AP",
+       "Gain − exemption (RM10,000 or 10%, higher) × rate"
+      ],
+      "ms": [
+       "Kenal pasti **pelupus**: warganegara atau PR, syarikat, atau warga asing. Ini menentukan jadual kadar",
+       "Tanda dua **tarikh perjanjian** dan kira tahun",
+       "Asingkan setiap kos: beli (AP), atau jual dan baiki (DP)",
+       "Cari wang diterima (pampasan, insurans, deposit lucut): tolak daripada AP",
+       "Untung − pengecualian (RM10,000 atau 10%, mana lebih tinggi) × kadar"
+      ]
+     },
+     "score": {
+      "en": [
+       "Always three steps with headings: AP, DP, gain and RPGT",
+       "Write the holding period in words: ‘1.3.2023 to 1.6.2026 = 4th year = 20%’",
+       "Exemption is for individuals only: say so when it is a company"
+      ],
+      "ms": [
+       "Sentiasa tiga langkah dengan tajuk: AP, DP, untung dan RPGT",
+       "Tulis tempoh pegangan: ‘1.3.2023 to 1.6.2026 = 4th year = 20%’",
+       "Pengecualian untuk individu sahaja: nyatakan apabila ia syarikat"
+      ]
+     }
+    },
+    {
      "k": "h",
      "en": "Q1: Ali",
      "ms": "Q1: Ali"
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Ali acquired a land at cost RM100,000 on 1 March 2023. He paid the following cost in the purchased of the land: (1) Stamp duty RM6,000. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and forfeited a deposit of RM10,000 from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 on 1 June 2026. He incurred advertising cost in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (if any) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land.",
-     "ms": "**Question**<br>Ali acquired a land at cost RM100,000 on 1 March 2023. He paid the following cost in the purchased of the land: (1) Stamp duty RM6,000. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and forfeited a deposit of RM10,000 from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 on 1 June 2026. He incurred advertising cost in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (if any) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land."
+     "en": "**Question**<br>Ali acquired a land at cost RM100,000 ==1|on 1 March 2023==. He paid the following cost in the purchased of the land: (1) ==2|Stamp duty RM6,000==. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and ==3|forfeited a deposit of RM10,000== from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 ==4|on 1 June 2026==. He incurred ==5|advertising cost== in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (==6|if any==) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land.",
+     "ms": "**Question**<br>Ali acquired a land at cost RM100,000 ==1|on 1 March 2023==. He paid the following cost in the purchased of the land: (1) ==2|Stamp duty RM6,000==. (2) Legal fee RM3,000.<br>During 2024, he tried to sell the land and ==3|forfeited a deposit of RM10,000== from a potential buyer who called off the deal. Ali successfully disposed the land at RM600,000 ==4|on 1 June 2026==. He incurred ==5|advertising cost== in disposing the asset at RM4,000 and paid an agent fee for RM12,000.<br>**Required:** Determine the net chargeable gain (==6|if any==) on the disposal of the land and compute the real property gain tax payable (if any) on the disposal of the land."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "on 1 March 2023",
+        "ms": "on 1 March 2023"
+       },
+       "en": "Start of the holding period",
+       "ms": "Mula tempoh pegangan"
+      },
+      {
+       "q": {
+        "en": "Stamp duty RM6,000",
+        "ms": "Stamp duty RM6,000"
+       },
+       "en": "Buying cost: add to AP",
+       "ms": "Kos beli: tambah pada AP"
+      },
+      {
+       "q": {
+        "en": "forfeited a deposit of RM10,000",
+        "ms": "forfeited a deposit of RM10,000"
+       },
+       "en": "Ali **kept** it: deduct from AP, not from DP",
+       "ms": "Ali **simpan** wang itu: tolak daripada AP, bukan DP"
+      },
+      {
+       "q": {
+        "en": "on 1 June 2026",
+        "ms": "on 1 June 2026"
+       },
+       "en": "3 years and 3 months: the 4th year, 20%",
+       "ms": "3 tahun 3 bulan: tahun ke-4, 20%"
+      },
+      {
+       "q": {
+        "en": "advertising cost",
+        "ms": "advertising cost"
+       },
+       "en": "Selling cost: deduct from DP",
+       "ms": "Kos jual: tolak daripada DP"
+      },
+      {
+       "q": {
+        "en": "if any",
+        "ms": "if any"
+       },
+       "en": "Work it out fully before you decide",
+       "ms": "Kira sepenuhnya sebelum membuat keputusan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "AP = 100,000 + 6,000 + 3,000 − 10,000 = 99,000",
+       "DP = 600,000 − 4,000 − 12,000 = 584,000",
+       "Gain 485,000 − 10% = 436,500 × 20% = 87,300"
+      ],
+      "ms": [
+       "AP = 100,000 + 6,000 + 3,000 − 10,000 = 99,000",
+       "DP = 600,000 − 4,000 − 12,000 = 584,000",
+       "Untung 485,000 − 10% = 436,500 × 20% = 87,300"
+      ]
+     },
+     "score": {
+      "en": [
+       "Two answers are asked for: the net gain **and** the tax",
+       "Show ‘10,000 or 48,500, higher’",
+       "Write ‘assumed citizen or PR’, since the question does not say"
+      ],
+      "ms": [
+       "Dua jawapan diminta: untung bersih **dan** cukai",
+       "Tunjuk ‘10,000 atau 48,500, mana lebih tinggi’",
+       "Tulis ‘andaian warganegara atau PR’, kerana soalan tidak menyatakannya"
+      ]
+     }
     },
     {
      "k": "p",
@@ -1528,8 +1636,83 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Mr B, a Malaysian citizen, acquired a piece of land on 1 April 2017 for RM200,000. On 1 May 2022, he gifted the land to his son. The market value on that date was RM500,000. On 1 July 2026, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT payable by the son.",
-     "ms": "**Question**<br>Mr B, a Malaysian citizen, acquired a piece of land on 1 April 2017 for RM200,000. On 1 May 2022, he gifted the land to his son. The market value on that date was RM500,000. On 1 July 2026, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT payable by the son."
+     "en": "**Question**<br>Mr B, ==1|a Malaysian citizen==, acquired a piece of land ==2|on 1 April 2017== for RM200,000. ==3|On 1 May 2022, he gifted the land to his son==. The ==4|market value on that date was RM500,000==. ==5|On 1 July 2026==, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT ==6|payable by the son==.",
+     "ms": "**Question**<br>Mr B, ==1|a Malaysian citizen==, acquired a piece of land ==2|on 1 April 2017== for RM200,000. ==3|On 1 May 2022, he gifted the land to his son==. The ==4|market value on that date was RM500,000==. ==5|On 1 July 2026==, the son sold the land to a third party for RM900,000. The incidental costs on disposal amounted to RM30,000.<br>**Required:** Calculate the RPGT ==6|payable by the son==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "a Malaysian citizen",
+        "ms": "a Malaysian citizen"
+       },
+       "en": "The donor passes the citizen condition",
+       "ms": "Pemberi memenuhi syarat warganegara"
+      },
+      {
+       "q": {
+        "en": "on 1 April 2017",
+        "ms": "on 1 April 2017"
+       },
+       "en": "Start of the donor’s holding",
+       "ms": "Mula pegangan pemberi"
+      },
+      {
+       "q": {
+        "en": "On 1 May 2022, he gifted the land to his son",
+        "ms": "On 1 May 2022, he gifted the land to his son"
+       },
+       "en": "5 years and 1 month: **after** 5 years",
+       "ms": "5 tahun 1 bulan: **selepas** 5 tahun"
+      },
+      {
+       "q": {
+        "en": "market value on that date was RM500,000",
+        "ms": "market value on that date was RM500,000"
+       },
+       "en": "So this becomes the son’s AP, not 200,000",
+       "ms": "Jadi ini AP anak, bukan 200,000"
+      },
+      {
+       "q": {
+        "en": "On 1 July 2026",
+        "ms": "On 1 July 2026"
+       },
+       "en": "Count from the gift date: the 5th year, 15%",
+       "ms": "Kira dari tarikh hadiah: tahun ke-5, 15%"
+      },
+      {
+       "q": {
+        "en": "payable by the son",
+        "ms": "payable by the son"
+       },
+       "en": "Only the son, but add one line about the father",
+       "ms": "Anak sahaja, tetapi tambah satu baris tentang bapa"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Test the 5 years first: it decides the AP",
+       "AP 500,000; DP 870,000",
+       "370,000 − 37,000 = 333,000 × 15% = 49,950"
+      ],
+      "ms": [
+       "Uji 5 tahun dahulu: ia menentukan AP",
+       "AP 500,000; DP 870,000",
+       "370,000 − 37,000 = 333,000 × 15% = 49,950"
+      ]
+     },
+     "score": {
+      "en": [
+       "Write the test: ‘1.4.2017 to 1.5.2022 = 5 years 1 month, so market value’",
+       "Restart the clock at the gift date for the rate"
+      ],
+      "ms": [
+       "Tulis ujian: ‘1.4.2017 to 1.5.2022 = 5 years 1 month, so market value’",
+       "Mula semula kiraan pada tarikh hadiah untuk kadar"
+      ]
+     }
     },
     {
      "k": "p",
@@ -1718,8 +1901,107 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Anusha, a Malaysian citizen, entered into a sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022 to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on 25 October 2022 and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total interest expense of RM69,000 for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to defend her title to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received compensation of RM8,000 for damages to the property from a third party and also an insurance amount of RM2,000 relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement on 10 August 2026. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an allowable loss of RM2,168.<br>**Required:** (a) State, with reasons, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha.",
-     "ms": "**Question**<br>Anusha, a Malaysian citizen, entered into a sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022 to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on 25 October 2022 and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total interest expense of RM69,000 for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to defend her title to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received compensation of RM8,000 for damages to the property from a third party and also an insurance amount of RM2,000 relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement on 10 August 2026. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an allowable loss of RM2,168.<br>**Required:** (a) State, with reasons, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha."
+     "en": "**Question**<br>Anusha, a Malaysian citizen, entered into a ==1|sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022== to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on ==2|25 October 2022== and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total ==3|interest expense of RM69,000== for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to ==4|defend her title== to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received ==5|compensation of RM8,000== for damages to the property from a third party and also an ==6|insurance amount of RM2,000== relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement ==7|on 10 August 2026==. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an ==8|allowable loss of RM2,168==.<br>**Required:** (a) ==9|State, with reasons==, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha.",
+     "ms": "**Question**<br>Anusha, a Malaysian citizen, entered into a ==1|sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022== to purchase an area of land in Penang, Malaysia, for RM330,000. Anusha paid the full consideration due to MSB on ==2|25 October 2022== and she incurred legal fees of RM12,000 on the purchase.<br>During her period of ownership of the land, Anusha incurred the following expenses:<br>– Total ==3|interest expense of RM69,000== for a loan she took out to finance the purchase of the property.<br>– Legal fees of RM9,000 to ==4|defend her title== to the land from a claim by MSB on 2 May 2025.<br>In July 2025, Anusha received ==5|compensation of RM8,000== for damages to the property from a third party and also an ==6|insurance amount of RM2,000== relating to the damages.<br>Anusha disposed of the property to Kinta Sdn Bhd for RM680,000 and signed the sales and purchase agreement ==7|on 10 August 2026==. The following expenses were incurred in relation to the disposal:<br>– Agent commission RM5,180<br>– Tax agent fees for the filing of the real property gains tax (RPGT) return RM300<br>In 2020, Anusha had disposed of a property which gave rise to an ==8|allowable loss of RM2,168==.<br>**Required:** (a) ==9|State, with reasons==, the acquisition date of the land for Anusha. (b) Compute the real property gains tax (RPGT) payable on the disposal of the land by Anusha."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022",
+        "ms": "sales and purchase agreement with Miri Sdn Bhd (MSB) on 18 July 2022"
+       },
+       "en": "The agreement date is the acquisition date",
+       "ms": "Tarikh perjanjian ialah tarikh pemerolehan"
+      },
+      {
+       "q": {
+        "en": "25 October 2022",
+        "ms": "25 October 2022"
+       },
+       "en": "Payment date: a trap",
+       "ms": "Tarikh bayaran: perangkap"
+      },
+      {
+       "q": {
+        "en": "interest expense of RM69,000",
+        "ms": "interest expense of RM69,000"
+       },
+       "en": "Not allowed: leave it out and say so",
+       "ms": "Tidak dibenarkan: keluarkan dan nyatakan"
+      },
+      {
+       "q": {
+        "en": "defend her title",
+        "ms": "defend her title"
+       },
+       "en": "Allowed: deduct from DP",
+       "ms": "Dibenarkan: tolak daripada DP"
+      },
+      {
+       "q": {
+        "en": "compensation of RM8,000",
+        "ms": "compensation of RM8,000"
+       },
+       "en": "Money received: deduct from AP",
+       "ms": "Wang diterima: tolak daripada AP"
+      },
+      {
+       "q": {
+        "en": "insurance amount of RM2,000",
+        "ms": "insurance amount of RM2,000"
+       },
+       "en": "Same: deduct from AP",
+       "ms": "Sama: tolak daripada AP"
+      },
+      {
+       "q": {
+        "en": "on 10 August 2026",
+        "ms": "on 10 August 2026"
+       },
+       "en": "4 years and some days: the 5th year, 15%",
+       "ms": "4 tahun lebih beberapa hari: tahun ke-5, 15%"
+      },
+      {
+       "q": {
+        "en": "allowable loss of RM2,168",
+        "ms": "allowable loss of RM2,168"
+       },
+       "en": "Deduct **after** the exemption",
+       "ms": "Tolak **selepas** pengecualian"
+      },
+      {
+       "q": {
+        "en": "State, with reasons",
+        "ms": "State, with reasons"
+       },
+       "en": "Date + reason",
+       "ms": "Tarikh + sebab"
+      }
+     ],
+     "steps": {
+      "en": [
+       "(a) 18 July 2022, because there is a written agreement",
+       "AP 332,000; DP 665,520",
+       "333,520 − 33,352 − 2,168 = 298,000 × 15% = 44,700"
+      ],
+      "ms": [
+       "(a) 18 Julai 2022, kerana ada perjanjian bertulis",
+       "AP 332,000; DP 665,520",
+       "333,520 − 33,352 − 2,168 = 298,000 × 15% = 44,700"
+      ]
+     },
+     "score": {
+      "en": [
+       "The order matters: exemption first, then the loss",
+       "List the interest with ‘not allowed’, so the marker sees that you noticed it"
+      ],
+      "ms": [
+       "Turutan penting: pengecualian dahulu, kemudian rugi",
+       "Senaraikan faedah dengan ‘not allowed’, supaya pemeriksa nampak anda perasan"
+      ]
+     }
     },
     {
      "k": "p",
@@ -1983,8 +2265,59 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a gift from a parent to a child.<br>(ii) What are the conditions that need to be satisfied that would result in no gain or loss position for the donor?<br>(iii) State which provision of the RPGT Act governs the treatment of gift.",
-     "ms": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a gift from a parent to a child.<br>(ii) What are the conditions that need to be satisfied that would result in no gain or loss position for the donor?<br>(iii) State which provision of the RPGT Act governs the treatment of gift."
+     "en": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a ==1|gift from a parent to a child==.<br>(ii) What are the ==2|conditions that need to be satisfied== that would result in no gain or loss position for the donor?<br>(iii) State ==3|which provision== of the RPGT Act governs the treatment of gift.",
+     "ms": "**Question**<br>(i) What is RPGT treatment if a real property is disposed of as a ==1|gift from a parent to a child==.<br>(ii) What are the ==2|conditions that need to be satisfied== that would result in no gain or loss position for the donor?<br>(iii) State ==3|which provision== of the RPGT Act governs the treatment of gift."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "gift from a parent to a child",
+        "ms": "gift from a parent to a child"
+       },
+       "en": "Names the relationship: one of the three protected ones",
+       "ms": "Menyebut hubungan: salah satu daripada tiga yang dilindungi"
+      },
+      {
+       "q": {
+        "en": "conditions that need to be satisfied",
+        "ms": "conditions that need to be satisfied"
+       },
+       "en": "More than one: give all",
+       "ms": "Lebih daripada satu: beri semua"
+      },
+      {
+       "q": {
+        "en": "which provision",
+        "ms": "which provision"
+       },
+       "en": "Wants paragraph **and** Schedule",
+       "ms": "Mahu perenggan **dan** Jadual"
+      }
+     ],
+     "steps": {
+      "en": [
+       "(i) Donor: no gain, no loss. Then the child’s AP, within and after 5 years",
+       "(ii) Gift, relationship, citizen donor",
+       "(iii) Paragraph 12, Schedule 2"
+      ],
+      "ms": [
+       "(i) Pemberi: tiada untung, tiada rugi. Kemudian AP anak, dalam dan selepas 5 tahun",
+       "(ii) Hadiah, hubungan, pemberi warganegara",
+       "(iii) Perenggan 12, Jadual 2"
+      ]
+     },
+     "score": {
+      "en": [
+       "Answer both sides in (i): donor and recipient",
+       "Learn the provision word for word: it is a one-line mark"
+      ],
+      "ms": [
+       "Jawab dua pihak dalam (i): pemberi dan penerima",
+       "Hafal peruntukan ini: markah satu baris"
+      ]
+     }
     },
     {
      "k": "ul",
@@ -2006,8 +2339,119 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Supardi is an Indonesian and married to Seha, a Malaysian citizen. In 2022, Supardi acquired a bungalow in Johor Bahru. On 3 January 2022, he paid a deposit of RM50,000 and signed the sale and purchase agreement on that date. The balance of the purchase price was paid through a bank loan of RM450,000.<br>Supardi incurred the following expenditures in respect of the property: (i) Stamp duty and lawyer fees on the S&P RM5,500; (ii) Repainting RM1,200; (iii) Purchase of furniture and fittings RM10,000; (iv) Kitchen area expansion RM19,000.<br>The bungalow was rented by Zharfan, a business owner in Johor Bahru for RM2,500 per month. In May 2025, Supardi received RM23,000 from a property developer as compensation for damages to his property caused by construction work at a nearby housing area.<br>On 16 September 2025, Supardi gave the bungalow to Seha as an anniversary present when the market value of the property was RM2,100,000. Seha paid the legal fees of RM61,000 associated with the gift. In October 2025, Seha renovated the porch of the bungalow at a cost of RM10,000. On 7 December 2025, Seha signed an agreement to sell the bungalow for RM2,200,000 to Cerdik Ceria Sdn. Bhd. (CCSB).<br>CCSB operates a kindergarten, but due to the restructuring process of the companies’ group, CCSB decided to sell the bungalow and spent RM2,000 for advertisement in a newspaper. On 20 May 2026, CCSB received a deposit of RM10,000 from a potential buyer who eventually call off the deal. Hence, CCSB forfeited from the potential buyer’s deposit. However, on 2 July 2026, CCSB successfully sold the bungalow as evidenced in the sale and purchase agreement. As a consideration for disposal of the bungalow, CCSB received the following payments from the buyer: 15 June 2026 deposit of RM18,000; 2 July 2026 partial payment of RM242,000; 16 August 2026 final payment of RM440,000.<br>CCSB paid a sum of RM7,500 as legal and stamp duty fees for the disposal of the bungalow.<br>**Required:** Calculate the real property gains tax (RPGT) payable by: (i) Supardi (ii) Seha (iii) Cerdik Ceria Sdn. Bhd.",
-     "ms": "**Question**<br>Supardi is an Indonesian and married to Seha, a Malaysian citizen. In 2022, Supardi acquired a bungalow in Johor Bahru. On 3 January 2022, he paid a deposit of RM50,000 and signed the sale and purchase agreement on that date. The balance of the purchase price was paid through a bank loan of RM450,000.<br>Supardi incurred the following expenditures in respect of the property: (i) Stamp duty and lawyer fees on the S&P RM5,500; (ii) Repainting RM1,200; (iii) Purchase of furniture and fittings RM10,000; (iv) Kitchen area expansion RM19,000.<br>The bungalow was rented by Zharfan, a business owner in Johor Bahru for RM2,500 per month. In May 2025, Supardi received RM23,000 from a property developer as compensation for damages to his property caused by construction work at a nearby housing area.<br>On 16 September 2025, Supardi gave the bungalow to Seha as an anniversary present when the market value of the property was RM2,100,000. Seha paid the legal fees of RM61,000 associated with the gift. In October 2025, Seha renovated the porch of the bungalow at a cost of RM10,000. On 7 December 2025, Seha signed an agreement to sell the bungalow for RM2,200,000 to Cerdik Ceria Sdn. Bhd. (CCSB).<br>CCSB operates a kindergarten, but due to the restructuring process of the companies’ group, CCSB decided to sell the bungalow and spent RM2,000 for advertisement in a newspaper. On 20 May 2026, CCSB received a deposit of RM10,000 from a potential buyer who eventually call off the deal. Hence, CCSB forfeited from the potential buyer’s deposit. However, on 2 July 2026, CCSB successfully sold the bungalow as evidenced in the sale and purchase agreement. As a consideration for disposal of the bungalow, CCSB received the following payments from the buyer: 15 June 2026 deposit of RM18,000; 2 July 2026 partial payment of RM242,000; 16 August 2026 final payment of RM440,000.<br>CCSB paid a sum of RM7,500 as legal and stamp duty fees for the disposal of the bungalow.<br>**Required:** Calculate the real property gains tax (RPGT) payable by: (i) Supardi (ii) Seha (iii) Cerdik Ceria Sdn. Bhd."
+     "en": "**Question**<br>Supardi is an ==1|Indonesian== and married to Seha, a Malaysian citizen. In 2022, Supardi acquired a bungalow in Johor Bahru. On 3 January 2022, he paid a deposit of RM50,000 and ==2|signed the sale and purchase agreement on that date==. The balance of the purchase price was paid through a bank loan of RM450,000.<br>Supardi incurred the following expenditures in respect of the property: (i) Stamp duty and lawyer fees on the S&P RM5,500; (ii) Repainting RM1,200; (iii) Purchase of furniture and fittings RM10,000; (iv) Kitchen area expansion RM19,000.<br>The bungalow was ==3|rented by Zharfan==, a business owner in Johor Bahru for RM2,500 per month. In May 2025, Supardi ==4|received RM23,000 from a property developer as compensation== for damages to his property caused by construction work at a nearby housing area.<br>On 16 September 2025, Supardi ==5|gave the bungalow to Seha as an anniversary present== when the ==6|market value of the property was RM2,100,000==. Seha paid the legal fees of RM61,000 associated with the gift. In October 2025, Seha renovated the porch of the bungalow at a cost of RM10,000. ==7|On 7 December 2025, Seha signed an agreement== to sell the bungalow for RM2,200,000 to Cerdik Ceria Sdn. Bhd. (CCSB).<br>CCSB operates a kindergarten, but due to the restructuring process of the companies’ group, CCSB decided to sell the bungalow and spent RM2,000 for advertisement in a newspaper. On 20 May 2026, CCSB ==8|received a deposit of RM10,000 from a potential buyer== who eventually call off the deal. Hence, CCSB forfeited from the potential buyer’s deposit. However, ==9|on 2 July 2026==, CCSB successfully sold the bungalow as evidenced in the sale and purchase agreement. As a consideration for disposal of the bungalow, CCSB received the following payments from the buyer: 15 June 2026 ==10|deposit of RM18,000==; 2 July 2026 partial payment of RM242,000; 16 August 2026 final payment of RM440,000.<br>CCSB paid a sum of RM7,500 as legal and stamp duty fees for the disposal of the bungalow.<br>**Required:** Calculate the real property gains tax (RPGT) payable by: (i) Supardi (ii) Seha (iii) Cerdik Ceria Sdn. Bhd.",
+     "ms": "**Question**<br>Supardi is an ==1|Indonesian== and married to Seha, a Malaysian citizen. In 2022, Supardi acquired a bungalow in Johor Bahru. On 3 January 2022, he paid a deposit of RM50,000 and ==2|signed the sale and purchase agreement on that date==. The balance of the purchase price was paid through a bank loan of RM450,000.<br>Supardi incurred the following expenditures in respect of the property: (i) Stamp duty and lawyer fees on the S&P RM5,500; (ii) Repainting RM1,200; (iii) Purchase of furniture and fittings RM10,000; (iv) Kitchen area expansion RM19,000.<br>The bungalow was ==3|rented by Zharfan==, a business owner in Johor Bahru for RM2,500 per month. In May 2025, Supardi ==4|received RM23,000 from a property developer as compensation== for damages to his property caused by construction work at a nearby housing area.<br>On 16 September 2025, Supardi ==5|gave the bungalow to Seha as an anniversary present== when the ==6|market value of the property was RM2,100,000==. Seha paid the legal fees of RM61,000 associated with the gift. In October 2025, Seha renovated the porch of the bungalow at a cost of RM10,000. ==7|On 7 December 2025, Seha signed an agreement== to sell the bungalow for RM2,200,000 to Cerdik Ceria Sdn. Bhd. (CCSB).<br>CCSB operates a kindergarten, but due to the restructuring process of the companies’ group, CCSB decided to sell the bungalow and spent RM2,000 for advertisement in a newspaper. On 20 May 2026, CCSB ==8|received a deposit of RM10,000 from a potential buyer== who eventually call off the deal. Hence, CCSB forfeited from the potential buyer’s deposit. However, ==9|on 2 July 2026==, CCSB successfully sold the bungalow as evidenced in the sale and purchase agreement. As a consideration for disposal of the bungalow, CCSB received the following payments from the buyer: 15 June 2026 ==10|deposit of RM18,000==; 2 July 2026 partial payment of RM242,000; 16 August 2026 final payment of RM440,000.<br>CCSB paid a sum of RM7,500 as legal and stamp duty fees for the disposal of the bungalow.<br>**Required:** Calculate the real property gains tax (RPGT) payable by: (i) Supardi (ii) Seha (iii) Cerdik Ceria Sdn. Bhd."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "Indonesian",
+        "ms": "Indonesian"
+       },
+       "en": "Not a citizen: no gift protection, and Part III (30%)",
+       "ms": "Bukan warganegara: tiada perlindungan hadiah, dan Bahagian III (30%)"
+      },
+      {
+       "q": {
+        "en": "signed the sale and purchase agreement on that date",
+        "ms": "signed the sale and purchase agreement on that date"
+       },
+       "en": "Acquired on 3.1.2022, the full 500,000",
+       "ms": "Diperoleh pada 3.1.2022, penuh 500,000"
+      },
+      {
+       "q": {
+        "en": "rented by Zharfan",
+        "ms": "rented by Zharfan"
+       },
+       "en": "Rent is income tax, not RPGT: ignore",
+       "ms": "Sewa ialah cukai pendapatan, bukan RPGT: abaikan"
+      },
+      {
+       "q": {
+        "en": "received RM23,000 from a property developer as compensation",
+        "ms": "received RM23,000 from a property developer as compensation"
+       },
+       "en": "Deduct from AP",
+       "ms": "Tolak daripada AP"
+      },
+      {
+       "q": {
+        "en": "gave the bungalow to Seha as an anniversary present",
+        "ms": "gave the bungalow to Seha as an anniversary present"
+       },
+       "en": "A gift to a spouse, but the donor is a foreigner: taxed at market value",
+       "ms": "Hadiah kepada pasangan, tetapi pemberi warga asing: dicukai pada nilai pasaran"
+      },
+      {
+       "q": {
+        "en": "market value of the property was RM2,100,000",
+        "ms": "market value of the property was RM2,100,000"
+       },
+       "en": "Supardi’s disposal price **and** Seha’s acquisition price",
+       "ms": "Harga pelupusan Supardi **dan** harga pemerolehan Seha"
+      },
+      {
+       "q": {
+        "en": "On 7 December 2025, Seha signed an agreement",
+        "ms": "On 7 December 2025, Seha signed an agreement"
+       },
+       "en": "Less than 3 months: 1st year, 30%",
+       "ms": "Kurang 3 bulan: tahun pertama, 30%"
+      },
+      {
+       "q": {
+        "en": "received a deposit of RM10,000 from a potential buyer",
+        "ms": "received a deposit of RM10,000 from a potential buyer"
+       },
+       "en": "Forfeited: deduct from CCSB’s AP",
+       "ms": "Lucut hak: tolak daripada AP CCSB"
+      },
+      {
+       "q": {
+        "en": "on 2 July 2026",
+        "ms": "on 2 July 2026"
+       },
+       "en": "Agreement date = disposal date; the August payment does not matter",
+       "ms": "Tarikh perjanjian = tarikh pelupusan; bayaran Ogos tidak penting"
+      },
+      {
+       "q": {
+        "en": "deposit of RM18,000",
+        "ms": "deposit of RM18,000"
+       },
+       "en": "Add the three payments: 700,000",
+       "ms": "Jumlahkan tiga bayaran: 700,000"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Draw the chain: Supardi → Seha → CCSB → buyer",
+       "For each person: status, dates, AP, DP, rate",
+       "One person’s disposal price starts the next person’s AP",
+       "CCSB: a loss, so RPGT is Nil and the loss is carried forward"
+      ],
+      "ms": [
+       "Lukis rantaian: Supardi → Seha → CCSB → pembeli",
+       "Bagi setiap orang: status, tarikh, AP, DP, kadar",
+       "Harga pelupusan seorang memulakan AP orang seterusnya",
+       "CCSB: rugi, jadi RPGT Nil dan rugi dibawa ke hadapan"
+      ]
+     },
+     "score": {
+      "en": [
+       "Explain in one sentence why the spouse rule fails for Supardi",
+       "For Seha, 10% is only 2,900, so use 10,000",
+       "Give CCSB no exemption: it is a company"
+      ],
+      "ms": [
+       "Terangkan dalam satu ayat kenapa peraturan pasangan gagal bagi Supardi",
+       "Bagi Seha, 10% hanya 2,900, jadi guna 10,000",
+       "Jangan beri CCSB pengecualian: ia syarikat"
+      ]
+     }
     },
     {
      "k": "h",
@@ -2621,8 +3065,91 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>On 21 September 2021, Khairul Amin acquired his second residential property, an apartment for RM540,000, incurring a stamp duty of RM10,000.<br>Khairul Amin then renovated the apartment, costing him RM70,000. Following a dispute with the seller of the apartment, he incurred legal fees of RM14,000 to defend his legal title to the apartment.<br>In September 2025, Khairul Amin received an offer to sell the apartment to Khairy, who paid him a deposit of RM3,000. However, due to a lack of loan facility, Khairy decided not to pursue the acquisition, and the deposit was forfeited.<br>On 5 July 2026, Khairul Amin signed a sale and purchase agreement to dispose of the apartment to Dedaun Biru Sdn Bhd for RM720,000. The valuation fee and brokerage fee for the sale were RM15,000 and RM20,000 respectively.<br>**Required:** Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd.",
-     "ms": "**Question**<br>On 21 September 2021, Khairul Amin acquired his second residential property, an apartment for RM540,000, incurring a stamp duty of RM10,000.<br>Khairul Amin then renovated the apartment, costing him RM70,000. Following a dispute with the seller of the apartment, he incurred legal fees of RM14,000 to defend his legal title to the apartment.<br>In September 2025, Khairul Amin received an offer to sell the apartment to Khairy, who paid him a deposit of RM3,000. However, due to a lack of loan facility, Khairy decided not to pursue the acquisition, and the deposit was forfeited.<br>On 5 July 2026, Khairul Amin signed a sale and purchase agreement to dispose of the apartment to Dedaun Biru Sdn Bhd for RM720,000. The valuation fee and brokerage fee for the sale were RM15,000 and RM20,000 respectively.<br>**Required:** Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd."
+     "en": "**Question**<br>==1|On 21 September 2021==, Khairul Amin acquired his ==2|second residential property==, an apartment for RM540,000, incurring a stamp duty of RM10,000.<br>Khairul Amin then ==3|renovated the apartment==, costing him RM70,000. Following a dispute with the seller of the apartment, he incurred legal fees of RM14,000 to ==4|defend his legal title== to the apartment.<br>In September 2025, Khairul Amin received an offer to sell the apartment to Khairy, who paid him a deposit of RM3,000. However, due to a lack of loan facility, Khairy decided not to pursue the acquisition, and ==5|the deposit was forfeited==.<br>==6|On 5 July 2026==, Khairul Amin signed a sale and purchase agreement to dispose of the apartment to Dedaun Biru Sdn Bhd for RM720,000. The ==7|valuation fee and brokerage fee== for the sale were RM15,000 and RM20,000 respectively.<br>**Required:** Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd.",
+     "ms": "**Question**<br>==1|On 21 September 2021==, Khairul Amin acquired his ==2|second residential property==, an apartment for RM540,000, incurring a stamp duty of RM10,000.<br>Khairul Amin then ==3|renovated the apartment==, costing him RM70,000. Following a dispute with the seller of the apartment, he incurred legal fees of RM14,000 to ==4|defend his legal title== to the apartment.<br>In September 2025, Khairul Amin received an offer to sell the apartment to Khairy, who paid him a deposit of RM3,000. However, due to a lack of loan facility, Khairy decided not to pursue the acquisition, and ==5|the deposit was forfeited==.<br>==6|On 5 July 2026==, Khairul Amin signed a sale and purchase agreement to dispose of the apartment to Dedaun Biru Sdn Bhd for RM720,000. The ==7|valuation fee and brokerage fee== for the sale were RM15,000 and RM20,000 respectively.<br>**Required:** Compute the real property gains tax (RPGT) arising from the disposal of the property by Khairul Amin to Dedaun Biru Sdn Bhd."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "On 21 September 2021",
+        "ms": "On 21 September 2021"
+       },
+       "en": "Start of the holding period",
+       "ms": "Mula tempoh pegangan"
+      },
+      {
+       "q": {
+        "en": "second residential property",
+        "ms": "second residential property"
+       },
+       "en": "Hints at the once-only home exemption: he has not elected it",
+       "ms": "Petanda pengecualian rumah sekali seumur hidup: ia tidak dipilih"
+      },
+      {
+       "q": {
+        "en": "renovated the apartment",
+        "ms": "renovated the apartment"
+       },
+       "en": "Improvement: deduct from DP",
+       "ms": "Penambahbaikan: tolak daripada DP"
+      },
+      {
+       "q": {
+        "en": "defend his legal title",
+        "ms": "defend his legal title"
+       },
+       "en": "Deduct from DP",
+       "ms": "Tolak daripada DP"
+      },
+      {
+       "q": {
+        "en": "the deposit was forfeited",
+        "ms": "the deposit was forfeited"
+       },
+       "en": "He kept 3,000: deduct from AP",
+       "ms": "Dia simpan 3,000: tolak daripada AP"
+      },
+      {
+       "q": {
+        "en": "On 5 July 2026",
+        "ms": "On 5 July 2026"
+       },
+       "en": "4 years 9 months: the 5th year, 15%",
+       "ms": "4 tahun 9 bulan: tahun ke-5, 15%"
+      },
+      {
+       "q": {
+        "en": "valuation fee and brokerage fee",
+        "ms": "valuation fee and brokerage fee"
+       },
+       "en": "Selling costs: deduct from DP",
+       "ms": "Kos jual: tolak daripada DP"
+      }
+     ],
+     "steps": {
+      "en": [
+       "AP = 540,000 + 10,000 − 3,000 = 547,000",
+       "DP = 720,000 − 119,000 = 601,000",
+       "54,000 − 10,000 = 44,000 × 15% = 6,600"
+      ],
+      "ms": [
+       "AP = 540,000 + 10,000 − 3,000 = 547,000",
+       "DP = 720,000 − 119,000 = 601,000",
+       "54,000 − 10,000 = 44,000 × 15% = 6,600"
+      ]
+     },
+     "score": {
+      "en": [
+       "10% is 5,400, so the exemption is **10,000**: show the comparison",
+       "Mention the private residence exemption as an assumption"
+      ],
+      "ms": [
+       "10% ialah 5,400, jadi pengecualian ialah **10,000**: tunjuk perbandingan",
+       "Sebut pengecualian kediaman persendirian sebagai andaian"
+      ]
+     }
     },
     {
      "k": "p",
@@ -2856,8 +3383,8 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Aila, a Malaysian citizen, inherited one land from his father’s estate when his father died on 10 December 2015. On this date, the market value of the land was RM900,000. The land had been acquired by Aila’s father in 2014 for RM300,000. The executor transferred the land to Aila on 4 April 2018 when its market value was RM1,000,000. Aila constructed a two-storey house on the land. The transactions related with the land was as follows:",
-     "ms": "**Question**<br>Aila, a Malaysian citizen, inherited one land from his father’s estate when his father died on 10 December 2015. On this date, the market value of the land was RM900,000. The land had been acquired by Aila’s father in 2014 for RM300,000. The executor transferred the land to Aila on 4 April 2018 when its market value was RM1,000,000. Aila constructed a two-storey house on the land. The transactions related with the land was as follows:"
+     "en": "**Question**<br>Aila, a Malaysian citizen, inherited one land from his father’s estate when his father ==1|died on 10 December 2015==. On this date, the market value of the land was RM900,000. The land had been acquired by Aila’s father in 2014 for RM300,000. The executor ==2|transferred the land to Aila on 4 April 2018 when its market value was RM1,000,000==. Aila constructed a two-storey house on the land. The transactions related with the land was as follows:",
+     "ms": "**Question**<br>Aila, a Malaysian citizen, inherited one land from his father’s estate when his father ==1|died on 10 December 2015==. On this date, the market value of the land was RM900,000. The land had been acquired by Aila’s father in 2014 for RM300,000. The executor ==2|transferred the land to Aila on 4 April 2018 when its market value was RM1,000,000==. Aila constructed a two-storey house on the land. The transactions related with the land was as follows:"
     },
     {
      "k": "table",
@@ -2875,40 +3402,40 @@
       {
        "en": [
         "10 May 2020",
-        "Aila received compensation of RM500,000 from his neighbor who had caused significant damage to the land."
+        "Aila received ==3|compensation of RM500,000== from his neighbor who had caused significant damage to the land."
        ],
        "ms": [
         "10 May 2020",
-        "Aila received compensation of RM500,000 from his neighbor who had caused significant damage to the land."
+        "Aila received ==3|compensation of RM500,000== from his neighbor who had caused significant damage to the land."
        ]
       },
       {
        "en": [
         "2 January 2021",
-        "Aila constructed a new house building on the land for RM800,000."
+        "Aila constructed a new ==4|house building on the land for RM800,000==."
        ],
        "ms": [
         "2 January 2021",
-        "Aila constructed a new house building on the land for RM800,000."
+        "Aila constructed a new ==4|house building on the land for RM800,000==."
        ]
       },
       {
        "en": [
-        "30 March 2023",
-        "Aila transferred the land to her daughter, Azzahra, as her wedding gift, when the market value of the property was RM1,800,000."
+        "==5|30 March 2023==",
+        "Aila transferred the land to her daughter, Azzahra, ==6|as her wedding gift==, when the market value of the property was RM1,800,000."
        ],
        "ms": [
-        "30 March 2023",
-        "Aila transferred the land to her daughter, Azzahra, as her wedding gift, when the market value of the property was RM1,800,000."
+        "==5|30 March 2023==",
+        "Aila transferred the land to her daughter, Azzahra, ==6|as her wedding gift==, when the market value of the property was RM1,800,000."
        ]
       },
       {
        "en": [
-        "14 March 2026",
+        "==7|14 March 2026==",
         "Azzahra sold the property for RM2,800,000 with stamp duty of RM8,499 to Untaian Bhd. evidenced by the sale and purchase agreement."
        ],
        "ms": [
-        "14 March 2026",
+        "==7|14 March 2026==",
         "Azzahra sold the property for RM2,800,000 with stamp duty of RM8,499 to Untaian Bhd. evidenced by the sale and purchase agreement."
        ]
       },
@@ -2925,11 +3452,11 @@
       {
        "en": [
         "October 2026",
-        "Untaian Bhd. wanted to sell the house and advertised it in the local papers. The advertisement cost was RM1,764. A prospective buyer viewed the house and paid a deposit of RM6,000 while he proceeded to make an application for a bank loan. The loan application was however not successful and Untaian Bhd. forfeited the deposit."
+        "Untaian Bhd. wanted to sell the house and advertised it in the local papers. The advertisement cost was RM1,764. A prospective buyer viewed the house and paid a deposit of RM6,000 while he proceeded to make an application for a bank loan. The loan application was however not successful and Untaian Bhd. ==8|forfeited the deposit==."
        ],
        "ms": [
         "October 2026",
-        "Untaian Bhd. wanted to sell the house and advertised it in the local papers. The advertisement cost was RM1,764. A prospective buyer viewed the house and paid a deposit of RM6,000 while he proceeded to make an application for a bank loan. The loan application was however not successful and Untaian Bhd. forfeited the deposit."
+        "Untaian Bhd. wanted to sell the house and advertised it in the local papers. The advertisement cost was RM1,764. A prospective buyer viewed the house and paid a deposit of RM6,000 while he proceeded to make an application for a bank loan. The loan application was however not successful and Untaian Bhd. ==8|forfeited the deposit==."
        ]
       },
       {
@@ -2945,11 +3472,11 @@
       {
        "en": [
         "December 2026",
-        "The house was finally disposed of for RM678,500 to a newly married couple from Sweden. The broker charged Untaian Bhd. a fee of RM20,355 after completion of the disposal."
+        "The house was ==9|finally disposed of for RM678,500== to a newly married couple from Sweden. The broker charged Untaian Bhd. a fee of RM20,355 after completion of the disposal."
        ],
        "ms": [
         "December 2026",
-        "The house was finally disposed of for RM678,500 to a newly married couple from Sweden. The broker charged Untaian Bhd. a fee of RM20,355 after completion of the disposal."
+        "The house was ==9|finally disposed of for RM678,500== to a newly married couple from Sweden. The broker charged Untaian Bhd. a fee of RM20,355 after completion of the disposal."
        ]
       }
      ]
@@ -2958,6 +3485,109 @@
      "k": "ex",
      "en": "**Required:** With reference to the Real Property Gains Tax Act 1976, calculate the Real Property Gains Tax of: (a) Aila; (b) Azzahra; and (c) Untaian Bhd.",
      "ms": "**Required:** With reference to the Real Property Gains Tax Act 1976, calculate the Real Property Gains Tax of: (a) Aila; (b) Azzahra; and (c) Untaian Bhd."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "died on 10 December 2015",
+        "ms": "died on 10 December 2015"
+       },
+       "en": "A trap: not the acquisition date for inherited land",
+       "ms": "Perangkap: bukan tarikh pemerolehan bagi tanah pusaka"
+      },
+      {
+       "q": {
+        "en": "transferred the land to Aila on 4 April 2018 when its market value was RM1,000,000",
+        "ms": "transferred the land to Aila on 4 April 2018 when its market value was RM1,000,000"
+       },
+       "en": "**This** date and value are used",
+       "ms": "Tarikh dan nilai **ini** yang diguna"
+      },
+      {
+       "q": {
+        "en": "compensation of RM500,000",
+        "ms": "compensation of RM500,000"
+       },
+       "en": "Deduct from Aila’s AP",
+       "ms": "Tolak daripada AP Aila"
+      },
+      {
+       "q": {
+        "en": "house building on the land for RM800,000",
+        "ms": "house building on the land for RM800,000"
+       },
+       "en": "Permitted expense: passes to the daughter",
+       "ms": "Perbelanjaan dibenarkan: diserah kepada anak"
+      },
+      {
+       "q": {
+        "en": "30 March 2023",
+        "ms": "30 March 2023"
+       },
+       "en": "5 days short of 5 years: donor’s cost, not market value",
+       "ms": "Kurang 5 hari daripada 5 tahun: kos pemberi, bukan nilai pasaran"
+      },
+      {
+       "q": {
+        "en": "as her wedding gift",
+        "ms": "as her wedding gift"
+       },
+       "en": "Parent to child, citizen donor: no gain, no loss",
+       "ms": "Ibu bapa kepada anak, pemberi warganegara: tiada untung, tiada rugi"
+      },
+      {
+       "q": {
+        "en": "14 March 2026",
+        "ms": "14 March 2026"
+       },
+       "en": "From 30.3.2023: the 3rd year, 30%",
+       "ms": "Dari 30.3.2023: tahun ke-3, 30%"
+      },
+      {
+       "q": {
+        "en": "forfeited the deposit",
+        "ms": "forfeited the deposit"
+       },
+       "en": "Untaian: deduct 6,000 from AP",
+       "ms": "Untaian: tolak 6,000 daripada AP"
+      },
+      {
+       "q": {
+        "en": "finally disposed of for RM678,500",
+        "ms": "finally disposed of for RM678,500"
+       },
+       "en": "Far below cost: a loss",
+       "ms": "Jauh di bawah kos: rugi"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Timeline: father → Aila → Azzahra → Untaian → buyer",
+       "Aila: Nil, but still work out what passes on",
+       "Azzahra: AP 1,300,000, 3rd year, 30%",
+       "Untaian: loss, Nil, no exemption"
+      ],
+      "ms": [
+       "Garis masa: bapa → Aila → Azzahra → Untaian → pembeli",
+       "Aila: Nil, tetapi tetap kira apa yang diserahkan",
+       "Azzahra: AP 1,300,000, tahun ke-3, 30%",
+       "Untaian: rugi, Nil, tiada pengecualian"
+      ]
+     },
+     "score": {
+      "en": [
+       "Count the 5 years to the **day**: 4.4.2018 to 30.3.2023",
+       "Say which market values you did **not** use, and why",
+       "‘Nil’ needs a reason too"
+      ],
+      "ms": [
+       "Kira 5 tahun hingga ke **hari**: 4.4.2018 hingga 30.3.2023",
+       "Nyatakan nilai pasaran mana yang **tidak** diguna, dan sebabnya",
+       "‘Nil’ pun perlukan sebab"
+      ]
+     }
     },
     {
      "k": "h",

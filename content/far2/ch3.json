@@ -318,8 +318,61 @@
     },
     {
      "k": "ex",
-     "en": "Example 3.3: Rapid Row Bhd won a tender; on 1 January 2019 the government granted a 15-year licence to operate a tramway. Legal and other fees were RM110,000; there were no other costs. The fair value of a similar licence on 1 Jan 2019 is RM1 million.",
-     "ms": "Contoh 3.3: Rapid Row Bhd menang tender; pada 1 Januari 2019 kerajaan beri lesen 15 tahun untuk mengendalikan trem. Yuran guaman dan lain-lain RM110,000; tiada kos lain. Nilai saksama lesen serupa pada 1 Jan 2019 ialah RM1 juta."
+     "en": "Example 3.3: Rapid Row Bhd won a tender; on 1 January 2019 ==1|the government granted== a ==2|15-year licence== to operate a tramway. Legal and other ==3|fees were RM110,000==; there were no other costs. The ==4|fair value of a similar licence== on 1 Jan 2019 is RM1 million.",
+     "ms": "Contoh 3.3: Rapid Row Bhd menang tender; pada 1 Januari 2019 ==1|kerajaan beri== ==2|lesen 15 tahun== untuk mengendalikan trem. Yuran guaman dan ==3|lain-lain RM110,000==; tiada kos lain. ==4|Nilai saksama lesen serupa== pada 1 Jan 2019 ialah RM1 juta."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "the government granted",
+        "ms": "kerajaan beri"
+       },
+       "en": "A government grant: MFRS 120",
+       "ms": "Geran kerajaan: MFRS 120"
+      },
+      {
+       "q": {
+        "en": "15-year licence",
+        "ms": "lesen 15 tahun"
+       },
+       "en": "Finite life: amortise over 15 years",
+       "ms": "Hayat terhad: lunaskan selama 15 tahun"
+      },
+      {
+       "q": {
+        "en": "fees were RM110,000",
+        "ms": "lain-lain RM110,000"
+       },
+       "en": "Direct cost",
+       "ms": "Kos langsung"
+      },
+      {
+       "q": {
+        "en": "fair value of a similar licence",
+        "ms": "Nilai saksama lesen serupa"
+       },
+       "en": "Gives a choice: fair value or nominal amount",
+       "ms": "Memberi pilihan: nilai saksama atau amaun nominal"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Say which method, then give the entry for each"
+      ],
+      "ms": [
+       "Nyatakan kaedah, kemudian beri jurnal bagi setiap satu"
+      ]
+     },
+     "score": {
+      "en": [
+       "Show both methods if the question does not choose"
+      ],
+      "ms": [
+       "Tunjuk kedua-dua kaedah jika soalan tidak memilih"
+      ]
+     }
     },
     {
      "k": "je",
@@ -500,8 +553,71 @@
     },
     {
      "k": "ex",
-     "en": "Class exercise, Example 3.4 (Presto Bhd): a 12-month project to design a filtration system for air-conditioning units, with monthly costs: salaries for basic tests on existing filters (RM145,000); a basic model (RM165,000) later found ineffective; purchase of patent SPRING360 (RM330,000); revising the design (RM135,000); a prototype (RM65,000); demonstrations to prospective customers (RM25,000, including RM12,000 for food and beverages).",
-     "ms": "Latihan kelas, Contoh 3.4 (Presto Bhd): projek 12 bulan mereka bentuk sistem penapisan untuk unit penyaman udara, dengan kos bulanan: gaji ujian asas penapis sedia ada (RM145,000); model asas (RM165,000) kemudian didapati tidak berkesan; pembelian paten SPRING360 (RM330,000); menyemak reka bentuk (RM135,000); prototaip (RM65,000); demonstrasi kepada bakal pelanggan (RM25,000, termasuk RM12,000 makanan dan minuman)."
+     "en": "Class exercise, Example 3.4 (Presto Bhd): a 12-month project to design a filtration system for air-conditioning units, with monthly costs: salaries for ==1|basic tests on existing filters== (RM145,000); a basic model (RM165,000) ==2|later found ineffective==; ==3|purchase of patent SPRING360== (RM330,000); revising the design (RM135,000); ==4|a prototype== (RM65,000); ==5|demonstrations to prospective customers== (RM25,000, including RM12,000 for food and beverages).",
+     "ms": "Latihan kelas, Contoh 3.4 (Presto Bhd): projek 12 bulan mereka bentuk sistem penapisan untuk unit penyaman udara, dengan kos bulanan: gaji ==1|ujian asas penapis sedia ada== (RM145,000); model asas (RM165,000) ==2|kemudian didapati tidak berkesan==; ==3|pembelian paten SPRING360== (RM330,000); menyemak reka bentuk (RM135,000); ==4|prototaip== (RM65,000); ==5|demonstrasi kepada bakal pelanggan== (RM25,000, termasuk RM12,000 makanan dan minuman)."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "basic tests on existing filters",
+        "ms": "ujian asas penapis sedia ada"
+       },
+       "en": "Seeking knowledge: research, expense",
+       "ms": "Mencari pengetahuan: penyelidikan, belanja"
+      },
+      {
+       "q": {
+        "en": "later found ineffective",
+        "ms": "kemudian didapati tidak berkesan"
+       },
+       "en": "Criteria not met: expense",
+       "ms": "Kriteria tidak dipenuhi: belanja"
+      },
+      {
+       "q": {
+        "en": "purchase of patent SPRING360",
+        "ms": "pembelian paten SPRING360"
+       },
+       "en": "Bought separately: capitalise",
+       "ms": "Dibeli berasingan: permodalkan"
+      },
+      {
+       "q": {
+        "en": "a prototype",
+        "ms": "prototaip"
+       },
+       "en": "Development: capitalise once all criteria are met",
+       "ms": "Pembangunan: permodalkan apabila semua kriteria dipenuhi"
+      },
+      {
+       "q": {
+        "en": "demonstrations to prospective customers",
+        "ms": "demonstrasi kepada bakal pelanggan"
+       },
+       "en": "Selling: expense, food included",
+       "ms": "Jualan: belanja, termasuk makanan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Table: cost, phase, treatment, reason",
+       "Name the point at which all six criteria are met"
+      ],
+      "ms": [
+       "Jadual: kos, fasa, layanan, sebab",
+       "Nyatakan saat keenam-enam kriteria dipenuhi"
+      ]
+     },
+     "score": {
+      "en": [
+       "These classifications are mine, since the slide gives no answer: confirm in class"
+      ],
+      "ms": [
+       "Pengelasan ini daripada saya, kerana slaid tiada jawapan: sahkan dalam kelas"
+      ]
+     }
     },
     {
      "k": "note",
@@ -577,8 +693,53 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers; the slide gives none): capitalised development cost RM300,000, amortised straight-line over 5 years. After 2 years the remaining life is revised to 2 more years.",
-     "ms": "Latihan (nombor sendiri; slide tiada nombor): kos pembangunan dikapitalkan RM300,000, dilunaskan garis lurus 5 tahun. Selepas 2 tahun baki hayat disemak kepada 2 tahun lagi."
+     "en": "Practice (own numbers; the slide gives none): capitalised development cost RM300,000, amortised ==1|straight-line over 5 years==. ==2|After 2 years== the remaining life is ==3|revised to 2 more years==.",
+     "ms": "Latihan (nombor sendiri; slide tiada nombor): kos pembangunan dikapitalkan RM300,000, dilunaskan ==1|garis lurus 5 tahun==. ==2|Selepas 2 tahun== baki hayat ==3|disemak kepada 2 tahun lagi==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "straight-line over 5 years",
+        "ms": "garis lurus 5 tahun"
+       },
+       "en": "60,000 a year",
+       "ms": "60,000 setahun"
+      },
+      {
+       "q": {
+        "en": "After 2 years",
+        "ms": "Selepas 2 tahun"
+       },
+       "en": "Carrying amount 180,000 at the change",
+       "ms": "Amaun dibawa 180,000 pada waktu perubahan"
+      },
+      {
+       "q": {
+        "en": "revised to 2 more years",
+        "ms": "disemak kepada 2 tahun lagi"
+       },
+       "en": "A change in **estimate**: forward only",
+       "ms": "Perubahan **anggaran**: ke hadapan sahaja"
+      }
+     ],
+     "steps": {
+      "en": [
+       "300,000 − 120,000 = 180,000 ÷ 2 = 90,000"
+      ],
+      "ms": [
+       "300,000 − 120,000 = 180,000 ÷ 2 = 90,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Say ‘prospective, prior years not restated’ (MFRS 108)"
+      ],
+      "ms": [
+       "Tulis ‘prospective, prior years not restated’ (MFRS 108)"
+      ]
+     }
     },
     {
      "k": "calc",

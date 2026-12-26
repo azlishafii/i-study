@@ -277,8 +277,63 @@
     },
     {
      "k": "ex",
-     "en": "A lessee signs a 3-year lease starting 1 January 20x1. Annual payment RM10,000 at each year-end. Interest rate implicit in the lease 8%. Straight-line depreciation over the lease term, no residual value, no other costs.",
-     "ms": "Lessee tandatangan pajakan 3 tahun bermula 1 Januari 20x1. Bayaran tahunan RM10,000 pada setiap hujung tahun. Kadar faedah tersirat 8%. Susut nilai garis lurus sepanjang tempoh pajakan, tiada nilai sisa, tiada kos lain."
+     "en": "A lessee signs a ==1|3-year lease== starting 1 January 20x1. Annual payment RM10,000 ==2|at each year-end==. Interest rate ==3|implicit in the lease 8%==. Straight-line depreciation over the lease term, no residual value, ==4|no other costs==.",
+     "ms": "Lessee tandatangan ==1|pajakan 3 tahun== bermula 1 Januari 20x1. Bayaran tahunan RM10,000 ==2|pada setiap hujung tahun==. Kadar faedah ==3|tersirat 8%==. Susut nilai garis lurus sepanjang tempoh pajakan, tiada nilai sisa, ==4|tiada kos lain==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "3-year lease",
+        "ms": "pajakan 3 tahun"
+       },
+       "en": "Three payments, and depreciation over 3 years",
+       "ms": "Tiga bayaran, dan susut nilai 3 tahun"
+      },
+      {
+       "q": {
+        "en": "at each year-end",
+        "ms": "pada setiap hujung tahun"
+       },
+       "en": "Payment in arrears: ordinary annuity factor",
+       "ms": "Bayaran di hujung: faktor anuiti biasa"
+      },
+      {
+       "q": {
+        "en": "implicit in the lease 8%",
+        "ms": "tersirat 8%"
+       },
+       "en": "Discount rate and interest rate",
+       "ms": "Kadar diskaun dan kadar faedah"
+      },
+      {
+       "q": {
+        "en": "no other costs",
+        "ms": "tiada kos lain"
+       },
+       "en": "ROU asset = lease liability",
+       "ms": "Aset ROU = liabiliti pajakan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "PV 25,771 → liability table → depreciation 25,771 ÷ 3"
+      ],
+      "ms": [
+       "PV 25,771 → jadual liabiliti → susut nilai 25,771 ÷ 3"
+      ]
+     },
+     "score": {
+      "en": [
+       "The table must close at zero; that proves the PV",
+       "If payments are at the **start** of the year, the factor changes: check every time"
+      ],
+      "ms": [
+       "Jadual mesti tamat pada sifar; itu membuktikan PV",
+       "Jika bayaran di **awal** tahun, faktor berubah: semak setiap kali"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -754,8 +809,53 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers): fair value RM100,000; PV of lease payments RM95,000; asset cost RM80,000; PV of unguaranteed residual value RM5,000.",
-     "ms": "Latihan (nombor sendiri): nilai saksama RM100,000; PV bayaran pajakan RM95,000; kos aset RM80,000; PV nilai sisa tidak dijamin RM5,000."
+     "en": "Practice (own numbers): ==1|fair value RM100,000==; ==2|PV of lease payments RM95,000==; asset cost RM80,000; PV of ==3|unguaranteed residual value RM5,000==.",
+     "ms": "Latihan (nombor sendiri): ==1|nilai saksama RM100,000==; ==2|PV bayaran pajakan RM95,000==; kos aset RM80,000; PV ==3|nilai sisa tidak dijamin RM5,000==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "fair value RM100,000",
+        "ms": "nilai saksama RM100,000"
+       },
+       "en": "Compare with the PV of payments",
+       "ms": "Banding dengan PV bayaran"
+      },
+      {
+       "q": {
+        "en": "PV of lease payments RM95,000",
+        "ms": "PV bayaran pajakan RM95,000"
+       },
+       "en": "Lower: this is revenue",
+       "ms": "Lebih rendah: ini hasil"
+      },
+      {
+       "q": {
+        "en": "unguaranteed residual value RM5,000",
+        "ms": "nilai sisa tidak dijamin RM5,000"
+       },
+       "en": "Deduct from cost of sales, not from revenue",
+       "ms": "Tolak daripada kos jualan, bukan daripada hasil"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Revenue 95,000 − cost of sales 75,000 = 20,000"
+      ],
+      "ms": [
+       "Hasil 95,000 − kos jualan 75,000 = 20,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Write ‘lower of’ and ‘unguaranteed’ in your working"
+      ],
+      "ms": [
+       "Tulis ‘lower of’ dan ‘unguaranteed’ dalam kiraan"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -821,8 +921,63 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers): an asset with carrying amount RM800,000 and fair value RM1,000,000 is sold for RM1,000,000 (a sale under MFRS 15) and leased back for 5 years; the PV of the lease payments is RM300,000.",
-     "ms": "Latihan (nombor sendiri): aset amaun dibawa RM800,000 dan nilai saksama RM1,000,000 dijual RM1,000,000 (jualan di bawah MFRS 15) dan dipajak balik 5 tahun; PV bayaran pajakan RM300,000."
+     "en": "Practice (own numbers): an asset with ==1|carrying amount RM800,000== and fair value RM1,000,000 ==2|is sold for RM1,000,000== (==3|a sale under MFRS 15==) and leased back for 5 years; the PV of the lease payments is ==4|RM300,000==.",
+     "ms": "Latihan (nombor sendiri): aset ==1|amaun dibawa RM800,000== dan nilai saksama RM1,000,000 ==2|dijual RM1,000,000== (==3|jualan di bawah MFRS 15==) dan dipajak balik 5 tahun; PV bayaran pajakan ==4|RM300,000==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "carrying amount RM800,000",
+        "ms": "amaun dibawa RM800,000"
+       },
+       "en": "The base for the ROU asset",
+       "ms": "Asas bagi aset ROU"
+      },
+      {
+       "q": {
+        "en": "is sold for RM1,000,000",
+        "ms": "dijual RM1,000,000"
+       },
+       "en": "Equal to fair value: no adjustment needed",
+       "ms": "Sama dengan nilai saksama: tiada pelarasan"
+      },
+      {
+       "q": {
+        "en": "a sale under MFRS 15",
+        "ms": "jualan di bawah MFRS 15"
+       },
+       "en": "It is a real sale: gain allowed, in part",
+       "ms": "Jualan sebenar: untung dibenarkan, sebahagian"
+      },
+      {
+       "q": {
+        "en": "RM300,000",
+        "ms": "RM300,000"
+       },
+       "en": "30% of the rights are kept",
+       "ms": "30% hak dikekalkan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "ROU = 800,000 × 30% = 240,000",
+       "Gain = 200,000 × 70% = 140,000"
+      ],
+      "ms": [
+       "ROU = 800,000 × 30% = 240,000",
+       "Untung = 200,000 × 70% = 140,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Never recognise the full 200,000; explain the 60,000 left out"
+      ],
+      "ms": [
+       "Jangan iktiraf penuh 200,000; terangkan 60,000 yang ditinggalkan"
+      ]
+     }
     },
     {
      "k": "calc",

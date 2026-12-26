@@ -469,8 +469,53 @@
     },
     {
      "k": "ex",
-     "en": "On 1 Jan 20x1, MM Bhd purchased a factory for investment purposes. Cost RM100 million, useful life 50 years, no salvage value.",
-     "ms": "Pada 1 Jan 20x1, MM Bhd beli sebuah kilang untuk tujuan pelaburan. Kos RM100 juta, hayat berguna 50 tahun, tiada nilai sisa."
+     "en": "On 1 Jan 20x1, MM Bhd purchased a factory ==1|for investment purposes==. Cost RM100 million, ==2|useful life 50 years==, ==3|no salvage value==.",
+     "ms": "Pada 1 Jan 20x1, MM Bhd beli sebuah kilang untuk ==1|tujuan pelaburan==. Kos RM100 juta, ==2|hayat berguna 50 tahun==, ==3|tiada nilai sisa==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "for investment purposes",
+        "ms": "tujuan pelaburan"
+       },
+       "en": "Investment property: MFRS 140, not MFRS 116",
+       "ms": "Hartanah pelaburan: MFRS 140, bukan MFRS 116"
+      },
+      {
+       "q": {
+        "en": "useful life 50 years",
+        "ms": "hayat berguna 50 tahun"
+       },
+       "en": "Under the cost model, depreciate",
+       "ms": "Bawah model kos, susutkan"
+      },
+      {
+       "q": {
+        "en": "no salvage value",
+        "ms": "tiada nilai sisa"
+       },
+       "en": "Depreciate the full cost",
+       "ms": "Susutkan kos penuh"
+      }
+     ],
+     "steps": {
+      "en": [
+       "100m ÷ 50 = RM2m a year, then the entries"
+      ],
+      "ms": [
+       "100j ÷ 50 = RM2j setahun, kemudian jurnal"
+      ]
+     },
+     "score": {
+      "en": [
+       "Mention that fair value must still be disclosed under the cost model"
+      ],
+      "ms": [
+       "Sebut bahawa nilai saksama tetap perlu didedahkan bawah model kos"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -540,8 +585,53 @@
     },
     {
      "k": "ex",
-     "en": "Same factory: cost RM100m on 1 Jan 20x1 (useful life 50 years). FV at 31 Dec 20x1 = RM105m; at 31 Dec 20x2 = RM95m.",
-     "ms": "Kilang sama: kos RM100j pada 1 Jan 20x1 (hayat 50 tahun). FV pada 31 Dis 20x1 = RM105j; pada 31 Dis 20x2 = RM95j."
+     "en": "Same factory: cost RM100m on 1 Jan 20x1 (==1|useful life 50 years==). FV at ==2|31 Dec 20x1 = RM105m==; at ==3|31 Dec 20x2 = RM95m==.",
+     "ms": "Kilang sama: kos RM100j pada 1 Jan 20x1 (==1|hayat 50 tahun==). FV pada ==2|31 Dis 20x1 = RM105j==; pada ==3|31 Dis 20x2 = RM95j==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "useful life 50 years",
+        "ms": "hayat 50 tahun"
+       },
+       "en": "A trap: no depreciation under the fair value model",
+       "ms": "Perangkap: tiada susut nilai bawah model nilai saksama"
+      },
+      {
+       "q": {
+        "en": "31 Dec 20x1 = RM105m",
+        "ms": "31 Dis 20x1 = RM105j"
+       },
+       "en": "Gain of 5m to P/L",
+       "ms": "Untung 5j ke P/L"
+      },
+      {
+       "q": {
+        "en": "31 Dec 20x2 = RM95m",
+        "ms": "31 Dis 20x2 = RM95j"
+       },
+       "en": "Loss of 10m from 105, not 5m from 100",
+       "ms": "Rugi 10j dari 105, bukan 5j dari 100"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Compare each year with the **previous** fair value"
+      ],
+      "ms": [
+       "Banding setiap tahun dengan nilai saksama **sebelumnya**"
+      ]
+     },
+     "score": {
+      "en": [
+       "Gains and losses go to P/L, not OCI: say so"
+      ],
+      "ms": [
+       "Untung dan rugi ke P/L, bukan OCI: nyatakan"
+      ]
+     }
     },
     {
      "k": "je",

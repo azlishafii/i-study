@@ -305,8 +305,63 @@
     },
     {
      "k": "ex",
-     "en": "A machine costs RM100,000. Accounting depreciation is RM20,000 a year. Capital allowances (tax depreciation) in year 1 are RM40,000. Profit before tax is RM200,000, with no other differences.",
-     "ms": "Mesin kos RM100,000. Susut nilai perakaunan RM20,000 setahun. Elaun modal (susut nilai cukai) tahun 1 ialah RM40,000. Untung sebelum cukai RM200,000, tiada perbezaan lain."
+     "en": "A machine costs RM100,000. ==1|Accounting depreciation is RM20,000== a year. Capital allowances (tax depreciation) ==2|in year 1 are RM40,000==. ==3|Profit before tax is RM200,000==, with ==4|no other differences==.",
+     "ms": "Mesin kos RM100,000. ==1|Susut nilai perakaunan RM20,000== setahun. Elaun modal (susut nilai cukai) ==2|tahun 1 ialah RM40,000==. ==3|Untung sebelum cukai RM200,000==, ==4|tiada perbezaan lain==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "Accounting depreciation is RM20,000",
+        "ms": "Susut nilai perakaunan RM20,000"
+       },
+       "en": "Carrying amount 80,000",
+       "ms": "Amaun dibawa 80,000"
+      },
+      {
+       "q": {
+        "en": "in year 1 are RM40,000",
+        "ms": "tahun 1 ialah RM40,000"
+       },
+       "en": "Tax base 60,000",
+       "ms": "Asas cukai 60,000"
+      },
+      {
+       "q": {
+        "en": "Profit before tax is RM200,000",
+        "ms": "Untung sebelum cukai RM200,000"
+       },
+       "en": "Start of the current tax working",
+       "ms": "Mula kiraan cukai semasa"
+      },
+      {
+       "q": {
+        "en": "no other differences",
+        "ms": "tiada perbezaan lain"
+       },
+       "en": "So total tax must be 24% × 200,000: a check",
+       "ms": "Jadi jumlah cukai mesti 24% × 200,000: satu semakan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "CA − TB = 20,000 × 24% = DTL 4,800",
+       "Current tax: 180,000 × 24% = 43,200"
+      ],
+      "ms": [
+       "CA − TB = 20,000 × 24% = DTL 4,800",
+       "Cukai semasa: 180,000 × 24% = 43,200"
+      ]
+     },
+     "score": {
+      "en": [
+       "Asset with CA above TB = taxable difference = **liability**: write that link"
+      ],
+      "ms": [
+       "Aset dengan CA melebihi TB = perbezaan boleh dicukai = **liabiliti**: tulis kaitan itu"
+      ]
+     }
     },
     {
      "k": "table",
@@ -416,8 +471,45 @@
     },
     {
      "k": "ex",
-     "en": "A RM50,000 warranty provision is expensed this year but is tax-deductible only when paid.",
-     "ms": "Peruntukan waranti RM50,000 dibelanjakan tahun ini tetapi boleh ditolak cukai hanya apabila dibayar."
+     "en": "A ==1|RM50,000 warranty provision== is expensed this year but is tax-deductible ==2|only when paid==.",
+     "ms": "==1|Peruntukan waranti RM50,000== dibelanjakan tahun ini tetapi boleh ditolak cukai ==2|hanya apabila dibayar==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "RM50,000 warranty provision",
+        "ms": "Peruntukan waranti RM50,000"
+       },
+       "en": "A liability, so the logic is reversed",
+       "ms": "Liabiliti, jadi logiknya terbalik"
+      },
+      {
+       "q": {
+        "en": "only when paid",
+        "ms": "hanya apabila dibayar"
+       },
+       "en": "Tax relief later: a deferred tax **asset**",
+       "ms": "Pelepasan cukai kemudian: **aset** cukai tertunda"
+      }
+     ],
+     "steps": {
+      "en": [
+       "CA 50,000, TB 0 → 50,000 × 24% = 12,000"
+      ],
+      "ms": [
+       "CA 50,000, TB 0 → 50,000 × 24% = 12,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Say that future profit must be probable"
+      ],
+      "ms": [
+       "Nyatakan untung masa depan mesti berkemungkinan"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -529,8 +621,45 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers): tax loss RM100,000; rate 24%; future profits are probable.",
-     "ms": "Latihan (nombor sendiri): kerugian cukai RM100,000; kadar 24%; untung masa depan berkemungkinan besar."
+     "en": "Practice (own numbers): ==1|tax loss RM100,000==; rate 24%; ==2|future profits are probable==.",
+     "ms": "Latihan (nombor sendiri): ==1|kerugian cukai RM100,000==; kadar 24%; ==2|untung masa depan berkemungkinan besar==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "tax loss RM100,000",
+        "ms": "kerugian cukai RM100,000"
+       },
+       "en": "Reduces future tax: DTA",
+       "ms": "Mengurangkan cukai masa depan: DTA"
+      },
+      {
+       "q": {
+        "en": "future profits are probable",
+        "ms": "untung masa depan berkemungkinan besar"
+       },
+       "en": "The condition for recording it",
+       "ms": "Syarat untuk merekodnya"
+      }
+     ],
+     "steps": {
+      "en": [
+       "100,000 × 24% = 24,000"
+      ],
+      "ms": [
+       "100,000 × 24% = 24,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Quote the condition before the entry; without it there is no DTA"
+      ],
+      "ms": [
+       "Petik syarat sebelum jurnal; tanpanya tiada DTA"
+      ]
+     }
     },
     {
      "k": "je",
@@ -581,8 +710,53 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers, extra): a convertible bond raises RM1,000,000. The liability component is RM900,000 and equity RM100,000. The tax authority treats the whole RM1,000,000 as debt (tax base RM1,000,000). Rate 24%.",
-     "ms": "Latihan (nombor sendiri, tambahan): bon boleh tukar menaikkan RM1,000,000. Komponen liabiliti RM900,000 dan ekuiti RM100,000. Pihak berkuasa cukai melayan keseluruhan RM1,000,000 sebagai hutang (asas cukai RM1,000,000). Kadar 24%."
+     "en": "Practice (own numbers, extra): a convertible bond raises RM1,000,000. The ==1|liability component is RM900,000== and ==3|equity RM100,000==. The tax authority treats the whole RM1,000,000 as debt (==2|tax base RM1,000,000==). Rate 24%.",
+     "ms": "Latihan (nombor sendiri, tambahan): bon boleh tukar menaikkan RM1,000,000. ==1|Komponen liabiliti RM900,000== dan ==3|ekuiti RM100,000==. Pihak berkuasa cukai melayan keseluruhan RM1,000,000 sebagai hutang (==2|asas cukai RM1,000,000==). Kadar 24%."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "liability component is RM900,000",
+        "ms": "Komponen liabiliti RM900,000"
+       },
+       "en": "Carrying amount",
+       "ms": "Amaun dibawa"
+      },
+      {
+       "q": {
+        "en": "tax base RM1,000,000",
+        "ms": "asas cukai RM1,000,000"
+       },
+       "en": "A liability with CA **below** TB: taxable",
+       "ms": "Liabiliti dengan CA **bawah** TB: boleh dicukai"
+      },
+      {
+       "q": {
+        "en": "equity RM100,000",
+        "ms": "ekuiti RM100,000"
+       },
+       "en": "The tax goes here, not to P/L",
+       "ms": "Cukai ke sini, bukan ke P/L"
+      }
+     ],
+     "steps": {
+      "en": [
+       "100,000 × 24% = 24,000, charged to equity"
+      ],
+      "ms": [
+       "100,000 × 24% = 24,000, dicaj ke ekuiti"
+      ]
+     },
+     "score": {
+      "en": [
+       "State that tax follows the item: equity item, equity tax"
+      ],
+      "ms": [
+       "Nyatakan cukai mengikut item: item ekuiti, cukai ekuiti"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -673,8 +847,45 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers): DTL RM4,800 (temporary difference RM20,000 at 24%). The enacted rate falls to 22%.",
-     "ms": "Latihan (nombor sendiri): DTL RM4,800 (perbezaan sementara RM20,000 pada 24%). Kadar dikuatkuasakan jatuh kepada 22%."
+     "en": "Practice (own numbers): DTL RM4,800 (==1|temporary difference RM20,000== at 24%). The ==2|enacted rate falls to 22%==.",
+     "ms": "Latihan (nombor sendiri): DTL RM4,800 (==1|perbezaan sementara RM20,000== pada 24%). ==2|Kadar dikuatkuasakan jatuh kepada 22%==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "temporary difference RM20,000",
+        "ms": "perbezaan sementara RM20,000"
+       },
+       "en": "Work from this, not from the old DTL",
+       "ms": "Kira dari sini, bukan dari DTL lama"
+      },
+      {
+       "q": {
+        "en": "enacted rate falls to 22%",
+        "ms": "Kadar dikuatkuasakan jatuh kepada 22%"
+       },
+       "en": "‘Enacted’: must be used now",
+       "ms": "‘Dikuatkuasakan’: mesti diguna sekarang"
+      }
+     ],
+     "steps": {
+      "en": [
+       "20,000 × 22% = 4,400; reduce by 400"
+      ],
+      "ms": [
+       "20,000 × 22% = 4,400; kurangkan 400"
+      ]
+     },
+     "score": {
+      "en": [
+       "Say that the change goes to P/L, unless it relates to OCI or equity"
+      ],
+      "ms": [
+       "Nyatakan perubahan ke P/L, kecuali berkaitan OCI atau ekuiti"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -707,8 +918,55 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers, rate 24%): taxable temporary differences — accelerated capital allowances RM20,000 and revaluation of land RM30,000. Deductible temporary differences — warranty provision RM50,000 and doubtful debts allowance RM10,000.",
-     "ms": "Latihan (nombor sendiri, kadar 24%): perbezaan sementara boleh dicukai — elaun modal dipercepat RM20,000 dan penilaian semula tanah RM30,000. Perbezaan sementara boleh ditolak — peruntukan waranti RM50,000 dan elaun hutang ragu RM10,000."
+     "en": "Practice (own numbers, rate 24%): ==1|taxable temporary differences== — accelerated capital allowances RM20,000 and ==2|revaluation of land RM30,000==. ==3|Deductible temporary differences== — warranty provision RM50,000 and doubtful debts allowance RM10,000.",
+     "ms": "Latihan (nombor sendiri, kadar 24%): ==1|perbezaan sementara boleh dicukai== — elaun modal dipercepat RM20,000 dan ==2|penilaian semula tanah RM30,000==. ==3|Perbezaan sementara boleh ditolak== — peruntukan waranti RM50,000 dan elaun hutang ragu RM10,000."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "taxable temporary differences",
+        "ms": "perbezaan sementara boleh dicukai"
+       },
+       "en": "These become DTL",
+       "ms": "Ini menjadi DTL"
+      },
+      {
+       "q": {
+        "en": "revaluation of land RM30,000",
+        "ms": "penilaian semula tanah RM30,000"
+       },
+       "en": "Its tax goes to OCI",
+       "ms": "Cukainya ke OCI"
+      },
+      {
+       "q": {
+        "en": "Deductible temporary differences",
+        "ms": "Perbezaan sementara boleh ditolak"
+       },
+       "en": "These become DTA",
+       "ms": "Ini menjadi DTA"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Two columns: DTL 12,000 and DTA 14,400",
+       "Net only if offsetting is allowed"
+      ],
+      "ms": [
+       "Dua lajur: DTL 12,000 dan DTA 14,400",
+       "Bersihkan hanya jika offset dibenarkan"
+      ]
+     },
+     "score": {
+      "en": [
+       "Give both gross figures before the net one"
+      ],
+      "ms": [
+       "Beri kedua-dua angka kasar sebelum angka bersih"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -795,8 +1053,45 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers): unrealised intra-group profit in closing inventory is RM20,000; the buyer's tax rate is 24%.",
-     "ms": "Latihan (nombor sendiri): untung dalam kumpulan belum direalisasi dalam inventori akhir ialah RM20,000; kadar cukai pembeli 24%."
+     "en": "Practice (own numbers): ==1|unrealised intra-group profit== in closing inventory is RM20,000; ==2|the buyer's tax rate== is 24%.",
+     "ms": "Latihan (nombor sendiri): ==1|untung dalam kumpulan belum direalisasi== dalam inventori akhir ialah RM20,000; ==2|kadar cukai pembeli== 24%."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "unrealised intra-group profit",
+        "ms": "untung dalam kumpulan belum direalisasi"
+       },
+       "en": "Removed on consolidation, but the tax was already paid",
+       "ms": "Dikeluarkan semasa penyatuan, tetapi cukai sudah dibayar"
+      },
+      {
+       "q": {
+        "en": "the buyer's tax rate",
+        "ms": "kadar cukai pembeli"
+       },
+       "en": "Use the **buyer’s** rate, not the seller’s",
+       "ms": "Guna kadar **pembeli**, bukan penjual"
+      }
+     ],
+     "steps": {
+      "en": [
+       "20,000 × 24% = 4,800 DTA"
+      ],
+      "ms": [
+       "20,000 × 24% = 4,800 DTA"
+      ]
+     },
+     "score": {
+      "en": [
+       "Give the reason for the buyer’s rate: the inventory is in the buyer’s books"
+      ],
+      "ms": [
+       "Beri sebab bagi kadar pembeli: inventori berada dalam buku pembeli"
+      ]
+     }
     },
     {
      "k": "calc",

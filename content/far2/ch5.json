@@ -324,8 +324,61 @@
    "blocks": [
     {
      "k": "ex",
-     "en": "Denai Agro Farm raises 2,000 sheep in Kuala Selangor, slaughters them at its abattoirs and sells the carcasses to local markets. Explain whether the activities are within the scope of MFRS 141.",
-     "ms": "Denai Agro Farm membela 2,000 biri-biri di Kuala Selangor, menyembelihnya di rumah sembelih sendiri dan jual bangkai ke pasar tempatan. Terangkan sama ada aktiviti ini dalam skop MFRS 141."
+     "en": "Denai Agro Farm ==1|raises 2,000 sheep== in Kuala Selangor, ==2|slaughters them== at its abattoirs and ==3|sells the carcasses== to local markets. ==4|Explain whether== the activities are within the scope of MFRS 141.",
+     "ms": "Denai Agro Farm ==1|membela 2,000 biri-biri== di Kuala Selangor, ==2|menyembelihnya== di rumah sembelih sendiri dan ==3|jual bangkai== ke pasar tempatan. ==4|Terangkan sama ada== aktiviti ini dalam skop MFRS 141."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "raises 2,000 sheep",
+        "ms": "membela 2,000 biri-biri"
+       },
+       "en": "Living animals managed: biological assets, in scope",
+       "ms": "Haiwan hidup diurus: aset biologi, dalam skop"
+      },
+      {
+       "q": {
+        "en": "slaughters them",
+        "ms": "menyembelihnya"
+       },
+       "en": "The point of harvest: MFRS 141 ends here",
+       "ms": "Saat tuaian: MFRS 141 tamat di sini"
+      },
+      {
+       "q": {
+        "en": "sells the carcasses",
+        "ms": "jual bangkai"
+       },
+       "en": "Agricultural produce, then MFRS 102",
+       "ms": "Hasil pertanian, kemudian MFRS 102"
+      },
+      {
+       "q": {
+        "en": "Explain whether",
+        "ms": "Terangkan sama ada"
+       },
+       "en": "Judge each activity separately",
+       "ms": "Nilai setiap aktiviti secara berasingan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Three stages: raise, slaughter, sell; give the standard for each"
+      ],
+      "ms": [
+       "Tiga peringkat: bela, sembelih, jual; beri piawaian bagi setiap satu"
+      ]
+     },
+     "score": {
+      "en": [
+       "Do not answer only yes or no: the scope changes at harvest"
+      ],
+      "ms": [
+       "Jangan jawab ya atau tidak sahaja: skop berubah pada tuaian"
+      ]
+     }
     },
     {
      "k": "flow",
@@ -607,8 +660,63 @@
     },
     {
      "k": "ex",
-     "en": "1 Jan 20x1: buy 100 lambs at RM500 each (= fair value). Costs to sell RM20 each. 31 Dec 20x1: FV RM560, costs to sell RM22. 30 Jun 20x2: slaughtered; FV RM600, costs to sell RM25.",
-     "ms": "1 Jan 20x1: beli 100 ekor anak biri-biri @ RM500 (= nilai saksama). Kos menjual RM20 seekor. 31 Dis 20x1: FV RM560, kos menjual RM22. 30 Jun 20x2: disembelih; FV RM600, kos menjual RM25."
+     "en": "1 Jan 20x1: buy ==1|100 lambs== at RM500 each (= fair value). ==2|Costs to sell RM20 each==. 31 Dec 20x1: ==3|FV RM560, costs to sell RM22==. 30 Jun 20x2: ==4|slaughtered==; FV RM600, costs to sell RM25.",
+     "ms": "1 Jan 20x1: beli ==1|100 ekor anak biri-biri== @ RM500 (= nilai saksama). ==2|Kos menjual RM20 seekor==. 31 Dis 20x1: ==3|FV RM560, kos menjual RM22==. 30 Jun 20x2: ==4|disembelih==; FV RM600, kos menjual RM25."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "100 lambs",
+        "ms": "100 ekor anak biri-biri"
+       },
+       "en": "Multiply everything by 100 at the end",
+       "ms": "Darab semua dengan 100 pada akhir"
+      },
+      {
+       "q": {
+        "en": "Costs to sell RM20 each",
+        "ms": "Kos menjual RM20 seekor"
+       },
+       "en": "Deduct at the start too: a loss on day one",
+       "ms": "Tolak juga pada permulaan: rugi hari pertama"
+      },
+      {
+       "q": {
+        "en": "FV RM560, costs to sell RM22",
+        "ms": "FV RM560, kos menjual RM22"
+       },
+       "en": "538 × 100 = 53,800",
+       "ms": "538 × 100 = 53,800"
+      },
+      {
+       "q": {
+        "en": "slaughtered",
+        "ms": "disembelih"
+       },
+       "en": "Harvest: last measurement, becomes the cost of inventory",
+       "ms": "Tuaian: pengukuran terakhir, menjadi kos inventori"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Three measurements: 48,000 → 53,800 → 57,500",
+       "Each difference goes to P/L"
+      ],
+      "ms": [
+       "Tiga pengukuran: 48,000 → 53,800 → 57,500",
+       "Setiap beza ke P/L"
+      ]
+     },
+     "score": {
+      "en": [
+       "Write FVLCTS beside every figure"
+      ],
+      "ms": [
+       "Tulis FVLCTS di sebelah setiap angka"
+      ]
+     }
     },
     {
      "k": "calc",

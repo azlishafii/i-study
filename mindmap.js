@@ -30,8 +30,8 @@ function iconFor(title, leaves, i) {
 }
 
 /* ---- text helpers. Strings may hold **bold** and simple tags such as <br>. */
-const clean = (s) => String(s == null ? '' : s).replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-const escT = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const clean = (s) => String(s == null ? '' : s).replace(/==\d+\|(.+?)==/g, '$1').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const escT = (s) => String(s).replace(/==\d+\|(.+?)==/g, '$1').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 /* shorten at a word; a shortened text always ends with … so the reader knows to open the full note */
 function clip(s, max) {
   s = clean(s);
@@ -55,6 +55,13 @@ const isResult = (b) => b.k === 'table' && b.rows.length > 2 && b.head.en.length
 function rowText(r, head) { return (L) => { const hd = head && (head[L] || head.en), c = (r[L] || r.en).map((x, i) => x.trim() ? (hd && hd.length > 2 && i && hd[i].trim() ? escT(hd[i]) + ' = ' : '') + escT(x) : '').filter(Boolean); return c.length > 1 ? '**' + c[0] + '**: ' + c.slice(1).join(' · ') : c[0] || ''; }; }
 
 function leavesOf(blocks) {
+  // a worked question: the map shows its numbered clues (or the reading steps), the rest is in the full note
+  const co = blocks.find(b => b.k === 'coach');
+  if (co) {
+    const one = (o, n, max) => Object.assign(both(o, s => clip(s, max)), { n });
+    const list = co.clues ? co.clues.map((x, i) => one({ en: '**' + escT(x.q.en) + '** → ' + x.en, ms: '**' + escT(x.q.ms) + '** → ' + x.ms }, i + 1, 170)) : co.steps.en.map((_, i) => one(at(co.steps, i), i + 1, 150));
+    return { list, hidden: true };
+  }
   const out = []; let hidden = false;
   const results = blocks.filter(isResult), lastResult = results[results.length - 1];
   blocks.forEach(b => {
@@ -87,7 +94,7 @@ function slides(text) { const o = []; for (const m of String(text || '').matchAl
 const uniq = (a) => [...new Set(a)].sort((x, y) => x - y);
 const range = (a) => { const o = []; uniq(a).forEach(n => { const l = o[o.length - 1]; if (l && l[1] === n - 1) l[1] = n; else o.push([n, n]); }); return o.map(x => x[0] === x[1] ? x[0] : x[0] + '–' + x[1]).join(', '); };
 const ofBlock = (b) => uniq([...(b.s ? nums([].concat(b.s).join(', ')) : []), ...(b.k === 'h' || b.k === 'h2' ? slides(b.en) : [])]);
-const N = { key: { en: 'Key idea', ms: 'Idea utama' }, pts: { en: 'Key points', ms: 'Perkara penting' }, step: { en: 'Step by step', ms: 'Langkah demi langkah' }, ex: { en: 'Example', ms: 'Contoh' }, calc: { en: 'Working', ms: 'Kiraan' } };
+const N = { coach: { en: 'Read the question, get the A', ms: 'Baca soalan, dapatkan A' }, key: { en: 'Key idea', ms: 'Idea utama' }, pts: { en: 'Key points', ms: 'Perkara penting' }, step: { en: 'Step by step', ms: 'Langkah demi langkah' }, ex: { en: 'Example', ms: 'Contoh' }, calc: { en: 'Working', ms: 'Kiraan' } };
 function build(s) {
   const groups = [], stickies = []; let cur = { title: null, blocks: [] };
   s.blocks.forEach(b => {
@@ -120,6 +127,7 @@ function build(s) {
       else if (b.k === 'p') mk(N.key, { icon: '💡' });
       else if (b.k === 'flow') mk(N.step, { icon: '👣' });
       else if (b.k === 'ex') mk(N.ex, { icon: '📌' });
+      else if (b.k === 'coach') mk(N.coach, { icon: '🔍' });
       else if (b.k === 'calc') mk(N.calc, { icon: '🧮' });
       else if (b.k === 'je') mk({ en: escT(b.title), ms: escT(b.title) }, { icon: '📒' });
       else if (b.k === 'table') { const h = (l) => { const a = (b.head[l] || b.head.en).filter(x => x.trim()), k = a.filter(x => !/^\(?[+−-]?\)?\s*RM\b/.test(x)); return (k.length ? k : a).slice(0, 3).map(escT).join(' → '); }; mk({ en: h('en'), ms: h('ms') }); }

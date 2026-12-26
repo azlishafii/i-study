@@ -50,13 +50,96 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Sugeh Sdn Bhd (SSB), a newly formed Malaysian tax resident company, closes accounts annually on 31 December. SSB acquired a piece of land to construct a factory building for the manufacture of refrigeration products. Relevant details are provided below:<br>18 February 2023: Date of incorporation<br>26 May 2023: Land acquired<br>11 August 2023: Agreement signed for construction of factory building<br>24 October 2024: Construction of factory building was completed and ready for use<br>1 December 2024: First batch of raw materials received<br>12 January 2025: First sale of products",
-     "ms": "**Soalan**<br>Sugeh Sdn Bhd (SSB), a newly formed Malaysian tax resident company, closes accounts annually on 31 December. SSB acquired a piece of land to construct a factory building for the manufacture of refrigeration products. Relevant details are provided below:<br>18 February 2023: Date of incorporation<br>26 May 2023: Land acquired<br>11 August 2023: Agreement signed for construction of factory building<br>24 October 2024: Construction of factory building was completed and ready for use<br>1 December 2024: First batch of raw materials received<br>12 January 2025: First sale of products"
+     "en": "**Question**<br>Sugeh Sdn Bhd (SSB), a ==1|newly formed== Malaysian tax resident company, closes accounts annually on 31 December. SSB acquired a piece of land to construct a factory building for the ==2|manufacture of refrigeration products==. Relevant details are provided below:<br>18 February 2023: Date of incorporation<br>26 May 2023: ==3|Land acquired==<br>11 August 2023: Agreement signed for construction of factory building<br>24 October 2024: Construction of factory building was ==4|completed and ready for use==<br>1 December 2024: ==5|First batch of raw materials received==<br>12 January 2025: ==6|First sale of products==",
+     "ms": "**Soalan**<br>Sugeh Sdn Bhd (SSB), a ==1|newly formed== Malaysian tax resident company, closes accounts annually on 31 December. SSB acquired a piece of land to construct a factory building for the ==2|manufacture of refrigeration products==. Relevant details are provided below:<br>18 February 2023: Date of incorporation<br>26 May 2023: ==3|Land acquired==<br>11 August 2023: Agreement signed for construction of factory building<br>24 October 2024: Construction of factory building was ==4|completed and ready for use==<br>1 December 2024: ==5|First batch of raw materials received==<br>12 January 2025: ==6|First sale of products=="
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Explain when Sugeh Sdn Bhd will be regarded as having commenced trading.",
-     "ms": "**Diperlukan**<br>Explain when Sugeh Sdn Bhd will be regarded as having commenced trading."
+     "en": "**Required**<br>==7|Explain when== Sugeh Sdn Bhd will be regarded as having commenced trading.",
+     "ms": "**Diperlukan**<br>==7|Explain when== Sugeh Sdn Bhd will be regarded as having commenced trading."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "newly formed",
+        "ms": "newly formed"
+       },
+       "en": "A new business, so the commencement date matters",
+       "ms": "Perniagaan baharu, jadi tarikh mula penting"
+      },
+      {
+       "q": {
+        "en": "manufacture of refrigeration products",
+        "ms": "manufacture of refrigeration products"
+       },
+       "en": "A **manufacturer**: look for raw materials and machinery, not the first sale",
+       "ms": "**Pengilang**: cari bahan mentah dan mesin, bukan jualan pertama"
+      },
+      {
+       "q": {
+        "en": "Land acquired",
+        "ms": "Land acquired"
+       },
+       "en": "Preparatory only",
+       "ms": "Persediaan sahaja"
+      },
+      {
+       "q": {
+        "en": "completed and ready for use",
+        "ms": "completed and ready for use"
+       },
+       "en": "The usual trap: ready is not yet trading",
+       "ms": "Perangkap biasa: sedia belum bermakna berniaga"
+      },
+      {
+       "q": {
+        "en": "First batch of raw materials received",
+        "ms": "First batch of raw materials received"
+       },
+       "en": "The answer: the first income-producing act",
+       "ms": "Jawapannya: tindakan pertama yang menghasilkan pendapatan"
+      },
+      {
+       "q": {
+        "en": "First sale of products",
+        "ms": "First sale of products"
+       },
+       "en": "Too late: trading had already begun",
+       "ms": "Terlalu lewat: perniagaan sudah bermula"
+      },
+      {
+       "q": {
+        "en": "Explain when",
+        "ms": "Explain when"
+       },
+       "en": "A date plus the reason",
+       "ms": "Tarikh berserta sebab"
+      }
+     ],
+     "steps": {
+      "en": [
+       "State the rule: commencement is the first business activity, not preparation (PR 11/2013)",
+       "Reject the preparatory dates in one line each",
+       "Conclude: 1 December 2024"
+      ],
+      "ms": [
+       "Nyatakan peraturan: mula berniaga ialah aktiviti perniagaan pertama, bukan persediaan (PR 11/2013)",
+       "Tolak tarikh persediaan, satu baris setiap satu",
+       "Buat kesimpulan: 1 Disember 2024"
+      ]
+     },
+     "score": {
+      "en": [
+       "Rule → facts → conclusion, in that order",
+       "Explain why the date before and the date after are both wrong"
+      ],
+      "ms": [
+       "Peraturan → fakta → kesimpulan, ikut turutan itu",
+       "Terangkan kenapa tarikh sebelum dan selepasnya salah"
+      ]
+     }
     },
     {
      "k": "table",
@@ -165,6 +248,11 @@
      "k": "p",
      "en": "Answer: SSB is regarded as having commenced trading on 1 December 2024. Commencement is the start of activities in the course of business, as distinct from preparatory activities (PR 11/2013 para 5.2); for manufacturing, the purchase of raw materials is the indicator. Consequences: the first basis period is 1.12.2024–31.12.2024 (under 12 months, same year), so YA2024 = 1.12.2024–31.12.2024 and YA2025 = 1.1.2025–31.12.2025; revenue expenses incurred before 1.12.2024 that qualify are deemed incurred on that day.",
      "ms": "Jawapan: SSB dianggap memulakan perdagangan pada 1 Disember 2024. Permulaan ialah mula aktiviti dalam perjalanan perniagaan, berbeza daripada aktiviti persediaan (PR 11/2013 para 5.2); bagi pembuatan, pembelian bahan mentah ialah petunjuknya. Akibatnya: tempoh asas pertama 1.12.2024–31.12.2024 (kurang 12 bulan, tahun sama), jadi YA2024 = 1.12.2024–31.12.2024 dan YA2025 = 1.1.2025–31.12.2025; perbelanjaan hasil sebelum 1.12.2024 yang layak dianggap ditanggung pada hari itu."
+    },
+    {
+     "k": "note",
+     "en": "Your slide 7 (Chapter 1) says manufacturing starts when plant and machinery are in place and stock has arrived. Both give 1.12.2024 here, if the machinery was already installed.",
+     "ms": "Slaid 7 anda (Bab 1) menyatakan pembuatan bermula apabila loji dan jentera sedia dan stok tiba. Kedua-duanya memberi 1.12.2024 di sini, jika jentera sudah dipasang."
     }
    ]
   },
@@ -178,24 +266,198 @@
    "ref": "Chapter 1",
    "blocks": [
     {
-     "k": "note",
-     "en": "Your slide 7 (Chapter 1) says manufacturing starts when plant and machinery are in place and stock has arrived. Both give 1.12.2024 here, if the machinery was already installed.",
-     "ms": "Slaid 7 anda (Bab 1) menyatakan pembuatan bermula apabila loji dan jentera sedia dan stok tiba. Kedua-duanya memberi 1.12.2024 di sini, jika jentera sudah dipasang."
-    },
-    {
      "k": "h",
      "en": "(b) Lazat Sdn Bhd: basis periods",
      "ms": "(b) Lazat Sdn Bhd: tempoh asas"
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Lazat Sdn. Bhd. commenced business on 1 July 2020 and prepare its first set of accounts to 31 March 2021. The company decided to change its accounting period to end on 31 December annually. Later, after the appointment of the new Chairman and Board of Directors in 2024, the company again change its accounting period to 31 October annually. The following information pertaining to the accounting periods:<br>Year of assessment 2021: 1/7/2020 – 31/3/2021<br>Year of assessment 2022: 1/4/2021 – 31/3/2022<br>Year of assessment 2022: 1/4/2022 – 31/12/2022<br>Year of assessment 2023: 1/1/2023 – 31/12/2023<br>Year of assessment 2025: 1/1/2024 – 31/10/2025",
-     "ms": "**Soalan**<br>Lazat Sdn. Bhd. commenced business on 1 July 2020 and prepare its first set of accounts to 31 March 2021. The company decided to change its accounting period to end on 31 December annually. Later, after the appointment of the new Chairman and Board of Directors in 2024, the company again change its accounting period to 31 October annually. The following information pertaining to the accounting periods:<br>Year of assessment 2021: 1/7/2020 – 31/3/2021<br>Year of assessment 2022: 1/4/2021 – 31/3/2022<br>Year of assessment 2022: 1/4/2022 – 31/12/2022<br>Year of assessment 2023: 1/1/2023 – 31/12/2023<br>Year of assessment 2025: 1/1/2024 – 31/10/2025"
+     "en": "**Question**<br>Lazat Sdn. Bhd. ==1|commenced business on 1 July 2020== and prepare its ==2|first set of accounts to 31 March 2021==. The company decided to change its accounting period to end on 31 December annually. Later, after the appointment of the new Chairman and Board of Directors in 2024, the company again change its accounting period to 31 October annually. The following information pertaining to the accounting periods:<br>Year of assessment 2021: 1/7/2020 – 31/3/2021<br>Year of assessment 2022: 1/4/2021 – 31/3/2022<br>==3|Year of assessment 2022: 1/4/2022 – 31/12/2022==<br>Year of assessment 2023: 1/1/2023 – 31/12/2023<br>Year of assessment 2025: ==4|1/1/2024 – 31/10/2025==",
+     "ms": "**Soalan**<br>Lazat Sdn. Bhd. ==1|commenced business on 1 July 2020== and prepare its ==2|first set of accounts to 31 March 2021==. The company decided to change its accounting period to end on 31 December annually. Later, after the appointment of the new Chairman and Board of Directors in 2024, the company again change its accounting period to 31 October annually. The following information pertaining to the accounting periods:<br>Year of assessment 2021: 1/7/2020 – 31/3/2021<br>Year of assessment 2022: 1/4/2021 – 31/3/2022<br>==3|Year of assessment 2022: 1/4/2022 – 31/12/2022==<br>Year of assessment 2023: 1/1/2023 – 31/12/2023<br>Year of assessment 2025: ==4|1/1/2024 – 31/10/2025=="
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Determine the basis period for all the relevant years of assessment until year of assessment 2025.",
-     "ms": "**Diperlukan**<br>Determine the basis period for all the relevant years of assessment until year of assessment 2025."
+     "en": "**Required**<br>Determine the basis period for ==5|all the relevant years== of assessment until year of assessment 2025.",
+     "ms": "**Diperlukan**<br>Determine the basis period for ==5|all the relevant years== of assessment until year of assessment 2025."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "commenced business on 1 July 2020",
+        "ms": "commenced business on 1 July 2020"
+       },
+       "en": "The first YA to consider is YA2020",
+       "ms": "YA pertama yang perlu dilihat ialah YA2020"
+      },
+      {
+       "q": {
+        "en": "first set of accounts to 31 March 2021",
+        "ms": "first set of accounts to 31 March 2021"
+       },
+       "en": "9 months ending in the 2nd year: YA2020 has no basis period",
+       "ms": "9 bulan berakhir pada tahun ke-2: YA2020 tiada tempoh asas"
+      },
+      {
+       "q": {
+        "en": "Year of assessment 2022: 1/4/2022 – 31/12/2022",
+        "ms": "Year of assessment 2022: 1/4/2022 – 31/12/2022"
+       },
+       "en": "A second set of accounts closing in 2022: two in one YA",
+       "ms": "Akaun kedua yang tutup pada 2022: dua dalam satu YA"
+      },
+      {
+       "q": {
+        "en": "1/1/2024 – 31/10/2025",
+        "ms": "1/1/2024 – 31/10/2025"
+       },
+       "en": "22 months and nothing closes in 2024: failure year",
+       "ms": "22 bulan dan tiada akaun tutup pada 2024: tahun gagal"
+      },
+      {
+       "q": {
+        "en": "all the relevant years",
+        "ms": "all the relevant years"
+       },
+       "en": "From YA2020 to YA2025, with none skipped",
+       "ms": "Dari YA2020 hingga YA2025, tanpa tertinggal"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Write six rows, YA2020 to YA2025",
+       "Put each set of accounts beside its closing year; circle the year with two (2022) and the year with none (2024)",
+       "Two in one YA: join the second set to the next year (21 months, YA2023)",
+       "None in 2024: divide the 22 months, 11 + 11"
+      ],
+      "ms": [
+       "Tulis enam baris, YA2020 hingga YA2025",
+       "Letak setiap akaun pada tahun tutupnya; bulatkan tahun yang ada dua (2022) dan yang tiada (2024)",
+       "Dua dalam satu YA: gabungkan set kedua dengan tahun berikutnya (21 bulan, YA2023)",
+       "Tiada pada 2024: bahagi 22 bulan, 11 + 11"
+      ]
+     },
+     "score": {
+      "en": [
+       "Include a ‘Months’ column; it proves your division",
+       "Use the words ‘failure year’ and ‘two accounts in the same YA’",
+       "Do not forget YA2020 = None"
+      ],
+      "ms": [
+       "Sertakan lajur ‘Bulan’; ia membuktikan pembahagian anda",
+       "Guna istilah ‘failure year’ dan ‘two accounts in the same YA’",
+       "Jangan lupa YA2020 = Tiada"
+      ]
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "YA",
+       "Basis period",
+       "Months",
+       "Reason"
+      ],
+      "ms": [
+       "YA",
+       "Tempoh asas",
+       "Bulan",
+       "Sebab"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "2020",
+        "None",
+        "–",
+        "First accounts (9 months) end in 2021, the second year; there is no basis period for the first YA (PR 8/2014 para 4.1)"
+       ],
+       "ms": [
+        "2020",
+        "Tiada",
+        "–",
+        "Akaun pertama (9 bulan) berakhir 2021, tahun kedua; tiada tempoh asas bagi YA pertama (PR 8/2014 para 4.1)"
+       ]
+      },
+      {
+       "en": [
+        "2021",
+        "1.7.2020 – 31.3.2021",
+        "9",
+        "The whole first accounting period"
+       ],
+       "ms": [
+        "2021",
+        "1.7.2020 – 31.3.2021",
+        "9",
+        "Seluruh tempoh perakaunan pertama"
+       ]
+      },
+      {
+       "en": [
+        "2022",
+        "1.4.2021 – 31.3.2022",
+        "12",
+        "The normal accounting period"
+       ],
+       "ms": [
+        "2022",
+        "1.4.2021 – 31.3.2022",
+        "12",
+        "Tempoh perakaunan biasa"
+       ]
+      },
+      {
+       "en": [
+        "2023",
+        "1.4.2022 – 31.12.2023",
+        "21",
+        "The 9-month period 1.4.2022–31.12.2022 closes in YA2022, the same YA as the 31.3.2022 accounts. It is combined with the following year’s accounts (1.1.2023–31.12.2023), so that no two accounts close in the same YA and no YA is missing"
+       ],
+       "ms": [
+        "2023",
+        "1.4.2022 – 31.12.2023",
+        "21",
+        "Tempoh 9 bulan 1.4.2022–31.12.2022 ditutup dalam YA2022, YA sama dengan akaun 31.3.2022. Ia digabung dengan akaun tahun berikutnya (1.1.2023–31.12.2023), supaya tiada dua akaun ditutup dalam YA yang sama dan tiada YA tertinggal"
+       ]
+      },
+      {
+       "en": [
+        "2024",
+        "1.1.2024 – 30.11.2024",
+        "11",
+        "Failure year (no accounts closed on 31.12.2024). The 22-month period ends in the third year, so it is divided into two equal parts"
+       ],
+       "ms": [
+        "2024",
+        "1.1.2024 – 30.11.2024",
+        "11",
+        "Tahun kegagalan (tiada akaun ditutup pada 31.12.2024). Tempoh 22 bulan berakhir pada tahun ketiga, jadi dibahagi dua sama rata"
+       ]
+      },
+      {
+       "en": [
+        "2025",
+        "1.12.2024 – 31.10.2025",
+        "11",
+        "Second half of the 22 months"
+       ],
+       "ms": [
+        "2025",
+        "1.12.2024 – 31.10.2025",
+        "11",
+        "Separuh kedua daripada 22 bulan"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "en": "YA2022 and YA2023 follow your lecturer’s answer (YA2022 = 1.4.21–31.3.22; YA2023 = 1.4.22–31.12.23). The table in the question prints YA2022 twice and has no YA2024; the answer above gives every YA from 2020 to 2025, and YA2024 and YA2025 are my own working, since the lecturer’s answer stops at YA2023. The split follows PR 8/2014 (the ‘two-year’ division; Example 9) and the same pattern as Koperasi Rania Emas on your slides. A 22-month period divides exactly into 11 + 11, so no half-month arises.",
+     "ms": "YA2022 dan YA2023 mengikut jawapan pensyarah anda (YA2022 = 1.4.21–31.3.22; YA2023 = 1.4.22–31.12.23). Jadual dalam soalan mencetak YA2022 dua kali dan tiada YA2024; jawapan di atas memberi setiap YA dari 2020 hingga 2025, dan YA2024 serta YA2025 ialah pengiraan saya sendiri kerana jawapan pensyarah berhenti pada YA2023. Pembahagian ikut PR 8/2014 (pembahagian ‘dua tahun’; Contoh 9) dan corak sama seperti Koperasi Rania Emas dalam slaid anda. Tempoh 22 bulan terbahagi tepat 11 + 11, jadi tiada setengah bulan."
     }
    ]
   },
@@ -215,13 +477,88 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Glory Sdn Bhd (GSB), a Malaysian tax resident manufacturing company, constructed its second factory building and a warehouse, as part of its expansion plans during the year of assessment 2025. GSB closes its accounts annually on 31 December. Details of the costs incurred in relation to the buildings which were completed and put into business use by GSB during the year, are as follows:<br>Land: RM560,000<br>Stamp duty on land acquired: RM10,000<br>Demolition of an existing car showroom building on the land: RM410,000<br>Cost of construction of the factory building: RM6,300,000<br>Cost of construction of the warehouse within the company’s curtilage: RM360,000 (Note: The warehouse is 20% of the total area constructed)",
-     "ms": "**Soalan**<br>Glory Sdn Bhd (GSB), a Malaysian tax resident manufacturing company, constructed its second factory building and a warehouse, as part of its expansion plans during the year of assessment 2025. GSB closes its accounts annually on 31 December. Details of the costs incurred in relation to the buildings which were completed and put into business use by GSB during the year, are as follows:<br>Land: RM560,000<br>Stamp duty on land acquired: RM10,000<br>Demolition of an existing car showroom building on the land: RM410,000<br>Cost of construction of the factory building: RM6,300,000<br>Cost of construction of the warehouse within the company’s curtilage: RM360,000 (Note: The warehouse is 20% of the total area constructed)"
+     "en": "**Question**<br>Glory Sdn Bhd (GSB), a Malaysian tax resident manufacturing company, constructed its second factory building and a warehouse, as part of its expansion plans during the year of assessment 2025. GSB closes its accounts annually on 31 December. Details of the costs incurred in relation to the buildings which were ==1|completed and put into business use== by GSB during the year, are as follows:<br>Land: RM560,000<br>==2|Stamp duty on land acquired==: RM10,000<br>==3|Demolition of an existing car showroom== building on the land: RM410,000<br>Cost of construction of the factory building: RM6,300,000<br>Cost of construction of the warehouse ==4|within the company’s curtilage==: RM360,000 (Note: The warehouse is ==5|20% of the total area== constructed)",
+     "ms": "**Soalan**<br>Glory Sdn Bhd (GSB), a Malaysian tax resident manufacturing company, constructed its second factory building and a warehouse, as part of its expansion plans during the year of assessment 2025. GSB closes its accounts annually on 31 December. Details of the costs incurred in relation to the buildings which were ==1|completed and put into business use== by GSB during the year, are as follows:<br>Land: RM560,000<br>==2|Stamp duty on land acquired==: RM10,000<br>==3|Demolition of an existing car showroom== building on the land: RM410,000<br>Cost of construction of the factory building: RM6,300,000<br>Cost of construction of the warehouse ==4|within the company’s curtilage==: RM360,000 (Note: The warehouse is ==5|20% of the total area== constructed)"
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)",
-     "ms": "**Diperlukan**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (7 marks)"
+     "en": "**Required**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (==6|7 marks==)",
+     "ms": "**Diperlukan**<br>Determine the qualifying expenditure for industrial building purpose, and calculate the industrial building allowances which GSB may claim for the year of assessment 2025. (==6|7 marks==)"
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "completed and put into business use",
+        "ms": "completed and put into business use"
+       },
+       "en": "IA and AA both start in YA2025",
+       "ms": "IA dan AA bermula dalam YA2025"
+      },
+      {
+       "q": {
+        "en": "Stamp duty on land acquired",
+        "ms": "Stamp duty on land acquired"
+       },
+       "en": "Follows the land: out",
+       "ms": "Ikut tanah: keluar"
+      },
+      {
+       "q": {
+        "en": "Demolition of an existing car showroom",
+        "ms": "Demolition of an existing car showroom"
+       },
+       "en": "A showroom is **not** industrial, so the cost is in",
+       "ms": "Bilik pameran **bukan** industri, jadi kosnya masuk"
+      },
+      {
+       "q": {
+        "en": "within the company’s curtilage",
+        "ms": "within the company’s curtilage"
+       },
+       "en": "The phrase that makes the warehouse qualify",
+       "ms": "Frasa yang menjadikan gudang layak"
+      },
+      {
+       "q": {
+        "en": "20% of the total area",
+        "ms": "20% of the total area"
+       },
+       "en": "A trap: the 10% rule is for non-industrial parts only",
+       "ms": "Perangkap: peraturan 10% hanya untuk bahagian bukan industri"
+      },
+      {
+       "q": {
+        "en": "7 marks",
+        "ms": "7 marks"
+       },
+       "en": "About seven ticks: five cost items, then IA and AA",
+       "ms": "Kira-kira tujuh tanda: lima item kos, kemudian IA dan AA"
+      }
+     ],
+     "steps": {
+      "en": [
+       "One row for each of the five costs, with a reason",
+       "Total the QBE",
+       "IA 10%, AA 3%, total, RE"
+      ],
+      "ms": [
+       "Satu baris bagi setiap lima kos, dengan sebab",
+       "Jumlahkan QBE",
+       "IA 10%, AA 3%, jumlah, RE"
+      ]
+     },
+     "score": {
+      "en": [
+       "Never skip the excluded items: write Nil + reason",
+       "Finish with a sentence: ‘GSB may claim RM919,100 for YA2025’"
+      ],
+      "ms": [
+       "Jangan tinggalkan item yang dikecualikan: tulis Nil + sebab",
+       "Akhiri dengan ayat: ‘GSB may claim RM919,100 for YA2025’"
+      ]
+     }
     },
     {
      "k": "table",
@@ -466,13 +803,100 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Choco Farm Sdn. Bhd. operates an agriculture business producing cocoa and makes up its accounts to 31 December each year. In June 2024, Choco Farm constructed an estate office building for RM120,000 and it was used during the basis period for the year of assessment 2024. On 31 March 2026, Choco Farm disposed of the estate office to Sweet Farm Sdn. Bhd. for RM88,000.",
-     "ms": "**Soalan**<br>Choco Farm Sdn. Bhd. operates an agriculture business producing cocoa and makes up its accounts to 31 December each year. In June 2024, Choco Farm constructed an estate office building for RM120,000 and it was used during the basis period for the year of assessment 2024. On 31 March 2026, Choco Farm disposed of the estate office to Sweet Farm Sdn. Bhd. for RM88,000."
+     "en": "**Question**<br>Choco Farm Sdn. Bhd. operates an agriculture business producing cocoa and makes up its accounts to ==1|31 December each year==. In June 2024, Choco Farm constructed an ==2|estate office building for RM120,000== and it was ==3|used during the basis period for the year of assessment 2024==. ==4|On 31 March 2026==, Choco Farm disposed of the estate office to Sweet Farm Sdn. Bhd. for ==5|RM88,000==.",
+     "ms": "**Soalan**<br>Choco Farm Sdn. Bhd. operates an agriculture business producing cocoa and makes up its accounts to ==1|31 December each year==. In June 2024, Choco Farm constructed an ==2|estate office building for RM120,000== and it was ==3|used during the basis period for the year of assessment 2024==. ==4|On 31 March 2026==, Choco Farm disposed of the estate office to Sweet Farm Sdn. Bhd. for ==5|RM88,000==."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)",
-     "ms": "**Diperlukan**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in each of the years of assessment 2024 to 2027 by both Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) made no election under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)"
+     "en": "**Required**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in ==6|each of the years of assessment 2024 to 2027 by both== Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) ==7|made no election== under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)",
+     "ms": "**Diperlukan**<br>Compute the agriculture allowances / charges claimable in respect of the estate office in ==6|each of the years of assessment 2024 to 2027 by both== Choco Farm Sdn. Bhd. and Tawau Farm Sdn. Bhd., assuming Choco Farm:<br>(i) made an election under Paragraph 27 of the Income Tax Act 1967.<br>(ii) ==7|made no election== under Paragraph 27 of the Income Tax Act 1967.<br>(7 marks)"
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "31 December each year",
+        "ms": "31 December each year"
+       },
+       "en": "YA = calendar year",
+       "ms": "YA = tahun kalendar"
+      },
+      {
+       "q": {
+        "en": "estate office building for RM120,000",
+        "ms": "estate office building for RM120,000"
+       },
+       "en": "Farm building: 10% = 12,000 a year",
+       "ms": "Bangunan ladang: 10% = 12,000 setahun"
+      },
+      {
+       "q": {
+        "en": "used during the basis period for the year of assessment 2024",
+        "ms": "used during the basis period for the year of assessment 2024"
+       },
+       "en": "A full allowance from YA2024, although built in June",
+       "ms": "Elaun penuh dari YA2024, walaupun dibina pada Jun"
+      },
+      {
+       "q": {
+        "en": "On 31 March 2026",
+        "ms": "On 31 March 2026"
+       },
+       "en": "Within 5 years: charge. 90 days",
+       "ms": "Dalam 5 tahun: caj. 90 hari"
+      },
+      {
+       "q": {
+        "en": "RM88,000",
+        "ms": "RM88,000"
+       },
+       "en": "Ignore the price",
+       "ms": "Abaikan harga"
+      },
+      {
+       "q": {
+        "en": "each of the years of assessment 2024 to 2027 by both",
+        "ms": "each of the years of assessment 2024 to 2027 by both"
+       },
+       "en": "Four YAs × two companies: do not skip the buyer",
+       "ms": "Empat YA × dua syarikat: jangan tinggalkan pembeli"
+      },
+      {
+       "q": {
+        "en": "made no election",
+        "ms": "made no election"
+       },
+       "en": "Two versions of the seller’s answer",
+       "ms": "Dua versi jawapan penjual"
+      }
+     ],
+     "steps": {
+      "en": [
+       "12,000 a year; YA2026 = 90/365 × 12,000 = 2,958.90",
+       "Charge = 26,958.90",
+       "(i) ÷ 3 = 8,986.30 a year; (ii) all in YA2026",
+       "Buyer: 9,041.10, then 12,000"
+      ],
+      "ms": [
+       "12,000 setahun; YA2026 = 90/365 × 12,000 = 2,958.90",
+       "Caj = 26,958.90",
+       "(i) ÷ 3 = 8,986.30 setahun; (ii) semua dalam YA2026",
+       "Pembeli: 9,041.10, kemudian 12,000"
+      ]
+     },
+     "score": {
+      "en": [
+       "Say that the election does not change the buyer’s figures",
+       "Write Nil for YA2024 and YA2025 for the buyer",
+       "State the assumed year end of the buyer"
+      ],
+      "ms": [
+       "Nyatakan pilihan tidak mengubah angka pembeli",
+       "Tulis Nil bagi YA2024 dan YA2025 untuk pembeli",
+       "Nyatakan andaian akhir tahun pembeli"
+      ]
+     }
     },
     {
      "k": "p",

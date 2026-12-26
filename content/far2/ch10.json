@@ -440,8 +440,63 @@
    "blocks": [
     {
      "k": "ex",
-     "en": "HMD Company built a property in 2015 for RM1.2 million. Its carrying amount at 31 December 2017 (after revaluation) was RM1.8 million. At 31 December 2019: fair value less costs of disposal RM1 million; value in use RM800,000.",
-     "ms": "HMD Company membina hartanah pada 2015 dengan kos RM1.2 juta. Amaun dibawa pada 31 Disember 2017 (selepas penilaian semula) ialah RM1.8 juta. Pada 31 Disember 2019: nilai saksama tolak kos pelupusan RM1 juta; nilai guna RM800,000."
+     "en": "HMD Company built a property in 2015 for RM1.2 million. Its carrying amount at 31 December 2017 (==1|after revaluation==) ==2|was RM1.8 million==. At 31 December 2019: ==3|fair value less costs of disposal RM1 million==; ==4|value in use RM800,000==.",
+     "ms": "HMD Company membina hartanah pada 2015 dengan kos RM1.2 juta. Amaun dibawa pada 31 Disember 2017 (==1|selepas penilaian semula==) ==2|ialah RM1.8 juta==. Pada 31 Disember 2019: ==3|nilai saksama tolak kos pelupusan RM1 juta==; ==4|nilai guna RM800,000==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "after revaluation",
+        "ms": "selepas penilaian semula"
+       },
+       "en": "There is a surplus: the loss uses it up first",
+       "ms": "Ada surplus: kerugian menghabiskannya dahulu"
+      },
+      {
+       "q": {
+        "en": "was RM1.8 million",
+        "ms": "ialah RM1.8 juta"
+       },
+       "en": "Carrying amount: compare with RA",
+       "ms": "Amaun dibawa: banding dengan RA"
+      },
+      {
+       "q": {
+        "en": "fair value less costs of disposal RM1 million",
+        "ms": "nilai saksama tolak kos pelupusan RM1 juta"
+       },
+       "en": "Higher of the two = RA",
+       "ms": "Yang lebih tinggi = RA"
+      },
+      {
+       "q": {
+        "en": "value in use RM800,000",
+        "ms": "nilai guna RM800,000"
+       },
+       "en": "Lower: not used",
+       "ms": "Lebih rendah: tidak diguna"
+      }
+     ],
+     "steps": {
+      "en": [
+       "RA = 1,000,000; loss = 800,000",
+       "Split the loss: revaluation surplus first, the rest to P/L"
+      ],
+      "ms": [
+       "RA = 1,000,000; kerugian = 800,000",
+       "Pecahkan kerugian: surplus penilaian dahulu, baki ke P/L"
+      ]
+     },
+     "score": {
+      "en": [
+       "Write ‘RA = **higher** of’; choosing the lower is the common error"
+      ],
+      "ms": [
+       "Tulis ‘RA = **lebih tinggi** antara’; memilih yang rendah ialah kesilapan biasa"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -529,8 +584,45 @@
     },
     {
      "k": "ex",
-     "en": "ABG Limited: equipment carrying amount RM200,000; fair value less costs to sell RM210,000.",
-     "ms": "ABG Limited: peralatan amaun dibawa RM200,000; nilai saksama tolak kos jualan RM210,000."
+     "en": "ABG Limited: equipment ==1|carrying amount RM200,000==; ==2|fair value less costs to sell RM210,000==.",
+     "ms": "ABG Limited: peralatan ==1|amaun dibawa RM200,000==; ==2|nilai saksama tolak kos jualan RM210,000==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "carrying amount RM200,000",
+        "ms": "amaun dibawa RM200,000"
+       },
+       "en": "CA",
+       "ms": "CA"
+      },
+      {
+       "q": {
+        "en": "fair value less costs to sell RM210,000",
+        "ms": "nilai saksama tolak kos jualan RM210,000"
+       },
+       "en": "Already above CA: stop here",
+       "ms": "Sudah melebihi CA: berhenti di sini"
+      }
+     ],
+     "steps": {
+      "en": [
+       "210,000 > 200,000, so no impairment"
+      ],
+      "ms": [
+       "210,000 > 200,000, jadi tiada rosot nilai"
+      ]
+     },
+     "score": {
+      "en": [
+       "Say why VIU need not be calculated; that sentence shows understanding"
+      ],
+      "ms": [
+       "Nyatakan kenapa VIU tidak perlu dikira; ayat itu menunjukkan kefahaman"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -544,8 +636,63 @@
     },
     {
      "k": "ex",
-     "en": "ABI Company: machinery carrying amount RM200,000; FVLCD RM150,000. Annual cash inflows RM40,000 for 5 years; disposal value RM20,000 at the end; discount rate 7%.",
-     "ms": "ABI Company: jentera amaun dibawa RM200,000; FVLCD RM150,000. Aliran tunai masuk tahunan RM40,000 selama 5 tahun; nilai pelupusan RM20,000 pada akhir; kadar diskaun 7%."
+     "en": "ABI Company: machinery carrying amount RM200,000; ==1|FVLCD RM150,000==. Annual cash inflows ==2|RM40,000 for 5 years==; ==3|disposal value RM20,000 at the end==; ==4|discount rate 7%==.",
+     "ms": "ABI Company: jentera amaun dibawa RM200,000; ==1|FVLCD RM150,000==. Aliran tunai masuk tahunan ==2|RM40,000 selama 5 tahun==; ==3|nilai pelupusan RM20,000 pada akhir==; ==4|kadar diskaun 7%==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "FVLCD RM150,000",
+        "ms": "FVLCD RM150,000"
+       },
+       "en": "Below CA, so VIU is needed too",
+       "ms": "Bawah CA, jadi VIU juga diperlukan"
+      },
+      {
+       "q": {
+        "en": "RM40,000 for 5 years",
+        "ms": "RM40,000 selama 5 tahun"
+       },
+       "en": "An annuity: use the annuity factor",
+       "ms": "Anuiti: guna faktor anuiti"
+      },
+      {
+       "q": {
+        "en": "disposal value RM20,000 at the end",
+        "ms": "nilai pelupusan RM20,000 pada akhir"
+       },
+       "en": "A single sum: use the single PV factor",
+       "ms": "Amaun tunggal: guna faktor PV tunggal"
+      },
+      {
+       "q": {
+        "en": "discount rate 7%",
+        "ms": "kadar diskaun 7%"
+       },
+       "en": "For both factors",
+       "ms": "Untuk kedua-dua faktor"
+      }
+     ],
+     "steps": {
+      "en": [
+       "VIU = 164,000 + 14,260 = 178,260",
+       "RA = higher = 178,260; loss 21,740"
+      ],
+      "ms": [
+       "VIU = 164,000 + 14,260 = 178,260",
+       "RA = lebih tinggi = 178,260; kerugian 21,740"
+      ]
+     },
+     "score": {
+      "en": [
+       "Two different factors: show each on its own line"
+      ],
+      "ms": [
+       "Dua faktor berbeza: tunjuk setiap satu pada baris sendiri"
+      ]
+     }
     },
     {
      "k": "table",
@@ -702,8 +849,63 @@
     },
     {
      "k": "ex",
-     "en": "IJ Corporation bought 100% of SP Limited in 2015 for RM500 million; SP's net assets had a fair value of RM400 million, so goodwill was RM100 million. SP is a CGU. At the end of 2018 SP's net assets have a book value of RM380 million and the CGU's recoverable amount is RM350 million.",
-     "ms": "IJ Corporation membeli 100% SP Limited pada 2015 dengan RM500 juta; aset bersih SP bernilai saksama RM400 juta, jadi muhibah RM100 juta. SP ialah CGU. Pada akhir 2018 aset bersih SP bernilai buku RM380 juta dan amaun boleh pulih CGU ialah RM350 juta."
+     "en": "IJ Corporation bought 100% of SP Limited in 2015 ==1|for RM500 million==; SP's net assets had a fair value of RM400 million, so ==2|goodwill was RM100 million==. SP is a CGU. At the end of 2018 SP's net assets have a ==3|book value of RM380 million== and the CGU's ==4|recoverable amount is RM350 million==.",
+     "ms": "IJ Corporation membeli 100% SP Limited pada 2015 ==1|dengan RM500 juta==; aset bersih SP bernilai saksama RM400 juta, jadi ==2|muhibah RM100 juta==. SP ialah CGU. Pada akhir 2018 aset bersih SP ==3|bernilai buku RM380 juta== dan ==4|amaun boleh pulih CGU ialah RM350 juta==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "for RM500 million",
+        "ms": "dengan RM500 juta"
+       },
+       "en": "Price paid: only for finding goodwill",
+       "ms": "Harga dibayar: hanya untuk mencari muhibah"
+      },
+      {
+       "q": {
+        "en": "goodwill was RM100 million",
+        "ms": "muhibah RM100 juta"
+       },
+       "en": "Add to the CGU’s carrying amount",
+       "ms": "Tambah pada amaun dibawa CGU"
+      },
+      {
+       "q": {
+        "en": "book value of RM380 million",
+        "ms": "bernilai buku RM380 juta"
+       },
+       "en": "380 + 100 = 480",
+       "ms": "380 + 100 = 480"
+      },
+      {
+       "q": {
+        "en": "recoverable amount is RM350 million",
+        "ms": "amaun boleh pulih CGU ialah RM350 juta"
+       },
+       "en": "Loss 130",
+       "ms": "Kerugian 130"
+      }
+     ],
+     "steps": {
+      "en": [
+       "CA including goodwill = 480",
+       "Loss 130: goodwill 100 first, then 30 to the other assets"
+      ],
+      "ms": [
+       "CA termasuk muhibah = 480",
+       "Kerugian 130: muhibah 100 dahulu, kemudian 30 kepada aset lain"
+      ]
+     },
+     "score": {
+      "en": [
+       "Do not forget the goodwill in CA, or the loss is only 30"
+      ],
+      "ms": [
+       "Jangan lupa muhibah dalam CA, kalau tidak kerugian hanya 30"
+      ]
+     }
     },
     {
      "k": "table",
@@ -803,8 +1005,53 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers): a CGU has goodwill RM50, asset A RM300 and asset B RM200 (RM million). The CGU's recoverable amount is RM450.",
-     "ms": "Latihan (nombor sendiri): CGU ada muhibah RM50, aset A RM300 dan aset B RM200 (RM juta). Amaun boleh pulih CGU ialah RM450."
+     "en": "Practice (own numbers): a CGU has ==1|goodwill RM50==, ==2|asset A RM300 and asset B RM200== (RM million). The CGU's ==3|recoverable amount is RM450==.",
+     "ms": "Latihan (nombor sendiri): CGU ada ==1|muhibah RM50==, ==2|aset A RM300 dan aset B RM200== (RM juta). ==3|Amaun boleh pulih CGU ialah RM450==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "goodwill RM50",
+        "ms": "muhibah RM50"
+       },
+       "en": "Absorbs the loss first",
+       "ms": "Menyerap kerugian dahulu"
+      },
+      {
+       "q": {
+        "en": "asset A RM300 and asset B RM200",
+        "ms": "aset A RM300 dan aset B RM200"
+       },
+       "en": "Share the rest 300 : 200",
+       "ms": "Kongsi baki 300 : 200"
+      },
+      {
+       "q": {
+        "en": "recoverable amount is RM450",
+        "ms": "Amaun boleh pulih CGU ialah RM450"
+       },
+       "en": "550 − 450 = 100 loss",
+       "ms": "550 − 450 = 100 kerugian"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Loss 100 → goodwill 50 → A 30, B 20"
+      ],
+      "ms": [
+       "Kerugian 100 → muhibah 50 → A 30, B 20"
+      ]
+     },
+     "score": {
+      "en": [
+       "Check: 270 + 180 = 450, the recoverable amount"
+      ],
+      "ms": [
+       "Semak: 270 + 180 = 450, amaun boleh pulih"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -839,8 +1086,45 @@
     },
     {
      "k": "ex",
-     "en": "Continuing HMD: at 31 December 2020 the recoverable amount of the property is RM1.5 million (carrying amount RM1 million after the 2019 impairment).",
-     "ms": "Sambung HMD: pada 31 Disember 2020 amaun boleh pulih hartanah ialah RM1.5 juta (amaun dibawa RM1 juta selepas rosot nilai 2019)."
+     "en": "Continuing HMD: at 31 December 2020 the ==1|recoverable amount of the property is RM1.5 million== (carrying amount RM1 million ==2|after the 2019 impairment==).",
+     "ms": "Sambung HMD: pada 31 Disember 2020 ==1|amaun boleh pulih hartanah ialah RM1.5 juta== (amaun dibawa RM1 juta ==2|selepas rosot nilai 2019==)."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "recoverable amount of the property is RM1.5 million",
+        "ms": "amaun boleh pulih hartanah ialah RM1.5 juta"
+       },
+       "en": "Higher than CA: a reversal of 500,000",
+       "ms": "Melebihi CA: pembalikan 500,000"
+      },
+      {
+       "q": {
+        "en": "after the 2019 impairment",
+        "ms": "selepas rosot nilai 2019"
+       },
+       "en": "Go back: only 200,000 went to P/L then",
+       "ms": "Rujuk balik: hanya 200,000 ke P/L waktu itu"
+      }
+     ],
+     "steps": {
+      "en": [
+       "P/L up to 200,000; the other 300,000 to the surplus"
+      ],
+      "ms": [
+       "P/L hingga 200,000; 300,000 lagi ke surplus"
+      ]
+     },
+     "score": {
+      "en": [
+       "Reverse in the opposite order of the loss"
+      ],
+      "ms": [
+       "Balikkan ikut turutan bertentangan dengan kerugian"
+      ]
+     }
     },
     {
      "k": "calc",
@@ -870,8 +1154,55 @@
     },
     {
      "k": "ex",
-     "en": "Practice (own numbers, cost model): cost RM100,000, 5-year straight-line. At the end of year 2 (CA 60,000) RA is 40,000: loss 20,000. Depreciation then = 40,000 ÷ 3 = 13,333 a year. At the end of year 3 (CA 26,667) RA is 50,000.",
-     "ms": "Latihan (nombor sendiri, model kos): kos RM100,000, garis lurus 5 tahun. Pada akhir tahun 2 (CA 60,000) RA ialah 40,000: kerugian 20,000. Susut nilai kemudian = 40,000 ÷ 3 = 13,333 setahun. Pada akhir tahun 3 (CA 26,667) RA ialah 50,000."
+     "en": "Practice (own numbers, ==1|cost model==): cost RM100,000, ==2|5-year straight-line==. At the end of year 2 (CA 60,000) RA is 40,000: loss 20,000. Depreciation then = 40,000 ÷ 3 = 13,333 a year. ==3|At the end of year 3 (CA 26,667) RA is 50,000==.",
+     "ms": "Latihan (nombor sendiri, ==1|model kos==): kos RM100,000, ==2|garis lurus 5 tahun==. Pada akhir tahun 2 (CA 60,000) RA ialah 40,000: kerugian 20,000. Susut nilai kemudian = 40,000 ÷ 3 = 13,333 setahun. ==3|Pada akhir tahun 3 (CA 26,667) RA ialah 50,000==."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "cost model",
+        "ms": "model kos"
+       },
+       "en": "A ceiling applies to the reversal",
+       "ms": "Ada siling bagi pembalikan"
+      },
+      {
+       "q": {
+        "en": "5-year straight-line",
+        "ms": "garis lurus 5 tahun"
+       },
+       "en": "Lets you find the ‘no impairment’ value",
+       "ms": "Untuk mencari nilai ‘tanpa rosot nilai’"
+      },
+      {
+       "q": {
+        "en": "At the end of year 3 (CA 26,667) RA is 50,000",
+        "ms": "Pada akhir tahun 3 (CA 26,667) RA ialah 50,000"
+       },
+       "en": "50,000 is above the ceiling: a trap",
+       "ms": "50,000 melebihi siling: perangkap"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Ceiling = 100,000 − 3 × 20,000 = 40,000",
+       "Reversal = 40,000 − 26,667 = 13,333"
+      ],
+      "ms": [
+       "Siling = 100,000 − 3 × 20,000 = 40,000",
+       "Pembalikan = 40,000 − 26,667 = 13,333"
+      ]
+     },
+     "score": {
+      "en": [
+       "Calculate the ceiling **before** the reversal"
+      ],
+      "ms": [
+       "Kira siling **sebelum** pembalikan"
+      ]
+     }
     },
     {
      "k": "calc",

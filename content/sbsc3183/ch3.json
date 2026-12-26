@@ -1293,6 +1293,37 @@
      "ms": "Setiap pengiraan akhir di bawah mengikut slaid 4 dan mempunyai tiga lajur angka: RM (+) untuk jumlah ditambah, RM (−) untuk jumlah ditolak, dan RM (jumlah) untuk subjumlah berjalan. Setiap item disenaraikan mengikut nama. Empat jalur bergerak daripada keuntungan bersih ke pendapatan diselaraskan, pendapatan berkanun, pendapatan agregat dan jumlah / pendapatan bercukai. Jika sesuatu item tidak terpakai, saya tulis Nil supaya anda nampak ia telah dipertimbangkan. Kaedah 2 (mula daripada keuntungan bersih) digunakan kerana soalan memberi akaun."
     },
     {
+     "k": "coach",
+     "steps": {
+      "en": [
+       "Copy the profit before tax, then go through the notes **one by one** in order",
+       "For each item ask: business? capital or revenue? actually incurred? a special rule?",
+       "Mark (+), (−) or Nil beside it at once",
+       "Trap words: provision, unrealised, advance, loan, renovation, fine, disabled, export, approved"
+      ],
+      "ms": [
+       "Salin untung sebelum cukai, kemudian semak nota **satu demi satu** ikut turutan",
+       "Bagi setiap item tanya: perniagaan? modal atau hasil? benar-benar ditanggung? ada peraturan khas?",
+       "Terus tanda (+), (−) atau Nil di sebelahnya",
+       "Kata perangkap: provision, unrealised, advance, loan, renovation, fine, disabled, export, approved"
+      ]
+     },
+     "score": {
+      "en": [
+       "Never skip an item that needs no adjustment: write **Nil**",
+       "Label the subtotals: adjusted, statutory, aggregate, total, chargeable income",
+       "Check the units (RM or RM’000) before you copy a figure",
+       "Do the easy items first; long questions are lost on time, not on difficulty"
+      ],
+      "ms": [
+       "Jangan tinggalkan item tanpa pelarasan: tulis **Nil**",
+       "Labelkan subjumlah: adjusted, statutory, aggregate, total, chargeable income",
+       "Semak unit (RM atau RM’000) sebelum menyalin angka",
+       "Buat item mudah dahulu; soalan panjang hilang markah kerana masa, bukan kerana susah"
+      ]
+     }
+    },
+    {
      "k": "tip",
      "en": "Order of the computation: profit before tax, take off non-business income, add back disallowed items, deduct further (double) deductions, then capital allowances (and balancing charges), losses brought forward, other statutory income, donations, and the rate. Gains are taken off with (−) and losses added back with (+): a gain sitting inside an expense line is taken off, not added.",
      "ms": "Urutan pengiraan: keuntungan sebelum cukai, tolak pendapatan bukan perniagaan, tambah balik item tidak dibenarkan, tolak potongan tambahan (berganda), kemudian elaun modal (dan caj imbangan), kerugian dibawa ke hadapan, pendapatan berkanun lain, derma dan kadar. Untung ditolak dengan (−) dan rugi ditambah balik dengan (+): untung dalam baris belanja ditolak, bukan ditambah."
@@ -1304,13 +1335,13 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Golden Circle Bhd. (GCB) carries on the business of manufacturing smart refrigerators in the Pulai Industrial Complex. It was incorporated with a paid-up capital of RM5 million of which 80% are held by Malaysians. The accounts are closed on 30 June, and for the year ended 30 June 2026, the following financial information is available:",
-     "ms": "**Soalan**<br>Golden Circle Bhd. (GCB) carries on the business of manufacturing smart refrigerators in the Pulai Industrial Complex. It was incorporated with a paid-up capital of RM5 million of which 80% are held by Malaysians. The accounts are closed on 30 June, and for the year ended 30 June 2026, the following financial information is available:"
+     "en": "**Question**<br>Golden Circle Bhd. (GCB) carries on the business of manufacturing smart refrigerators in the Pulai Industrial Complex. It was incorporated with a ==1|paid-up capital of RM5 million== of which 80% are held by Malaysians. The accounts are closed on 30 June, and for the year ended 30 June 2026, the following financial information is available:",
+     "ms": "**Soalan**<br>Golden Circle Bhd. (GCB) carries on the business of manufacturing smart refrigerators in the Pulai Industrial Complex. It was incorporated with a ==1|paid-up capital of RM5 million== of which 80% are held by Malaysians. The accounts are closed on 30 June, and for the year ended 30 June 2026, the following financial information is available:"
     },
     {
      "k": "p",
-     "en": "Statement of Profit or Loss for the year ended 30 June 2026 (RM’000)",
-     "ms": "Statement of Profit or Loss for the year ended 30 June 2026 (RM’000)"
+     "en": "Statement of Profit or Loss for the year ended 30 June 2026 ==2|(RM’000)==",
+     "ms": "Statement of Profit or Loss for the year ended 30 June 2026 ==2|(RM’000)=="
     },
     {
      "k": "table",
@@ -1563,11 +1594,11 @@
       },
       {
        "en": [
-        "Expenditure relating to the registration of trademark of the company in Vietnam before their products could be exported and sold",
+        "Expenditure relating to the ==3|registration of trademark of the company in Vietnam== before their products could be exported and sold",
         "168,886"
        ],
        "ms": [
-        "Expenditure relating to the registration of trademark of the company in Vietnam before their products could be exported and sold",
+        "Expenditure relating to the ==3|registration of trademark of the company in Vietnam== before their products could be exported and sold",
         "168,886"
        ]
       },
@@ -1603,11 +1634,11 @@
      "rows": [
       {
        "en": [
-        "GCB received a forfeited deposit from a buyer who declined to acquire the company’s land",
+        "GCB received a ==4|forfeited deposit from a buyer who declined to acquire the company’s land==",
         "92,000"
        ],
        "ms": [
-        "GCB received a forfeited deposit from a buyer who declined to acquire the company’s land",
+        "GCB received a ==4|forfeited deposit from a buyer who declined to acquire the company’s land==",
         "92,000"
        ]
       },
@@ -1623,11 +1654,11 @@
       },
       {
        "en": [
-        "Gain on disposal of a warehouse. Balancing charge from the disposal of the warehouse is RM45,000",
+        "Gain on disposal of a warehouse. ==5|Balancing charge from the disposal of the warehouse is RM45,000==",
         "22,000"
        ],
        "ms": [
-        "Gain on disposal of a warehouse. Balancing charge from the disposal of the warehouse is RM45,000",
+        "Gain on disposal of a warehouse. ==5|Balancing charge from the disposal of the warehouse is RM45,000==",
         "22,000"
        ]
       }
@@ -1663,11 +1694,11 @@
       },
       {
        "en": [
-        "Remuneration paid to employees who are disabled",
+        "Remuneration paid to ==6|employees who are disabled==",
         "56,000"
        ],
        "ms": [
-        "Remuneration paid to employees who are disabled",
+        "Remuneration paid to ==6|employees who are disabled==",
         "56,000"
        ]
       },
@@ -1713,11 +1744,11 @@
       },
       {
        "en": [
-        "Drafting of hire purchase agreement",
+        "==7|Drafting of hire purchase agreement==",
         "15,000"
        ],
        "ms": [
-        "Drafting of hire purchase agreement",
+        "==7|Drafting of hire purchase agreement==",
         "15,000"
        ]
       },
@@ -1763,11 +1794,11 @@
       },
       {
        "en": [
-        "Entertainment allowances for the marketing personnel",
+        "==8|Entertainment allowances for the marketing personnel==",
         "60,000"
        ],
        "ms": [
-        "Entertainment allowances for the marketing personnel",
+        "==8|Entertainment allowances for the marketing personnel==",
         "60,000"
        ]
       }
@@ -1811,13 +1842,13 @@
       },
       {
        "en": [
-        "Motor car 1",
+        "==9|Motor car 1==",
         "312,000",
         "60,000",
         "30,000"
        ],
        "ms": [
-        "Motor car 1",
+        "==9|Motor car 1==",
         "312,000",
         "60,000",
         "30,000"
@@ -1846,8 +1877,8 @@
     },
     {
      "k": "p",
-     "en": "(7) Bad and doubtful debts<br>During the year, the company wrote off trade debts totaling RM105,000. A general provision of RM35,000 for trade debtors, and a specific provision of RM88,000 for loan debts was provided for in the accounts during the year.<br>The company advanced RM30,000 to a customer and another RM56,000 advanced to an old-time supplier which were written off during the year when they passed away during the year.",
-     "ms": "(7) Bad and doubtful debts<br>During the year, the company wrote off trade debts totaling RM105,000. A general provision of RM35,000 for trade debtors, and a specific provision of RM88,000 for loan debts was provided for in the accounts during the year.<br>The company advanced RM30,000 to a customer and another RM56,000 advanced to an old-time supplier which were written off during the year when they passed away during the year."
+     "en": "(7) Bad and doubtful debts<br>During the year, the company wrote off trade debts totaling RM105,000. A ==10|general provision of RM35,000== for trade debtors, and a ==11|specific provision of RM88,000 for loan debts== was provided for in the accounts during the year.<br>The company ==12|advanced RM30,000 to a customer== and another RM56,000 advanced to an old-time supplier which were written off during the year when they passed away during the year.",
+     "ms": "(7) Bad and doubtful debts<br>During the year, the company wrote off trade debts totaling RM105,000. A ==10|general provision of RM35,000== for trade debtors, and a ==11|specific provision of RM88,000 for loan debts== was provided for in the accounts during the year.<br>The company ==12|advanced RM30,000 to a customer== and another RM56,000 advanced to an old-time supplier which were written off during the year when they passed away during the year."
     },
     {
      "k": "p",
@@ -1884,11 +1915,11 @@
       },
       {
        "en": [
-        "Unrealised foreign exchange gain on loan to a subsidiary",
+        "==13|Unrealised foreign exchange gain on loan to a subsidiary==",
         "200,000"
        ],
        "ms": [
-        "Unrealised foreign exchange gain on loan to a subsidiary",
+        "==13|Unrealised foreign exchange gain on loan to a subsidiary==",
         "200,000"
        ]
       },
@@ -1931,13 +1962,156 @@
     },
     {
      "k": "p",
-     "en": "(11) Other information:<br>For the Year of Assessment 2026, the capital allowance is RM80,000, and an adjusted loss of RM580,000 was brought forward from the Year of Assessment 2025.",
-     "ms": "(11) Other information:<br>For the Year of Assessment 2026, the capital allowance is RM80,000, and an adjusted loss of RM580,000 was brought forward from the Year of Assessment 2025."
+     "en": "(11) Other information:<br>For the Year of Assessment 2026, the capital allowance is RM80,000, and an ==14|adjusted loss of RM580,000 was brought forward== from the Year of Assessment 2025.",
+     "ms": "(11) Other information:<br>For the Year of Assessment 2026, the capital allowance is RM80,000, and an ==14|adjusted loss of RM580,000 was brought forward== from the Year of Assessment 2025."
     },
     {
      "k": "ex",
      "en": "**Required**<br>Calculate the tax payable of Golden Circle Bhd. for the year ended 30 June 2026.",
      "ms": "**Diperlukan**<br>Calculate the tax payable of Golden Circle Bhd. for the year ended 30 June 2026."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "paid-up capital of RM5 million",
+        "ms": "paid-up capital of RM5 million"
+       },
+       "en": "Above RM2.5 million: not an SME, so a flat 24%",
+       "ms": "Melebihi RM2.5 juta: bukan PKS, jadi 24% rata"
+      },
+      {
+       "q": {
+        "en": "(RM’000)",
+        "ms": "(RM’000)"
+       },
+       "en": "The statement is in thousands, the notes in RM",
+       "ms": "Penyata dalam ribu, nota dalam RM"
+      },
+      {
+       "q": {
+        "en": "registration of trademark of the company in Vietnam",
+        "ms": "registration of trademark of the company in Vietnam"
+       },
+       "en": "Export promotion: a second deduction (−)",
+       "ms": "Galakan eksport: potongan kedua (−)"
+      },
+      {
+       "q": {
+        "en": "forfeited deposit from a buyer who declined to acquire the company’s land",
+        "ms": "forfeited deposit from a buyer who declined to acquire the company’s land"
+       },
+       "en": "About land, a capital asset: not income (−)",
+       "ms": "Berkaitan tanah, aset modal: bukan pendapatan (−)"
+      },
+      {
+       "q": {
+        "en": "Balancing charge from the disposal of the warehouse is RM45,000",
+        "ms": "Balancing charge from the disposal of the warehouse is RM45,000"
+       },
+       "en": "Remove the gain now, add the 45,000 charge later",
+       "ms": "Keluarkan untung sekarang, tambah caj 45,000 kemudian"
+      },
+      {
+       "q": {
+        "en": "employees who are disabled",
+        "ms": "employees who are disabled"
+       },
+       "en": "Further deduction (−)",
+       "ms": "Potongan tambahan (−)"
+      },
+      {
+       "q": {
+        "en": "Drafting of hire purchase agreement",
+        "ms": "Drafting of hire purchase agreement"
+       },
+       "en": "Capital (+)",
+       "ms": "Modal (+)"
+      },
+      {
+       "q": {
+        "en": "Entertainment allowances for the marketing personnel",
+        "ms": "Entertainment allowances for the marketing personnel"
+       },
+       "en": "Entertaining customers: 50% added back",
+       "ms": "Melayan pelanggan: 50% ditambah balik"
+      },
+      {
+       "q": {
+        "en": "Motor car 1",
+        "ms": "Motor car 1"
+       },
+       "en": "Cost above 150,000: limit RM50,000 over the whole lease. The lorry has no limit",
+       "ms": "Kos melebihi 150,000: had RM50,000 sepanjang pajakan. Lori tiada had"
+      },
+      {
+       "q": {
+        "en": "general provision of RM35,000",
+        "ms": "general provision of RM35,000"
+       },
+       "en": "Never allowed (+)",
+       "ms": "Tidak pernah dibenarkan (+)"
+      },
+      {
+       "q": {
+        "en": "specific provision of RM88,000 for loan debts",
+        "ms": "specific provision of RM88,000 for loan debts"
+       },
+       "en": "‘Specific’ looks safe, but a loan is not a trade debt (+)",
+       "ms": "‘Specific’ nampak selamat, tetapi pinjaman bukan hutang niaga (+)"
+      },
+      {
+       "q": {
+        "en": "advanced RM30,000 to a customer",
+        "ms": "advanced RM30,000 to a customer"
+       },
+       "en": "An advance is not a sale: (+)",
+       "ms": "Pendahuluan bukan jualan: (+)"
+      },
+      {
+       "q": {
+        "en": "Unrealised foreign exchange gain on loan to a subsidiary",
+        "ms": "Unrealised foreign exchange gain on loan to a subsidiary"
+       },
+       "en": "Unrealised and capital: remove it (−)",
+       "ms": "Belum direalisasi dan modal: keluarkan (−)"
+      },
+      {
+       "q": {
+        "en": "adjusted loss of RM580,000 was brought forward",
+        "ms": "adjusted loss of RM580,000 was brought forward"
+       },
+       "en": "Deducted from statutory income, not from adjusted income",
+       "ms": "Ditolak daripada pendapatan berkanun, bukan pendapatan terlaras"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Remove the three ‘other income’ items",
+       "Go through notes 1 to 10 in order, marking each item",
+       "Adjusted income + balancing charge 45,000 − capital allowance 80,000 = statutory income",
+       "− loss b/f 580,000, + interest, − approved donation, × 24%"
+      ],
+      "ms": [
+       "Keluarkan tiga item ‘other income’",
+       "Semak nota 1 hingga 10 ikut turutan, tanda setiap item",
+       "Pendapatan terlaras + caj imbangan 45,000 − elaun modal 80,000 = pendapatan berkanun",
+       "− rugi b/h 580,000, + faedah, − derma diluluskan, × 24%"
+      ]
+     },
+     "score": {
+      "en": [
+       "Show the lease limit as a small working: paid before, allowed now, disallowed",
+       "The gain and the balancing charge are two separate lines",
+       "Note down any figure that does not tie, and carry on"
+      ],
+      "ms": [
+       "Tunjuk had pajakan sebagai kiraan kecil: dibayar dahulu, dibenarkan kini, ditolak",
+       "Untung dan caj imbangan ialah dua baris berasingan",
+       "Catat angka yang tidak sepadan, dan teruskan"
+      ]
+     }
     },
     {
      "k": "p",
@@ -3504,18 +3678,18 @@
     },
     {
      "k": "p",
-     "en": "Notes:<br>(1) Included in the sales is a sum of RM1,500,000 receivable by Styles Sdn Bhd under an agreement signed with a Swedish company involved in manufacturing handbags. This was for the disposal of the right to use Styles Sdn Bhd’s trade mark which is payable in six annual instalments.",
-     "ms": "Notes:<br>(1) Included in the sales is a sum of RM1,500,000 receivable by Styles Sdn Bhd under an agreement signed with a Swedish company involved in manufacturing handbags. This was for the disposal of the right to use Styles Sdn Bhd’s trade mark which is payable in six annual instalments."
+     "en": "Notes:<br>(1) Included in the sales is a sum of RM1,500,000 receivable by Styles Sdn Bhd under an agreement signed with a Swedish company involved in manufacturing handbags. This was for the ==1|disposal of the right to use Styles Sdn Bhd’s trade mark== which is payable in six annual instalments.",
+     "ms": "Notes:<br>(1) Included in the sales is a sum of RM1,500,000 receivable by Styles Sdn Bhd under an agreement signed with a Swedish company involved in manufacturing handbags. This was for the ==1|disposal of the right to use Styles Sdn Bhd’s trade mark== which is payable in six annual instalments."
     },
     {
      "k": "p",
-     "en": "(2) Cost of sales includes the cost of equipment amounting to RM26,000 purchased to enable the company’s disabled employees to label its handbags.",
-     "ms": "(2) Cost of sales includes the cost of equipment amounting to RM26,000 purchased to enable the company’s disabled employees to label its handbags."
+     "en": "(2) Cost of sales includes the cost of equipment amounting to RM26,000 purchased to enable the company’s ==2|disabled employees to label its handbags==.",
+     "ms": "(2) Cost of sales includes the cost of equipment amounting to RM26,000 purchased to enable the company’s ==2|disabled employees to label its handbags==."
     },
     {
      "k": "p",
-     "en": "(3) Travelling expenses include travelling, accommodation and sustenance allowance provided to the marketing director and marketing manager amounting to RM3,000 and RM2,500 respectively during their 4-day business trips to Jakarta and Bangkok to negotiate sales contracts.",
-     "ms": "(3) Travelling expenses include travelling, accommodation and sustenance allowance provided to the marketing director and marketing manager amounting to RM3,000 and RM2,500 respectively during their 4-day business trips to Jakarta and Bangkok to negotiate sales contracts."
+     "en": "(3) Travelling expenses include travelling, accommodation and sustenance allowance provided to the marketing director and marketing manager amounting to RM3,000 and RM2,500 respectively during their ==3|4-day business trips to Jakarta and Bangkok== to negotiate sales contracts.",
+     "ms": "(3) Travelling expenses include travelling, accommodation and sustenance allowance provided to the marketing director and marketing manager amounting to RM3,000 and RM2,500 respectively during their ==3|4-day business trips to Jakarta and Bangkok== to negotiate sales contracts."
     },
     {
      "k": "p",
@@ -3567,11 +3741,11 @@
       },
       {
        "en": [
-        "Overseas air fares: Melbourne",
+        "==4|Overseas air fares: Melbourne==",
         "51,000"
        ],
        "ms": [
-        "Overseas air fares: Melbourne",
+        "==4|Overseas air fares: Melbourne==",
         "51,000"
        ]
       },
@@ -3604,18 +3778,18 @@
     },
     {
      "k": "p",
-     "en": "(5) Marketing expenses include:<br>A sum of RM26,000 in respect of product testing in Singapore for the purpose of promoting the company’s product.<br>A sum of RM92,000 embezzled by the Finance Director.<br>A sum of RM15,000 embezzled by the cashier.",
-     "ms": "(5) Marketing expenses include:<br>A sum of RM26,000 in respect of product testing in Singapore for the purpose of promoting the company’s product.<br>A sum of RM92,000 embezzled by the Finance Director.<br>A sum of RM15,000 embezzled by the cashier."
+     "en": "(5) Marketing expenses include:<br>A sum of RM26,000 in respect of product testing in Singapore for the purpose of promoting the company’s product.<br>A sum of RM92,000 ==5|embezzled by the Finance Director==.<br>A sum of RM15,000 ==6|embezzled by the cashier==.",
+     "ms": "(5) Marketing expenses include:<br>A sum of RM26,000 in respect of product testing in Singapore for the purpose of promoting the company’s product.<br>A sum of RM92,000 ==5|embezzled by the Finance Director==.<br>A sum of RM15,000 ==6|embezzled by the cashier==."
     },
     {
      "k": "p",
-     "en": "(6) Repairs include a sum of RM48,000 incurred in respect of tools which have a life span of less than two years. This sum comprises RM30,000 for tools replaced and RM18,000 for additional tools.",
-     "ms": "(6) Repairs include a sum of RM48,000 incurred in respect of tools which have a life span of less than two years. This sum comprises RM30,000 for tools replaced and RM18,000 for additional tools."
+     "en": "(6) Repairs include a sum of RM48,000 incurred in respect of tools which have a life span of less than two years. This sum comprises RM30,000 for tools replaced and ==7|RM18,000 for additional tools==.",
+     "ms": "(6) Repairs include a sum of RM48,000 incurred in respect of tools which have a life span of less than two years. This sum comprises RM30,000 for tools replaced and ==7|RM18,000 for additional tools==."
     },
     {
      "k": "p",
-     "en": "(7) Maintenance and utilities include a provision for maintenance of the plant and machinery used in manufacturing equivalent to 0.8% of sales as stated in the profit and loss account.",
-     "ms": "(7) Maintenance and utilities include a provision for maintenance of the plant and machinery used in manufacturing equivalent to 0.8% of sales as stated in the profit and loss account."
+     "en": "(7) Maintenance and utilities include a provision for maintenance of the plant and machinery used in manufacturing equivalent to ==8|0.8% of sales== as stated in the profit and loss account.",
+     "ms": "(7) Maintenance and utilities include a provision for maintenance of the plant and machinery used in manufacturing equivalent to ==8|0.8% of sales== as stated in the profit and loss account."
     },
     {
      "k": "p",
@@ -3624,8 +3798,8 @@
     },
     {
      "k": "p",
-     "en": "(9) Rental of premises includes rental paid in advance for the period from 1 May 2026 to 31 August 2027 amounting to RM24,000.",
-     "ms": "(9) Rental of premises includes rental paid in advance for the period from 1 May 2026 to 31 August 2027 amounting to RM24,000."
+     "en": "(9) Rental of premises includes rental paid in advance for the period from ==9|1 May 2026 to 31 August 2027== amounting to RM24,000.",
+     "ms": "(9) Rental of premises includes rental paid in advance for the period from ==9|1 May 2026 to 31 August 2027== amounting to RM24,000."
     },
     {
      "k": "p",
@@ -3657,21 +3831,21 @@
       },
       {
        "en": [
-        "Cash contribution to approved research institute",
+        "Cash contribution to ==10|approved research institute==",
         "90,000"
        ],
        "ms": [
-        "Cash contribution to approved research institute",
+        "Cash contribution to ==10|approved research institute==",
         "90,000"
        ]
       },
       {
        "en": [
-        "Quality control testing",
+        "==11|Quality control testing==",
         "140,000"
        ],
        "ms": [
-        "Quality control testing",
+        "==11|Quality control testing==",
         "140,000"
        ]
       },
@@ -3781,8 +3955,8 @@
     },
     {
      "k": "p",
-     "en": "(12) Expenses incurred in respect of the annual general meeting of shareholders comprise the cost of refreshments and food provided at the meeting.",
-     "ms": "(12) Expenses incurred in respect of the annual general meeting of shareholders comprise the cost of refreshments and food provided at the meeting."
+     "en": "(12) Expenses incurred in respect of the ==12|annual general meeting of shareholders== comprise the cost of refreshments and food provided at the meeting.",
+     "ms": "(12) Expenses incurred in respect of the ==12|annual general meeting of shareholders== comprise the cost of refreshments and food provided at the meeting."
     },
     {
      "k": "p",
@@ -3809,11 +3983,11 @@
      "rows": [
       {
        "en": [
-        "Loss on purchase of equipment A (realised)",
+        "==13|Loss on purchase of equipment A (realised)==",
         "220,000"
        ],
        "ms": [
-        "Loss on purchase of equipment A (realised)",
+        "==13|Loss on purchase of equipment A (realised)==",
         "220,000"
        ]
       },
@@ -3899,11 +4073,11 @@
       },
       {
        "en": [
-        "Donation to a political party",
+        "==14|Donation to a political party==",
         "130,000"
        ],
        "ms": [
-        "Donation to a political party",
+        "==14|Donation to a political party==",
         "130,000"
        ]
       }
@@ -3986,18 +4160,183 @@
     },
     {
      "k": "p",
-     "en": "(17) Other income comprises:<br>Interest of RM4,000 arising on savings account with Maybank Bhd credited monthly from January 2026 to May 2026.<br>Interest of RM9,000 accrued on a fixed deposit of RM250,000 with Affin Bank Bhd for 9 months which matured on 15 July 2026.<br>Rental income (gross) received from property in Brunei, remitted to Malaysia on 1 June 2026.<br>Dividend of RM20,000 received on 14 July 2026 from pioneer company.<br>Dividend of RM36,000 (single tier) received on 2 May 2026, from Exim Bhd.",
-     "ms": "(17) Other income comprises:<br>Interest of RM4,000 arising on savings account with Maybank Bhd credited monthly from January 2026 to May 2026.<br>Interest of RM9,000 accrued on a fixed deposit of RM250,000 with Affin Bank Bhd for 9 months which matured on 15 July 2026.<br>Rental income (gross) received from property in Brunei, remitted to Malaysia on 1 June 2026.<br>Dividend of RM20,000 received on 14 July 2026 from pioneer company.<br>Dividend of RM36,000 (single tier) received on 2 May 2026, from Exim Bhd."
+     "en": "(17) Other income comprises:<br>Interest of RM4,000 arising on savings account with Maybank Bhd credited monthly from January 2026 to May 2026.<br>Interest of RM9,000 accrued on a fixed deposit of RM250,000 with Affin Bank Bhd for 9 months which ==15|matured on 15 July 2026==.<br>Rental income (gross) received from property in Brunei, remitted to Malaysia on 1 June 2026.<br>Dividend of RM20,000 received on 14 July 2026 from pioneer company.<br>Dividend of RM36,000 (single tier) received on 2 May 2026, from Exim Bhd.",
+     "ms": "(17) Other income comprises:<br>Interest of RM4,000 arising on savings account with Maybank Bhd credited monthly from January 2026 to May 2026.<br>Interest of RM9,000 accrued on a fixed deposit of RM250,000 with Affin Bank Bhd for 9 months which ==15|matured on 15 July 2026==.<br>Rental income (gross) received from property in Brunei, remitted to Malaysia on 1 June 2026.<br>Dividend of RM20,000 received on 14 July 2026 from pioneer company.<br>Dividend of RM36,000 (single tier) received on 2 May 2026, from Exim Bhd."
     },
     {
      "k": "p",
-     "en": "(18) Additional information<br>(i) A new factory which has not previously been used as an industrial building was purchased by Styles Sdn Bhd on 30 September 2025 for RM450,000 (including RM60,000 for the cost of land). The factory commenced to be used by the company in March 2026.<br>(ii) A lorry was purchased on 10 October 2023 for RM120,000 and sold on 29 June 2026 for RM70,000.<br>(iii) A computer was bought on 1 August 2024 at a cost of RM40,000 and sold on 31 May 2026 for RM18,000.<br>(iv) Capital allowance for the year of assessment 2026 amount to RM80,000 excluding the assets sold and acquired during the financial year.<br>(v) An adjusted loss of RM580,000 is brought forward from the year of assessment 2025.",
-     "ms": "(18) Additional information<br>(i) A new factory which has not previously been used as an industrial building was purchased by Styles Sdn Bhd on 30 September 2025 for RM450,000 (including RM60,000 for the cost of land). The factory commenced to be used by the company in March 2026.<br>(ii) A lorry was purchased on 10 October 2023 for RM120,000 and sold on 29 June 2026 for RM70,000.<br>(iii) A computer was bought on 1 August 2024 at a cost of RM40,000 and sold on 31 May 2026 for RM18,000.<br>(iv) Capital allowance for the year of assessment 2026 amount to RM80,000 excluding the assets sold and acquired during the financial year.<br>(v) An adjusted loss of RM580,000 is brought forward from the year of assessment 2025."
+     "en": "(18) Additional information<br>(i) A new factory which has not previously been used as an industrial building was purchased by Styles Sdn Bhd on 30 September 2025 for RM450,000 (including RM60,000 for the cost of land). The factory ==16|commenced to be used by the company in March 2026==.<br>(ii) A lorry was purchased on 10 October 2023 for RM120,000 and sold on 29 June 2026 for RM70,000.<br>(iii) A computer was bought on 1 August 2024 at a cost of RM40,000 and sold on 31 May 2026 for RM18,000.<br>(iv) Capital allowance for the year of assessment 2026 amount to RM80,000 excluding the assets sold and acquired during the financial year.<br>(v) An adjusted loss of RM580,000 is brought forward from the year of assessment 2025.",
+     "ms": "(18) Additional information<br>(i) A new factory which has not previously been used as an industrial building was purchased by Styles Sdn Bhd on 30 September 2025 for RM450,000 (including RM60,000 for the cost of land). The factory ==16|commenced to be used by the company in March 2026==.<br>(ii) A lorry was purchased on 10 October 2023 for RM120,000 and sold on 29 June 2026 for RM70,000.<br>(iii) A computer was bought on 1 August 2024 at a cost of RM40,000 and sold on 31 May 2026 for RM18,000.<br>(iv) Capital allowance for the year of assessment 2026 amount to RM80,000 excluding the assets sold and acquired during the financial year.<br>(v) An adjusted loss of RM580,000 is brought forward from the year of assessment 2025."
     },
     {
      "k": "ex",
-     "en": "**Required**<br>Compute the tax payable by Styles Sdn Bhd for the year of assessment 2026. Every item mentioned in the notes to the accounts must be listed in your computation irrespective of whether an adjustment is required or not. Where no adjustment is required, indicate ‘NIL’ in the appropriate column.",
-     "ms": "**Diperlukan**<br>Compute the tax payable by Styles Sdn Bhd for the year of assessment 2026. Every item mentioned in the notes to the accounts must be listed in your computation irrespective of whether an adjustment is required or not. Where no adjustment is required, indicate ‘NIL’ in the appropriate column."
+     "en": "**Required**<br>Compute the tax payable by Styles Sdn Bhd for the year of assessment 2026. Every item mentioned in the notes to the accounts must be listed in your computation irrespective of whether an adjustment is required or not. Where no adjustment is required, ==17|indicate ‘NIL’== in the appropriate column.",
+     "ms": "**Diperlukan**<br>Compute the tax payable by Styles Sdn Bhd for the year of assessment 2026. Every item mentioned in the notes to the accounts must be listed in your computation irrespective of whether an adjustment is required or not. Where no adjustment is required, ==17|indicate ‘NIL’== in the appropriate column."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "disposal of the right to use Styles Sdn Bhd’s trade mark",
+        "ms": "disposal of the right to use Styles Sdn Bhd’s trade mark"
+       },
+       "en": "Selling a capital asset, inside Sales: remove 1,500,000",
+       "ms": "Menjual aset modal, dalam Jualan: keluarkan 1,500,000"
+      },
+      {
+       "q": {
+        "en": "disabled employees to label its handbags",
+        "ms": "disabled employees to label its handbags"
+       },
+       "en": "Equipment for the disabled: allowed once, Nil",
+       "ms": "Peralatan untuk OKU: dibenarkan sekali, Nil"
+      },
+      {
+       "q": {
+        "en": "4-day business trips to Jakarta and Bangkok",
+        "ms": "4-day business trips to Jakarta and Bangkok"
+       },
+       "en": "Export promotion: further deduction, capped per day",
+       "ms": "Galakan eksport: potongan tambahan, ada had sehari"
+      },
+      {
+       "q": {
+        "en": "Overseas air fares: Melbourne",
+        "ms": "Overseas air fares: Melbourne"
+       },
+       "en": "Overseas leave passage: (+). Local is allowed",
+       "ms": "Tambang cuti luar negara: (+). Tempatan dibenarkan"
+      },
+      {
+       "q": {
+        "en": "embezzled by the Finance Director",
+        "ms": "embezzled by the Finance Director"
+       },
+       "en": "A director: not allowed (+)",
+       "ms": "Pengarah: tidak dibenarkan (+)"
+      },
+      {
+       "q": {
+        "en": "embezzled by the cashier",
+        "ms": "embezzled by the cashier"
+       },
+       "en": "An employee handling cash: allowed. A pair to compare",
+       "ms": "Pekerja kendali tunai: dibenarkan. Pasangan untuk dibanding"
+      },
+      {
+       "q": {
+        "en": "RM18,000 for additional tools",
+        "ms": "RM18,000 for additional tools"
+       },
+       "en": "Replacement is allowed, additional is capital (+)",
+       "ms": "Gantian dibenarkan, tambahan ialah modal (+)"
+      },
+      {
+       "q": {
+        "en": "0.8% of sales",
+        "ms": "0.8% of sales"
+       },
+       "en": "You must calculate it: 544,000 (+)",
+       "ms": "Perlu dikira: 544,000 (+)"
+      },
+      {
+       "q": {
+        "en": "1 May 2026 to 31 August 2027",
+        "ms": "1 May 2026 to 31 August 2027"
+       },
+       "en": "16 months, only 2 belong to this year: 21,000 (+)",
+       "ms": "16 bulan, hanya 2 untuk tahun ini: 21,000 (+)"
+      },
+      {
+       "q": {
+        "en": "approved research institute",
+        "ms": "approved research institute"
+       },
+       "en": "‘Approved’: double deduction",
+       "ms": "‘Approved’: potongan dua kali"
+      },
+      {
+       "q": {
+        "en": "Quality control testing",
+        "ms": "Quality control testing"
+       },
+       "en": "Looks like R&D, but is routine: Nil",
+       "ms": "Nampak seperti R&D, tetapi rutin: Nil"
+      },
+      {
+       "q": {
+        "en": "annual general meeting of shareholders",
+        "ms": "annual general meeting of shareholders"
+       },
+       "en": "Not for producing income (+)",
+       "ms": "Bukan untuk menghasilkan pendapatan (+)"
+      },
+      {
+       "q": {
+        "en": "Loss on purchase of equipment A (realised)",
+        "ms": "Loss on purchase of equipment A (realised)"
+       },
+       "en": "Realised, but **capital** (+)",
+       "ms": "Direalisasi, tetapi **modal** (+)"
+      },
+      {
+       "q": {
+        "en": "Donation to a political party",
+        "ms": "Donation to a political party"
+       },
+       "en": "Add back, and no claim later",
+       "ms": "Tambah balik, dan tiada tuntutan kemudian"
+      },
+      {
+       "q": {
+        "en": "matured on 15 July 2026",
+        "ms": "matured on 15 July 2026"
+       },
+       "en": "After the year end: taxed in YA2027",
+       "ms": "Selepas akhir tahun: dicukai dalam YA2027"
+      },
+      {
+       "q": {
+        "en": "commenced to be used by the company in March 2026",
+        "ms": "commenced to be used by the company in March 2026"
+       },
+       "en": "IBA starts in YA2026; take out the land of 60,000",
+       "ms": "IBA bermula YA2026; keluarkan tanah 60,000"
+      },
+      {
+       "q": {
+        "en": "indicate ‘NIL’",
+        "ms": "indicate ‘NIL’"
+       },
+       "en": "An instruction: every item must appear",
+       "ms": "Arahan: setiap item mesti ada"
+      }
+     ],
+     "steps": {
+      "en": [
+       "List all items in the order of the notes with three columns",
+       "Do the workings on a separate page: factory IBA, lorry and computer",
+       "Adjusted income → allowances and balancing charges → loss b/f → other income → donation → 24%"
+      ],
+      "ms": [
+       "Senaraikan semua item ikut turutan nota dengan tiga lajur",
+       "Buat kiraan di halaman lain: IBA kilang, lori dan komputer",
+       "Pendapatan terlaras → elaun dan caj imbangan → rugi b/h → pendapatan lain → derma → 24%"
+      ]
+     },
+     "score": {
+      "en": [
+       "Look for **pairs**: director and cashier, replaced and additional, realised and unrealised, trade and non-trade. Each pair tests one rule",
+       "The NIL lines are easy marks: write all of them",
+       "Check the sign: a gain in the accounts goes out (−), a loss goes back (+)"
+      ],
+      "ms": [
+       "Cari **pasangan**: director dan cashier, replaced dan additional, realised dan unrealised, trade dan non-trade. Setiap pasangan menguji satu peraturan",
+       "Baris NIL ialah markah mudah: tulis semuanya",
+       "Semak tanda: untung dalam akaun keluar (−), rugi masuk balik (+)"
+      ]
+     }
     },
     {
      "k": "p",
@@ -5515,8 +5854,8 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Health Best Sdn Bhd is a Malaysian resident company and has commenced the business of health supplements since March 2019. Health Best’s issued share capital is RM2,900,000 and is owned 100% by a Malaysian citizen. Health Best closes its accounts on 31 December each year.",
-     "ms": "**Soalan**<br>Health Best Sdn Bhd is a Malaysian resident company and has commenced the business of health supplements since March 2019. Health Best’s issued share capital is RM2,900,000 and is owned 100% by a Malaysian citizen. Health Best closes its accounts on 31 December each year."
+     "en": "**Question**<br>Health Best Sdn Bhd is a Malaysian resident company and has commenced the business of health supplements since March 2019. Health Best’s ==1|issued share capital is RM2,900,000== and is owned 100% by a Malaysian citizen. Health Best closes its accounts on 31 December each year.",
+     "ms": "**Soalan**<br>Health Best Sdn Bhd is a Malaysian resident company and has commenced the business of health supplements since March 2019. Health Best’s ==1|issued share capital is RM2,900,000== and is owned 100% by a Malaysian citizen. Health Best closes its accounts on 31 December each year."
     },
     {
      "k": "p",
@@ -5779,11 +6118,11 @@
       },
       {
        "en": [
-        "Payment for research and development expenditure to a contract research and development company (approved by the relevant authority)",
+        "Payment for research and development expenditure to a contract research and development company ==2|(approved by the relevant authority)==",
         "102,000"
        ],
        "ms": [
-        "Payment for research and development expenditure to a contract research and development company (approved by the relevant authority)",
+        "Payment for research and development expenditure to a contract research and development company ==2|(approved by the relevant authority)==",
         "102,000"
        ]
       }
@@ -5819,11 +6158,11 @@
       },
       {
        "en": [
-        "Interest received from overdue trade receivables",
+        "Interest received from ==3|overdue trade receivables==",
         "9,000"
        ],
        "ms": [
-        "Interest received from overdue trade receivables",
+        "Interest received from ==3|overdue trade receivables==",
         "9,000"
        ]
       },
@@ -5859,11 +6198,11 @@
      "rows": [
       {
        "en": [
-        "Salaries of disabled employees",
+        "==4|Salaries of disabled employees==",
         "155,000"
        ],
        "ms": [
-        "Salaries of disabled employees",
+        "==4|Salaries of disabled employees==",
         "155,000"
        ]
       },
@@ -5879,11 +6218,11 @@
       },
       {
        "en": [
-        "Key-man endowment policy for managing directors",
+        "==5|Key-man endowment policy== for managing directors",
         "24,000"
        ],
        "ms": [
-        "Key-man endowment policy for managing directors",
+        "==5|Key-man endowment policy== for managing directors",
         "24,000"
        ]
       }
@@ -5891,8 +6230,8 @@
     },
     {
      "k": "p",
-     "en": "The company contributes 22% to the Employees Provident Fund for all employees in respect of remuneration of RM560,000.",
-     "ms": "The company contributes 22% to the Employees Provident Fund for all employees in respect of remuneration of RM560,000."
+     "en": "The company contributes ==6|22% to the Employees Provident Fund== for all employees in respect of remuneration of RM560,000.",
+     "ms": "The company contributes ==6|22% to the Employees Provident Fund== for all employees in respect of remuneration of RM560,000."
     },
     {
      "k": "p",
@@ -5936,8 +6275,8 @@
     },
     {
      "k": "p",
-     "en": "5. Interest expense<br>The company paid RM120,000 of interest expense on the loan taken to finance the investment in another company and also took a loan of RM240,000 with 10% interest rate to be used in working capital.",
-     "ms": "5. Interest expense<br>The company paid RM120,000 of interest expense on the loan taken to finance the investment in another company and also took a loan of RM240,000 with 10% interest rate to be used in working capital."
+     "en": "5. Interest expense<br>The company paid RM120,000 of interest expense on the loan taken to ==7|finance the investment in another company== and also took a loan of RM240,000 with 10% interest rate to be used in working capital.",
+     "ms": "5. Interest expense<br>The company paid RM120,000 of interest expense on the loan taken to ==7|finance the investment in another company== and also took a loan of RM240,000 with 10% interest rate to be used in working capital."
     },
     {
      "k": "p",
@@ -5979,11 +6318,11 @@
       },
       {
        "en": [
-        "Bad debt recovery on trade debt taken over from another company two years ago",
+        "Bad debt recovery on trade debt ==8|taken over from another company== two years ago",
         "(14,000)"
        ],
        "ms": [
-        "Bad debt recovery on trade debt taken over from another company two years ago",
+        "Bad debt recovery on trade debt ==8|taken over from another company== two years ago",
         "(14,000)"
        ]
       }
@@ -5991,8 +6330,8 @@
     },
     {
      "k": "p",
-     "en": "7. Lease payment<br>The company leases a Mercedes Benz C300 for a director of the company. The cost of the car is RM288,000. Lease rental premium was paid from 1 April 2025 at RM10,000 per month for 48 months.",
-     "ms": "7. Lease payment<br>The company leases a Mercedes Benz C300 for a director of the company. The cost of the car is RM288,000. Lease rental premium was paid from 1 April 2025 at RM10,000 per month for 48 months."
+     "en": "7. Lease payment<br>The company leases a Mercedes Benz C300 for a director of the company. The cost of the car is ==9|RM288,000==. Lease rental premium was paid ==10|from 1 April 2025 at RM10,000 per month== for 48 months.",
+     "ms": "7. Lease payment<br>The company leases a Mercedes Benz C300 for a director of the company. The cost of the car is ==9|RM288,000==. Lease rental premium was paid ==10|from 1 April 2025 at RM10,000 per month== for 48 months."
     },
     {
      "k": "p",
@@ -6024,21 +6363,21 @@
       },
       {
        "en": [
-        "Economy class fare for the marketing manager for a five (5) day trip to Korea to negotiate a contract but unfortunately, it was not successful",
+        "Economy class fare for the marketing manager for a five (5) day trip to Korea to negotiate a contract but ==11|unfortunately, it was not successful==",
         "16,000"
        ],
        "ms": [
-        "Economy class fare for the marketing manager for a five (5) day trip to Korea to negotiate a contract but unfortunately, it was not successful",
+        "Economy class fare for the marketing manager for a five (5) day trip to Korea to negotiate a contract but ==11|unfortunately, it was not successful==",
         "16,000"
        ]
       },
       {
        "en": [
-        "Entertainment expenses for dealers for achieving sales targets",
+        "Entertainment expenses for dealers for ==12|achieving sales targets==",
         "15,000"
        ],
        "ms": [
-        "Entertainment expenses for dealers for achieving sales targets",
+        "Entertainment expenses for dealers for ==12|achieving sales targets==",
         "15,000"
        ]
       }
@@ -6074,11 +6413,11 @@
       },
       {
        "en": [
-        "Realised loss on an import of machinery",
+        "Realised loss on an ==13|import of machinery==",
         "4,000"
        ],
        "ms": [
-        "Realised loss on an import of machinery",
+        "Realised loss on an ==13|import of machinery==",
         "4,000"
        ]
       }
@@ -6181,8 +6520,149 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>With reference to the provisions of the Income Tax Act 1967, compute the chargeable income of Health Best Sdn Bhd for the year of assessment 2025.",
-     "ms": "**Diperlukan**<br>With reference to the provisions of the Income Tax Act 1967, compute the chargeable income of Health Best Sdn Bhd for the year of assessment 2025."
+     "en": "**Required**<br>With reference to the provisions of the Income Tax Act 1967, compute the ==14|chargeable income== of Health Best Sdn Bhd for the year of assessment 2025.",
+     "ms": "**Diperlukan**<br>With reference to the provisions of the Income Tax Act 1967, compute the ==14|chargeable income== of Health Best Sdn Bhd for the year of assessment 2025."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "issued share capital is RM2,900,000",
+        "ms": "issued share capital is RM2,900,000"
+       },
+       "en": "Above RM2.5 million: not an SME",
+       "ms": "Melebihi RM2.5 juta: bukan PKS"
+      },
+      {
+       "q": {
+        "en": "(approved by the relevant authority)",
+        "ms": "(approved by the relevant authority)"
+       },
+       "en": "‘Approved’ R&D company: double deduction",
+       "ms": "Syarikat R&D ‘approved’: potongan dua kali"
+      },
+      {
+       "q": {
+        "en": "overdue trade receivables",
+        "ms": "overdue trade receivables"
+       },
+       "en": "Interest: move to other income (−)",
+       "ms": "Faedah: pindah ke pendapatan lain (−)"
+      },
+      {
+       "q": {
+        "en": "Salaries of disabled employees",
+        "ms": "Salaries of disabled employees"
+       },
+       "en": "Further deduction (−)",
+       "ms": "Potongan tambahan (−)"
+      },
+      {
+       "q": {
+        "en": "Key-man endowment policy",
+        "ms": "Key-man endowment policy"
+       },
+       "en": "Endowment = savings (+). A term policy would differ",
+       "ms": "Endowment = simpanan (+). Polisi bertempoh lain ceritanya"
+      },
+      {
+       "q": {
+        "en": "22% to the Employees Provident Fund",
+        "ms": "22% to the Employees Provident Fund"
+       },
+       "en": "Limit 19%: add back 3% × 560,000 = 16,800",
+       "ms": "Had 19%: tambah balik 3% × 560,000 = 16,800"
+      },
+      {
+       "q": {
+        "en": "finance the investment in another company",
+        "ms": "finance the investment in another company"
+       },
+       "en": "Investment interest (+); working capital interest is Nil",
+       "ms": "Faedah pelaburan (+); faedah modal kerja Nil"
+      },
+      {
+       "q": {
+        "en": "taken over from another company",
+        "ms": "taken over from another company"
+       },
+       "en": "Never our income, so the recovery is not taxed (−)",
+       "ms": "Bukan pernah pendapatan kita, jadi kutipan tidak dicukai (−)"
+      },
+      {
+       "q": {
+        "en": "RM288,000",
+        "ms": "RM288,000"
+       },
+       "en": "Above 150,000: lease limit RM50,000",
+       "ms": "Melebihi 150,000: had pajakan RM50,000"
+      },
+      {
+       "q": {
+        "en": "from 1 April 2025 at RM10,000 per month",
+        "ms": "from 1 April 2025 at RM10,000 per month"
+       },
+       "en": "9 months = 90,000, so 40,000 is added back",
+       "ms": "9 bulan = 90,000, jadi 40,000 ditambah balik"
+      },
+      {
+       "q": {
+        "en": "unfortunately, it was not successful",
+        "ms": "unfortunately, it was not successful"
+       },
+       "en": "A trap: success is not required for the further deduction",
+       "ms": "Perangkap: kejayaan tidak disyaratkan untuk potongan tambahan"
+      },
+      {
+       "q": {
+        "en": "achieving sales targets",
+        "ms": "achieving sales targets"
+       },
+       "en": "Related to sales: 100%, Nil",
+       "ms": "Berkaitan jualan: 100%, Nil"
+      },
+      {
+       "q": {
+        "en": "import of machinery",
+        "ms": "import of machinery"
+       },
+       "en": "Capital, even though realised (+)",
+       "ms": "Modal, walaupun direalisasi (+)"
+      },
+      {
+       "q": {
+        "en": "chargeable income",
+        "ms": "chargeable income"
+       },
+       "en": "Stop at chargeable income: no tax needed",
+       "ms": "Berhenti di pendapatan bercukai: cukai tidak diminta"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Work out the profit first: here it is a **loss** of 92,000, so start with a negative",
+       "Notes 1 to 11 in order",
+       "If the result is a loss, business income is Nil and the loss is used against other income"
+      ],
+      "ms": [
+       "Kira untung dahulu: di sini **rugi** 92,000, jadi mula dengan negatif",
+       "Nota 1 hingga 11 ikut turutan",
+       "Jika hasilnya rugi, pendapatan perniagaan Nil dan rugi ditolak daripada pendapatan lain"
+      ]
+     },
+     "score": {
+      "en": [
+       "Keep the brackets on a negative start; a lost sign changes the answer completely",
+       "Show the EPF and lease workings",
+       "Say what happens to the capital allowance and loss carried forward"
+      ],
+      "ms": [
+       "Kekalkan kurungan pada mula negatif; tanda yang hilang mengubah jawapan sepenuhnya",
+       "Tunjuk kiraan KWSP dan pajakan",
+       "Nyatakan nasib elaun modal dan rugi dibawa ke hadapan"
+      ]
+     }
     },
     {
      "k": "p",
@@ -7359,8 +7839,8 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Eco Furniture Bhd. (EFB) is a Malaysian-resident company that commenced its business of manufacturing bamboo-based furniture in March 2018. The company has an issued share capital of RM2,900,000, which is fully owned by a Malaysian citizen. The company sells its products both in the local and international markets. EFB prepares its financial statements with a financial year ending on 31 December annually. Presented below is the financial statement for the year ended 31 December 2025:",
-     "ms": "**Soalan**<br>Eco Furniture Bhd. (EFB) is a Malaysian-resident company that commenced its business of manufacturing bamboo-based furniture in March 2018. The company has an issued share capital of RM2,900,000, which is fully owned by a Malaysian citizen. The company sells its products both in the local and international markets. EFB prepares its financial statements with a financial year ending on 31 December annually. Presented below is the financial statement for the year ended 31 December 2025:"
+     "en": "**Question**<br>Eco Furniture Bhd. (EFB) is a Malaysian-resident company that commenced its business of manufacturing bamboo-based furniture in March 2018. The company has an ==1|issued share capital of RM2,900,000==, which is fully owned by a Malaysian citizen. The company sells its products both in the local and international markets. EFB prepares its financial statements with a financial year ending on 31 December annually. Presented below is the financial statement for the year ended 31 December 2025:",
+     "ms": "**Soalan**<br>Eco Furniture Bhd. (EFB) is a Malaysian-resident company that commenced its business of manufacturing bamboo-based furniture in March 2018. The company has an ==1|issued share capital of RM2,900,000==, which is fully owned by a Malaysian citizen. The company sells its products both in the local and international markets. EFB prepares its financial statements with a financial year ending on 31 December annually. Presented below is the financial statement for the year ended 31 December 2025:"
     },
     {
      "k": "p",
@@ -7660,11 +8140,11 @@
       },
       {
        "en": [
-        "Furniture costing RM38,000 donated to an approved orphanage on 31 January 2025. The normal selling price was RM42,000",
+        "Furniture costing RM38,000 ==2|donated to an approved orphanage== on 31 January 2025. The normal selling price was RM42,000",
         "38"
        ],
        "ms": [
-        "Furniture costing RM38,000 donated to an approved orphanage on 31 January 2025. The normal selling price was RM42,000",
+        "Furniture costing RM38,000 ==2|donated to an approved orphanage== on 31 January 2025. The normal selling price was RM42,000",
         "38"
        ]
       }
@@ -7700,21 +8180,21 @@
       },
       {
        "en": [
-        "Dividend from MT Plc was received from a company in Japan where the company exports some of the furniture, and this money was remitted to Malaysia in February 2025",
+        "Dividend from MT Plc was ==3|received from a company in Japan== where the company exports some of the furniture, and this money was remitted to Malaysia in February 2025",
         "300"
        ],
        "ms": [
-        "Dividend from MT Plc was received from a company in Japan where the company exports some of the furniture, and this money was remitted to Malaysia in February 2025",
+        "Dividend from MT Plc was ==3|received from a company in Japan== where the company exports some of the furniture, and this money was remitted to Malaysia in February 2025",
         "300"
        ]
       },
       {
        "en": [
-        "The company received compensation from an insurance company for raw materials destroyed during a flash flood at the factory",
+        "The company received compensation from an insurance company for ==4|raw materials destroyed during a flash flood== at the factory",
         "230"
        ],
        "ms": [
-        "The company received compensation from an insurance company for raw materials destroyed during a flash flood at the factory",
+        "The company received compensation from an insurance company for ==4|raw materials destroyed during a flash flood== at the factory",
         "230"
        ]
       }
@@ -7740,11 +8220,11 @@
      "rows": [
       {
        "en": [
-        "Non-trade debt collection expenses",
+        "==5|Non-trade debt collection== expenses",
         "5"
        ],
        "ms": [
-        "Non-trade debt collection expenses",
+        "==5|Non-trade debt collection== expenses",
         "5"
        ]
       },
@@ -7865,21 +8345,21 @@
       },
       {
        "en": [
-        "A senior citizen aged 62 years was employed as an account executive",
+        "A senior citizen ==6|aged 62 years== was employed as an account executive",
         "66"
        ],
        "ms": [
-        "A senior citizen aged 62 years was employed as an account executive",
+        "A senior citizen ==6|aged 62 years== was employed as an account executive",
         "66"
        ]
       },
       {
        "en": [
-        "Contribution to the Employees Provident Fund (EPF)",
+        "==7|Contribution to the Employees Provident Fund (EPF)==",
         "528"
        ],
        "ms": [
-        "Contribution to the Employees Provident Fund (EPF)",
+        "==7|Contribution to the Employees Provident Fund (EPF)==",
         "528"
        ]
       },
@@ -7925,11 +8405,11 @@
       },
       {
        "en": [
-        "Cost of office chairs and tables",
+        "==8|Cost of office chairs and tables==",
         "30"
        ],
        "ms": [
-        "Cost of office chairs and tables",
+        "==8|Cost of office chairs and tables==",
         "30"
        ]
       },
@@ -7957,8 +8437,8 @@
     },
     {
      "k": "p",
-     "en": "(7) Interest expenses<br>This includes interest expenses on a loan obtained from a RBH Bank on 1 January 2025. Of the total loan, 40% was used to finance the company’s acquisition of its investment in KayuKraf Studio, while the remaining 60% was utilized to finance the company’s working capital.",
-     "ms": "(7) Interest expenses<br>This includes interest expenses on a loan obtained from a RBH Bank on 1 January 2025. Of the total loan, 40% was used to finance the company’s acquisition of its investment in KayuKraf Studio, while the remaining 60% was utilized to finance the company’s working capital."
+     "en": "(7) Interest expenses<br>This includes interest expenses on a loan obtained from a RBH Bank on 1 January 2025. Of the total loan, ==9|40% was used to finance the company’s acquisition of its investment== in KayuKraf Studio, while the remaining 60% was utilized to finance the company’s working capital.",
+     "ms": "(7) Interest expenses<br>This includes interest expenses on a loan obtained from a RBH Bank on 1 January 2025. Of the total loan, ==9|40% was used to finance the company’s acquisition of its investment== in KayuKraf Studio, while the remaining 60% was utilized to finance the company’s working capital."
     },
     {
      "k": "p",
@@ -8000,11 +8480,11 @@
       },
       {
        "en": [
-        "An advance payment of RM40,000 was made to a new supplier against future supplies. However, the supplier was declared bankrupt during the year, and the amount was subsequently written off",
+        "An ==10|advance payment of RM40,000== was made to a new supplier against future supplies. However, the supplier was declared bankrupt during the year, and the amount was subsequently written off",
         "40"
        ],
        "ms": [
-        "An advance payment of RM40,000 was made to a new supplier against future supplies. However, the supplier was declared bankrupt during the year, and the amount was subsequently written off",
+        "An ==10|advance payment of RM40,000== was made to a new supplier against future supplies. However, the supplier was declared bankrupt during the year, and the amount was subsequently written off",
         "40"
        ]
       }
@@ -8060,11 +8540,11 @@
       },
       {
        "en": [
-        "Foreign exchange gain arose from a trade receivable in the previous year of assessment was also realized during the current year. This gain has not been included in the Statement of Profit or Loss",
+        "Foreign exchange gain arose from a trade receivable in the previous year of assessment was also realized during the current year. ==11|This gain has not been included== in the Statement of Profit or Loss",
         "(5)"
        ],
        "ms": [
-        "Foreign exchange gain arose from a trade receivable in the previous year of assessment was also realized during the current year. This gain has not been included in the Statement of Profit or Loss",
+        "Foreign exchange gain arose from a trade receivable in the previous year of assessment was also realized during the current year. ==11|This gain has not been included== in the Statement of Profit or Loss",
         "(5)"
        ]
       }
@@ -8110,11 +8590,11 @@
       },
       {
        "en": [
-        "Dinners with suppliers",
+        "==12|Dinners with suppliers==",
         "50"
        ],
        "ms": [
-        "Dinners with suppliers",
+        "==12|Dinners with suppliers==",
         "50"
        ]
       }
@@ -8122,8 +8602,8 @@
     },
     {
      "k": "p",
-     "en": "(11) Lease rental comprises the rental paid for three motor vehicles for use by the salesman. The cost of each motor vehicle is above RM150,000. The lease rental paid is as follows (RM):",
-     "ms": "(11) Lease rental comprises the rental paid for three motor vehicles for use by the salesman. The cost of each motor vehicle is above RM150,000. The lease rental paid is as follows (RM):"
+     "en": "(11) Lease rental comprises the rental paid for three motor vehicles for use by the salesman. The cost of each motor vehicle is ==13|above RM150,000==. The lease rental paid is as follows (RM):",
+     "ms": "(11) Lease rental comprises the rental paid for three motor vehicles for use by the salesman. The cost of each motor vehicle is ==13|above RM150,000==. The lease rental paid is as follows (RM):"
     },
     {
      "k": "table",
@@ -8236,11 +8716,11 @@
       },
       {
        "en": [
-        "The company incurred an expenditure in respect of contribution to a public-school library in Teluk Ramunia",
+        "The company incurred an expenditure in respect of contribution to a ==14|public-school library== in Teluk Ramunia",
         "110"
        ],
        "ms": [
-        "The company incurred an expenditure in respect of contribution to a public-school library in Teluk Ramunia",
+        "The company incurred an expenditure in respect of contribution to a ==14|public-school library== in Teluk Ramunia",
         "110"
        ]
       }
@@ -8253,8 +8733,159 @@
     },
     {
      "k": "ex",
-     "en": "**Required**<br>(a) Commencing with the profit before tax, calculate the tax payable of Eco Furniture Bhd. for the year of assessment 2025.<br>(b) State the meaning of ‘management and control’ in determining the residence status of a company in Malaysia. Explain two (2) advantages of company residence status in Malaysia.",
-     "ms": "**Diperlukan**<br>(a) Commencing with the profit before tax, calculate the tax payable of Eco Furniture Bhd. for the year of assessment 2025.<br>(b) State the meaning of ‘management and control’ in determining the residence status of a company in Malaysia. Explain two (2) advantages of company residence status in Malaysia."
+     "en": "**Required**<br>(a) Commencing with the profit before tax, calculate the tax payable of Eco Furniture Bhd. for the year of assessment 2025.<br>(b) ==15|State the meaning of== ‘management and control’ in determining the residence status of a company in Malaysia. Explain two (2) advantages of company residence status in Malaysia.",
+     "ms": "**Diperlukan**<br>(a) Commencing with the profit before tax, calculate the tax payable of Eco Furniture Bhd. for the year of assessment 2025.<br>(b) ==15|State the meaning of== ‘management and control’ in determining the residence status of a company in Malaysia. Explain two (2) advantages of company residence status in Malaysia."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "issued share capital of RM2,900,000",
+        "ms": "issued share capital of RM2,900,000"
+       },
+       "en": "Not an SME: 24%",
+       "ms": "Bukan PKS: 24%"
+      },
+      {
+       "q": {
+        "en": "donated to an approved orphanage",
+        "ms": "donated to an approved orphanage"
+       },
+       "en": "Stock given away: taxed at the selling price of 42,000",
+       "ms": "Stok diberi percuma: dicukai pada harga jual 42,000"
+      },
+      {
+       "q": {
+        "en": "received from a company in Japan",
+        "ms": "received from a company in Japan"
+       },
+       "en": "Foreign dividend: exempt if its conditions are met (−)",
+       "ms": "Dividen asing: dikecualikan jika syarat dipenuhi (−)"
+      },
+      {
+       "q": {
+        "en": "raw materials destroyed during a flash flood",
+        "ms": "raw materials destroyed during a flash flood"
+       },
+       "en": "Replaces stock: taxable, Nil",
+       "ms": "Menggantikan stok: dicukai, Nil"
+      },
+      {
+       "q": {
+        "en": "Non-trade debt collection",
+        "ms": "Non-trade debt collection"
+       },
+       "en": "Non-trade (+)",
+       "ms": "Bukan niaga (+)"
+      },
+      {
+       "q": {
+        "en": "aged 62 years",
+        "ms": "aged 62 years"
+       },
+       "en": "Senior employee: further deduction (−)",
+       "ms": "Pekerja warga emas: potongan tambahan (−)"
+      },
+      {
+       "q": {
+        "en": "Contribution to the Employees Provident Fund (EPF)",
+        "ms": "Contribution to the Employees Provident Fund (EPF)"
+       },
+       "en": "528 ÷ 2,400 = 22%, above 19%: add back 72,000",
+       "ms": "528 ÷ 2,400 = 22%, melebihi 19%: tambah balik 72,000"
+      },
+      {
+       "q": {
+        "en": "Cost of office chairs and tables",
+        "ms": "Cost of office chairs and tables"
+       },
+       "en": "Capital, hidden inside repairs (+)",
+       "ms": "Modal, tersembunyi dalam pembaikan (+)"
+      },
+      {
+       "q": {
+        "en": "40% was used to finance the company’s acquisition of its investment",
+        "ms": "40% was used to finance the company’s acquisition of its investment"
+       },
+       "en": "40% × 144,000 = 57,600 (+)",
+       "ms": "40% × 144,000 = 57,600 (+)"
+      },
+      {
+       "q": {
+        "en": "advance payment of RM40,000",
+        "ms": "advance payment of RM40,000"
+       },
+       "en": "An advance, not a trade debt (+)",
+       "ms": "Pendahuluan, bukan hutang niaga (+)"
+      },
+      {
+       "q": {
+        "en": "This gain has not been included",
+        "ms": "This gain has not been included"
+       },
+       "en": "Not in the accounts, so **add** 5,000",
+       "ms": "Tiada dalam akaun, jadi **tambah** 5,000"
+      },
+      {
+       "q": {
+        "en": "Dinners with suppliers",
+        "ms": "Dinners with suppliers"
+       },
+       "en": "50% added back",
+       "ms": "50% ditambah balik"
+      },
+      {
+       "q": {
+        "en": "above RM150,000",
+        "ms": "above RM150,000"
+       },
+       "en": "Limit RM50,000 for each car, added up over the years",
+       "ms": "Had RM50,000 bagi setiap kereta, dikumpul ikut tahun"
+      },
+      {
+       "q": {
+        "en": "public-school library",
+        "ms": "public-school library"
+       },
+       "en": "Limit RM100,000: add back 10,000",
+       "ms": "Had RM100,000: tambah balik 10,000"
+      },
+      {
+       "q": {
+        "en": "State the meaning of",
+        "ms": "State the meaning of"
+       },
+       "en": "Theory part: easy marks, do not leave blank",
+       "ms": "Bahagian teori: markah mudah, jangan biar kosong"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Multiply every RM’000 figure by 1,000 at the start",
+       "Notes 1 to 12, with small workings for EPF, interest and the three cars",
+       "Capital allowances b/f and current, then the loss b/f",
+       "(b) One definition, two advantages explained"
+      ],
+      "ms": [
+       "Darab setiap angka RM’000 dengan 1,000 pada permulaan",
+       "Nota 1 hingga 12, dengan kiraan kecil bagi KWSP, faedah dan tiga kereta",
+       "Elaun modal b/h dan semasa, kemudian rugi b/h",
+       "(b) Satu definisi, dua kelebihan diterangkan"
+      ]
+     },
+     "score": {
+      "en": [
+       "Do the leases in a table: each car, each year, running total, limit",
+       "Read the small sentences under the tables: the best traps are there",
+       "‘Explain two’: two full sentences each, not two words"
+      ],
+      "ms": [
+       "Buat pajakan dalam jadual: setiap kereta, setiap tahun, jumlah terkumpul, had",
+       "Baca ayat kecil di bawah jadual: perangkap terbaik ada di situ",
+       "‘Explain two’: dua ayat penuh bagi setiap satu, bukan dua patah kata"
+      ]
+     }
     },
     {
      "k": "p",
@@ -9618,8 +10249,8 @@
     },
     {
      "k": "ex",
-     "en": "**Question**<br>Cabin Comfort Sdn. Bhd. (CCSB) is a Malaysian resident company that manufactures motor vehicle seats using PVC materials. CCSB has a paid-up capital of RM5 million and 80% of these shares are held by Malaysian citizens. The company which closes the accounts to 31 December each year, has presented the following results for the year ended 31 December 2025:",
-     "ms": "**Soalan**<br>Cabin Comfort Sdn. Bhd. (CCSB) is a Malaysian resident company that manufactures motor vehicle seats using PVC materials. CCSB has a paid-up capital of RM5 million and 80% of these shares are held by Malaysian citizens. The company which closes the accounts to 31 December each year, has presented the following results for the year ended 31 December 2025:"
+     "en": "**Question**<br>Cabin Comfort Sdn. Bhd. (CCSB) is a Malaysian resident company that manufactures motor vehicle seats using PVC materials. CCSB has a ==1|paid-up capital of RM5 million== and 80% of these shares are held by Malaysian citizens. The company which closes the accounts to 31 December each year, has presented the following results for the year ended 31 December 2025:",
+     "ms": "**Soalan**<br>Cabin Comfort Sdn. Bhd. (CCSB) is a Malaysian resident company that manufactures motor vehicle seats using PVC materials. CCSB has a ==1|paid-up capital of RM5 million== and 80% of these shares are held by Malaysian citizens. The company which closes the accounts to 31 December each year, has presented the following results for the year ended 31 December 2025:"
     },
     {
      "k": "p",
@@ -9945,18 +10576,18 @@
     },
     {
      "k": "p",
-     "en": "The company has provided the following notes to the accounts:<br>(1) Dividend<br>The company received a single tier dividend of RM25,000 in October 2025 from a local public listed company. A foreign dividend of RM20,000 was received from investments in a company in Thailand, which was remitted to Malaysia on November 2025.",
-     "ms": "The company has provided the following notes to the accounts:<br>(1) Dividend<br>The company received a single tier dividend of RM25,000 in October 2025 from a local public listed company. A foreign dividend of RM20,000 was received from investments in a company in Thailand, which was remitted to Malaysia on November 2025."
+     "en": "The company has provided the following notes to the accounts:<br>(1) Dividend<br>The company received a ==2|single tier dividend== of RM25,000 in October 2025 from a local public listed company. A foreign dividend of RM20,000 was received from investments in a company in Thailand, which was remitted to Malaysia on November 2025.",
+     "ms": "The company has provided the following notes to the accounts:<br>(1) Dividend<br>The company received a ==2|single tier dividend== of RM25,000 in October 2025 from a local public listed company. A foreign dividend of RM20,000 was received from investments in a company in Thailand, which was remitted to Malaysia on November 2025."
     },
     {
      "k": "p",
-     "en": "(2) Interest<br>Customers who settled their payments late are charged an administrative fee which is essentially interest on the outstanding trading account. During the year, the company collected RM40,000 from such customers.",
-     "ms": "(2) Interest<br>Customers who settled their payments late are charged an administrative fee which is essentially interest on the outstanding trading account. During the year, the company collected RM40,000 from such customers."
+     "en": "(2) Interest<br>Customers who settled their payments late are charged an administrative fee which is ==3|essentially interest on the outstanding trading account==. During the year, the company collected RM40,000 from such customers.",
+     "ms": "(2) Interest<br>Customers who settled their payments late are charged an administrative fee which is ==3|essentially interest on the outstanding trading account==. During the year, the company collected RM40,000 from such customers."
     },
     {
      "k": "p",
-     "en": "(3) Insurance recovery<br>The company received RM45,000 from an insurance company for raw materials destroyed during a fire at the factory.",
-     "ms": "(3) Insurance recovery<br>The company received RM45,000 from an insurance company for raw materials destroyed during a fire at the factory."
+     "en": "(3) Insurance recovery<br>The company received RM45,000 from an insurance company for ==4|raw materials destroyed during a fire== at the factory.",
+     "ms": "(3) Insurance recovery<br>The company received RM45,000 from an insurance company for ==4|raw materials destroyed during a fire== at the factory."
     },
     {
      "k": "p",
@@ -9988,11 +10619,11 @@
       },
       {
        "en": [
-        "EPF Contribution",
+        "==5|EPF Contribution==",
         "84"
        ],
        "ms": [
-        "EPF Contribution",
+        "==5|EPF Contribution==",
         "84"
        ]
       },
@@ -10010,38 +10641,38 @@
     },
     {
      "k": "p",
-     "en": "(5) Interest on loan<br>An amount of RM38,000 is interest on a loan taken for an investment in a company in Thailand from which the company received dividend in the year 2025. Another RM87,000 was interest paid for a loan taken last year from a local bank for working capital.",
-     "ms": "(5) Interest on loan<br>An amount of RM38,000 is interest on a loan taken for an investment in a company in Thailand from which the company received dividend in the year 2025. Another RM87,000 was interest paid for a loan taken last year from a local bank for working capital."
+     "en": "(5) Interest on loan<br>An amount of RM38,000 is interest on a ==6|loan taken for an investment in a company in Thailand== from which the company received dividend in the year 2025. Another RM87,000 was interest paid for a loan taken last year from a local bank for working capital.",
+     "ms": "(5) Interest on loan<br>An amount of RM38,000 is interest on a ==6|loan taken for an investment in a company in Thailand== from which the company received dividend in the year 2025. Another RM87,000 was interest paid for a loan taken last year from a local bank for working capital."
     },
     {
      "k": "p",
-     "en": "(6) Entertainment<br>The company spent RM38,000 on its annual dinner to which the staff and their family are invited. An amount of RM174,000 was disbursed to the marketing and sales staff on their entertainment expenses incurred on existing customers of the company. Another RM151,000 was incurred for promoting a new line of PVC materials to various dealers during the year.",
-     "ms": "(6) Entertainment<br>The company spent RM38,000 on its annual dinner to which the staff and their family are invited. An amount of RM174,000 was disbursed to the marketing and sales staff on their entertainment expenses incurred on existing customers of the company. Another RM151,000 was incurred for promoting a new line of PVC materials to various dealers during the year."
+     "en": "(6) Entertainment<br>The company spent RM38,000 on its annual dinner to which the staff and their family are invited. An amount of RM174,000 was disbursed to the marketing and sales staff on their entertainment expenses incurred on ==7|existing customers== of the company. Another RM151,000 was incurred for ==8|promoting a new line of PVC materials== to various dealers during the year.",
+     "ms": "(6) Entertainment<br>The company spent RM38,000 on its annual dinner to which the staff and their family are invited. An amount of RM174,000 was disbursed to the marketing and sales staff on their entertainment expenses incurred on ==7|existing customers== of the company. Another RM151,000 was incurred for ==8|promoting a new line of PVC materials== to various dealers during the year."
     },
     {
      "k": "p",
-     "en": "(7) Repair and maintenance<br>The company extended its showroom during the year (in line with the PVC promotion) at a cost of RM273,000. The balance of RM95,000 refers to the maintenance of the plant and machinery.",
-     "ms": "(7) Repair and maintenance<br>The company extended its showroom during the year (in line with the PVC promotion) at a cost of RM273,000. The balance of RM95,000 refers to the maintenance of the plant and machinery."
+     "en": "(7) Repair and maintenance<br>The company ==9|extended its showroom== during the year (in line with the PVC promotion) at a cost of RM273,000. The balance of RM95,000 refers to the maintenance of the plant and machinery.",
+     "ms": "(7) Repair and maintenance<br>The company ==9|extended its showroom== during the year (in line with the PVC promotion) at a cost of RM273,000. The balance of RM95,000 refers to the maintenance of the plant and machinery."
     },
     {
      "k": "p",
-     "en": "(8) Bad and doubtful debts<br>During the year, the company wrote off trade debts totaling RM165,000. A general provision of RM400,000 for trade debtors, and a specific provision of RM208,000 for loan debts was provided for in the accounts during the year.<br>The company advanced RM30,000 to a customer and another RM56,000 advanced to an old-time supplier which were written off during the year when they passed away during the year.",
-     "ms": "(8) Bad and doubtful debts<br>During the year, the company wrote off trade debts totaling RM165,000. A general provision of RM400,000 for trade debtors, and a specific provision of RM208,000 for loan debts was provided for in the accounts during the year.<br>The company advanced RM30,000 to a customer and another RM56,000 advanced to an old-time supplier which were written off during the year when they passed away during the year."
+     "en": "(8) Bad and doubtful debts<br>During the year, the company wrote off trade debts totaling RM165,000. A general provision of RM400,000 for trade debtors, and a ==10|specific provision of RM208,000 for loan debts== was provided for in the accounts during the year.<br>The company advanced RM30,000 to a customer and another RM56,000 advanced to an old-time supplier which were written off during the year when they passed away during the year.",
+     "ms": "(8) Bad and doubtful debts<br>During the year, the company wrote off trade debts totaling RM165,000. A general provision of RM400,000 for trade debtors, and a ==10|specific provision of RM208,000 for loan debts== was provided for in the accounts during the year.<br>The company advanced RM30,000 to a customer and another RM56,000 advanced to an old-time supplier which were written off during the year when they passed away during the year."
     },
     {
      "k": "p",
-     "en": "(9) Motor vehicle expenses<br>Of the total amount, RM20,000 is attributable to traffic offences involving the company’s marketing staff, and RM50,000 relates to maintenance of motor vehicles used for business purposes.",
-     "ms": "(9) Motor vehicle expenses<br>Of the total amount, RM20,000 is attributable to traffic offences involving the company’s marketing staff, and RM50,000 relates to maintenance of motor vehicles used for business purposes."
+     "en": "(9) Motor vehicle expenses<br>Of the total amount, RM20,000 is attributable to ==11|traffic offences== involving the company’s marketing staff, and RM50,000 relates to maintenance of motor vehicles used for business purposes.",
+     "ms": "(9) Motor vehicle expenses<br>Of the total amount, RM20,000 is attributable to ==11|traffic offences== involving the company’s marketing staff, and RM50,000 relates to maintenance of motor vehicles used for business purposes."
     },
     {
      "k": "p",
-     "en": "(10) Lease payments during the year<br>A saloon car for business use was leased for RM150,000 (a new car would cost RM600,000). In addition, a fabricating machine was leased during the year for RM170,000 to replace a faulty machine for three months.",
-     "ms": "(10) Lease payments during the year<br>A saloon car for business use was leased for RM150,000 (a new car would cost RM600,000). In addition, a fabricating machine was leased during the year for RM170,000 to replace a faulty machine for three months."
+     "en": "(10) Lease payments during the year<br>A saloon car for business use was leased for RM150,000 (==12|a new car would cost RM600,000==). In addition, a fabricating machine was leased during the year for RM170,000 to replace a faulty machine for three months.",
+     "ms": "(10) Lease payments during the year<br>A saloon car for business use was leased for RM150,000 (==12|a new car would cost RM600,000==). In addition, a fabricating machine was leased during the year for RM170,000 to replace a faulty machine for three months."
     },
     {
      "k": "p",
-     "en": "(11) Advertisement and publicity<br>A total of RM620,000 was incurred on advertising the company’s products in local newspapers. In addition, free gifts amounting to RM95,000 were distributed to customers who purchased the company’s products during festive occasions.<br>The company holds a Malaysian patent for one of the products (registered under the relevant laws). The patent was obtained through the acquisition of a proprietary rights costing RM600,000, acquired two years ago.<br>Another RM151,000 was spent to promote one of the company’s own brand names in the course of sponsoring an approved international motor event held in Malaysia.",
-     "ms": "(11) Advertisement and publicity<br>A total of RM620,000 was incurred on advertising the company’s products in local newspapers. In addition, free gifts amounting to RM95,000 were distributed to customers who purchased the company’s products during festive occasions.<br>The company holds a Malaysian patent for one of the products (registered under the relevant laws). The patent was obtained through the acquisition of a proprietary rights costing RM600,000, acquired two years ago.<br>Another RM151,000 was spent to promote one of the company’s own brand names in the course of sponsoring an approved international motor event held in Malaysia."
+     "en": "(11) Advertisement and publicity<br>A total of RM620,000 was incurred on advertising the company’s products in local newspapers. In addition, free gifts amounting to RM95,000 were distributed to customers who purchased the company’s products during festive occasions.<br>The company holds a Malaysian patent for one of the products (registered under the relevant laws). The patent was obtained through the acquisition of a proprietary rights costing RM600,000, ==13|acquired two years ago==.<br>Another RM151,000 was spent to promote one of the company’s own brand names in the course of sponsoring an approved international motor event held in Malaysia.",
+     "ms": "(11) Advertisement and publicity<br>A total of RM620,000 was incurred on advertising the company’s products in local newspapers. In addition, free gifts amounting to RM95,000 were distributed to customers who purchased the company’s products during festive occasions.<br>The company holds a Malaysian patent for one of the products (registered under the relevant laws). The patent was obtained through the acquisition of a proprietary rights costing RM600,000, ==13|acquired two years ago==.<br>Another RM151,000 was spent to promote one of the company’s own brand names in the course of sponsoring an approved international motor event held in Malaysia."
     },
     {
      "k": "p",
@@ -10095,8 +10726,8 @@
     },
     {
      "k": "p",
-     "en": "(13) Insurance<br>The company paid RM29,000 to a local insurance company as a premium for the import of PVC materials and another RM38,000 for export of fabricated materials to Thailand. A total of RM50,000 was a premium for fire insurance to cover all trading stocks, plant and machinery and business premises.",
-     "ms": "(13) Insurance<br>The company paid RM29,000 to a local insurance company as a premium for the import of PVC materials and another RM38,000 for export of fabricated materials to Thailand. A total of RM50,000 was a premium for fire insurance to cover all trading stocks, plant and machinery and business premises."
+     "en": "(13) Insurance<br>The company paid RM29,000 to a local insurance company as a ==14|premium for the import of PVC materials== and another RM38,000 for export of fabricated materials to Thailand. A total of RM50,000 was a premium for fire insurance to cover all trading stocks, plant and machinery and business premises.",
+     "ms": "(13) Insurance<br>The company paid RM29,000 to a local insurance company as a ==14|premium for the import of PVC materials== and another RM38,000 for export of fabricated materials to Thailand. A total of RM50,000 was a premium for fire insurance to cover all trading stocks, plant and machinery and business premises."
     },
     {
      "k": "p",
@@ -10105,8 +10736,8 @@
     },
     {
      "k": "p",
-     "en": "(15) Donation<br>The company made a cash donation of RM200,000 to the Johor State Government in October 2025.",
-     "ms": "(15) Donation<br>The company made a cash donation of RM200,000 to the Johor State Government in October 2025."
+     "en": "(15) Donation<br>The company made a cash donation of RM200,000 to the ==15|Johor State Government== in October 2025.",
+     "ms": "(15) Donation<br>The company made a cash donation of RM200,000 to the ==15|Johor State Government== in October 2025."
     },
     {
      "k": "p",
@@ -10117,6 +10748,155 @@
      "k": "ex",
      "en": "**Required**<br>Based on the information given, calculate the tax payable of CCSB for the year of assessment 2025.",
      "ms": "**Diperlukan**<br>Based on the information given, calculate the tax payable of CCSB for the year of assessment 2025."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "paid-up capital of RM5 million",
+        "ms": "paid-up capital of RM5 million"
+       },
+       "en": "24% flat",
+       "ms": "24% rata"
+      },
+      {
+       "q": {
+        "en": "single tier dividend",
+        "ms": "single tier dividend"
+       },
+       "en": "Exempt (−)",
+       "ms": "Dikecualikan (−)"
+      },
+      {
+       "q": {
+        "en": "essentially interest on the outstanding trading account",
+        "ms": "essentially interest on the outstanding trading account"
+       },
+       "en": "Called a ‘fee’, but it is interest: move it",
+       "ms": "Dipanggil ‘fee’, tetapi ia faedah: pindahkan"
+      },
+      {
+       "q": {
+        "en": "raw materials destroyed during a fire",
+        "ms": "raw materials destroyed during a fire"
+       },
+       "en": "Replaces stock: taxable, Nil",
+       "ms": "Menggantikan stok: dicukai, Nil"
+      },
+      {
+       "q": {
+        "en": "EPF Contribution",
+        "ms": "EPF Contribution"
+       },
+       "en": "84 against 19% × 384 = 72.96: add back 11,040",
+       "ms": "84 berbanding 19% × 384 = 72.96: tambah balik 11,040"
+      },
+      {
+       "q": {
+        "en": "loan taken for an investment in a company in Thailand",
+        "ms": "loan taken for an investment in a company in Thailand"
+       },
+       "en": "Links with the exempt dividend in note 1 (+)",
+       "ms": "Berkait dengan dividen dikecualikan dalam nota 1 (+)"
+      },
+      {
+       "q": {
+        "en": "existing customers",
+        "ms": "existing customers"
+       },
+       "en": "50% (+)",
+       "ms": "50% (+)"
+      },
+      {
+       "q": {
+        "en": "promoting a new line of PVC materials",
+        "ms": "promoting a new line of PVC materials"
+       },
+       "en": "New product launch: 100%, Nil",
+       "ms": "Pelancaran produk baharu: 100%, Nil"
+      },
+      {
+       "q": {
+        "en": "extended its showroom",
+        "ms": "extended its showroom"
+       },
+       "en": "Capital (+)",
+       "ms": "Modal (+)"
+      },
+      {
+       "q": {
+        "en": "specific provision of RM208,000 for loan debts",
+        "ms": "specific provision of RM208,000 for loan debts"
+       },
+       "en": "Not a trade debt (+)",
+       "ms": "Bukan hutang niaga (+)"
+      },
+      {
+       "q": {
+        "en": "traffic offences",
+        "ms": "traffic offences"
+       },
+       "en": "Fines (+)",
+       "ms": "Denda (+)"
+      },
+      {
+       "q": {
+        "en": "a new car would cost RM600,000",
+        "ms": "a new car would cost RM600,000"
+       },
+       "en": "Above 150,000: limit 50,000, add back 100,000",
+       "ms": "Melebihi 150,000: had 50,000, tambah balik 100,000"
+      },
+      {
+       "q": {
+        "en": "acquired two years ago",
+        "ms": "acquired two years ago"
+       },
+       "en": "Not in this year’s accounts: no adjustment",
+       "ms": "Tiada dalam akaun tahun ini: tiada pelarasan"
+      },
+      {
+       "q": {
+        "en": "premium for the import of PVC materials",
+        "ms": "premium for the import of PVC materials"
+       },
+       "en": "Import with a local insurer: further deduction. Export: Nil",
+       "ms": "Import dengan penanggung insurans tempatan: potongan tambahan. Eksport: Nil"
+      },
+      {
+       "q": {
+        "en": "Johor State Government",
+        "ms": "Johor State Government"
+       },
+       "en": "Add back, then claim after aggregate income",
+       "ms": "Tambah balik, kemudian tuntut selepas pendapatan agregat"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Notes 1 to 15 in order, one line for each amount",
+       "Link the notes: loan (5) with dividend (1), showroom (7) with promotion (6)",
+       "Adjusted income − capital allowance → + interest → − donation → × 24%"
+      ],
+      "ms": [
+       "Nota 1 hingga 15 ikut turutan, satu baris bagi setiap amaun",
+       "Kaitkan nota: pinjaman (5) dengan dividen (1), bilik pameran (7) dengan promosi (6)",
+       "Pendapatan terlaras − elaun modal → + faedah → − derma → × 24%"
+      ]
+     },
+     "score": {
+      "en": [
+       "One note often holds two amounts with opposite treatment: always split it",
+       "The donation appears twice: (+) at the top and (−) at the bottom",
+       "Do not doubt a large allowance (46,024,000): use the figure given"
+      ],
+      "ms": [
+       "Satu nota sering ada dua amaun dengan layanan berlawanan: sentiasa asingkan",
+       "Derma muncul dua kali: (+) di atas dan (−) di bawah",
+       "Jangan ragu elaun yang besar (46,024,000): guna angka yang diberi"
+      ]
+     }
     },
     {
      "k": "p",

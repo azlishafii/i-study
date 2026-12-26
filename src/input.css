@@ -266,3 +266,19 @@ a.bm-n:hover { transform: translateY(-2px); }
 .sf-g button.on { background: hsl(var(--h) 75% 30%); color: #fff; }
 .sf-g span { color: #94a3b8; background: rgba(148, 163, 184, .13); font-weight: 500; }
 .bm-n.hit { box-shadow: 0 0 0 5px hsl(var(--h) 80% 55% / .45); }
+
+/* ---------- Worked questions: yellow clues and the answer coach */
+mark.hl { padding: .05em .2em; border-radius: 4px; color: #1c1917; background: #fde047; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+mark.hl sup { margin-left: .15em; font-size: .68em; font-weight: 800; color: #9a3412; }
+.coach { margin: 1rem 0 1.25rem; padding: 1rem 1.1rem; border: 2px solid #facc15; border-radius: 18px; background: #fffdf0; }
+.dark .coach { background: #1c1a10; border-color: #a16207; }
+.coach h4 { margin: 1.1rem 0 .5rem; font-weight: 800; }
+.coach h4:first-child { margin-top: 0; }
+.coach ol, .coach ul { list-style: none; margin: 0; padding: 0; counter-reset: c; }
+.coach li { counter-increment: c; display: flex; gap: .65rem; margin: 0; padding: .4rem 0; line-height: 1.5; }
+.coach li > span { min-width: 0; overflow-wrap: anywhere; }
+.coach li::before { content: counter(c); flex: none; width: 1.55rem; height: 1.55rem; border-radius: 50%; display: grid; place-items: center; font-size: .78rem; font-weight: 800; color: #fff; background: #9a3412; }
+.coach .co-s li::before { background: #0f766e; }
+.coach .co-a li::before { content: '✓'; background: #6d28d9; }
+.coach small { display: block; opacity: .75; font-size: .84em; }
+.coach .co-c mark { font-weight: 700; margin-right: .3rem; }

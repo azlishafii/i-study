@@ -65,7 +65,7 @@ async function loadLib() {
 }
 
 /* ----------------------------------------------------------- validation */
-const KINDS = { p: 's', h: 's', h2: 's', tip: 's', note: 's', ex: 's', calc: 's', ul: 'a', flow: 'a', table: 't', je: 'j' };
+const KINDS = { p: 's', h: 's', h2: 's', tip: 's', note: 's', ex: 's', calc: 's', ul: 'a', flow: 'a', table: 't', je: 'j', coach: 'c' };
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,23}$/;
 function validate(o) {
   const E = [], err = (p, m) => E.push(p + ': ' + m);
@@ -102,6 +102,11 @@ function validate(o) {
       if (!isO(b) || !(b.k in KINDS)) return err(q + '.k', 'must be one of: ' + Object.keys(KINDS).join(', '));
       const kind = KINDS[b.k];
       if (kind === 's' || kind === 'a') bi(b, q, kind);
+      else if (kind === 'c') {
+        ['steps', 'score'].forEach(k => { if (b[k] !== undefined) bi(b[k], q + '.' + k, 'a'); });
+        if (b.clues !== undefined && !Array.isArray(b.clues)) err(q + '.clues', 'must be an array of {q,en,ms}');
+        else (b.clues || []).forEach((x, k) => { const w = q + '.clues[' + k + ']'; if (!isO(x)) return err(w, 'must be an object'); bi(x, w, 's'); bi(x.q, w + '.q', 's'); });
+      }
       else if (kind === 'j') {
         if (!str(b.title)) err(q + '.title', 'required string');
         if (!Array.isArray(b.lines) || !b.lines.length || !b.lines.every(l => Array.isArray(l) && l.length === 3 && (l[0] === 'Dr' || l[0] === 'Cr') && str(l[1]) && str(String(l[2])))) err(q + '.lines', 'array of ["Dr"|"Cr", "Account", "Amount"]');
@@ -153,7 +158,8 @@ const UI = {
   back: { en: 'Back', ms: 'Kembali' }, lib: { en: 'Library', ms: 'Pustaka' }
 };
 const u = (k) => { const x = UI[k]; return S.lang === 'en' ? x.en : S.lang === 'ms' ? x.ms : x.ms + ' · ' + x.en; };
-const md = (s) => String(s == null ? '' : s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const hl = (s) => s.replace(/==(\d+)\|(.+?)==/g, '<mark class="hl">$2<sup>$1</sup></mark>'); // ==3|clue== : yellow, numbered as in the coach block
+const md = (s) => hl(String(s == null ? '' : s)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 /* bilingual block: {en, ms} → html according to language mode */
 function B(o, tag) {
@@ -449,6 +455,14 @@ function renderBlock(b) {
       const mk = (l) => `<ol class="steps">${l.map(i => `<li>${md(i)}</li>`).join('')}</ol>`;
       return n ? `<div class="blk">${mk(n)}</div>` : `<div class="blk en">${mk(b.en)}</div><div class="blk ms">${mk(b.ms)}</div>`;
     }
+    case 'coach': {
+      const two = (en, ms) => S.lang === 'en' || (S.lang === 'dual' && en === ms) ? md(en) : S.lang === 'ms' ? md(ms) : `${md(ms)}<small>${md(en)}</small>`;
+      const li = (o) => o.en.map((e, i) => `<li><span>${two(e, (o.ms || o.en)[i])}</span></li>`).join('');
+      return `<div class="coach">
+        ${b.clues ? `<h4>🔍 ${T('Find the clues', 'Cari maklumat penting')}</h4><ol class="co-c">${b.clues.map(x => `<li><span><mark class="hl">${esc(S.lang === 'ms' ? x.q.ms : x.q.en)}</mark> ${two(x.en, x.ms)}</span></li>`).join('')}</ol>` : ''}
+        ${b.steps ? `<h4>✍️ ${b.clues ? T('How I answer', 'Cara saya menjawab') : T('How to read any question here', 'Cara baca mana-mana soalan di sini')}</h4><ol class="co-s">${li(b.steps)}</ol>` : ''}
+        ${b.score ? `<h4>🏆 ${T('To score an A', 'Untuk dapat A')}</h4><ul class="co-a">${li(b.score)}</ul>` : ''}</div>`;
+    }
     case 'info': {
       if (!document.getElementById('ig-css')) {
         const st = document.createElement('style'); st.id = 'ig-css';
@@ -471,7 +485,7 @@ function renderBlock(b) {
     }
     case 'je': return`<div class="je"><div class="jt">${esc(b.title)}</div>${b.lines.map(l => `<div class="jl ${l[0] === 'Cr' ? 'cr' : ''}"><span>${l[0]}</span><span>${esc(l[1])}</span><span>${l[2]}</span></div>`).join('')}</div>`;
     case 'table': {
-      const mkT = (L) => `<div class="tw"><table><thead><tr>${b.head[L].map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r[L].map((c, i) => `<${i ? 'td' : 'th'}>${esc(c)}</${i ? 'td' : 'th'}>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      const mkT = (L) => `<div class="tw"><table><thead><tr>${b.head[L].map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r[L].map((c, i) => `<${i ? 'td' : 'th'}>${hl(esc(c))}</${i ? 'td' : 'th'}>`).join('')}</tr>`).join('')}</tbody></table></div>`;
       const sameT = same(b.head.en, b.head.ms) && same(b.rows.map(r => r.en), b.rows.map(r => r.ms));
       return S.lang === 'en' || (S.lang === 'dual' && sameT) ? mkT('en') : S.lang === 'ms' ? mkT('ms') : `<div class="en">${mkT('en')}</div><div class="ms">${mkT('ms')}</div>`;
     }
@@ -480,7 +494,9 @@ function renderBlock(b) {
 }
 /* Brainstorm (mind map) or full text; the choice is remembered. See mindmap.js. */
 const mmH = (c) => ({ lang: S.lang, md, renderBlock, T, accent: accent(c.subj) });
-const nvSeg = () => `<div class="seg my-3" role="group" aria-label="${T('Note style', 'Gaya nota')}"><button data-nv="map" class="${S.nv === 'full' ? '' : 'on'}">🧠 Brainstorm</button><button data-nv="full" class="${S.nv === 'full' ? 'on' : ''}">📖 ${T('Full notes', 'Nota penuh')}</button></div>`;
+// worked questions with yellow clues open as full notes unless the reader picks the map there
+let nvK = 'nv'; const isMap = () => nvK === 'nv' ? S.nv !== 'full' : S.nvw === 'map';
+const nvSeg = () => `<div class="seg my-3" role="group" aria-label="${T('Note style', 'Gaya nota')}"><button data-nv="map" class="${isMap() ? 'on' : ''}">🧠 Brainstorm</button><button data-nv="full" class="${isMap() ? '' : 'on'}">📖 ${T('Full notes', 'Nota penuh')}</button></div>`;
 /* Find a note by slide number: every slide of the deck is a chip that leads to its section (and box, when known). */
 const slideChip = (a) => a.length ? `<span class="sl">🎞️ ${T('Slide', 'Slaid')} ${MM.range(a)}</span>` : '';
 function slideFinder(c) {
@@ -511,9 +527,10 @@ function slideFinder(c) {
     }
   };
 }
-const wireNv = (v) => v.querySelectorAll('[data-nv]').forEach(b => { b.onclick = () => { S.nv = b.dataset.nv; save(); render(); }; });
+const wireNv = (v) => v.querySelectorAll('[data-nv]').forEach(b => { b.onclick = () => { S[nvK] = b.dataset.nv; save(); render(); }; });
 routes.notes = function (v, a) {
-  const c = curCh(), map = S.nv !== 'full';
+  const c = curCh(), sec = a[0] && c.sections.find(s => s.id === a[0]);
+  nvK = sec && sec.blocks.some(b => b.k === 'coach') ? 'nvw' : 'nv'; const map = isMap() || (nvK === 'nvw' && !!a[1]);
   if (!a[0]) {
     const sf = slideFinder(c);
     v.innerHTML = `<h1>${u('notes')}</h1><p class="muted">${esc(c.subj.code)}${c.standard ? ' · ' + esc(c.standard) : ''} · ${S.lang === 'en' ? 'tap a section' : 'pilih seksyen'}</p>${nvSeg()}${sf.html}
@@ -527,7 +544,7 @@ routes.notes = function (v, a) {
     }
     $('#ns').addEventListener('input', e => {
       const q = e.target.value.trim().toLowerCase(); const out = $('#nres'); if (q.length < 2) { out.innerHTML = ''; return; }
-      const hits = c.sections.filter(s => JSON.stringify(s).toLowerCase().includes(q));
+      const hits = c.sections.filter(s => JSON.stringify(s).replace(/==\d+\|(.+?)==/g, '$1').toLowerCase().includes(q));
       out.innerHTML = hits.length ? `<div class="list">${hits.map(s => `<a class="item" href="#/notes/${encodeURIComponent(s.id)}"><span class="ico">${s.icon}</span><span class="grow"><b>${esc(s.title.en)}</b><small class="muted">${esc(s.title.ms)}</small></span></a>`).join('')}</div>` : `<p class="muted">–</p>`;
     });
     return;

@@ -29,6 +29,14 @@ The authoritative, AI-ready description (with an example) is [`content/ai-prompt
 
 `p`, `h` (small heading), `h2` (large heading), `tip`, `note`, `ex`, `calc` (bilingual string) · `ul`, `flow` (bilingual string arrays of equal length) · `info` (visual "at a glance" summary: `en`, `ms` title, `groups: [{en, ms, n?, items:{en[], ms[]}}]`; `n:1` numbers the chips; renders coloured chip cards) · `je` (`title`, `lines: [["Dr"|"Cr","Account","Amount"]]`) · `table` (`head`, `rows`; every row has as many cells as `head`, cells may be empty).
 
+### Worked questions: yellow clues and `coach`
+
+In the question text (or a table cell) write a clue as `==1|first set of accounts to 30 June 2023==`: it shows in yellow with its number. After the question, before the answer, add a `coach` block that explains the clues in the same order:
+
+`{"k":"coach","clues":[{"q":{"en":"the clue","ms":"..."},"en":"what it means","ms":"..."}],"steps":{"en":[],"ms":[]},"score":{"en":[],"ms":[]}}`
+
+`steps` = how to answer, `score` = how to get full marks. Without `clues` the block is a general reading guide.
+
 ### Slide numbers
 
 Write them in the section's `ref` as `Slides 2–5` or `Slides 1, 3–9`; the app turns that into the 🎞️ badge and the *Find by slide number* grid. For an exact box, add an optional `"s": "24"` to a block (on a `ul`, `"s": ["2","3"]` gives one per item), or write `(slide 24)` in a heading.
