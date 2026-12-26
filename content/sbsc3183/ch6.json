@@ -1,0 +1,4236 @@
+{
+ "subject": {
+  "id": "sbsc3183",
+  "code": "SBSC3183",
+  "name": {
+   "en": "Taxation 2",
+   "ms": "Percukaian 2"
+  }
+ },
+ "id": "ch6",
+ "num": 6,
+ "title": {
+  "en": "Indirect Tax",
+  "ms": "Cukai Tidak Langsung"
+ },
+ "standard": "Chapter 6",
+ "outcomes": {
+  "en": [
+   "Explain indirect tax and identify the types in Malaysia",
+   "Apply sales tax and service tax rates and registration rules",
+   "Determine SST registration and return dates",
+   "Explain customs, excise, sugar and tourism taxes",
+   "Compare GST with SST and distinguish the types of supply",
+   "Explain carbon pricing and its status in Malaysia"
+  ],
+  "ms": [
+   "Terangkan cukai tidak langsung dan kenal pasti jenisnya di Malaysia",
+   "Gunakan kadar dan peraturan pendaftaran cukai jualan dan perkhidmatan",
+   "Tentukan tarikh pendaftaran dan penyata SST",
+   "Terangkan cukai kastam, eksais, gula dan pelancongan",
+   "Banding GST dengan SST dan bezakan jenis bekalan",
+   "Terangkan harga karbon dan statusnya di Malaysia"
+  ]
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "icon": "🧭",
+   "title": {
+    "en": "What Indirect Tax Is",
+    "ms": "Apa Itu Cukai Tidak Langsung"
+   },
+   "ref": "Slides 1–3, 25",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "An **indirect tax** falls on the person who **consumes** goods or services, but reaches the government **through someone else** (the business). It is administered by the **Royal Malaysian Customs Department (RMCD)**, not LHDN.",
+     "ms": "**Cukai tidak langsung** ditanggung oleh orang yang **menggunakan** barang atau perkhidmatan, tetapi sampai kepada kerajaan **melalui orang lain** (perniagaan). Ia ditadbir oleh **Jabatan Kastam Diraja Malaysia (JKDM)**, bukan LHDN.",
+     "s": "2"
+    },
+    {
+     "k": "info",
+     "en": "Indirect taxes in Malaysia",
+     "ms": "Cukai tidak langsung di Malaysia",
+     "groups": [
+      {
+       "en": "At the border",
+       "ms": "Di sempadan",
+       "items": {
+        "en": [
+         "Import / customs duty",
+         "Export duty"
+        ],
+        "ms": [
+         "Duti import / kastam",
+         "Duti eksport"
+        ]
+       }
+      },
+      {
+       "en": "On consumption (SST)",
+       "ms": "Atas penggunaan (SST)",
+       "items": {
+        "en": [
+         "Sales tax",
+         "Service tax"
+        ],
+        "ms": [
+         "Cukai jualan",
+         "Cukai perkhidmatan"
+        ]
+       }
+      },
+      {
+       "en": "On selected goods and stays",
+       "ms": "Atas barang terpilih dan penginapan",
+       "items": {
+        "en": [
+         "Excise duty",
+         "Sugar tax (part of excise duty)",
+         "Tourism tax"
+        ],
+        "ms": [
+         "Duti eksais",
+         "Cukai gula (sebahagian duti eksais)",
+         "Cukai pelancongan"
+        ]
+       }
+      },
+      {
+       "en": "Not in force",
+       "ms": "Tidak berkuat kuasa",
+       "items": {
+        "en": [
+         "High value goods tax: cancelled",
+         "GST: repealed 2018",
+         "Carbon tax: on hold"
+        ],
+        "ms": [
+         "Cukai barang bernilai tinggi: dibatalkan",
+         "GST: dimansuhkan 2018",
+         "Cukai karbon: ditangguhkan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "",
+       "Direct tax",
+       "Indirect tax"
+      ],
+      "ms": [
+       "",
+       "Cukai langsung",
+       "Cukai tidak langsung"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Who bears it",
+        "The person who earns the income",
+        "The consumer"
+       ],
+       "ms": [
+        "Siapa menanggung",
+        "Orang yang memperoleh pendapatan",
+        "Pengguna"
+       ]
+      },
+      {
+       "en": [
+        "Who pays it over",
+        "The same person",
+        "The business, manufacturer or importer"
+       ],
+       "ms": [
+        "Siapa membayar",
+        "Orang yang sama",
+        "Perniagaan, pengilang atau pengimport"
+       ]
+      },
+      {
+       "en": [
+        "Collected by",
+        "LHDN",
+        "RMCD"
+       ],
+       "ms": [
+        "Dipungut oleh",
+        "LHDN",
+        "JKDM"
+       ]
+      },
+      {
+       "en": [
+        "Example",
+        "Income tax, RPGT",
+        "SST, excise duty, import duty"
+       ],
+       "ms": [
+        "Contoh",
+        "Cukai pendapatan, RPGT",
+        "SST, duti eksais, duti import"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Federal government revenue, Budget 2024",
+     "ms": "Hasil Kerajaan Persekutuan, Belanjawan 2024",
+     "s": "25"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Where the money comes from",
+       "RM bil",
+       "%"
+      ],
+      "ms": [
+       "Dari mana wang datang",
+       "RM bilion",
+       "%"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Income tax",
+        "174.7",
+        "44.4"
+       ],
+       "ms": [
+        "Cukai pendapatan",
+        "174.7",
+        "44.4"
+       ]
+      },
+      {
+       "en": [
+        "Borrowings and use of government assets",
+        "86.2",
+        "21.9"
+       ],
+       "ms": [
+        "Pinjaman dan penggunaan aset kerajaan",
+        "86.2",
+        "21.9"
+       ]
+      },
+      {
+       "en": [
+        "Non-tax revenue",
+        "64.0",
+        "16.2"
+       ],
+       "ms": [
+        "Hasil bukan cukai",
+        "64.0",
+        "16.2"
+       ]
+      },
+      {
+       "en": [
+        "Indirect tax",
+        "58.6",
+        "14.9"
+       ],
+       "ms": [
+        "Cukai tidak langsung",
+        "58.6",
+        "14.9"
+       ]
+      },
+      {
+       "en": [
+        "Other direct tax",
+        "10.3",
+        "2.6"
+       ],
+       "ms": [
+        "Cukai langsung lain",
+        "10.3",
+        "2.6"
+       ]
+      },
+      {
+       "en": [
+        "Total\n(174.7 + 86.2 + 64.0 + 58.6 + 10.3)",
+        "393.8",
+        "100"
+       ],
+       "ms": [
+        "Jumlah\n(174.7 + 86.2 + 64.0 + 58.6 + 10.3)",
+        "393.8",
+        "100"
+       ]
+      }
+     ],
+     "s": "25"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Six largest revenue items",
+       "RM bil",
+       "% of revenue"
+      ],
+      "ms": [
+       "Enam hasil terbesar",
+       "RM bilion",
+       "% hasil"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Corporate income tax",
+        "106.42",
+        "34.6"
+       ],
+       "ms": [
+        "Cukai pendapatan syarikat",
+        "106.42",
+        "34.6"
+       ]
+      },
+      {
+       "en": [
+        "Individual income tax",
+        "42.46",
+        "13.8"
+       ],
+       "ms": [
+        "Cukai pendapatan individu",
+        "42.46",
+        "13.8"
+       ]
+      },
+      {
+       "en": [
+        "Sales and service tax",
+        "35.80",
+        "11.6"
+       ],
+       "ms": [
+        "Cukai jualan dan perkhidmatan",
+        "35.80",
+        "11.6"
+       ]
+      },
+      {
+       "en": [
+        "Petronas dividend",
+        "32.00",
+        "10.4"
+       ],
+       "ms": [
+        "Dividen Petronas",
+        "32.00",
+        "10.4"
+       ]
+      },
+      {
+       "en": [
+        "Petroleum income tax",
+        "21.75",
+        "7.1"
+       ],
+       "ms": [
+        "Cukai pendapatan petroleum",
+        "21.75",
+        "7.1"
+       ]
+      },
+      {
+       "en": [
+        "Excise duties",
+        "13.60",
+        "4.4"
+       ],
+       "ms": [
+        "Duti eksais",
+        "13.60",
+        "4.4"
+       ]
+      }
+     ],
+     "s": "25"
+    },
+    {
+     "k": "note",
+     "en": "The two percentages use **different totals**. The pie includes borrowings (RM393.8 bil); the list is a share of revenue only. SST is the largest indirect tax.",
+     "ms": "Dua peratusan itu guna **jumlah berbeza**. Carta pai termasuk pinjaman (RM393.8 bilion); senarai pula bahagian daripada hasil sahaja. SST ialah cukai tidak langsung terbesar.",
+     "s": "25"
+    }
+   ]
+  },
+  {
+   "id": "old",
+   "icon": "🛠️",
+   "title": {
+    "en": "Slide Corrections: Use These in the Exam",
+    "ms": "Pembetulan Slaid: Guna Ini dalam Exam"
+   },
+   "ref": "December 2026",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Several slides are out of date. This table shows what the slide says and what is right **as at December 2026**.",
+     "ms": "Beberapa slaid sudah lama. Jadual ini tunjuk apa kata slaid dan apa yang betul **setakat Disember 2026**."
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Slide",
+       "The slide says",
+       "Correct now"
+      ],
+      "ms": [
+       "Slaid",
+       "Kata slaid",
+       "Yang betul sekarang"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "5",
+        "Malaysia is the largest exporter; export tax 10%–30%",
+        "Indonesia is the largest exporter, Malaysia second. Crude palm oil: **3% to 10%**, by monthly reference price (from 1.11.2024)"
+       ],
+       "ms": [
+        "5",
+        "Malaysia pengeksport terbesar; cukai eksport 10%–30%",
+        "Indonesia pengeksport terbesar, Malaysia kedua. Minyak sawit mentah: **3% hingga 10%**, ikut harga rujukan bulanan (mulai 1.11.2024)"
+       ]
+      },
+      {
+       "en": [
+        "6",
+        "“Sales and Service Tax Act 2018”",
+        "**Two** Acts: Sales Tax Act 2018 and Service Tax Act 2018"
+       ],
+       "ms": [
+        "6",
+        "“Sales and Service Tax Act 2018”",
+        "**Dua** Akta: Akta Cukai Jualan 2018 dan Akta Cukai Perkhidmatan 2018"
+       ]
+      },
+      {
+       "en": [
+        "7",
+        "Goods Exempted from Sales Tax Order 2022",
+        "Replaced by the **2025** Order from 1.7.2025"
+       ],
+       "ms": [
+        "7",
+        "Perintah Barang Dikecualikan Cukai Jualan 2022",
+        "Diganti Perintah **2025** mulai 1.7.2025"
+       ]
+      },
+      {
+       "en": [
+        "9",
+        "6% covers only F&B, telecommunication, parking and logistics",
+        "From 1.7.2025 also **construction, private healthcare and private education**; from 1.1.2026 also **rental and leasing**"
+       ],
+       "ms": [
+        "9",
+        "6% hanya makanan dan minuman, telekomunikasi, tempat letak kereta dan logistik",
+        "Mulai 1.7.2025 juga **pembinaan, kesihatan swasta dan pendidikan swasta**; mulai 1.1.2026 juga **sewa dan pajakan**"
+       ]
+      },
+      {
+       "en": [
+        "12",
+        "Excise Duties (Exemption) Order 2013",
+        "Revoked; replaced by the **2017** Order"
+       ],
+       "ms": [
+        "12",
+        "Excise Duties (Exemption) Order 2013",
+        "Dibatalkan; diganti Perintah **2017**"
+       ]
+      },
+      {
+       "en": [
+        "13",
+        "Motor vehicles 65%",
+        "Depends on type and engine size, up to **105%** for cars"
+       ],
+       "ms": [
+        "13",
+        "Kenderaan bermotor 65%",
+        "Ikut jenis dan saiz enjin, sehingga **105%** bagi kereta"
+       ]
+      },
+      {
+       "en": [
+        "14",
+        "Sugar tax 50 sen per litre",
+        "**90 sen** per litre from 1.1.2025"
+       ],
+       "ms": [
+        "14",
+        "Cukai gula 50 sen seliter",
+        "**90 sen** seliter mulai 1.1.2025"
+       ]
+      },
+      {
+       "en": [
+        "15",
+        "All foreign passport holders pay tourism tax",
+        "**Permanent residents** (MyPR) are exempt"
+       ],
+       "ms": [
+        "15",
+        "Semua pemegang pasport asing bayar cukai pelancongan",
+        "**Pemastautin tetap** (MyPR) dikecualikan"
+       ]
+      },
+      {
+       "en": [
+        "3, 16",
+        "High value goods tax from 1.5.2024",
+        "**Never implemented.** Cancelled in July 2025; luxury goods fall under sales tax 5% or 10%"
+       ],
+       "ms": [
+        "3, 16",
+        "Cukai barang bernilai tinggi mulai 1.5.2024",
+        "**Tidak pernah dilaksanakan.** Dibatalkan Julai 2025; barang mewah dikenakan cukai jualan 5% atau 10%"
+       ]
+      },
+      {
+       "en": [
+        "24",
+        "Carbon tax by 2026",
+        "**On hold** since April 2026; no rate or start date"
+       ],
+       "ms": [
+        "24",
+        "Cukai karbon menjelang 2026",
+        "**Ditangguhkan** sejak April 2026; tiada kadar atau tarikh mula"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "tip",
+     "en": "In the exam, write the **date** beside a rate: “90 sen per litre (from 1 January 2025; previously 50 sen)”. A marker using the old slide still sees that you know both.",
+     "ms": "Dalam exam, tulis **tarikh** di sebelah kadar: “90 sen per litre (from 1 January 2025; previously 50 sen)”. Pemeriksa yang guna slaid lama tetap nampak anda tahu kedua-duanya."
+    },
+    {
+     "k": "note",
+     "en": "I checked these against Ministry of Finance, PwC, KPMG and news summaries, not the full gazette text. Show this table to your lecturer and ask which year’s rates the exam uses.",
+     "ms": "Saya semak ini dengan ringkasan Kementerian Kewangan, PwC, KPMG dan berita, bukan teks penuh warta. Tunjuk jadual ini kepada pensyarah dan tanya kadar tahun mana yang exam guna."
+    }
+   ]
+  },
+  {
+   "id": "customs",
+   "icon": "🚢",
+   "title": {
+    "en": "Import Duty and Export Duty",
+    "ms": "Duti Import dan Duti Eksport"
+   },
+   "ref": "Slides 4–5",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Import (customs) duty: Customs Act 1967",
+     "ms": "Duti import (kastam): Akta Kastam 1967",
+     "s": "4"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Tax on goods **entering** Malaysia from overseas",
+      "**Ad valorem**: a percentage of the value",
+      "**Specific**: a fixed sum per unit",
+      "Exemptions: Customs Duties (Exemption) Order 2017"
+     ],
+     "ms": [
+      "Cukai atas barang yang **masuk** ke Malaysia dari luar negara",
+      "**Ad valorem**: peratusan daripada nilai",
+      "**Spesifik**: jumlah tetap bagi setiap unit",
+      "Pengecualian: Customs Duties (Exemption) Order 2017"
+     ],
+     "s": "4"
+    },
+    {
+     "k": "info",
+     "en": "Why charge import duty?",
+     "ms": "Mengapa kenakan duti import?",
+     "groups": [
+      {
+       "en": "Three purposes",
+       "ms": "Tiga tujuan",
+       "items": {
+        "en": [
+         "Protect domestic industries",
+         "Regulate the inflow of goods",
+         "Raise revenue for the government"
+        ],
+        "ms": [
+         "Lindungi industri tempatan",
+         "Kawal kemasukan barang",
+         "Jana hasil kerajaan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Export duty",
+     "ms": "Duti eksport",
+     "s": "5"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Charged on **palm oil, rubber and timber** products",
+      "Purpose: discourage export of the **raw** material, so that local refining and processing grow",
+      "Crude palm oil now: **3%** (reference price RM2,250–2,400 a tonne) rising to **10%** (above RM4,050)"
+     ],
+     "ms": [
+      "Dikenakan atas produk **minyak sawit, getah dan kayu**",
+      "Tujuan: kurangkan eksport bahan **mentah**, supaya penapisan dan pemprosesan tempatan berkembang",
+      "Minyak sawit mentah sekarang: **3%** (harga rujukan RM2,250–2,400 setan) naik hingga **10%** (melebihi RM4,050)"
+     ],
+     "s": "5"
+    },
+    {
+     "k": "note",
+     "en": "The slide gives 10%–30% and calls Malaysia the largest exporter. Both are old facts: use 3%–10% and “second largest exporter, after Indonesia”.",
+     "ms": "Slaid tulis 10%–30% dan Malaysia pengeksport terbesar. Kedua-duanya fakta lama: guna 3%–10% dan “pengeksport kedua terbesar, selepas Indonesia”.",
+     "s": "5"
+    },
+    {
+     "k": "ex",
+     "en": "**Example (mine).** 1,000 units worth RM50 each. Ad valorem 20%: 50,000 × 20% = RM10,000. Specific RM8 a unit: 1,000 × RM8 = RM8,000.",
+     "ms": "**Contoh (saya).** 1,000 unit bernilai RM50 setiap satu. Ad valorem 20%: 50,000 × 20% = RM10,000. Spesifik RM8 seunit: 1,000 × RM8 = RM8,000."
+    }
+   ]
+  },
+  {
+   "id": "sales",
+   "icon": "🏭",
+   "title": {
+    "en": "Sales Tax",
+    "ms": "Cukai Jualan"
+   },
+   "ref": "Slides 6–7, 9",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "**SST** is a **consumption tax**: the consumer bears it in the price, and the business collects it and remits it to RMCD. It is **single-stage**: charged once only, by the manufacturer or importer (sales tax) or by the service provider (service tax).",
+     "ms": "**SST** ialah **cukai penggunaan**: pengguna menanggungnya dalam harga, dan perniagaan memungut serta membayarnya kepada JKDM. Ia **satu peringkat**: dikenakan sekali sahaja, oleh pengilang atau pengimport (cukai jualan) atau pemberi perkhidmatan (cukai perkhidmatan).",
+     "s": "6"
+    },
+    {
+     "k": "h",
+     "en": "Two categories of sales tax",
+     "ms": "Dua kategori cukai jualan",
+     "s": "7"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "",
+       "Taxable goods",
+       "Low-value goods (LVG)"
+      ],
+      "ms": [
+       "",
+       "Barang bercukai",
+       "Barang bernilai rendah (LVG)"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "What",
+        "Goods imported, or made in Malaysia, then sold, used or disposed of",
+        "Goods sold **online**, delivered from **overseas**, value **not above RM500**"
+       ],
+       "ms": [
+        "Apa",
+        "Barang diimport, atau dibuat di Malaysia, kemudian dijual, diguna atau dilupuskan",
+        "Barang dijual **dalam talian**, dihantar dari **luar negara**, nilai **tidak melebihi RM500**"
+       ]
+      },
+      {
+       "en": [
+        "Rate",
+        "5%, 10% or a specific rate",
+        "10% fixed"
+       ],
+       "ms": [
+        "Kadar",
+        "5%, 10% atau kadar khusus",
+        "10% tetap"
+       ]
+      },
+      {
+       "en": [
+        "From",
+        "1 September 2018",
+        "1 January 2024"
+       ],
+       "ms": [
+        "Mulai",
+        "1 September 2018",
+        "1 Januari 2024"
+       ]
+      }
+     ],
+     "s": "7"
+    },
+    {
+     "k": "h",
+     "en": "Sales tax rates",
+     "ms": "Kadar cukai jualan",
+     "s": "9"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Rate",
+       "Goods"
+      ],
+      "ms": [
+       "Kadar",
+       "Barang"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "0% / exempt",
+        "Essential goods"
+       ],
+       "ms": [
+        "0% / dikecualikan",
+        "Barang keperluan"
+       ]
+      },
+      {
+       "en": [
+        "5%",
+        "Petroleum oils, construction materials, timepieces, certain foodstuffs; since 1.7.2025 more non-essential goods, such as premium fish"
+       ],
+       "ms": [
+        "5%",
+        "Minyak petroleum, bahan binaan, jam, bahan makanan tertentu; sejak 1.7.2025 lebih banyak barang bukan keperluan, seperti ikan premium"
+       ]
+      },
+      {
+       "en": [
+        "10%",
+        "**Standard rate**: all other taxable goods, and luxury goods"
+       ],
+       "ms": [
+        "10%",
+        "**Kadar standard**: semua barang bercukai lain, dan barang mewah"
+       ]
+      }
+     ],
+     "s": "9"
+    },
+    {
+     "k": "note",
+     "en": "Exemptions: goods in the Sales Tax (Goods Exempted) Order **2025** (the slide’s 2022 Order was revoked), and persons in the Sales Tax (Persons Exempted from Payment of Tax) Order 2018.",
+     "ms": "Pengecualian: barang dalam Sales Tax (Goods Exempted) Order **2025** (Perintah 2022 dalam slaid sudah dibatalkan), dan orang dalam Sales Tax (Persons Exempted from Payment of Tax) Order 2018.",
+     "s": "7"
+    }
+   ]
+  },
+  {
+   "id": "service",
+   "icon": "🛎️",
+   "title": {
+    "en": "Service Tax",
+    "ms": "Cukai Perkhidmatan"
+   },
+   "ref": "Slides 8–10",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Service tax is charged on **specific (prescribed) services** provided by businesses in Malaysia. A service not on the list is not taxed.",
+     "ms": "Cukai perkhidmatan dikenakan atas **perkhidmatan tertentu (yang ditetapkan)** oleh perniagaan di Malaysia. Perkhidmatan yang tiada dalam senarai tidak dicukai.",
+     "s": "8"
+    },
+    {
+     "k": "h",
+     "en": "Rates and registration thresholds (December 2026)",
+     "ms": "Kadar dan ambang pendaftaran (Disember 2026)",
+     "s": "9"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Service",
+       "Rate",
+       "Threshold (12 months)"
+      ],
+      "ms": [
+       "Perkhidmatan",
+       "Kadar",
+       "Ambang (12 bulan)"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Food and beverage",
+        "6%",
+        "RM1,500,000"
+       ],
+       "ms": [
+        "Makanan dan minuman",
+        "6%",
+        "RM1,500,000"
+       ]
+      },
+      {
+       "en": [
+        "Telecommunication, parking, logistics",
+        "6%",
+        "RM500,000"
+       ],
+       "ms": [
+        "Telekomunikasi, tempat letak kereta, logistik",
+        "6%",
+        "RM500,000"
+       ]
+      },
+      {
+       "en": [
+        "Construction (not residential), from 1.7.2025",
+        "6%",
+        "RM1,500,000"
+       ],
+       "ms": [
+        "Pembinaan (bukan kediaman), mulai 1.7.2025",
+        "6%",
+        "RM1,500,000"
+       ]
+      },
+      {
+       "en": [
+        "Private healthcare to non-citizens, from 1.7.2025",
+        "6%",
+        "RM1,500,000"
+       ],
+       "ms": [
+        "Kesihatan swasta kepada bukan warganegara, mulai 1.7.2025",
+        "6%",
+        "RM1,500,000"
+       ]
+      },
+      {
+       "en": [
+        "Private education, from 1.7.2025: school fees above RM60,000 a student a year; higher education for non-citizens",
+        "6%",
+        "No sales threshold"
+       ],
+       "ms": [
+        "Pendidikan swasta, mulai 1.7.2025: yuran sekolah melebihi RM60,000 seorang setahun; pengajian tinggi bukan warganegara",
+        "6%",
+        "Tiada ambang jualan"
+       ]
+      },
+      {
+       "en": [
+        "Rental and leasing (8% in July–Dec 2025)",
+        "6%",
+        "RM1,000,000"
+       ],
+       "ms": [
+        "Sewa dan pajakan (8% pada Julai–Dis 2025)",
+        "6%",
+        "RM1,000,000"
+       ]
+      },
+      {
+       "en": [
+        "Fee-based financial services, from 1.7.2025",
+        "8%",
+        "RM1,000,000"
+       ],
+       "ms": [
+        "Perkhidmatan kewangan berasaskan fi, mulai 1.7.2025",
+        "8%",
+        "RM1,000,000"
+       ]
+      },
+      {
+       "en": [
+        "All others: hotels, consultancy, legal, accounting, digital…",
+        "8%",
+        "RM500,000"
+       ],
+       "ms": [
+        "Semua lain: hotel, perunding, guaman, perakaunan, digital…",
+        "8%",
+        "RM500,000"
+       ]
+      }
+     ],
+     "s": "9"
+    },
+    {
+     "k": "tip",
+     "en": "Memory: **8% is the general rate** (since 1 March 2024, up from 6%). Learn the 6% list only. Everything else is 8%.",
+     "ms": "Cara ingat: **8% kadar am** (sejak 1 Mac 2024, naik daripada 6%). Hafal senarai 6% sahaja. Selebihnya 8%.",
+     "s": "9"
+    },
+    {
+     "k": "note",
+     "en": "Slide 9 lists only the first two rows at 6%. The other 6% rows came later. Sources differ on the threshold for some financial services (RM500,000 or RM1,000,000), so confirm if it matters. Budget 2027 proposes elderly care at 6% from 1 January 2027.",
+     "ms": "Slaid 9 hanya senaraikan dua baris pertama pada 6%. Baris 6% yang lain datang kemudian. Sumber berbeza tentang ambang sesetengah perkhidmatan kewangan (RM500,000 atau RM1,000,000), jadi sahkan jika perlu. Belanjawan 2027 mencadangkan penjagaan warga emas pada 6% mulai 1 Januari 2027.",
+     "s": "9"
+    }
+   ]
+  },
+  {
+   "id": "reg",
+   "icon": "📝",
+   "title": {
+    "en": "SST Registration and Return",
+    "ms": "Pendaftaran dan Penyata SST"
+   },
+   "ref": "Slides 10–11",
+   "blocks": [
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "",
+       "Sales tax",
+       "Service tax"
+      ],
+      "ms": [
+       "",
+       "Cukai jualan",
+       "Cukai perkhidmatan"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Who",
+        "**Manufacturer** of taxable goods",
+        "**Provider** of taxable services"
+       ],
+       "ms": [
+        "Siapa",
+        "**Pengilang** barang bercukai",
+        "**Pemberi** perkhidmatan bercukai"
+       ]
+      },
+      {
+       "en": [
+        "Threshold",
+        "Sales above RM500,000 in 12 months",
+        "Usually above RM500,000 in 12 months; different for some services"
+       ],
+       "ms": [
+        "Ambang",
+        "Jualan melebihi RM500,000 dalam 12 bulan",
+        "Biasanya melebihi RM500,000 dalam 12 bulan; berbeza bagi sesetengah perkhidmatan"
+       ]
+      }
+     ],
+     "s": "10"
+    },
+    {
+     "k": "h",
+     "en": "Timeline after reaching the threshold",
+     "ms": "Garis masa selepas mencapai ambang",
+     "s": "11"
+    },
+    {
+     "k": "flow",
+     "en": [
+      "Reach the threshold in month M",
+      "Apply by the **last day of month M + 1**",
+      "Registered from the **first day of month M + 2**",
+      "Taxable period: **two months**",
+      "File SST-02 and pay by the **last day of the month after** the period ends"
+     ],
+     "ms": [
+      "Capai ambang dalam bulan M",
+      "Mohon selewatnya **hari terakhir bulan M + 1**",
+      "Berdaftar mulai **hari pertama bulan M + 2**",
+      "Tempoh bercukai: **dua bulan**",
+      "Hantar SST-02 dan bayar selewatnya **hari terakhir bulan selepas** tempoh tamat"
+     ],
+     "s": "11"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Slide example (FYE 31 Dec)",
+       "Date"
+      ],
+      "ms": [
+       "Contoh slaid (tahun kewangan tamat 31 Dis)",
+       "Tarikh"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Reach threshold",
+        "18/1/2024"
+       ],
+       "ms": [
+        "Capai ambang",
+        "18/1/2024"
+       ]
+      },
+      {
+       "en": [
+        "Last date to apply",
+        "29/2/2024"
+       ],
+       "ms": [
+        "Tarikh akhir mohon",
+        "29/2/2024"
+       ]
+      },
+      {
+       "en": [
+        "Effective date of registration",
+        "1/3/2024"
+       ],
+       "ms": [
+        "Tarikh kuat kuasa pendaftaran",
+        "1/3/2024"
+       ]
+      },
+      {
+       "en": [
+        "First taxable period",
+        "1/3/2024 – 30/4/2024"
+       ],
+       "ms": [
+        "Tempoh bercukai pertama",
+        "1/3/2024 – 30/4/2024"
+       ]
+      },
+      {
+       "en": [
+        "Last date for SST-02",
+        "31/5/2024"
+       ],
+       "ms": [
+        "Tarikh akhir SST-02",
+        "31/5/2024"
+       ]
+      }
+     ],
+     "s": "11"
+    },
+    {
+     "k": "tip",
+     "en": "**Nil return:** SST-02 must be submitted even when no tax is due.",
+     "ms": "**Penyata kosong:** SST-02 mesti dihantar walaupun tiada cukai kena dibayar.",
+     "s": "11"
+    },
+    {
+     "k": "note",
+     "en": "2024 was a leap year, so February ended on the 29th. In 2026 it ends on the **28th**.",
+     "ms": "2024 tahun lompat, jadi Februari tamat pada 29 hb. Pada 2026 ia tamat pada **28 hb**.",
+     "s": "11"
+    }
+   ]
+  },
+  {
+   "id": "excise",
+   "icon": "🚗",
+   "title": {
+    "en": "Excise Duty and Sugar Tax",
+    "ms": "Duti Eksais dan Cukai Gula"
+   },
+   "ref": "Slides 12–14",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Excise duty (**Excise Act 1976**) is paid by the **manufacturer or importer** on selected goods made in Malaysia for domestic use, or imported into Malaysia. The rates vary by goods. Exemptions are in the Excise Duties (Exemption) Order **2017** (it revoked the 2013 Order on the slide).",
+     "ms": "Duti eksais (**Akta Eksais 1976**) dibayar oleh **pengilang atau pengimport** atas barang terpilih yang dibuat di Malaysia untuk kegunaan tempatan, atau diimport. Kadar berbeza mengikut barang. Pengecualian terdapat dalam Excise Duties (Exemption) Order **2017** (ia membatalkan Perintah 2013 dalam slaid).",
+     "s": "12"
+    },
+    {
+     "k": "h",
+     "en": "The seven categories",
+     "ms": "Tujuh kategori",
+     "s": "13"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Category",
+       "Examples",
+       "Rate"
+      ],
+      "ms": [
+       "Kategori",
+       "Contoh",
+       "Kadar"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Motor vehicles",
+        "ATVs, vans, cars, motorcycles",
+        "Slide 65%; cars up to 105%"
+       ],
+       "ms": [
+        "Kenderaan bermotor",
+        "ATV, van, kereta, motosikal",
+        "Slaid 65%; kereta sehingga 105%"
+       ]
+      },
+      {
+       "en": [
+        "Alcoholic beverages",
+        "Wine, beer, vodka, whiskey",
+        "RM60, RM150 or RM450 per 100% vol per litre"
+       ],
+       "ms": [
+        "Minuman beralkohol",
+        "Wain, bir, vodka, wiski",
+        "RM60, RM150 atau RM450 bagi 100% isipadu seliter"
+       ]
+      },
+      {
+       "en": [
+        "Cigarettes and tobacco",
+        "Cigars, cheroots, pipes, e-cigarettes, vapes and liquid",
+        "RM400 per 1,000 sticks (40 sen a stick)"
+       ],
+       "ms": [
+        "Rokok dan tembakau",
+        "Cerut, paip, e-rokok, vape dan cecair",
+        "RM400 bagi 1,000 batang (40 sen sebatang)"
+       ]
+      },
+      {
+       "en": [
+        "Mahjong tiles",
+        "Plastic, wood or paper",
+        "10%"
+       ],
+       "ms": [
+        "Jubin mahjung",
+        "Plastik, kayu atau kertas",
+        "10%"
+       ]
+      },
+      {
+       "en": [
+        "Playing cards",
+        "Playing cards",
+        "10%"
+       ],
+       "ms": [
+        "Daun terup",
+        "Daun terup",
+        "10%"
+       ]
+      },
+      {
+       "en": [
+        "Sugar-sweetened beverages",
+        "Fruit juice, energy drinks, flavoured milk",
+        "**90 sen** a litre"
+       ],
+       "ms": [
+        "Minuman bergula",
+        "Jus buah, minuman tenaga, susu berperisa",
+        "**90 sen** seliter"
+       ]
+      },
+      {
+       "en": [
+        "Premix preparations",
+        "2-in-1 tea, 3-in-1 coffee",
+        "47 sen per 100 g"
+       ],
+       "ms": [
+        "Pracampuran",
+        "Teh 2 dalam 1, kopi 3 dalam 1",
+        "47 sen bagi 100 g"
+       ]
+      }
+     ],
+     "s": "13"
+    },
+    {
+     "k": "tip",
+     "en": "Remember the seven: **C-A-T-M-P-S-P** = Cars, Alcohol, Tobacco, Mahjong, Playing cards, Sugar drinks, Premix.",
+     "ms": "Ingat tujuh: **C-A-T-M-P-S-P** = Cars, Alcohol, Tobacco, Mahjong, Playing cards, Sugar drinks, Premix."
+    },
+    {
+     "k": "note",
+     "en": "The tobacco rate may have moved: one PwC page now shows 42 sen a stick. Quote the slide figure and confirm it with your lecturer.",
+     "ms": "Kadar tembakau mungkin sudah berubah: satu halaman PwC kini menunjukkan 42 sen sebatang. Guna angka slaid dan sahkan dengan pensyarah.",
+     "s": "13"
+    },
+    {
+     "k": "h",
+     "en": "Sugar tax: excise duty on sweetened drinks",
+     "ms": "Cukai gula: duti eksais atas minuman bergula",
+     "s": "14"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "From",
+       "Rate per litre"
+      ],
+      "ms": [
+       "Mulai",
+       "Kadar seliter"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "2019",
+        "40 sen"
+       ],
+       "ms": [
+        "2019",
+        "40 sen"
+       ]
+      },
+      {
+       "en": [
+        "1 January 2024",
+        "50 sen (the slide stops here)"
+       ],
+       "ms": [
+        "1 Januari 2024",
+        "50 sen (slaid berhenti di sini)"
+       ]
+      },
+      {
+       "en": [
+        "1 January 2025",
+        "**90 sen**"
+       ],
+       "ms": [
+        "1 Januari 2025",
+        "**90 sen**"
+       ]
+      }
+     ],
+     "s": "14"
+    },
+    {
+     "k": "p",
+     "en": "Purpose: to reduce sugar consumption for health reasons, and to push manufacturers to use less sugar.",
+     "ms": "Tujuan: mengurangkan pengambilan gula atas sebab kesihatan, dan mendorong pengilang mengurangkan gula."
+    }
+   ]
+  },
+  {
+   "id": "tourism",
+   "icon": "🏨",
+   "title": {
+    "en": "Tourism Tax (TTx)",
+    "ms": "Cukai Pelancongan (TTx)"
+   },
+   "ref": "Slide 15",
+   "blocks": [
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Point",
+       "Rule"
+      ],
+      "ms": [
+       "Perkara",
+       "Peraturan"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Who pays",
+        "Foreign tourists staying at accommodation premises in Malaysia"
+       ],
+       "ms": [
+        "Siapa bayar",
+        "Pelancong asing yang menginap di premis penginapan di Malaysia"
+       ]
+      },
+      {
+       "en": [
+        "Who does not",
+        "Malaysian citizens and permanent residents (MyPR)"
+       ],
+       "ms": [
+        "Siapa tidak",
+        "Warganegara Malaysia dan pemastautin tetap (MyPR)"
+       ]
+      },
+      {
+       "en": [
+        "Rate",
+        "**RM10 per room per night** (not per person)"
+       ],
+       "ms": [
+        "Kadar",
+        "**RM10 sebilik semalam** (bukan seorang)"
+       ]
+      },
+      {
+       "en": [
+        "Online booking",
+        "The platform (DPSP: Agoda, Booking.com) charges, collects and remits, **whoever receives the payment**"
+       ],
+       "ms": [
+        "Tempahan dalam talian",
+        "Platform (DPSP: Agoda, Booking.com) mengenakan, memungut dan membayar, **tidak kira siapa menerima bayaran**"
+       ]
+      },
+      {
+       "en": [
+        "Offline booking",
+        "The **hotel operator** collects and remits"
+       ],
+       "ms": [
+        "Tempahan luar talian",
+        "**Pengendali hotel** memungut dan membayar"
+       ]
+      }
+     ],
+     "s": "15"
+    },
+    {
+     "k": "ex",
+     "en": "**Example (mine).** Two Japanese tourists share one room for 4 nights: 1 room × 4 nights × RM10 = RM40. Two guests do not double it.",
+     "ms": "**Contoh (saya).** Dua pelancong Jepun berkongsi satu bilik selama 4 malam: 1 bilik × 4 malam × RM10 = RM40. Dua tetamu tidak menggandakannya."
+    }
+   ]
+  },
+  {
+   "id": "hvgt",
+   "icon": "💎",
+   "title": {
+    "en": "High Value Goods Tax",
+    "ms": "Cukai Barang Bernilai Tinggi"
+   },
+   "ref": "Slide 16",
+   "blocks": [
+    {
+     "k": "tip",
+     "en": "**Status: cancelled.** It never took effect. The government confirmed in July 2025 that it will not go ahead. Luxury goods are taxed through **sales tax at 5% or 10%** from 1 July 2025 instead.",
+     "ms": "**Status: dibatalkan.** Ia tidak pernah berkuat kuasa. Kerajaan mengesahkan pada Julai 2025 bahawa ia tidak diteruskan. Barang mewah dicukai melalui **cukai jualan 5% atau 10%** mulai 1 Julai 2025.",
+     "s": "16"
+    },
+    {
+     "k": "p",
+     "en": "The slide shows the **proposal** in Budget 2024: rates of 5% to 10%, from 1 May 2024, to widen the tax base and raise revenue.",
+     "ms": "Slaid menunjukkan **cadangan** dalam Belanjawan 2024: kadar 5% hingga 10%, mulai 1 Mei 2024, untuk meluaskan asas cukai dan menambah hasil.",
+     "s": "16"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Goods",
+       "Proposed threshold"
+      ],
+      "ms": [
+       "Barang",
+       "Ambang dicadangkan"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Luxury cars",
+        "Above RM200,000"
+       ],
+       "ms": [
+        "Kereta mewah",
+        "Melebihi RM200,000"
+       ]
+      },
+      {
+       "en": [
+        "Luxury watches",
+        "Above RM20,000"
+       ],
+       "ms": [
+        "Jam mewah",
+        "Melebihi RM20,000"
+       ]
+      },
+      {
+       "en": [
+        "Jewellery",
+        "Above RM10,000"
+       ],
+       "ms": [
+        "Barang kemas",
+        "Melebihi RM10,000"
+       ]
+      },
+      {
+       "en": [
+        "Private jets, airplanes",
+        "Not stated"
+       ],
+       "ms": [
+        "Jet peribadi, kapal terbang",
+        "Tidak dinyatakan"
+       ]
+      }
+     ],
+     "s": "16"
+    }
+   ]
+  },
+  {
+   "id": "gst",
+   "icon": "🔁",
+   "title": {
+    "en": "Goods and Services Tax (GST)",
+    "ms": "Cukai Barang dan Perkhidmatan (GST)"
+   },
+   "ref": "Slides 17–20",
+   "blocks": [
+    {
+     "k": "note",
+     "en": "**GST no longer applies.** It was set to 0% on 1 June 2018, then repealed and replaced by SST on 1 September 2018. Learn it for comparison with SST.",
+     "ms": "**GST tidak lagi terpakai.** Ia dijadikan 0% pada 1 Jun 2018, kemudian dimansuhkan dan diganti SST pada 1 September 2018. Belajar untuk dibandingkan dengan SST.",
+     "s": "17"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "**Multi-stage** tax on consumption: charged at every stage of the supply chain",
+      "Register when annual sales of taxable supplies exceed RM500,000",
+      "Charged on the selling price"
+     ],
+     "ms": [
+      "Cukai penggunaan **pelbagai peringkat**: dikenakan pada setiap peringkat rantaian bekalan",
+      "Daftar apabila jualan tahunan bekalan bercukai melebihi RM500,000",
+      "Dikenakan atas harga jualan"
+     ],
+     "s": "17"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Position",
+       "Result"
+      ],
+      "ms": [
+       "Kedudukan",
+       "Hasil"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Output tax > input tax",
+        "**Pay** the difference to the government"
+       ],
+       "ms": [
+        "Cukai output > cukai input",
+        "**Bayar** beza kepada kerajaan"
+       ]
+      },
+      {
+       "en": [
+        "Input tax > output tax",
+        "The government **refunds** the difference"
+       ],
+       "ms": [
+        "Cukai input > cukai output",
+        "Kerajaan **pulangkan** beza"
+       ]
+      }
+     ],
+     "s": "17"
+    },
+    {
+     "k": "h",
+     "en": "Three types of supply",
+     "ms": "Tiga jenis bekalan",
+     "s": "18"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Supply",
+       "GST charged to customer",
+       "Can the business claim input tax?",
+       "Consumer pays"
+      ],
+      "ms": [
+       "Bekalan",
+       "GST dikenakan kepada pelanggan",
+       "Boleh tuntut cukai input?",
+       "Pengguna bayar"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Standard-rated (slide 18)",
+        "6%",
+        "Yes, at every stage",
+        "6% GST"
+       ],
+       "ms": [
+        "Berkadar standard (slaid 18)",
+        "6%",
+        "Ya, pada setiap peringkat",
+        "GST 6%"
+       ]
+      },
+      {
+       "en": [
+        "Zero-rated (slide 19)",
+        "0%",
+        "**Yes**, including on overheads",
+        "No GST"
+       ],
+       "ms": [
+        "Berkadar sifar (slaid 19)",
+        "0%",
+        "**Ya**, termasuk atas overhed",
+        "Tiada GST"
+       ]
+      },
+      {
+       "en": [
+        "Exempt (slide 20), e.g. private hospital",
+        "None",
+        "**No**: input tax becomes its cost",
+        "No GST"
+       ],
+       "ms": [
+        "Dikecualikan (slaid 20), cth. hospital swasta",
+        "Tiada",
+        "**Tidak**: cukai input menjadi kosnya",
+        "Tiada GST"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "tip",
+     "en": "The usual trap: zero-rated and exempt look the same to the consumer. The difference is the **input tax claim**.",
+     "ms": "Perangkap biasa: berkadar sifar dan dikecualikan nampak sama bagi pengguna. Bezanya ialah **tuntutan cukai input**."
+    },
+    {
+     "k": "h",
+     "en": "GST compared with SST",
+     "ms": "GST berbanding SST",
+     "s": "17"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "",
+       "GST",
+       "SST"
+      ],
+      "ms": [
+       "",
+       "GST",
+       "SST"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Stages",
+        "Multi-stage",
+        "Single-stage"
+       ],
+       "ms": [
+        "Peringkat",
+        "Pelbagai peringkat",
+        "Satu peringkat"
+       ]
+      },
+      {
+       "en": [
+        "Input tax credit",
+        "Yes",
+        "No"
+       ],
+       "ms": [
+        "Kredit cukai input",
+        "Ada",
+        "Tiada"
+       ]
+      },
+      {
+       "en": [
+        "Rate",
+        "6% on all standard-rated supplies",
+        "Sales tax 5%/10%; service tax 6%/8%"
+       ],
+       "ms": [
+        "Kadar",
+        "6% atas semua bekalan berkadar standard",
+        "Cukai jualan 5%/10%; cukai perkhidmatan 6%/8%"
+       ]
+      },
+      {
+       "en": [
+        "Scope",
+        "Wide: almost all goods and services",
+        "Narrower: taxable goods and listed services"
+       ],
+       "ms": [
+        "Skop",
+        "Luas: hampir semua barang dan perkhidmatan",
+        "Lebih sempit: barang bercukai dan perkhidmatan tersenarai"
+       ]
+      },
+      {
+       "en": [
+        "Status",
+        "Repealed 2018",
+        "In force since 1.9.2018"
+       ],
+       "ms": [
+        "Status",
+        "Dimansuhkan 2018",
+        "Berkuat kuasa sejak 1.9.2018"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carbon",
+   "icon": "🌱",
+   "title": {
+    "en": "Carbon Pricing",
+    "ms": "Harga Karbon"
+   },
+   "ref": "Slides 21–24",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "A **carbon tax** is an environmental tax that encourages lower carbon emissions. It gives producers and consumers a reason to use less energy and move to lower-carbon fuels or renewable energy, through investment or behaviour.",
+     "ms": "**Cukai karbon** ialah cukai alam sekitar yang menggalakkan pengurangan pelepasan karbon. Ia memberi sebab kepada pengeluar dan pengguna untuk kurangkan tenaga dan beralih kepada bahan api rendah karbon atau tenaga boleh diperbaharui, melalui pelaburan atau tingkah laku.",
+     "s": "21"
+    },
+    {
+     "k": "info",
+     "en": "Objectives of carbon pricing",
+     "ms": "Objektif harga karbon",
+     "groups": [
+      {
+       "en": "Health and environment",
+       "ms": "Kesihatan dan alam sekitar",
+       "items": {
+        "en": [
+         "Quick benefits: fewer deaths from local air pollution"
+        ],
+        "ms": [
+         "Manfaat segera: kurang kematian akibat pencemaran udara setempat"
+        ]
+       }
+      },
+      {
+       "en": "Revenue",
+       "ms": "Hasil",
+       "items": {
+        "en": [
+         "Large revenue, which can offset the harm of higher fuel prices"
+        ],
+        "ms": [
+         "Hasil besar, boleh mengimbangi kesan harga bahan api yang lebih tinggi"
+        ]
+       }
+      },
+      {
+       "en": "Development",
+       "ms": "Pembangunan",
+       "items": {
+        "en": [
+         "Fund investments for the UN SDGs: hunger, poverty, inequality, environmental damage"
+        ],
+        "ms": [
+         "Biayai pelaburan untuk SDG PBB: kebuluran, kemiskinan, ketidaksamaan, kemerosotan alam sekitar"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Two types of carbon pricing",
+     "ms": "Dua jenis harga karbon",
+     "s": "23"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "",
+       "Emissions trading system (ETS)",
+       "Carbon tax"
+      ],
+      "ms": [
+       "",
+       "Sistem perdagangan pelepasan (ETS)",
+       "Cukai karbon"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "How",
+        "**Cap and trade**: government limits total emissions and gives allowances",
+        "A **tax rate** on emissions, or on the carbon content of fossil fuels"
+       ],
+       "ms": [
+        "Cara",
+        "**Cap and trade**: kerajaan hadkan jumlah pelepasan dan beri elaun",
+        "**Kadar cukai** atas pelepasan, atau kandungan karbon bahan api fosil"
+       ]
+      },
+      {
+       "en": [
+        "What is fixed",
+        "The **quantity** of emissions",
+        "The **price** of emissions"
+       ],
+       "ms": [
+        "Apa yang ditetapkan",
+        "**Kuantiti** pelepasan",
+        "**Harga** pelepasan"
+       ]
+      },
+      {
+       "en": [
+        "Reward",
+        "Low emitters can **sell** allowances to high polluters",
+        "Emit less, pay less tax"
+       ],
+       "ms": [
+        "Ganjaran",
+        "Pelepas rendah boleh **jual** elaun kepada pencemar tinggi",
+        "Lepas kurang, bayar cukai kurang"
+       ]
+      }
+     ],
+     "s": "23"
+    },
+    {
+     "k": "h",
+     "en": "Malaysia’s plan",
+     "ms": "Rancangan Malaysia",
+     "s": "24"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "First carbon tax planned for 2026: **iron, steel and energy**",
+      "Aims: cut greenhouse gases, encourage low-carbon technology, follow global sustainability trends"
+     ],
+     "ms": [
+      "Cukai karbon pertama dirancang pada 2026: **besi, keluli dan tenaga**",
+      "Tujuan: kurangkan gas rumah hijau, galakkan teknologi rendah karbon, ikut trend kelestarian global"
+     ],
+     "s": "24"
+    },
+    {
+     "k": "note",
+     "en": "**It did not start in 2026.** In April 2026 the government put it on hold because of the Middle East conflict. As at December 2026 there is no rate and no start date.",
+     "ms": "**Ia tidak bermula pada 2026.** Pada April 2026 kerajaan menangguhkannya kerana konflik Asia Barat. Setakat Disember 2026 tiada kadar dan tiada tarikh mula.",
+     "s": "24"
+    }
+   ]
+  },
+  {
+   "id": "worked",
+   "icon": "🧪",
+   "title": {
+    "en": "Worked Examples",
+    "ms": "Contoh Kerja"
+   },
+   "ref": "Practice questions",
+   "blocks": [
+    {
+     "k": "note",
+     "en": "The slides have no exercises except the date example on slide 11. **I wrote these four questions** for practice, with 2026 rates. The duty percentages in Q2 are given in the question, not real tariff rates.",
+     "ms": "Slaid tiada latihan kecuali contoh tarikh di slaid 11. **Saya tulis empat soalan ini** untuk latihan, dengan kadar 2026. Peratus duti dalam Q2 diberi dalam soalan, bukan kadar tarif sebenar."
+    },
+    {
+     "k": "coach",
+     "gen": 1,
+     "steps": {
+      "en": [
+       "Name the **tax** first: border, SST, excise or tourism",
+       "Find the **date**: rates changed in 2024, 2025 and 2026",
+       "Choose the base: value, units, litres, or rooms × nights",
+       "Calculate, then say **who** pays it to RMCD"
+      ],
+      "ms": [
+       "Namakan **cukai** dahulu: sempadan, SST, eksais atau pelancongan",
+       "Cari **tarikh**: kadar berubah pada 2024, 2025 dan 2026",
+       "Pilih asas: nilai, unit, liter, atau bilik × malam",
+       "Kira, kemudian nyatakan **siapa** membayar kepada JKDM"
+      ]
+     },
+     "score": {
+      "en": [
+       "Name the Act: it is an easy mark",
+       "Write a ‘Nil’ line with the reason for anything not taxed"
+      ],
+      "ms": [
+       "Namakan Akta: markah mudah",
+       "Tulis baris ‘Nil’ dengan sebab bagi yang tidak dicukai"
+      ]
+     }
+    },
+    {
+     "k": "h",
+     "en": "Q1: Registration dates",
+     "ms": "Q1: Tarikh pendaftaran"
+    },
+    {
+     "k": "plan",
+     "en": "Four dates in order",
+     "ms": "Empat tarikh mengikut turutan",
+     "req": {
+      "en": "(a) State whether Maju Sdn. Bhd. must register, and for which tax. (b) Determine the last date to apply, the effective date of registration, the first taxable period and the due date of the first SST-02.",
+      "ms": "(a) State whether Maju Sdn. Bhd. must register, and for which tax. (b) Determine the last date to apply, the effective date of registration, the first taxable period and the due date of the first SST-02."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "Manufacturer → sales tax, threshold RM500,000",
+       "Apply: end of next month. Effective: 1st of the month after",
+       "Period 2 months; return by the end of the month after"
+      ],
+      "ms": [
+       "Pengilang → cukai jualan, ambang RM500,000",
+       "Mohon: hujung bulan berikutnya. Kuat kuasa: 1 hb bulan selepas itu",
+       "Tempoh 2 bulan; penyata sebelum hujung bulan selepas itu"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>Maju Sdn. Bhd. ==1|manufactures furniture==, which is taxable goods. Its accounts end on ==2|31 December==. On ==3|10 May 2026== its sales for the preceding 12 months passed ==4|RM500,000==. It had ==5|no sales in July and August 2026==.<br>**Required:** (a) State whether Maju Sdn. Bhd. must register, and for which tax. (b) Determine the last date to apply, the effective date of registration, the first taxable period and the due date of the first SST-02.",
+     "ms": "**Question**<br>Maju Sdn. Bhd. ==1|manufactures furniture==, which is taxable goods. Its accounts end on ==2|31 December==. On ==3|10 May 2026== its sales for the preceding 12 months passed ==4|RM500,000==. It had ==5|no sales in July and August 2026==.<br>**Required:** (a) State whether Maju Sdn. Bhd. must register, and for which tax. (b) Determine the last date to apply, the effective date of registration, the first taxable period and the due date of the first SST-02."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "manufactures furniture",
+        "ms": "manufactures furniture"
+       },
+       "en": "Manufacturer: sales tax, not service tax",
+       "ms": "Pengilang: cukai jualan, bukan cukai perkhidmatan"
+      },
+      {
+       "q": {
+        "en": "31 December",
+        "ms": "31 December"
+       },
+       "en": "Taxable periods end in Feb, Apr, Jun, Aug, Oct, Dec",
+       "ms": "Tempoh bercukai tamat pada Feb, Apr, Jun, Ogos, Okt, Dis"
+      },
+      {
+       "q": {
+        "en": "10 May 2026",
+        "ms": "10 May 2026"
+       },
+       "en": "Month M = May. Count from the month, not the day",
+       "ms": "Bulan M = Mei. Kira dari bulan, bukan hari"
+      },
+      {
+       "q": {
+        "en": "RM500,000",
+        "ms": "RM500,000"
+       },
+       "en": "Threshold passed: must register",
+       "ms": "Ambang dilepasi: wajib daftar"
+      },
+      {
+       "q": {
+        "en": "no sales in July and August 2026",
+        "ms": "no sales in July and August 2026"
+       },
+       "en": "A trap: a nil return is still required",
+       "ms": "Perangkap: penyata kosong tetap wajib"
+      }
+     ],
+     "steps": {
+      "en": [
+       "May → June → 1 July",
+       "1 July + two months = 31 August; then one more month"
+      ],
+      "ms": [
+       "Mei → Jun → 1 Julai",
+       "1 Julai + dua bulan = 31 Ogos; kemudian sebulan lagi"
+      ]
+     },
+     "score": {
+      "en": [
+       "Write full dates, day/month/year",
+       "Mention the nil return"
+      ],
+      "ms": [
+       "Tulis tarikh penuh, hari/bulan/tahun",
+       "Sebut penyata kosong"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "Date"
+        ],
+        "ms": [
+         "Butiran",
+         "Tarikh"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Threshold reached",
+          "XX/XX/XXXX"
+         ],
+         "ms": [
+          "Ambang dicapai",
+          "XX/XX/XXXX"
+         ]
+        },
+        {
+         "en": [
+          "Last date to apply",
+          "XX/XX/XXXX"
+         ],
+         "ms": [
+          "Tarikh akhir mohon",
+          "XX/XX/XXXX"
+         ]
+        },
+        {
+         "en": [
+          "Effective date of registration",
+          "XX/XX/XXXX"
+         ],
+         "ms": [
+          "Tarikh kuat kuasa pendaftaran",
+          "XX/XX/XXXX"
+         ]
+        },
+        {
+         "en": [
+          "First taxable period",
+          "XX/XX/XXXX – XX/XX/XXXX"
+         ],
+         "ms": [
+          "Tempoh bercukai pertama",
+          "XX/XX/XXXX – XX/XX/XXXX"
+         ]
+        },
+        {
+         "en": [
+          "Last date to submit SST-02 and pay",
+          "XX/XX/XXXX"
+         ],
+         "ms": [
+          "Tarikh akhir hantar SST-02 dan bayar",
+          "XX/XX/XXXX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Registration timeline",
+        "ms": "Garis masa pendaftaran"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "Date"
+      ],
+      "ms": [
+       "Butiran",
+       "Tarikh"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Threshold reached",
+        "10/5/2026"
+       ],
+       "ms": [
+        "Ambang dicapai",
+        "10/5/2026"
+       ]
+      },
+      {
+       "en": [
+        "Last date to apply",
+        "30/6/2026"
+       ],
+       "ms": [
+        "Tarikh akhir mohon",
+        "30/6/2026"
+       ]
+      },
+      {
+       "en": [
+        "Effective date of registration",
+        "1/7/2026"
+       ],
+       "ms": [
+        "Tarikh kuat kuasa pendaftaran",
+        "1/7/2026"
+       ]
+      },
+      {
+       "en": [
+        "First taxable period",
+        "1/7/2026 – 31/8/2026"
+       ],
+       "ms": [
+        "Tempoh bercukai pertama",
+        "1/7/2026 – 31/8/2026"
+       ]
+      },
+      {
+       "en": [
+        "Last date to submit SST-02 and pay",
+        "30/9/2026"
+       ],
+       "ms": [
+        "Tarikh akhir hantar SST-02 dan bayar",
+        "30/9/2026"
+       ]
+      }
+     ],
+     "title": {
+      "en": "Registration timeline",
+      "ms": "Garis masa pendaftaran"
+     }
+    },
+    {
+     "k": "p",
+     "en": "(a) Maju is a manufacturer of taxable goods whose sales exceeded RM500,000 in 12 months, so it **must register for sales tax** under the Sales Tax Act 2018.",
+     "ms": "(a) Maju ialah pengilang barang bercukai dengan jualan melebihi RM500,000 dalam 12 bulan, jadi ia **wajib mendaftar cukai jualan** di bawah Akta Cukai Jualan 2018."
+    },
+    {
+     "k": "p",
+     "en": "(b) As above. Even with no sales in July and August, Maju must submit a **nil** SST-02 by 30 September 2026.",
+     "ms": "(b) Seperti di atas. Walaupun tiada jualan pada Julai dan Ogos, Maju mesti menghantar SST-02 **kosong** sebelum atau pada 30 September 2026."
+    },
+    {
+     "k": "h",
+     "en": "Q2: Taxes on an imported car",
+     "ms": "Q2: Cukai atas kereta import"
+    },
+    {
+     "k": "plan",
+     "en": "Three taxes, one on top of another",
+     "ms": "Tiga cukai, satu di atas satu",
+     "req": {
+      "en": "Compute the import duty, excise duty and sales tax payable, and the total cost of the car.",
+      "ms": "Compute the import duty, excise duty and sales tax payable, and the total cost of the car."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "Order: import duty → excise duty → sales tax",
+       "Each tax is added to the base of the next"
+      ],
+      "ms": [
+       "Turutan: duti import → duti eksais → cukai jualan",
+       "Setiap cukai ditambah ke asas cukai berikutnya"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>In 2026 Rahim imports a car with a customs value of ==1|RM100,000==. Assume ==2|import duty of 30%==, ==3|excise duty of 65%== and ==4|sales tax of 10%==.<br>**Required:** Compute the import duty, excise duty and sales tax payable, and the total cost of the car.",
+     "ms": "**Question**<br>In 2026 Rahim imports a car with a customs value of ==1|RM100,000==. Assume ==2|import duty of 30%==, ==3|excise duty of 65%== and ==4|sales tax of 10%==.<br>**Required:** Compute the import duty, excise duty and sales tax payable, and the total cost of the car."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "RM100,000",
+        "ms": "RM100,000"
+       },
+       "en": "The first base",
+       "ms": "Asas pertama"
+      },
+      {
+       "q": {
+        "en": "import duty of 30%",
+        "ms": "import duty of 30%"
+       },
+       "en": "On the customs value",
+       "ms": "Atas nilai kastam"
+      },
+      {
+       "q": {
+        "en": "excise duty of 65%",
+        "ms": "excise duty of 65%"
+       },
+       "en": "On value + import duty",
+       "ms": "Atas nilai + duti import"
+      },
+      {
+       "q": {
+        "en": "sales tax of 10%",
+        "ms": "sales tax of 10%"
+       },
+       "en": "Last: on value + import duty + excise duty",
+       "ms": "Terakhir: atas nilai + duti import + duti eksais"
+      }
+     ],
+     "steps": {
+      "en": [
+       "Do them in order; carry the running total"
+      ],
+      "ms": [
+       "Buat mengikut turutan; bawa jumlah terkumpul"
+      ]
+     },
+     "score": {
+      "en": [
+       "Show the base of each tax in ( )",
+       "Do not put all three on RM100,000"
+      ],
+      "ms": [
+       "Tunjuk asas setiap cukai dalam ( )",
+       "Jangan kira ketiga-tiganya atas RM100,000"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "RM",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Customs value",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Nilai kastam",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Import duty",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Duti import",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Excise duty",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Duti eksais",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Sales tax",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Cukai jualan",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Total taxes",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah cukai",
+          "",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total cost",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah kos",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Taxes on import",
+        "ms": "Cukai semasa import"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Customs value",
+        "",
+        "100,000"
+       ],
+       "ms": [
+        "Nilai kastam",
+        "",
+        "100,000"
+       ]
+      },
+      {
+       "en": [
+        "Import duty\n(100,000 × 30%)",
+        "30,000",
+        ""
+       ],
+       "ms": [
+        "Duti import\n(100,000 × 30%)",
+        "30,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Excise duty\n((100,000 + 30,000) × 65%)",
+        "84,500",
+        ""
+       ],
+       "ms": [
+        "Duti eksais\n((100,000 + 30,000) × 65%)",
+        "84,500",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Sales tax\n((100,000 + 30,000 + 84,500) × 10%)",
+        "21,450",
+        ""
+       ],
+       "ms": [
+        "Cukai jualan\n((100,000 + 30,000 + 84,500) × 10%)",
+        "21,450",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Total taxes\n(30,000 + 84,500 + 21,450)",
+        "",
+        "135,950"
+       ],
+       "ms": [
+        "Jumlah cukai\n(30,000 + 84,500 + 21,450)",
+        "",
+        "135,950"
+       ]
+      },
+      {
+       "en": [
+        "Total cost\n(100,000 + 135,950)",
+        "",
+        "235,950"
+       ],
+       "ms": [
+        "Jumlah kos\n(100,000 + 135,950)",
+        "",
+        "235,950"
+       ]
+      }
+     ],
+     "title": {
+      "en": "Taxes on import",
+      "ms": "Cukai semasa import"
+     }
+    },
+    {
+     "k": "p",
+     "en": "All three are paid to **RMCD** by the importer, Rahim.",
+     "ms": "Ketiga-tiganya dibayar kepada **JKDM** oleh pengimport, Rahim."
+    },
+    {
+     "k": "h",
+     "en": "Q3: Which tax, and how much?",
+     "ms": "Q3: Cukai apa, dan berapa?"
+    },
+    {
+     "k": "plan",
+     "en": "Name the tax and compute it, item by item",
+     "ms": "Namakan cukai dan kira, satu demi satu",
+     "req": {
+      "en": "For each item, state the indirect tax and compute the amount.",
+      "ms": "For each item, state the indirect tax and compute the amount."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "Service tax: 6% list, otherwise 8%",
+       "Tourism tax: RM10 × rooms × nights, foreigners only",
+       "Sugar drinks: 90 sen a litre. LVG: 10%"
+      ],
+      "ms": [
+       "Cukai perkhidmatan: senarai 6%, selebihnya 8%",
+       "Cukai pelancongan: RM10 × bilik × malam, warga asing sahaja",
+       "Minuman bergula: 90 sen seliter. LVG: 10%"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>All in November 2026, by registered businesses: (i) ==1|consultancy fee RM50,000==; (ii) ==2|restaurant bill RM2,000==; (iii) office ==3|rental RM10,000==; (iv) a RM300 bag ==4|bought online and delivered from China==; (v) a factory produces ==5|10,000 litres of sweetened drinks==; (vi) a hotel lets ==6|2 rooms for 3 nights to tourists from Japan==; (vii) the same hotel lets 1 room for 4 nights to ==7|a Singaporean who is a permanent resident of Malaysia==.<br>**Required:** For each item, state the indirect tax and compute the amount.",
+     "ms": "**Question**<br>All in November 2026, by registered businesses: (i) ==1|consultancy fee RM50,000==; (ii) ==2|restaurant bill RM2,000==; (iii) office ==3|rental RM10,000==; (iv) a RM300 bag ==4|bought online and delivered from China==; (v) a factory produces ==5|10,000 litres of sweetened drinks==; (vi) a hotel lets ==6|2 rooms for 3 nights to tourists from Japan==; (vii) the same hotel lets 1 room for 4 nights to ==7|a Singaporean who is a permanent resident of Malaysia==.<br>**Required:** For each item, state the indirect tax and compute the amount."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "consultancy fee RM50,000",
+        "ms": "consultancy fee RM50,000"
+       },
+       "en": "Not on the 6% list: 8%",
+       "ms": "Tiada dalam senarai 6%: 8%"
+      },
+      {
+       "q": {
+        "en": "restaurant bill RM2,000",
+        "ms": "restaurant bill RM2,000"
+       },
+       "en": "Food and beverage: 6%",
+       "ms": "Makanan dan minuman: 6%"
+      },
+      {
+       "q": {
+        "en": "rental RM10,000",
+        "ms": "rental RM10,000"
+       },
+       "en": "6% from 1.1.2026 (it was 8% in 2025)",
+       "ms": "6% mulai 1.1.2026 (8% pada 2025)"
+      },
+      {
+       "q": {
+        "en": "bought online and delivered from China",
+        "ms": "bought online and delivered from China"
+       },
+       "en": "RM300 is not above RM500: LVG, 10%",
+       "ms": "RM300 tidak melebihi RM500: LVG, 10%"
+      },
+      {
+       "q": {
+        "en": "10,000 litres of sweetened drinks",
+        "ms": "10,000 litres of sweetened drinks"
+       },
+       "en": "Excise: 90 sen, not 50 sen",
+       "ms": "Eksais: 90 sen, bukan 50 sen"
+      },
+      {
+       "q": {
+        "en": "2 rooms for 3 nights to tourists from Japan",
+        "ms": "2 rooms for 3 nights to tourists from Japan"
+       },
+       "en": "Rooms × nights, not guests",
+       "ms": "Bilik × malam, bukan tetamu"
+      },
+      {
+       "q": {
+        "en": "a Singaporean who is a permanent resident of Malaysia",
+        "ms": "a Singaporean who is a permanent resident of Malaysia"
+       },
+       "en": "MyPR: exempt",
+       "ms": "MyPR: dikecualikan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "One row for each item: name, base, rate, RM"
+      ],
+      "ms": [
+       "Satu baris bagi setiap butiran: nama, asas, kadar, RM"
+      ]
+     },
+     "score": {
+      "en": [
+       "Write the exempt item as Nil, with the reason",
+       "No total is needed: they are different taxes"
+      ],
+      "ms": [
+       "Tulis butiran dikecualikan sebagai Nil, dengan sebab",
+       "Jumlah tidak perlu: cukai berlainan"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Item",
+         "Tax",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "Cukai",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "(i) Consultancy",
+          "Service tax",
+          "XX"
+         ],
+         "ms": [
+          "(i) Perundingan",
+          "Cukai perkhidmatan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(ii) Restaurant",
+          "Service tax",
+          "XX"
+         ],
+         "ms": [
+          "(ii) Restoran",
+          "Cukai perkhidmatan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(iii) Rental",
+          "Service tax",
+          "XX"
+         ],
+         "ms": [
+          "(iii) Sewa",
+          "Cukai perkhidmatan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(iv) Online bag",
+          "Sales tax on LVG",
+          "XX"
+         ],
+         "ms": [
+          "(iv) Beg dalam talian",
+          "Cukai jualan LVG",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(v) Sweetened drinks",
+          "Excise duty",
+          "XX"
+         ],
+         "ms": [
+          "(v) Minuman bergula",
+          "Duti eksais",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(vi) Japanese tourists",
+          "Tourism tax",
+          "XX"
+         ],
+         "ms": [
+          "(vi) Pelancong Jepun",
+          "Cukai pelancongan",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "(vii) Permanent resident: exempt",
+          "Tourism tax",
+          "Nil"
+         ],
+         "ms": [
+          "(vii) Pemastautin tetap: dikecualikan",
+          "Cukai pelancongan",
+          "Nil"
+         ]
+        }
+       ],
+       "title": {
+        "en": "Indirect tax by item",
+        "ms": "Cukai tidak langsung setiap butiran"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "Tax",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "Cukai",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "(i) Consultancy\n(50,000 × 8%)",
+        "Service tax",
+        "4,000"
+       ],
+       "ms": [
+        "(i) Perundingan\n(50,000 × 8%)",
+        "Cukai perkhidmatan",
+        "4,000"
+       ]
+      },
+      {
+       "en": [
+        "(ii) Restaurant\n(2,000 × 6%)",
+        "Service tax",
+        "120"
+       ],
+       "ms": [
+        "(ii) Restoran\n(2,000 × 6%)",
+        "Cukai perkhidmatan",
+        "120"
+       ]
+      },
+      {
+       "en": [
+        "(iii) Rental\n(10,000 × 6%)",
+        "Service tax",
+        "600"
+       ],
+       "ms": [
+        "(iii) Sewa\n(10,000 × 6%)",
+        "Cukai perkhidmatan",
+        "600"
+       ]
+      },
+      {
+       "en": [
+        "(iv) Online bag\n(300 × 10%)",
+        "Sales tax on LVG",
+        "30"
+       ],
+       "ms": [
+        "(iv) Beg dalam talian\n(300 × 10%)",
+        "Cukai jualan LVG",
+        "30"
+       ]
+      },
+      {
+       "en": [
+        "(v) Sweetened drinks\n(10,000 × RM0.90)",
+        "Excise duty",
+        "9,000"
+       ],
+       "ms": [
+        "(v) Minuman bergula\n(10,000 × RM0.90)",
+        "Duti eksais",
+        "9,000"
+       ]
+      },
+      {
+       "en": [
+        "(vi) Japanese tourists\n(2 rooms × 3 nights × RM10)",
+        "Tourism tax",
+        "60"
+       ],
+       "ms": [
+        "(vi) Pelancong Jepun\n(2 bilik × 3 malam × RM10)",
+        "Cukai pelancongan",
+        "60"
+       ]
+      },
+      {
+       "en": [
+        "(vii) Permanent resident: exempt",
+        "Tourism tax",
+        "Nil"
+       ],
+       "ms": [
+        "(vii) Pemastautin tetap: dikecualikan",
+        "Cukai pelancongan",
+        "Nil"
+       ]
+      }
+     ],
+     "title": {
+      "en": "Indirect tax by item",
+      "ms": "Cukai tidak langsung setiap butiran"
+     }
+    },
+    {
+     "k": "p",
+     "en": "Assumptions: the restaurant bill is for food only; the tenant is not an exempt small business; the drinks contain more sugar than the tax-free limit. With the old slide rate of 50 sen, (v) would be RM5,000. The hotel’s own service tax of 8% on the room charge is separate from tourism tax.",
+     "ms": "Andaian: bil restoran untuk makanan sahaja; penyewa bukan perniagaan kecil yang dikecualikan; minuman mengandungi gula melebihi had bebas cukai. Dengan kadar slaid lama 50 sen, (v) ialah RM5,000. Cukai perkhidmatan hotel 8% atas caj bilik berasingan daripada cukai pelancongan."
+    },
+    {
+     "k": "h",
+     "en": "Q4: GST through the supply chain",
+     "ms": "Q4: GST sepanjang rantaian bekalan"
+    },
+    {
+     "k": "plan",
+     "en": "(a) a table by stage; (b) a comparison",
+     "ms": "(a) jadual setiap peringkat; (b) perbandingan",
+     "req": {
+      "en": "(a) Compute the GST paid to the government at each stage and show who bears it. (b) Compare the retailer’s position if its supply were zero-rated and if it were exempt.",
+      "ms": "(a) Compute the GST paid to the government at each stage and show who bears it. (b) Compare the retailer’s position if its supply were zero-rated and if it were exempt."
+     },
+     "keys": [],
+     "list": {
+      "en": [
+       "Net GST = output tax − input tax",
+       "Zero-rated: claim input tax. Exempt: cannot"
+      ],
+      "ms": [
+       "GST bersih = cukai output − cukai input",
+       "Berkadar sifar: tuntut cukai input. Dikecualikan: tidak boleh"
+      ]
+     }
+    },
+    {
+     "k": "ex",
+     "en": "**Question**<br>GST at ==1|6%== applied in 2017. A manufacturer sold goods to a wholesaler for ==2|RM1,000==; the wholesaler sold them to a retailer for ==3|RM1,500==; the retailer sold them to a consumer for ==4|RM2,000==. All prices exclude GST. The manufacturer had no input tax. For part (b), the retailer paid ==5|RM50 of GST on overheads== and nothing else.<br>**Required:** (a) Compute the GST paid to the government at each stage and show who bears it. (b) Compare the retailer’s position if its supply were zero-rated and if it were exempt.",
+     "ms": "**Question**<br>GST at ==1|6%== applied in 2017. A manufacturer sold goods to a wholesaler for ==2|RM1,000==; the wholesaler sold them to a retailer for ==3|RM1,500==; the retailer sold them to a consumer for ==4|RM2,000==. All prices exclude GST. The manufacturer had no input tax. For part (b), the retailer paid ==5|RM50 of GST on overheads== and nothing else.<br>**Required:** (a) Compute the GST paid to the government at each stage and show who bears it. (b) Compare the retailer’s position if its supply were zero-rated and if it were exempt."
+    },
+    {
+     "k": "coach",
+     "clues": [
+      {
+       "q": {
+        "en": "6%",
+        "ms": "6%"
+       },
+       "en": "The standard rate, on each selling price",
+       "ms": "Kadar standard, atas setiap harga jualan"
+      },
+      {
+       "q": {
+        "en": "RM1,000",
+        "ms": "RM1,000"
+       },
+       "en": "Output tax 60; it is the wholesaler’s input tax",
+       "ms": "Cukai output 60; ia cukai input pemborong"
+      },
+      {
+       "q": {
+        "en": "RM1,500",
+        "ms": "RM1,500"
+       },
+       "en": "Output tax 90; it is the retailer’s input tax",
+       "ms": "Cukai output 90; ia cukai input peruncit"
+      },
+      {
+       "q": {
+        "en": "RM2,000",
+        "ms": "RM2,000"
+       },
+       "en": "Output tax 120: the consumer cannot claim it",
+       "ms": "Cukai output 120: pengguna tidak boleh menuntutnya"
+      },
+      {
+       "q": {
+        "en": "RM50 of GST on overheads",
+        "ms": "RM50 of GST on overheads"
+       },
+       "en": "This is what separates zero-rated from exempt",
+       "ms": "Inilah yang membezakan sifar daripada dikecualikan"
+      }
+     ],
+     "steps": {
+      "en": [
+       "One stage’s output tax is the next stage’s input tax",
+       "Check: total net = 6% × the final price"
+      ],
+      "ms": [
+       "Cukai output satu peringkat ialah cukai input peringkat seterusnya",
+       "Semak: jumlah bersih = 6% × harga akhir"
+      ]
+     },
+     "score": {
+      "en": [
+       "Finish with ‘the consumer bears the whole RM120’",
+       "In (b), give the reason, not only the figure"
+      ],
+      "ms": [
+       "Tutup dengan ‘the consumer bears the whole RM120’",
+       "Dalam (b), beri sebab, bukan angka sahaja"
+      ]
+     }
+    },
+    {
+     "k": "fmt",
+     "tables": [
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Stage",
+         "Output tax (RM)",
+         "Input tax (RM)",
+         "Net to government (RM)"
+        ],
+        "ms": [
+         "Peringkat",
+         "Cukai output (RM)",
+         "Cukai input (RM)",
+         "Bersih kepada kerajaan (RM)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Manufacturer: sells at XX",
+          "XX",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Pengilang: jual pada XX",
+          "XX",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Wholesaler: sells at XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ],
+         "ms": [
+          "Pemborong: jual pada XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Retailer: sells at XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ],
+         "ms": [
+          "Peruncit: jual pada XX",
+          "XX",
+          "(XX)",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Total",
+          "",
+          "",
+          "XX"
+         ],
+         "ms": [
+          "Jumlah",
+          "",
+          "",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(a) Standard-rated supply at 6%",
+        "ms": "(a) Bekalan berkadar standard 6%"
+       }
+      },
+      {
+       "k": "table",
+       "head": {
+        "en": [
+         "Retailer’s position",
+         "Zero-rated (RM)",
+         "Exempt (RM)"
+        ],
+        "ms": [
+         "Kedudukan peruncit",
+         "Berkadar sifar (RM)",
+         "Dikecualikan (RM)"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Output tax on sales",
+          "XX",
+          "XX"
+         ],
+         "ms": [
+          "Cukai output atas jualan",
+          "XX",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Input tax on overheads that can be claimed",
+          "(XX)",
+          "Nil"
+         ],
+         "ms": [
+          "Cukai input atas overhed yang boleh dituntut",
+          "(XX)",
+          "Nil"
+         ]
+        },
+        {
+         "en": [
+          "Refund from the government",
+          "XX",
+          "Nil"
+         ],
+         "ms": [
+          "Bayaran balik daripada kerajaan",
+          "XX",
+          "Nil"
+         ]
+        },
+        {
+         "en": [
+          "Cost to the retailer",
+          "Nil",
+          "XX"
+         ],
+         "ms": [
+          "Kos kepada peruncit",
+          "Nil",
+          "XX"
+         ]
+        }
+       ],
+       "title": {
+        "en": "(b) Zero-rated and exempt compared",
+        "ms": "(b) Banding berkadar sifar dan dikecualikan"
+       }
+      }
+     ]
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Stage",
+       "Output tax (RM)",
+       "Input tax (RM)",
+       "Net to government (RM)"
+      ],
+      "ms": [
+       "Peringkat",
+       "Cukai output (RM)",
+       "Cukai input (RM)",
+       "Bersih kepada kerajaan (RM)"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Manufacturer: sells at 1,000",
+        "60\n(1,000 × 6%)",
+        "0",
+        "60\n(60 − 0)"
+       ],
+       "ms": [
+        "Pengilang: jual pada 1,000",
+        "60\n(1,000 × 6%)",
+        "0",
+        "60\n(60 − 0)"
+       ]
+      },
+      {
+       "en": [
+        "Wholesaler: sells at 1,500",
+        "90\n(1,500 × 6%)",
+        "(60)",
+        "30\n(90 − 60)"
+       ],
+       "ms": [
+        "Pemborong: jual pada 1,500",
+        "90\n(1,500 × 6%)",
+        "(60)",
+        "30\n(90 − 60)"
+       ]
+      },
+      {
+       "en": [
+        "Retailer: sells at 2,000",
+        "120\n(2,000 × 6%)",
+        "(90)",
+        "30\n(120 − 90)"
+       ],
+       "ms": [
+        "Peruncit: jual pada 2,000",
+        "120\n(2,000 × 6%)",
+        "(90)",
+        "30\n(120 − 90)"
+       ]
+      },
+      {
+       "en": [
+        "Total",
+        "",
+        "",
+        "120\n(60 + 30 + 30)"
+       ],
+       "ms": [
+        "Jumlah",
+        "",
+        "",
+        "120\n(60 + 30 + 30)"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(a) Standard-rated supply at 6%",
+      "ms": "(a) Bekalan berkadar standard 6%"
+     }
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Retailer’s position",
+       "Zero-rated (RM)",
+       "Exempt (RM)"
+      ],
+      "ms": [
+       "Kedudukan peruncit",
+       "Berkadar sifar (RM)",
+       "Dikecualikan (RM)"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Output tax on sales",
+        "0",
+        "0"
+       ],
+       "ms": [
+        "Cukai output atas jualan",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "en": [
+        "Input tax on overheads that can be claimed",
+        "(50)",
+        "Nil"
+       ],
+       "ms": [
+        "Cukai input atas overhed yang boleh dituntut",
+        "(50)",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Refund from the government",
+        "50\n(50 − 0)",
+        "Nil"
+       ],
+       "ms": [
+        "Bayaran balik daripada kerajaan",
+        "50\n(50 − 0)",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Cost to the retailer",
+        "Nil",
+        "50"
+       ],
+       "ms": [
+        "Kos kepada peruncit",
+        "Nil",
+        "50"
+       ]
+      }
+     ],
+     "title": {
+      "en": "(b) Zero-rated and exempt compared",
+      "ms": "(b) Banding berkadar sifar dan dikecualikan"
+     }
+    },
+    {
+     "k": "p",
+     "en": "(a) The consumer pays 2,000 + 120 = RM2,120 and **bears the whole RM120** (check: 2,000 × 6%). The businesses only collect it.",
+     "ms": "(a) Pengguna membayar 2,000 + 120 = RM2,120 dan **menanggung keseluruhan RM120** (semak: 2,000 × 6%). Perniagaan hanya memungutnya."
+    },
+    {
+     "k": "p",
+     "en": "(b) In both cases the consumer pays no GST. A zero-rated retailer gets back the RM50; an exempt retailer, like the private hospital on slide 20, cannot, so the RM50 becomes its cost.",
+     "ms": "(b) Dalam kedua-dua kes pengguna tidak membayar GST. Peruncit berkadar sifar mendapat balik RM50; peruncit dikecualikan, seperti hospital swasta di slaid 20, tidak boleh, jadi RM50 menjadi kosnya."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "t": "intro",
+   "q": {
+    "en": "What is an indirect tax?",
+    "ms": "Apa itu cukai tidak langsung?"
+   },
+   "a": {
+    "en": "A tax borne by the consumer of goods or services but paid to the government through the business.",
+    "ms": "Cukai yang ditanggung pengguna tetapi dibayar kepada kerajaan melalui perniagaan."
+   }
+  },
+  {
+   "id": "c2",
+   "t": "intro",
+   "q": {
+    "en": "Who administers indirect tax in Malaysia?",
+    "ms": "Siapa mentadbir cukai tidak langsung?"
+   },
+   "a": {
+    "en": "The Royal Malaysian Customs Department (RMCD).",
+    "ms": "Jabatan Kastam Diraja Malaysia (JKDM)."
+   }
+  },
+  {
+   "id": "c3",
+   "t": "intro",
+   "q": {
+    "en": "Largest indirect tax in Budget 2024?",
+    "ms": "Cukai tidak langsung terbesar dalam Belanjawan 2024?"
+   },
+   "a": {
+    "en": "Sales and service tax: RM35.80 billion, 11.6% of revenue.",
+    "ms": "Cukai jualan dan perkhidmatan: RM35.80 bilion, 11.6% hasil."
+   }
+  },
+  {
+   "id": "c4",
+   "t": "customs",
+   "q": {
+    "en": "Two bases for import duty?",
+    "ms": "Dua asas duti import?"
+   },
+   "a": {
+    "en": "Ad valorem (% of value) and specific (fixed sum per unit).",
+    "ms": "Ad valorem (% nilai) dan spesifik (jumlah tetap seunit)."
+   }
+  },
+  {
+   "id": "c5",
+   "t": "customs",
+   "q": {
+    "en": "Three purposes of import duty?",
+    "ms": "Tiga tujuan duti import?"
+   },
+   "a": {
+    "en": "Protect domestic industries, regulate the inflow of goods, raise revenue.",
+    "ms": "Lindungi industri tempatan, kawal kemasukan barang, jana hasil."
+   }
+  },
+  {
+   "id": "c6",
+   "t": "customs",
+   "q": {
+    "en": "Why is export duty charged on crude palm oil, and at what rate now?",
+    "ms": "Mengapa duti eksport dikenakan atas minyak sawit mentah, dan berapa kadarnya kini?"
+   },
+   "a": {
+    "en": "To discourage raw exports and develop local refining; 3% to 10%.",
+    "ms": "Untuk kurangkan eksport mentah dan bangunkan penapisan tempatan; 3% hingga 10%."
+   }
+  },
+  {
+   "id": "c7",
+   "t": "sales",
+   "q": {
+    "en": "Which Acts govern SST?",
+    "ms": "Akta mana mengawal SST?"
+   },
+   "a": {
+    "en": "Sales Tax Act 2018 and Service Tax Act 2018 (two separate Acts).",
+    "ms": "Akta Cukai Jualan 2018 dan Akta Cukai Perkhidmatan 2018 (dua Akta berasingan)."
+   }
+  },
+  {
+   "id": "c8",
+   "t": "sales",
+   "q": {
+    "en": "Sales tax on low-value goods: conditions and rate?",
+    "ms": "Cukai jualan barang bernilai rendah: syarat dan kadar?"
+   },
+   "a": {
+    "en": "Sold online, delivered from overseas, not above RM500: 10% from 1 January 2024.",
+    "ms": "Dijual dalam talian, dihantar dari luar negara, tidak melebihi RM500: 10% mulai 1 Januari 2024."
+   }
+  },
+  {
+   "id": "c9",
+   "t": "sales",
+   "q": {
+    "en": "Standard rate of sales tax?",
+    "ms": "Kadar standard cukai jualan?"
+   },
+   "a": {
+    "en": "10%. The reduced rate is 5%.",
+    "ms": "10%. Kadar lebih rendah ialah 5%."
+   }
+  },
+  {
+   "id": "c10",
+   "t": "service",
+   "q": {
+    "en": "General rate of service tax, and from when?",
+    "ms": "Kadar am cukai perkhidmatan, dan sejak bila?"
+   },
+   "a": {
+    "en": "8% from 1 March 2024 (previously 6%).",
+    "ms": "8% mulai 1 Mac 2024 (dahulu 6%)."
+   }
+  },
+  {
+   "id": "c11",
+   "t": "service",
+   "q": {
+    "en": "Services at 6% (2026)?",
+    "ms": "Perkhidmatan pada 6% (2026)?"
+   },
+   "a": {
+    "en": "F&B, telecommunication, parking, logistics, construction, private healthcare, private education, rental and leasing.",
+    "ms": "Makanan dan minuman, telekomunikasi, tempat letak kereta, logistik, pembinaan, kesihatan swasta, pendidikan swasta, sewa dan pajakan."
+   }
+  },
+  {
+   "id": "c12",
+   "t": "service",
+   "q": {
+    "en": "Service tax threshold for restaurants?",
+    "ms": "Ambang cukai perkhidmatan bagi restoran?"
+   },
+   "a": {
+    "en": "RM1,500,000 in 12 months.",
+    "ms": "RM1,500,000 dalam 12 bulan."
+   }
+  },
+  {
+   "id": "c13",
+   "t": "reg",
+   "q": {
+    "en": "Sales tax registration: who and when?",
+    "ms": "Pendaftaran cukai jualan: siapa dan bila?"
+   },
+   "a": {
+    "en": "A manufacturer of taxable goods with sales above RM500,000 in 12 months.",
+    "ms": "Pengilang barang bercukai dengan jualan melebihi RM500,000 dalam 12 bulan."
+   }
+  },
+  {
+   "id": "c14",
+   "t": "reg",
+   "q": {
+    "en": "Threshold reached on 18/1/2024: apply by, and registered from?",
+    "ms": "Ambang dicapai 18/1/2024: mohon sebelum, dan berdaftar mulai?"
+   },
+   "a": {
+    "en": "Apply by 29/2/2024; registered from 1/3/2024.",
+    "ms": "Mohon selewatnya 29/2/2024; berdaftar mulai 1/3/2024."
+   }
+  },
+  {
+   "id": "c15",
+   "t": "reg",
+   "q": {
+    "en": "When is SST-02 due?",
+    "ms": "Bila SST-02 perlu dihantar?"
+   },
+   "a": {
+    "en": "By the last day of the month after the two-month taxable period, even if no tax is due.",
+    "ms": "Selewatnya hari terakhir bulan selepas tempoh bercukai dua bulan, walaupun tiada cukai."
+   }
+  },
+  {
+   "id": "c16",
+   "t": "excise",
+   "q": {
+    "en": "Who pays excise duty, and under which Act?",
+    "ms": "Siapa bayar duti eksais, dan di bawah Akta apa?"
+   },
+   "a": {
+    "en": "The manufacturer or importer; Excise Act 1976.",
+    "ms": "Pengilang atau pengimport; Akta Eksais 1976."
+   }
+  },
+  {
+   "id": "c17",
+   "t": "excise",
+   "q": {
+    "en": "Name the seven categories of excise goods.",
+    "ms": "Namakan tujuh kategori barang eksais."
+   },
+   "a": {
+    "en": "Motor vehicles, alcohol, cigarettes and tobacco, mahjong tiles, playing cards, sugar-sweetened beverages, premix.",
+    "ms": "Kenderaan bermotor, alkohol, rokok dan tembakau, jubin mahjung, daun terup, minuman bergula, pracampuran."
+   }
+  },
+  {
+   "id": "c18",
+   "t": "excise",
+   "q": {
+    "en": "Sugar tax rates over time?",
+    "ms": "Kadar cukai gula mengikut masa?"
+   },
+   "a": {
+    "en": "40 sen (2019), 50 sen (1.1.2024), 90 sen a litre (1.1.2025).",
+    "ms": "40 sen (2019), 50 sen (1.1.2024), 90 sen seliter (1.1.2025)."
+   }
+  },
+  {
+   "id": "c19",
+   "t": "tourism",
+   "q": {
+    "en": "Tourism tax: rate and who is exempt?",
+    "ms": "Cukai pelancongan: kadar dan siapa dikecualikan?"
+   },
+   "a": {
+    "en": "RM10 per room per night; citizens and permanent residents are exempt.",
+    "ms": "RM10 sebilik semalam; warganegara dan pemastautin tetap dikecualikan."
+   }
+  },
+  {
+   "id": "c20",
+   "t": "tourism",
+   "q": {
+    "en": "Who remits tourism tax for an Agoda booking?",
+    "ms": "Siapa membayar cukai pelancongan bagi tempahan Agoda?"
+   },
+   "a": {
+    "en": "The platform (DPSP), whoever receives the payment. The hotel does so for offline bookings.",
+    "ms": "Platform (DPSP), tidak kira siapa menerima bayaran. Hotel berbuat demikian bagi tempahan luar talian."
+   }
+  },
+  {
+   "id": "c21",
+   "t": "hvgt",
+   "q": {
+    "en": "Status of the high value goods tax?",
+    "ms": "Status cukai barang bernilai tinggi?"
+   },
+   "a": {
+    "en": "Proposed for 1 May 2024, never implemented, cancelled in July 2025.",
+    "ms": "Dicadangkan mulai 1 Mei 2024, tidak pernah dilaksanakan, dibatalkan Julai 2025."
+   }
+  },
+  {
+   "id": "c22",
+   "t": "gst",
+   "q": {
+    "en": "GST: when is there a payment, and when a refund?",
+    "ms": "GST: bila bayar, dan bila dapat balik?"
+   },
+   "a": {
+    "en": "Output > input: pay the difference. Input > output: refund.",
+    "ms": "Output > input: bayar beza. Input > output: bayaran balik."
+   }
+  },
+  {
+   "id": "c23",
+   "t": "gst",
+   "q": {
+    "en": "Zero-rated or exempt: what is the difference?",
+    "ms": "Berkadar sifar atau dikecualikan: apa bezanya?"
+   },
+   "a": {
+    "en": "Neither charges the consumer GST, but only a zero-rated supplier can claim input tax.",
+    "ms": "Kedua-duanya tidak mengenakan GST kepada pengguna, tetapi hanya pembekal berkadar sifar boleh menuntut cukai input."
+   }
+  },
+  {
+   "id": "c24",
+   "t": "gst",
+   "q": {
+    "en": "When did GST end?",
+    "ms": "Bila GST tamat?"
+   },
+   "a": {
+    "en": "0% from 1 June 2018; replaced by SST on 1 September 2018.",
+    "ms": "0% mulai 1 Jun 2018; diganti SST pada 1 September 2018."
+   }
+  },
+  {
+   "id": "c25",
+   "t": "carbon",
+   "q": {
+    "en": "Two types of carbon pricing?",
+    "ms": "Dua jenis harga karbon?"
+   },
+   "a": {
+    "en": "Emissions trading system (cap and trade) and carbon tax.",
+    "ms": "Sistem perdagangan pelepasan (cap and trade) dan cukai karbon."
+   }
+  },
+  {
+   "id": "c26",
+   "t": "carbon",
+   "q": {
+    "en": "Which industries was Malaysia’s first carbon tax to cover, and its status?",
+    "ms": "Industri mana dirancang untuk cukai karbon pertama, dan statusnya?"
+   },
+   "a": {
+    "en": "Iron, steel and energy; planned for 2026, on hold since April 2026.",
+    "ms": "Besi, keluli dan tenaga; dirancang 2026, ditangguhkan sejak April 2026."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "t": "intro",
+   "q": {
+    "en": "Indirect tax in Malaysia is administered by:",
+    "ms": "Cukai tidak langsung di Malaysia ditadbir oleh:"
+   },
+   "o": [
+    "Inland Revenue Board",
+    "Royal Malaysian Customs Department",
+    "Bank Negara Malaysia",
+    "Securities Commission"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Slide 2.",
+    "ms": "Slaid 2."
+   }
+  },
+  {
+   "id": "q2",
+   "t": "intro",
+   "q": {
+    "en": "Who bears the burden of an indirect tax?",
+    "ms": "Siapa menanggung cukai tidak langsung?"
+   },
+   "o": [
+    "The manufacturer",
+    "The retailer",
+    "The final consumer",
+    "RMCD"
+   ],
+   "a": 2,
+   "e": {
+    "en": "The business only collects and remits it (slides 2 and 6).",
+    "ms": "Perniagaan hanya memungut dan membayarnya (slaid 2 dan 6)."
+   }
+  },
+  {
+   "id": "q3",
+   "t": "intro",
+   "q": {
+    "en": "Which of these is NOT an indirect tax?",
+    "ms": "Yang mana BUKAN cukai tidak langsung?"
+   },
+   "o": [
+    "Excise duty",
+    "Service tax",
+    "Real property gains tax",
+    "Tourism tax"
+   ],
+   "a": 2,
+   "e": {
+    "en": "RPGT is a direct tax collected by LHDN.",
+    "ms": "RPGT ialah cukai langsung yang dipungut LHDN."
+   }
+  },
+  {
+   "id": "q4",
+   "t": "customs",
+   "q": {
+    "en": "“RM5 for every unit imported” is a duty on which basis?",
+    "ms": "“RM5 bagi setiap unit diimport” ialah duti atas asas apa?"
+   },
+   "o": [
+    "Ad valorem",
+    "Specific",
+    "Progressive",
+    "Zero-rated"
+   ],
+   "a": 1,
+   "e": {
+    "en": "A fixed sum per unit is specific (slide 4).",
+    "ms": "Jumlah tetap seunit ialah spesifik (slaid 4)."
+   }
+  },
+  {
+   "id": "q5",
+   "t": "customs",
+   "q": {
+    "en": "The main purpose of export duty on crude palm oil is to:",
+    "ms": "Tujuan utama duti eksport minyak sawit mentah ialah:"
+   },
+   "o": [
+    "Reduce sugar consumption",
+    "Encourage local refining",
+    "Protect foreign buyers",
+    "Fund tourism"
+   ],
+   "a": 1,
+   "e": {
+    "en": "It discourages the export of raw oil (slide 5).",
+    "ms": "Ia mengurangkan eksport minyak mentah (slaid 5)."
+   }
+  },
+  {
+   "id": "q6",
+   "t": "customs",
+   "q": {
+    "en": "Import duty is governed by:",
+    "ms": "Duti import dikawal oleh:"
+   },
+   "o": [
+    "Excise Act 1976",
+    "Customs Act 1967",
+    "Sales Tax Act 2018",
+    "Income Tax Act 1967"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Slide 4.",
+    "ms": "Slaid 4."
+   }
+  },
+  {
+   "id": "q7",
+   "t": "sales",
+   "q": {
+    "en": "A RM450 pair of shoes is bought online and sent from Korea. Sales tax is:",
+    "ms": "Kasut RM450 dibeli dalam talian dan dihantar dari Korea. Cukai jualan ialah:"
+   },
+   "o": [
+    "Nil",
+    "RM22.50",
+    "RM36",
+    "RM45"
+   ],
+   "a": 3,
+   "e": {
+    "en": "LVG not above RM500: 450 × 10% = RM45 (slide 7).",
+    "ms": "LVG tidak melebihi RM500: 450 × 10% = RM45 (slaid 7)."
+   }
+  },
+  {
+   "id": "q8",
+   "t": "sales",
+   "q": {
+    "en": "SST is best described as:",
+    "ms": "SST paling tepat digambarkan sebagai:"
+   },
+   "o": [
+    "Multi-stage with input tax credit",
+    "Single-stage with no input tax credit",
+    "A tax on company profit",
+    "A tax on exports only"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Multi-stage with credit describes GST (slides 8 and 17).",
+    "ms": "Pelbagai peringkat dengan kredit ialah GST (slaid 8 dan 17)."
+   }
+  },
+  {
+   "id": "q9",
+   "t": "sales",
+   "q": {
+    "en": "The standard rate of sales tax is:",
+    "ms": "Kadar standard cukai jualan ialah:"
+   },
+   "o": [
+    "5%",
+    "6%",
+    "8%",
+    "10%"
+   ],
+   "a": 3,
+   "e": {
+    "en": "Slide 9.",
+    "ms": "Slaid 9."
+   }
+  },
+  {
+   "id": "q10",
+   "t": "service",
+   "q": {
+    "en": "A law firm bills RM20,000 in 2026. Service tax is:",
+    "ms": "Firma guaman mengebil RM20,000 pada 2026. Cukai perkhidmatan ialah:"
+   },
+   "o": [
+    "RM1,000",
+    "RM1,200",
+    "RM1,600",
+    "RM2,000"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Not on the 6% list: 20,000 × 8% = RM1,600.",
+    "ms": "Tiada dalam senarai 6%: 20,000 × 8% = RM1,600."
+   }
+  },
+  {
+   "id": "q11",
+   "t": "service",
+   "q": {
+    "en": "Which service is taxed at 6%?",
+    "ms": "Perkhidmatan mana dicukai pada 6%?"
+   },
+   "o": [
+    "Accounting",
+    "Hotel accommodation",
+    "Parking",
+    "Legal"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Parking stayed at 6% (slide 9).",
+    "ms": "Tempat letak kereta kekal 6% (slaid 9)."
+   }
+  },
+  {
+   "id": "q12",
+   "t": "service",
+   "q": {
+    "en": "Service tax on commercial rental in March 2026 is:",
+    "ms": "Cukai perkhidmatan atas sewa komersial pada Mac 2026 ialah:"
+   },
+   "o": [
+    "5%",
+    "6%",
+    "8%",
+    "10%"
+   ],
+   "a": 1,
+   "e": {
+    "en": "8% from 1.7.2025, reduced to 6% from 1.1.2026.",
+    "ms": "8% mulai 1.7.2025, diturunkan kepada 6% mulai 1.1.2026."
+   }
+  },
+  {
+   "id": "q13",
+   "t": "reg",
+   "q": {
+    "en": "A manufacturer passes RM500,000 on 5 March 2026. The last date to apply for registration is:",
+    "ms": "Pengilang melepasi RM500,000 pada 5 Mac 2026. Tarikh akhir memohon pendaftaran ialah:"
+   },
+   "o": [
+    "31 March 2026",
+    "30 April 2026",
+    "1 May 2026",
+    "31 May 2026"
+   ],
+   "a": 1,
+   "e": {
+    "en": "The last day of the following month (slide 11).",
+    "ms": "Hari terakhir bulan berikutnya (slaid 11)."
+   }
+  },
+  {
+   "id": "q14",
+   "t": "reg",
+   "q": {
+    "en": "Continuing: the effective date of registration is:",
+    "ms": "Sambungan: tarikh kuat kuasa pendaftaran ialah:"
+   },
+   "o": [
+    "5 March 2026",
+    "1 April 2026",
+    "30 April 2026",
+    "1 May 2026"
+   ],
+   "a": 3,
+   "e": {
+    "en": "The first day of the month after the application month.",
+    "ms": "Hari pertama bulan selepas bulan permohonan."
+   }
+  },
+  {
+   "id": "q15",
+   "t": "reg",
+   "q": {
+    "en": "A taxable period is 1 May to 30 June 2026. SST-02 is due by:",
+    "ms": "Tempoh bercukai 1 Mei hingga 30 Jun 2026. SST-02 perlu dihantar selewatnya:"
+   },
+   "o": [
+    "30 June 2026",
+    "15 July 2026",
+    "31 July 2026",
+    "31 August 2026"
+   ],
+   "a": 2,
+   "e": {
+    "en": "The last day of the month after the period ends.",
+    "ms": "Hari terakhir bulan selepas tempoh tamat."
+   }
+  },
+  {
+   "id": "q16",
+   "t": "reg",
+   "q": {
+    "en": "A registered business has no tax due for the period. It must:",
+    "ms": "Perniagaan berdaftar tiada cukai bagi tempoh itu. Ia mesti:"
+   },
+   "o": [
+    "Do nothing",
+    "Submit SST-02 anyway",
+    "Cancel its registration",
+    "Pay a minimum tax"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Slide 11.",
+    "ms": "Slaid 11."
+   }
+  },
+  {
+   "id": "q17",
+   "t": "excise",
+   "q": {
+    "en": "Which goods are subject to excise duty?",
+    "ms": "Barang mana dikenakan duti eksais?"
+   },
+   "o": [
+    "Rice",
+    "Playing cards",
+    "Books",
+    "School uniforms"
+   ],
+   "a": 1,
+   "e": {
+    "en": "One of the seven categories (slide 13).",
+    "ms": "Satu daripada tujuh kategori (slaid 13)."
+   }
+  },
+  {
+   "id": "q18",
+   "t": "excise",
+   "q": {
+    "en": "Excise duty on 2,000 litres of sweetened drinks in 2026 is:",
+    "ms": "Duti eksais atas 2,000 liter minuman bergula pada 2026 ialah:"
+   },
+   "o": [
+    "RM800",
+    "RM1,000",
+    "RM1,800",
+    "RM2,000"
+   ],
+   "a": 2,
+   "e": {
+    "en": "2,000 × RM0.90. The slide’s 50 sen applied in 2024 only.",
+    "ms": "2,000 × RM0.90. Kadar 50 sen dalam slaid terpakai pada 2024 sahaja."
+   }
+  },
+  {
+   "id": "q19",
+   "t": "excise",
+   "q": {
+    "en": "Excise duty is paid by the:",
+    "ms": "Duti eksais dibayar oleh:"
+   },
+   "o": [
+    "Consumer to RMCD",
+    "Manufacturer or importer",
+    "Hotel operator",
+    "Employee"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Slide 12.",
+    "ms": "Slaid 12."
+   }
+  },
+  {
+   "id": "q20",
+   "t": "tourism",
+   "q": {
+    "en": "Four Australian tourists share 2 rooms for 3 nights. Tourism tax is:",
+    "ms": "Empat pelancong Australia berkongsi 2 bilik selama 3 malam. Cukai pelancongan ialah:"
+   },
+   "o": [
+    "RM30",
+    "RM60",
+    "RM80",
+    "RM120"
+   ],
+   "a": 1,
+   "e": {
+    "en": "2 rooms × 3 nights × RM10. The number of guests does not matter.",
+    "ms": "2 bilik × 3 malam × RM10. Bilangan tetamu tidak penting."
+   }
+  },
+  {
+   "id": "q21",
+   "t": "tourism",
+   "q": {
+    "en": "A tourist books on Booking.com and pays the hotel directly. Who remits tourism tax?",
+    "ms": "Pelancong menempah di Booking.com dan membayar terus kepada hotel. Siapa membayar cukai pelancongan kepada JKDM?"
+   },
+   "o": [
+    "The hotel",
+    "Booking.com",
+    "The tourist",
+    "The travel agent"
+   ],
+   "a": 1,
+   "e": {
+    "en": "The DPSP does so for online bookings, whoever receives the payment (slide 15).",
+    "ms": "DPSP bagi tempahan dalam talian, tidak kira siapa menerima bayaran (slaid 15)."
+   }
+  },
+  {
+   "id": "q22",
+   "t": "hvgt",
+   "q": {
+    "en": "The current status of the high value goods tax is:",
+    "ms": "Status semasa cukai barang bernilai tinggi ialah:"
+   },
+   "o": [
+    "In force since 1 May 2024",
+    "In force at 10%",
+    "Cancelled; covered by sales tax",
+    "Replaced by GST"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Cancelled in July 2025.",
+    "ms": "Dibatalkan Julai 2025."
+   }
+  },
+  {
+   "id": "q23",
+   "t": "gst",
+   "q": {
+    "en": "Output tax RM8,000; input tax RM9,500. The business:",
+    "ms": "Cukai output RM8,000; cukai input RM9,500. Perniagaan:"
+   },
+   "o": [
+    "Pays RM1,500",
+    "Receives a refund of RM1,500",
+    "Pays RM17,500",
+    "Has nothing to do"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Input exceeds output: 9,500 − 8,000 (slide 17).",
+    "ms": "Input melebihi output: 9,500 − 8,000 (slaid 17)."
+   }
+  },
+  {
+   "id": "q24",
+   "t": "gst",
+   "q": {
+    "en": "A private hospital’s medical services were an exempt supply. It:",
+    "ms": "Perkhidmatan perubatan hospital swasta ialah bekalan dikecualikan. Ia:"
+   },
+   "o": [
+    "Charged 6% and claimed input tax",
+    "Charged 0% and claimed input tax",
+    "Charged no GST and could not claim input tax",
+    "Charged 6% and could not claim"
+   ],
+   "a": 2,
+   "e": {
+    "en": "Slide 20.",
+    "ms": "Slaid 20."
+   }
+  },
+  {
+   "id": "q25",
+   "t": "carbon",
+   "q": {
+    "en": "Under an ETS, a company with low emissions can:",
+    "ms": "Di bawah ETS, syarikat berpelepasan rendah boleh:"
+   },
+   "o": [
+    "Sell its spare allowances",
+    "Claim input tax",
+    "Skip SST-02",
+    "Raise the cap"
+   ],
+   "a": 0,
+   "e": {
+    "en": "Cap and trade (slide 23).",
+    "ms": "Cap and trade (slaid 23)."
+   }
+  },
+  {
+   "id": "q26",
+   "t": "carbon",
+   "q": {
+    "en": "Malaysia’s carbon tax was planned first for:",
+    "ms": "Cukai karbon Malaysia mula-mula dirancang untuk:"
+   },
+   "o": [
+    "Tourism and hotels",
+    "Iron, steel and energy",
+    "Agriculture and fishing",
+    "Banking"
+   ],
+   "a": 1,
+   "e": {
+    "en": "Slide 24. It is on hold since April 2026.",
+    "ms": "Slaid 24. Ia ditangguhkan sejak April 2026."
+   }
+  }
+ ],
+ "essay": [
+  {
+   "id": "e1",
+   "t": "intro",
+   "marks": 8,
+   "q": {
+    "en": "Define indirect tax and explain, with examples, how it differs from direct tax.",
+    "ms": "Takrifkan cukai tidak langsung dan terangkan, dengan contoh, bezanya daripada cukai langsung."
+   },
+   "pts": {
+    "en": [
+     "Definition: borne by the consumer, paid through the business (2)",
+     "Burden: consumer against income earner (2)",
+     "Administered by RMCD against LHDN (2)",
+     "One example of each: SST; income tax or RPGT (2)"
+    ],
+    "ms": [
+     "Takrif: ditanggung pengguna, dibayar melalui perniagaan (2)",
+     "Beban: pengguna berbanding penerima pendapatan (2)",
+     "Ditadbir JKDM berbanding LHDN (2)",
+     "Satu contoh setiap satu: SST; cukai pendapatan atau RPGT (2)"
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "t": "customs",
+   "marks": 8,
+   "q": {
+    "en": "Explain the two bases of import duty and the purposes of import duty and export duty.",
+    "ms": "Terangkan dua asas duti import serta tujuan duti import dan duti eksport."
+   },
+   "pts": {
+    "en": [
+     "Ad valorem: percentage of value (1)",
+     "Specific: fixed sum per unit (1)",
+     "Import duty: protect industries, regulate inflow, raise revenue (3)",
+     "Export duty: discourage raw exports (palm oil, rubber, timber) (2)",
+     "It develops local refining; crude palm oil 3% to 10% (1)"
+    ],
+    "ms": [
+     "Ad valorem: peratusan nilai (1)",
+     "Spesifik: jumlah tetap seunit (1)",
+     "Duti import: lindungi industri, kawal kemasukan, jana hasil (3)",
+     "Duti eksport: kurangkan eksport mentah (sawit, getah, kayu) (2)",
+     "Ia membangunkan penapisan tempatan; minyak sawit mentah 3% hingga 10% (1)"
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "t": "reg",
+   "marks": 10,
+   "q": {
+    "en": "Explain who must register for sales tax and service tax, and describe the registration and return timeline with an example.",
+    "ms": "Terangkan siapa wajib mendaftar cukai jualan dan cukai perkhidmatan, dan huraikan garis masa pendaftaran dan penyata dengan contoh."
+   },
+   "pts": {
+    "en": [
+     "Sales tax: manufacturer of taxable goods, above RM500,000 in 12 months (2)",
+     "Service tax: provider of taxable services; usually RM500,000, F&B RM1,500,000 (2)",
+     "Apply by the end of the following month; effective the first day of the next (2)",
+     "Two-month taxable period; SST-02 by the end of the month after (2)",
+     "Nil return is still required (1)",
+     "Correct dated example, e.g. 18/1/2024 to 31/5/2024 (1)"
+    ],
+    "ms": [
+     "Cukai jualan: pengilang barang bercukai, melebihi RM500,000 dalam 12 bulan (2)",
+     "Cukai perkhidmatan: pemberi perkhidmatan bercukai; biasanya RM500,000, makanan dan minuman RM1,500,000 (2)",
+     "Mohon sebelum hujung bulan berikutnya; kuat kuasa hari pertama bulan selepas itu (2)",
+     "Tempoh bercukai dua bulan; SST-02 sebelum hujung bulan selepas itu (2)",
+     "Penyata kosong tetap wajib (1)",
+     "Contoh bertarikh yang betul, cth. 18/1/2024 hingga 31/5/2024 (1)"
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "t": "gst",
+   "marks": 10,
+   "q": {
+    "en": "Compare GST with SST, and distinguish standard-rated, zero-rated and exempt supplies.",
+    "ms": "Banding GST dengan SST, dan bezakan bekalan berkadar standard, berkadar sifar dan dikecualikan."
+   },
+   "pts": {
+    "en": [
+     "GST multi-stage; SST single-stage (2)",
+     "GST has input tax credit; SST does not (2)",
+     "Standard-rated: 6% charged, input tax claimed (2)",
+     "Zero-rated: 0% charged, input tax claimed (2)",
+     "Exempt: no GST, input tax not claimed; private hospital (2)"
+    ],
+    "ms": [
+     "GST pelbagai peringkat; SST satu peringkat (2)",
+     "GST ada kredit cukai input; SST tiada (2)",
+     "Berkadar standard: 6% dikenakan, cukai input dituntut (2)",
+     "Berkadar sifar: 0% dikenakan, cukai input dituntut (2)",
+     "Dikecualikan: tiada GST, cukai input tidak boleh dituntut; hospital swasta (2)"
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "t": "excise",
+   "marks": 8,
+   "q": {
+    "en": "Describe excise duty and discuss the reasons for taxing sugar-sweetened beverages.",
+    "ms": "Huraikan duti eksais dan bincangkan sebab minuman bergula dicukai."
+   },
+   "pts": {
+    "en": [
+     "Excise Act 1976; paid by manufacturer or importer (2)",
+     "On selected goods: four examples from the seven categories (2)",
+     "Sugar tax: 40 sen in 2019, 50 sen in 2024, 90 sen a litre in 2025 (2)",
+     "Reasons: reduce sugar intake, push manufacturers to reformulate, raise revenue (2)"
+    ],
+    "ms": [
+     "Akta Eksais 1976; dibayar pengilang atau pengimport (2)",
+     "Atas barang terpilih: empat contoh daripada tujuh kategori (2)",
+     "Cukai gula: 40 sen pada 2019, 50 sen pada 2024, 90 sen seliter pada 2025 (2)",
+     "Sebab: kurangkan gula, dorong pengilang ubah resipi, jana hasil (2)"
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "t": "carbon",
+   "marks": 10,
+   "q": {
+    "en": "Explain the objectives of carbon pricing and distinguish an emissions trading system from a carbon tax. State the position in Malaysia.",
+    "ms": "Terangkan objektif harga karbon dan bezakan sistem perdagangan pelepasan daripada cukai karbon. Nyatakan kedudukan di Malaysia."
+   },
+   "pts": {
+    "en": [
+     "Health and environment: fewer deaths from air pollution (1)",
+     "Revenue to offset higher fuel prices (1)",
+     "Fund the UN Sustainable Development Goals (1)",
+     "ETS: cap on total emissions, tradable allowances (2)",
+     "Carbon tax: a rate on emissions or on the carbon content of fuel (2)",
+     "ETS fixes quantity; tax fixes price (1)",
+     "Malaysia: iron, steel and energy, planned for 2026, on hold since April 2026 (2)"
+    ],
+    "ms": [
+     "Kesihatan dan alam sekitar: kurang kematian akibat pencemaran (1)",
+     "Hasil untuk mengimbangi harga bahan api (1)",
+     "Biayai Matlamat Pembangunan Mampan PBB (1)",
+     "ETS: had jumlah pelepasan, elaun boleh diniagakan (2)",
+     "Cukai karbon: kadar atas pelepasan atau kandungan karbon bahan api (2)",
+     "ETS menetapkan kuantiti; cukai menetapkan harga (1)",
+     "Malaysia: besi, keluli dan tenaga, dirancang 2026, ditangguhkan sejak April 2026 (2)"
+    ]
+   }
+  }
+ ],
+ "glossary": [
+  [
+   "Indirect tax",
+   "Cukai tidak langsung"
+  ],
+  [
+   "Royal Malaysian Customs Department (RMCD)",
+   "Jabatan Kastam Diraja Malaysia (JKDM)"
+  ],
+  [
+   "Import duty",
+   "Duti import"
+  ],
+  [
+   "Export duty",
+   "Duti eksport"
+  ],
+  [
+   "Ad valorem",
+   "Mengikut nilai"
+  ],
+  [
+   "Sales tax",
+   "Cukai jualan"
+  ],
+  [
+   "Service tax",
+   "Cukai perkhidmatan"
+  ],
+  [
+   "Low-value goods (LVG)",
+   "Barang bernilai rendah"
+  ],
+  [
+   "Threshold",
+   "Ambang"
+  ],
+  [
+   "Taxable period",
+   "Tempoh bercukai"
+  ],
+  [
+   "Excise duty",
+   "Duti eksais"
+  ],
+  [
+   "Sugar-sweetened beverage",
+   "Minuman bergula"
+  ],
+  [
+   "Tourism tax",
+   "Cukai pelancongan"
+  ],
+  [
+   "Output tax",
+   "Cukai output"
+  ],
+  [
+   "Input tax",
+   "Cukai input"
+  ],
+  [
+   "Zero-rated supply",
+   "Bekalan berkadar sifar"
+  ],
+  [
+   "Exempt supply",
+   "Bekalan dikecualikan"
+  ],
+  [
+   "Carbon tax",
+   "Cukai karbon"
+  ],
+  [
+   "Emissions trading system (ETS)",
+   "Sistem perdagangan pelepasan"
+  ]
+ ],
+ "flows": [
+  {
+   "id": "sst",
+   "icon": "📝",
+   "title": {
+    "en": "Must the business register for SST?",
+    "ms": "Perlukah perniagaan mendaftar SST?"
+   },
+   "sub": {
+    "en": "Sales tax or service tax, and when",
+    "ms": "Cukai jualan atau perkhidmatan, dan bila"
+   },
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "q": {
+      "en": "Does it manufacture taxable goods?",
+      "ms": "Adakah ia mengilang barang bercukai?"
+     },
+     "y": "n2",
+     "n": "n3"
+    },
+    "n2": {
+     "q": {
+      "en": "Sales above RM500,000 in 12 months?",
+      "ms": "Jualan melebihi RM500,000 dalam 12 bulan?"
+     },
+     "y": "r1",
+     "n": "r3"
+    },
+    "n3": {
+     "q": {
+      "en": "Does it provide a service on the taxable list?",
+      "ms": "Adakah ia memberi perkhidmatan dalam senarai bercukai?"
+     },
+     "y": "n4",
+     "n": "r4"
+    },
+    "n4": {
+     "q": {
+      "en": "Is its value above the threshold for that service?",
+      "ms": "Adakah nilainya melebihi ambang perkhidmatan itu?"
+     },
+     "y": "r2",
+     "n": "r3"
+    }
+   },
+   "results": {
+    "r1": {
+     "c": "warn",
+     "t": {
+      "en": "Register for sales tax",
+      "ms": "Daftar cukai jualan"
+     },
+     "d": {
+      "en": "Apply by the last day of the following month.",
+      "ms": "Mohon selewatnya hari terakhir bulan berikutnya."
+     }
+    },
+    "r2": {
+     "c": "warn",
+     "t": {
+      "en": "Register for service tax",
+      "ms": "Daftar cukai perkhidmatan"
+     },
+     "d": {
+      "en": "Apply by the last day of the following month. Charge 6% or 8%.",
+      "ms": "Mohon selewatnya hari terakhir bulan berikutnya. Kenakan 6% atau 8%."
+     }
+    },
+    "r3": {
+     "c": "good",
+     "t": {
+      "en": "Not required yet",
+      "ms": "Belum wajib"
+     },
+     "d": {
+      "en": "Keep checking the last 12 months.",
+      "ms": "Terus semak 12 bulan yang lepas."
+     }
+    },
+    "r4": {
+     "c": "good",
+     "t": {
+      "en": "No SST registration",
+      "ms": "Tiada pendaftaran SST"
+     },
+     "d": {
+      "en": "Traders who only resell goods do not register for sales tax.",
+      "ms": "Peniaga yang hanya menjual semula barang tidak mendaftar cukai jualan."
+     }
+    }
+   }
+  }
+ ]
+}

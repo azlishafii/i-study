@@ -508,7 +508,7 @@ function renderBlock(b) {
     }
     case 'je': return`<div class="je"><div class="jt">${esc(b.title)}</div>${b.lines.map(l => `<div class="jl ${l[0] === 'Cr' ? 'cr' : ''}"><span>${l[0]}</span><span>${esc(l[1])}</span><span>${l[2]}</span></div>`).join('')}</div>`;
     case 'table': {
-      const cell = (c) => { const [a, ...f] = c.split('\n'); return hl(esc(a)) + (f.length ? `<small class="fx">${esc(f.join(' '))}</small>` : ''); }; // "436,500\n(485,000 − 48,500)": the calculation goes under the amount
+      const cell = (c) => { const [a, ...f] = c.split('\n'); return md(esc(a)) + (f.length ? `<small class="fx">${esc(f.join(' '))}</small>` : ''); }; // "436,500\n(485,000 − 48,500)": the calculation goes under the amount
       const mkT = (L) => `${b.title ? `<div class="tt">${esc(b.title[L])}</div>` : ''}<div class="tw"><table><thead><tr>${b.head[L].map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r[L].map((c, i) => `<${i ? 'td' : 'th'}>${cell(c)}</${i ? 'td' : 'th'}>`).join('')}</tr>`).join('')}</tbody></table></div>`;
       const sameT = same(b.head.en, b.head.ms) && (!b.title || b.title.en === b.title.ms) && same(b.rows.map(r => r.en), b.rows.map(r => r.ms));
       return S.lang === 'en' || (S.lang === 'dual' && sameT) ? mkT('en') : S.lang === 'ms' ? mkT('ms') : `<div class="en">${mkT('en')}</div><div class="ms">${mkT('ms')}</div>`;
