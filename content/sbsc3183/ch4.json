@@ -294,10 +294,12 @@
      "head": {
       "en": [
        "Acquisition price",
+       "RM",
        "RM"
       ],
       "ms": [
        "Harga pemerolehan",
+       "RM",
        "RM"
       ]
      },
@@ -305,40 +307,144 @@
       {
        "en": [
         "Consideration paid",
-        "XX"
+        "XX",
+        ""
        ],
        "ms": [
         "Balasan dibayar",
+        "XX",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Plus: incidental costs:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Interest (only before 1 January 2010)",
+        "X",
+        ""
+       ],
+       "ms": [
+        "• Faedah (hanya sebelum 1 Januari 2010)",
+        "X",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Stamp duty",
+        "X",
+        ""
+       ],
+       "ms": [
+        "• Duti setem",
+        "X",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Legal fees and professional fees",
+        "X",
+        ""
+       ],
+       "ms": [
+        "• Yuran guaman dan yuran profesional",
+        "X",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Advertisement",
+        "X",
+        ""
+       ],
+       "ms": [
+        "• Iklan",
+        "X",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Commission",
+        "X",
+        "XX"
+       ],
+       "ms": [
+        "• Komisen",
+        "X",
         "XX"
        ]
       },
       {
        "en": [
-        "Add incidental costs: stamp duty, legal and professional fees, advertisement (to find a seller), commission",
-        "X"
+        "Less: recoveries:",
+        "",
+        ""
        ],
        "ms": [
-        "Tambah kos sampingan: duti setem, yuran guaman dan profesional, iklan (mencari penjual), komisen",
-        "X"
+        "Tolak: perolehan semula:",
+        "",
+        ""
        ]
       },
       {
        "en": [
-        "Less recoveries: insurance compensation, compensation for damage, deposit forfeited",
-        "(X)"
+        "• Insurance compensation",
+        "(X)",
+        ""
        ],
        "ms": [
-        "Tolak perolehan semula: pampasan insurans, pampasan kerosakan, deposit dilucut hak",
-        "(X)"
+        "• Pampasan insurans",
+        "(X)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Compensation for damage",
+        "(X)",
+        ""
+       ],
+       "ms": [
+        "• Pampasan kerosakan",
+        "(X)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Deposit forfeited",
+        "(X)",
+        "(XX)"
+       ],
+       "ms": [
+        "• Deposit dilucut hak",
+        "(X)",
+        "(XX)"
        ]
       },
       {
        "en": [
         "Acquisition price",
+        "",
         "XX"
        ],
        "ms": [
         "Harga pemerolehan",
+        "",
         "XX"
        ]
       }
@@ -404,31 +510,71 @@
       },
       {
        "en": [
-        "Less permitted expenses: enhancement cost",
+        "Less: permitted expenses:",
+        ""
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Enhancement cost",
         "(X)"
        ],
        "ms": [
-        "Tolak perbelanjaan dibenarkan: kos penambahbaikan",
+        "• Kos penambahbaikan",
         "(X)"
        ]
       },
       {
        "en": [
-        "Less permitted expenses: legal fees in defending title",
+        "• Legal fees in defending title",
         "(X)"
        ],
        "ms": [
-        "Tolak perbelanjaan dibenarkan: yuran guaman mempertahankan hak milik",
+        "• Yuran guaman mempertahankan hak milik",
         "(X)"
        ]
       },
       {
        "en": [
-        "Less incidental costs: commission, legal fees, advertisement",
+        "Less: incidental costs:",
+        ""
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Commission",
         "(X)"
        ],
        "ms": [
-        "Tolak kos sampingan: komisen, yuran guaman, iklan",
+        "• Komisen",
+        "(X)"
+       ]
+      },
+      {
+       "en": [
+        "• Legal fees",
+        "(X)"
+       ],
+       "ms": [
+        "• Yuran guaman",
+        "(X)"
+       ]
+      },
+      {
+       "en": [
+        "• Advertisement",
+        "(X)"
+       ],
+       "ms": [
+        "• Iklan",
         "(X)"
        ]
       },
@@ -1445,131 +1591,277 @@
      "tables": [
       {
        "k": "table",
-       "head": {
-        "en": [
-         "Item",
-         "RM"
-        ],
-        "ms": [
-         "Item",
-         "RM"
-        ]
-       },
-       "rows": [
-        {
-         "en": [
-          "Consideration paid / deemed (date)",
-          "XX"
-         ],
-         "ms": [
-          "Balasan dibayar / disifatkan (tarikh)",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Add: stamp duty",
-          "XX"
-         ],
-         "ms": [
-          "Tambah: duti setem",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Add: legal fees",
-          "XX"
-         ],
-         "ms": [
-          "Tambah: yuran guaman",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Less: deposit forfeited",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: deposit dilucut hak",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Acquisition price (AP)",
-          "XX"
-         ],
-         "ms": [
-          "Harga pemerolehan (AP)",
-          "XX"
-         ]
-        }
-       ],
        "title": {
         "en": "Step 1: acquisition price",
         "ms": "Langkah 1: harga pemerolehan"
-       }
-      },
-      {
-       "k": "table",
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: advertising",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: iklan",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Less: agent fee",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: yuran ejen",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -1626,11 +1918,11 @@
         },
         {
          "en": [
-          "Chargeable gain after exemption",
+          "Chargeable gain subject to tax",
           "XX"
          ],
          "ms": [
-          "Keuntungan bercukai selepas pengecualian",
+          "Keuntungan tertakluk kepada cukai",
           "XX"
          ]
         },
@@ -1662,10 +1954,12 @@
      "head": {
       "en": [
        "Item",
+       "RM",
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
+       "RM",
        "RM"
       ]
      },
@@ -1673,50 +1967,84 @@
       {
        "en": [
         "Consideration paid / deemed (1/3/2023)",
-        "100,000"
+        "100,000",
+        ""
        ],
        "ms": [
         "Balasan dibayar / disifatkan (1/3/2023)",
-        "100,000"
+        "100,000",
+        ""
        ]
       },
       {
        "en": [
-        "Add: stamp duty",
-        "6,000"
+        "Plus: incidental costs:",
+        "",
+        ""
        ],
        "ms": [
-        "Tambah: duti setem",
-        "6,000"
+        "Tambah: kos sampingan:",
+        "",
+        ""
        ]
       },
       {
        "en": [
-        "Add: legal fees",
-        "3,000"
+        "• Stamp duty",
+        "6,000",
+        ""
        ],
        "ms": [
-        "Tambah: yuran guaman",
-        "3,000"
+        "• Duti setem",
+        "6,000",
+        ""
        ]
       },
       {
        "en": [
-        "Less: deposit forfeited",
+        "• Legal fees",
+        "3,000",
+        "9,000\n(6,000 + 3,000)"
+       ],
+       "ms": [
+        "• Yuran guaman",
+        "3,000",
+        "9,000\n(6,000 + 3,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: recoveries:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tolak: perolehan semula:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Deposit forfeited",
+        "(10,000)",
         "(10,000)"
        ],
        "ms": [
-        "Tolak: deposit dilucut hak",
+        "• Deposit dilucut hak",
+        "(10,000)",
         "(10,000)"
        ]
       },
       {
        "en": [
         "Acquisition price (AP)\n(100,000 + 6,000 + 3,000 − 10,000)",
+        "",
         "99,000"
        ],
        "ms": [
         "Harga pemerolehan (AP)\n(100,000 + 6,000 + 3,000 − 10,000)",
+        "",
         "99,000"
        ]
       }
@@ -1735,7 +2063,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -1752,21 +2080,41 @@
       },
       {
        "en": [
-        "Less: advertising",
+        "Less: permitted expenses:",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: incidental costs:",
+        ""
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Advertising",
         "(4,000)"
        ],
        "ms": [
-        "Tolak: iklan",
+        "• Iklan",
         "(4,000)"
        ]
       },
       {
        "en": [
-        "Less: agent fee",
+        "• Agent fee",
         "(12,000)"
        ],
        "ms": [
-        "Tolak: yuran ejen",
+        "• Yuran ejen",
         "(12,000)"
        ]
       },
@@ -1842,11 +2190,11 @@
       },
       {
        "en": [
-        "Chargeable gain after exemption\n(485,000 − 48,500)",
+        "Chargeable gain subject to tax\n(485,000 − 48,500)",
         "436,500"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian\n(485,000 − 48,500)",
+        "Keuntungan tertakluk kepada cukai\n(485,000 − 48,500)",
         "436,500"
        ]
       },
@@ -1985,96 +2333,281 @@
      "ms": "Mr B memegang tanah selama 5 tahun 1 bulan, jadi hadiah dibuat **selepas** 5 tahun. Harga pemerolehan anak ialah **nilai pasaran** RM500,000 pada 1 Mei 2022. Mr B sendiri: tiada untung, tiada rugi."
     },
     {
-     "k": "p",
-     "en": "Step 1: acquisition price",
-     "ms": "Langkah 1: harga pemerolehan"
-    },
-    {
-     "k": "table",
-     "head": {
-      "en": [
-       "Item",
-       "RM"
-      ],
-      "ms": [
-       "Item",
-       "RM"
-      ]
-     },
-     "rows": [
-      {
-       "en": [
-        "Consideration paid / deemed (1/5/2022)",
-        "500,000"
-       ],
-       "ms": [
-        "Balasan dibayar / disifatkan (1/5/2022)",
-        "500,000"
-       ]
-      },
-      {
-       "en": [
-        "Acquisition price (AP)",
-        "500,000"
-       ],
-       "ms": [
-        "Harga pemerolehan (AP)",
-        "500,000"
-       ]
-      }
-     ]
-    },
-    {
      "k": "fmt",
      "tables": [
       {
        "k": "table",
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: incidental costs",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: kos sampingan",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -2131,11 +2664,11 @@
         },
         {
          "en": [
-          "Chargeable gain after exemption",
+          "Chargeable gain subject to tax",
           "XX"
          ],
          "ms": [
-          "Keuntungan bercukai selepas pengecualian",
+          "Keuntungan tertakluk kepada cukai",
           "XX"
          ]
         },
@@ -2159,6 +2692,76 @@
     },
     {
      "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (1/5/2022)",
+        "500,000",
+        ""
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (1/5/2022)",
+        "500,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Plus: incidental costs:",
+        "",
+        "Nil"
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: recoveries:",
+        "",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: perolehan semula:",
+        "",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "",
+        "500,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "",
+        "500,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
      "en": "Step 2: disposal price",
      "ms": "Langkah 2: harga pelupusan"
     },
@@ -2170,7 +2773,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -2187,11 +2790,31 @@
       },
       {
        "en": [
-        "Less: incidental costs",
+        "Less: permitted expenses:",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: incidental costs:",
+        ""
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Incidental costs",
         "(30,000)"
        ],
        "ms": [
-        "Tolak: kos sampingan",
+        "• Kos sampingan",
         "(30,000)"
        ]
       },
@@ -2267,11 +2890,11 @@
       },
       {
        "en": [
-        "Chargeable gain after exemption\n(370,000 − 37,000)",
+        "Chargeable gain subject to tax\n(370,000 − 37,000)",
         "333,000"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian\n(370,000 − 37,000)",
+        "Keuntungan tertakluk kepada cukai\n(370,000 − 37,000)",
         "333,000"
        ]
       },
@@ -2443,141 +3066,277 @@
      "tables": [
       {
        "k": "table",
-       "head": {
-        "en": [
-         "Item",
-         "RM"
-        ],
-        "ms": [
-         "Item",
-         "RM"
-        ]
-       },
-       "rows": [
-        {
-         "en": [
-          "Consideration paid / deemed (date)",
-          "XX"
-         ],
-         "ms": [
-          "Balasan dibayar / disifatkan (tarikh)",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Add: legal fees",
-          "XX"
-         ],
-         "ms": [
-          "Tambah: yuran guaman",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Less: compensation for damage",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: pampasan kerosakan",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Less: insurance",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: insurans",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Acquisition price (AP)",
-          "XX"
-         ],
-         "ms": [
-          "Harga pemerolehan (AP)",
-          "XX"
-         ]
-        }
-       ],
        "title": {
         "en": "Step 1: acquisition price",
         "ms": "Langkah 1: harga pemerolehan"
-       }
-      },
-      {
-       "k": "table",
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: legal fees to defend title",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: yuran guaman mempertahankan hak milik",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Less: agent commission",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: komisen ejen",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Less: tax agent fees",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: yuran ejen cukai",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -2690,10 +3449,12 @@
      "head": {
       "en": [
        "Item",
+       "RM",
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
+       "RM",
        "RM"
       ]
      },
@@ -2701,50 +3462,84 @@
       {
        "en": [
         "Consideration paid / deemed (18/7/2022)",
-        "330,000"
+        "330,000",
+        ""
        ],
        "ms": [
         "Balasan dibayar / disifatkan (18/7/2022)",
-        "330,000"
+        "330,000",
+        ""
        ]
       },
       {
        "en": [
-        "Add: legal fees",
+        "Plus: incidental costs:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Legal fees",
+        "12,000",
         "12,000"
        ],
        "ms": [
-        "Tambah: yuran guaman",
+        "• Yuran guaman",
+        "12,000",
         "12,000"
        ]
       },
       {
        "en": [
-        "Less: compensation for damage",
-        "(8,000)"
+        "Less: recoveries:",
+        "",
+        ""
        ],
        "ms": [
-        "Tolak: pampasan kerosakan",
-        "(8,000)"
+        "Tolak: perolehan semula:",
+        "",
+        ""
        ]
       },
       {
        "en": [
-        "Less: insurance",
-        "(2,000)"
+        "• Compensation for damage",
+        "(8,000)",
+        ""
        ],
        "ms": [
-        "Tolak: insurans",
-        "(2,000)"
+        "• Pampasan kerosakan",
+        "(8,000)",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Insurance",
+        "(2,000)",
+        "(10,000)\n(8,000 + 2,000)"
+       ],
+       "ms": [
+        "• Insurans",
+        "(2,000)",
+        "(10,000)\n(8,000 + 2,000)"
        ]
       },
       {
        "en": [
         "Acquisition price (AP)\n(330,000 + 12,000 − 8,000 − 2,000)",
+        "",
         "332,000"
        ],
        "ms": [
         "Harga pemerolehan (AP)\n(330,000 + 12,000 − 8,000 − 2,000)",
+        "",
         "332,000"
        ]
       }
@@ -2763,7 +3558,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -2780,31 +3575,51 @@
       },
       {
        "en": [
-        "Less: legal fees to defend title",
+        "Less: permitted expenses:",
+        ""
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Legal fees to defend title",
         "(9,000)"
        ],
        "ms": [
-        "Tolak: yuran guaman mempertahankan hak milik",
+        "• Yuran guaman mempertahankan hak milik",
         "(9,000)"
        ]
       },
       {
        "en": [
-        "Less: agent commission",
+        "Less: incidental costs:",
+        ""
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Agent commission",
         "(5,180)"
        ],
        "ms": [
-        "Tolak: komisen ejen",
+        "• Komisen ejen",
         "(5,180)"
        ]
       },
       {
        "en": [
-        "Less: tax agent fees",
+        "• Tax agent fees",
         "(300)"
        ],
        "ms": [
-        "Tolak: yuran ejen cukai",
+        "• Yuran ejen cukai",
         "(300)"
        ]
       },
@@ -3181,131 +3996,277 @@
      "tables": [
       {
        "k": "table",
-       "head": {
-        "en": [
-         "Item",
-         "RM"
-        ],
-        "ms": [
-         "Item",
-         "RM"
-        ]
-       },
-       "rows": [
-        {
-         "en": [
-          "Consideration paid / deemed (date)",
-          "XX"
-         ],
-         "ms": [
-          "Balasan dibayar / disifatkan (tarikh)",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Add: stamp duty and lawyer fees",
-          "XX"
-         ],
-         "ms": [
-          "Tambah: duti setem dan yuran peguam",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Less: compensation for damage",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: pampasan kerosakan",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Acquisition price (AP)",
-          "XX"
-         ],
-         "ms": [
-          "Harga pemerolehan (AP)",
-          "XX"
-         ]
-        }
-       ],
        "title": {
         "en": "Step 1: acquisition price",
         "ms": "Langkah 1: harga pemerolehan"
-       }
-      },
-      {
-       "k": "table",
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: repainting",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: mengecat semula",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Less: kitchen expansion",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: membesarkan dapur",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Less: furniture and fittings",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: perabot dan kelengkapan",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -3362,11 +4323,11 @@
         },
         {
          "en": [
-          "Chargeable gain after exemption",
+          "Chargeable gain subject to tax",
           "XX"
          ],
          "ms": [
-          "Keuntungan bercukai selepas pengecualian",
+          "Keuntungan tertakluk kepada cukai",
           "XX"
          ]
         },
@@ -3398,10 +4359,12 @@
      "head": {
       "en": [
        "Item",
+       "RM",
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
+       "RM",
        "RM"
       ]
      },
@@ -3409,40 +4372,72 @@
       {
        "en": [
         "Consideration paid / deemed (3/1/2022)",
-        "500,000"
+        "500,000",
+        ""
        ],
        "ms": [
         "Balasan dibayar / disifatkan (3/1/2022)",
-        "500,000"
+        "500,000",
+        ""
        ]
       },
       {
        "en": [
-        "Add: stamp duty and lawyer fees",
+        "Plus: incidental costs:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Stamp duty and lawyer fees",
+        "5,500",
         "5,500"
        ],
        "ms": [
-        "Tambah: duti setem dan yuran peguam",
+        "• Duti setem dan yuran peguam",
+        "5,500",
         "5,500"
        ]
       },
       {
        "en": [
-        "Less: compensation for damage",
+        "Less: recoveries:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tolak: perolehan semula:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Compensation for damage",
+        "(23,000)",
         "(23,000)"
        ],
        "ms": [
-        "Tolak: pampasan kerosakan",
+        "• Pampasan kerosakan",
+        "(23,000)",
         "(23,000)"
        ]
       },
       {
        "en": [
         "Acquisition price (AP)\n(500,000 + 5,500 − 23,000)",
+        "",
         "482,500"
        ],
        "ms": [
         "Harga pemerolehan (AP)\n(500,000 + 5,500 − 23,000)",
+        "",
         "482,500"
        ]
       }
@@ -3461,7 +4456,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -3478,32 +4473,52 @@
       },
       {
        "en": [
-        "Less: repainting",
+        "Less: permitted expenses:",
+        ""
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Repainting",
         "(1,200)"
        ],
        "ms": [
-        "Tolak: mengecat semula",
+        "• Mengecat semula",
         "(1,200)"
        ]
       },
       {
        "en": [
-        "Less: kitchen expansion",
+        "• Kitchen expansion",
         "(19,000)"
        ],
        "ms": [
-        "Tolak: membesarkan dapur",
+        "• Membesarkan dapur",
         "(19,000)"
        ]
       },
       {
        "en": [
-        "Less: furniture and fittings",
+        "• Furniture and fittings",
         "(10,000)"
        ],
        "ms": [
-        "Tolak: perabot dan kelengkapan",
+        "• Perabot dan kelengkapan",
         "(10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: incidental costs:",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        "Nil"
        ]
       },
       {
@@ -3578,11 +4593,11 @@
       },
       {
        "en": [
-        "Chargeable gain after exemption\n(1,587,300 − 158,730)",
+        "Chargeable gain subject to tax\n(1,587,300 − 158,730)",
         "1,428,570"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian\n(1,587,300 − 158,730)",
+        "Keuntungan tertakluk kepada cukai\n(1,587,300 − 158,730)",
         "1,428,570"
        ]
       },
@@ -3618,101 +4633,277 @@
      "tables": [
       {
        "k": "table",
-       "head": {
-        "en": [
-         "Item",
-         "RM"
-        ],
-        "ms": [
-         "Item",
-         "RM"
-        ]
-       },
-       "rows": [
-        {
-         "en": [
-          "Consideration paid / deemed (date)",
-          "XX"
-         ],
-         "ms": [
-          "Balasan dibayar / disifatkan (tarikh)",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Add: legal fees",
-          "XX"
-         ],
-         "ms": [
-          "Tambah: yuran guaman",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Acquisition price (AP)",
-          "XX"
-         ],
-         "ms": [
-          "Harga pemerolehan (AP)",
-          "XX"
-         ]
-        }
-       ],
        "title": {
         "en": "Step 1: acquisition price",
         "ms": "Langkah 1: harga pemerolehan"
-       }
-      },
-      {
-       "k": "table",
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: porch renovation",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: ubah suai anjung",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -3769,11 +4960,11 @@
         },
         {
          "en": [
-          "Chargeable gain after exemption",
+          "Chargeable gain subject to tax",
           "XX"
          ],
          "ms": [
-          "Keuntungan bercukai selepas pengecualian",
+          "Keuntungan tertakluk kepada cukai",
           "XX"
          ]
         },
@@ -3805,10 +4996,12 @@
      "head": {
       "en": [
        "Item",
+       "RM",
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
+       "RM",
        "RM"
       ]
      },
@@ -3816,30 +5009,60 @@
       {
        "en": [
         "Consideration paid / deemed (16/9/2025)",
-        "2,100,000"
+        "2,100,000",
+        ""
        ],
        "ms": [
         "Balasan dibayar / disifatkan (16/9/2025)",
-        "2,100,000"
+        "2,100,000",
+        ""
        ]
       },
       {
        "en": [
-        "Add: legal fees",
+        "Plus: incidental costs:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Legal fees",
+        "61,000",
         "61,000"
        ],
        "ms": [
-        "Tambah: yuran guaman",
+        "• Yuran guaman",
+        "61,000",
         "61,000"
+       ]
+      },
+      {
+       "en": [
+        "Less: recoveries:",
+        "",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: perolehan semula:",
+        "",
+        "Nil"
        ]
       },
       {
        "en": [
         "Acquisition price (AP)\n(2,100,000 + 61,000)",
+        "",
         "2,161,000"
        ],
        "ms": [
         "Harga pemerolehan (AP)\n(2,100,000 + 61,000)",
+        "",
         "2,161,000"
        ]
       }
@@ -3858,7 +5081,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -3875,12 +5098,32 @@
       },
       {
        "en": [
-        "Less: porch renovation",
+        "Less: permitted expenses:",
+        ""
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Porch renovation",
         "(10,000)"
        ],
        "ms": [
-        "Tolak: ubah suai anjung",
+        "• Ubah suai anjung",
         "(10,000)"
+       ]
+      },
+      {
+       "en": [
+        "Less: incidental costs:",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        "Nil"
        ]
       },
       {
@@ -3955,11 +5198,11 @@
       },
       {
        "en": [
-        "Chargeable gain after exemption\n(29,000 − 10,000)",
+        "Chargeable gain subject to tax\n(29,000 − 10,000)",
         "19,000"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian\n(29,000 − 10,000)",
+        "Keuntungan tertakluk kepada cukai\n(29,000 − 10,000)",
         "19,000"
        ]
       },
@@ -3995,111 +5238,277 @@
      "tables": [
       {
        "k": "table",
-       "head": {
-        "en": [
-         "Item",
-         "RM"
-        ],
-        "ms": [
-         "Item",
-         "RM"
-        ]
-       },
-       "rows": [
-        {
-         "en": [
-          "Consideration paid / deemed (date)",
-          "XX"
-         ],
-         "ms": [
-          "Balasan dibayar / disifatkan (tarikh)",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Less: deposit forfeited",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: deposit dilucut hak",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Acquisition price (AP)",
-          "XX"
-         ],
-         "ms": [
-          "Harga pemerolehan (AP)",
-          "XX"
-         ]
-        }
-       ],
        "title": {
         "en": "Step 1: acquisition price",
         "ms": "Langkah 1: harga pemerolehan"
-       }
-      },
-      {
-       "k": "table",
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: legal and stamp duty",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: guaman dan duti setem",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Less: advertisement",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: iklan",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -4172,10 +5581,12 @@
      "head": {
       "en": [
        "Item",
+       "RM",
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
+       "RM",
        "RM"
       ]
      },
@@ -4183,30 +5594,60 @@
       {
        "en": [
         "Consideration paid / deemed (7/12/2025)",
-        "2,200,000"
+        "2,200,000",
+        ""
        ],
        "ms": [
         "Balasan dibayar / disifatkan (7/12/2025)",
-        "2,200,000"
+        "2,200,000",
+        ""
        ]
       },
       {
        "en": [
-        "Less: deposit forfeited",
+        "Plus: incidental costs:",
+        "",
+        "Nil"
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: recoveries:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tolak: perolehan semula:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Deposit forfeited",
+        "(10,000)",
         "(10,000)"
        ],
        "ms": [
-        "Tolak: deposit dilucut hak",
+        "• Deposit dilucut hak",
+        "(10,000)",
         "(10,000)"
        ]
       },
       {
        "en": [
         "Acquisition price (AP)\n(2,200,000 − 10,000)",
+        "",
         "2,190,000"
        ],
        "ms": [
         "Harga pemerolehan (AP)\n(2,200,000 − 10,000)",
+        "",
         "2,190,000"
        ]
       }
@@ -4225,7 +5666,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -4242,21 +5683,41 @@
       },
       {
        "en": [
-        "Less: legal and stamp duty",
+        "Less: permitted expenses:",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: incidental costs:",
+        ""
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Legal and stamp duty",
         "(7,500)"
        ],
        "ms": [
-        "Tolak: guaman dan duti setem",
+        "• Guaman dan duti setem",
         "(7,500)"
        ]
       },
       {
        "en": [
-        "Less: advertisement",
+        "• Advertisement",
         "(2,000)"
        ],
        "ms": [
-        "Tolak: iklan",
+        "• Iklan",
         "(2,000)"
        ]
       },
@@ -4458,141 +5919,277 @@
      "tables": [
       {
        "k": "table",
-       "head": {
-        "en": [
-         "Item",
-         "RM"
-        ],
-        "ms": [
-         "Item",
-         "RM"
-        ]
-       },
-       "rows": [
-        {
-         "en": [
-          "Consideration paid / deemed (date)",
-          "XX"
-         ],
-         "ms": [
-          "Balasan dibayar / disifatkan (tarikh)",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Add: stamp duty",
-          "XX"
-         ],
-         "ms": [
-          "Tambah: duti setem",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Less: deposit forfeited",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: deposit dilucut hak",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Acquisition price (AP)",
-          "XX"
-         ],
-         "ms": [
-          "Harga pemerolehan (AP)",
-          "XX"
-         ]
-        }
-       ],
        "title": {
         "en": "Step 1: acquisition price",
         "ms": "Langkah 1: harga pemerolehan"
-       }
-      },
-      {
-       "k": "table",
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: renovation",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: ubah suai",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Less: legal fees to defend title",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: yuran guaman mempertahankan hak milik",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Less: valuation fee",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: yuran penilaian",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Less: brokerage fee",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: yuran broker",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -4649,11 +6246,11 @@
         },
         {
          "en": [
-          "Chargeable gain after exemption",
+          "Chargeable gain subject to tax",
           "XX"
          ],
          "ms": [
-          "Keuntungan bercukai selepas pengecualian",
+          "Keuntungan tertakluk kepada cukai",
           "XX"
          ]
         },
@@ -4685,10 +6282,12 @@
      "head": {
       "en": [
        "Item",
+       "RM",
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
+       "RM",
        "RM"
       ]
      },
@@ -4696,40 +6295,72 @@
       {
        "en": [
         "Consideration paid / deemed (21/9/2021)",
-        "540,000"
+        "540,000",
+        ""
        ],
        "ms": [
         "Balasan dibayar / disifatkan (21/9/2021)",
-        "540,000"
+        "540,000",
+        ""
        ]
       },
       {
        "en": [
-        "Add: stamp duty",
+        "Plus: incidental costs:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Stamp duty",
+        "10,000",
         "10,000"
        ],
        "ms": [
-        "Tambah: duti setem",
+        "• Duti setem",
+        "10,000",
         "10,000"
        ]
       },
       {
        "en": [
-        "Less: deposit forfeited",
+        "Less: recoveries:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tolak: perolehan semula:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Deposit forfeited",
+        "(3,000)",
         "(3,000)"
        ],
        "ms": [
-        "Tolak: deposit dilucut hak",
+        "• Deposit dilucut hak",
+        "(3,000)",
         "(3,000)"
        ]
       },
       {
        "en": [
         "Acquisition price (AP)\n(540,000 + 10,000 − 3,000)",
+        "",
         "547,000"
        ],
        "ms": [
         "Harga pemerolehan (AP)\n(540,000 + 10,000 − 3,000)",
+        "",
         "547,000"
        ]
       }
@@ -4748,7 +6379,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -4765,41 +6396,61 @@
       },
       {
        "en": [
-        "Less: renovation",
+        "Less: permitted expenses:",
+        ""
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Renovation",
         "(70,000)"
        ],
        "ms": [
-        "Tolak: ubah suai",
+        "• Ubah suai",
         "(70,000)"
        ]
       },
       {
        "en": [
-        "Less: legal fees to defend title",
+        "• Legal fees to defend title",
         "(14,000)"
        ],
        "ms": [
-        "Tolak: yuran guaman mempertahankan hak milik",
+        "• Yuran guaman mempertahankan hak milik",
         "(14,000)"
        ]
       },
       {
        "en": [
-        "Less: valuation fee",
+        "Less: incidental costs:",
+        ""
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Valuation fee",
         "(15,000)"
        ],
        "ms": [
-        "Tolak: yuran penilaian",
+        "• Yuran penilaian",
         "(15,000)"
        ]
       },
       {
        "en": [
-        "Less: brokerage fee",
+        "• Brokerage fee",
         "(20,000)"
        ],
        "ms": [
-        "Tolak: yuran broker",
+        "• Yuran broker",
         "(20,000)"
        ]
       },
@@ -4875,11 +6526,11 @@
       },
       {
        "en": [
-        "Chargeable gain after exemption\n(54,000 − 10,000)",
+        "Chargeable gain subject to tax\n(54,000 − 10,000)",
         "44,000"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian\n(54,000 − 10,000)",
+        "Keuntungan tertakluk kepada cukai\n(54,000 − 10,000)",
         "44,000"
        ]
       },
@@ -5296,96 +6947,281 @@
      "ms": "4 April 2018 hingga 30 Mac 2023 ialah **kurang 5 tahun** (kurang 5 hari), jadi Azzahra mengambil harga pemerolehan pemberi campur perbelanjaan dibenarkan: RM1,300,000. Nilai pasaran RM1,800,000 tidak diguna. Dari 30 Mac 2023 hingga 14 Mac 2026 ialah tahun ke-3: 30%."
     },
     {
-     "k": "p",
-     "en": "Step 1: acquisition price",
-     "ms": "Langkah 1: harga pemerolehan"
-    },
-    {
-     "k": "table",
-     "head": {
-      "en": [
-       "Item",
-       "RM"
-      ],
-      "ms": [
-       "Item",
-       "RM"
-      ]
-     },
-     "rows": [
-      {
-       "en": [
-        "Consideration paid / deemed (30/3/2023)",
-        "1,300,000"
-       ],
-       "ms": [
-        "Balasan dibayar / disifatkan (30/3/2023)",
-        "1,300,000"
-       ]
-      },
-      {
-       "en": [
-        "Acquisition price (AP)",
-        "1,300,000"
-       ],
-       "ms": [
-        "Harga pemerolehan (AP)",
-        "1,300,000"
-       ]
-      }
-     ]
-    },
-    {
      "k": "fmt",
      "tables": [
       {
        "k": "table",
+       "title": {
+        "en": "Step 1: acquisition price",
+        "ms": "Langkah 1: harga pemerolehan"
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: stamp duty",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: duti setem",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -5442,11 +7278,11 @@
         },
         {
          "en": [
-          "Chargeable gain after exemption",
+          "Chargeable gain subject to tax",
           "XX"
          ],
          "ms": [
-          "Keuntungan bercukai selepas pengecualian",
+          "Keuntungan tertakluk kepada cukai",
           "XX"
          ]
         },
@@ -5470,6 +7306,76 @@
     },
     {
      "k": "p",
+     "en": "Step 1: acquisition price",
+     "ms": "Langkah 1: harga pemerolehan"
+    },
+    {
+     "k": "table",
+     "head": {
+      "en": [
+       "Item",
+       "RM",
+       "RM"
+      ],
+      "ms": [
+       "Butiran",
+       "RM",
+       "RM"
+      ]
+     },
+     "rows": [
+      {
+       "en": [
+        "Consideration paid / deemed (30/3/2023)",
+        "1,300,000",
+        ""
+       ],
+       "ms": [
+        "Balasan dibayar / disifatkan (30/3/2023)",
+        "1,300,000",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "Plus: incidental costs:",
+        "",
+        "Nil"
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: recoveries:",
+        "",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: perolehan semula:",
+        "",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Acquisition price (AP)",
+        "",
+        "1,300,000"
+       ],
+       "ms": [
+        "Harga pemerolehan (AP)",
+        "",
+        "1,300,000"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "p",
      "en": "Step 2: disposal price",
      "ms": "Langkah 2: harga pelupusan"
     },
@@ -5481,7 +7387,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -5498,11 +7404,31 @@
       },
       {
        "en": [
-        "Less: stamp duty",
+        "Less: permitted expenses:",
+        "Nil"
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: incidental costs:",
+        ""
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Stamp duty",
         "(8,499)"
        ],
        "ms": [
-        "Tolak: duti setem",
+        "• Duti setem",
         "(8,499)"
        ]
       },
@@ -5578,11 +7504,11 @@
       },
       {
        "en": [
-        "Chargeable gain after exemption\n(1,491,501 − 149,150.10)",
+        "Chargeable gain subject to tax\n(1,491,501 − 149,150.10)",
         "1,342,350.90"
        ],
        "ms": [
-        "Keuntungan bercukai selepas pengecualian\n(1,491,501 − 149,150.10)",
+        "Keuntungan tertakluk kepada cukai\n(1,491,501 − 149,150.10)",
         "1,342,350.90"
        ]
       },
@@ -5613,131 +7539,277 @@
      "tables": [
       {
        "k": "table",
-       "head": {
-        "en": [
-         "Item",
-         "RM"
-        ],
-        "ms": [
-         "Item",
-         "RM"
-        ]
-       },
-       "rows": [
-        {
-         "en": [
-          "Consideration paid / deemed (date)",
-          "XX"
-         ],
-         "ms": [
-          "Balasan dibayar / disifatkan (tarikh)",
-          "XX"
-         ]
-        },
-        {
-         "en": [
-          "Less: deposit forfeited",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: deposit dilucut hak",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Acquisition price (AP)",
-          "XX"
-         ],
-         "ms": [
-          "Harga pemerolehan (AP)",
-          "XX"
-         ]
-        }
-       ],
        "title": {
         "en": "Step 1: acquisition price",
         "ms": "Langkah 1: harga pemerolehan"
-       }
-      },
-      {
-       "k": "table",
+       },
        "head": {
         "en": [
          "Item",
+         "RM",
          "RM"
         ],
         "ms": [
-         "Item",
+         "Butiran",
+         "RM",
          "RM"
         ]
        },
        "rows": [
         {
          "en": [
-          "Consideration received / deemed (date)",
+          "Consideration paid",
+          "XX",
+          ""
+         ],
+         "ms": [
+          "Balasan dibayar",
+          "XX",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "Plus: incidental costs:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tambah: kos sampingan:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Interest (only before 1 January 2010)",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Faedah (hanya sebelum 1 Januari 2010)",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Stamp duty",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Duti setem",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees and professional fees",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Yuran guaman dan yuran profesional",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "X",
+          ""
+         ],
+         "ms": [
+          "• Iklan",
+          "X",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "X",
           "XX"
          ],
          "ms": [
-          "Balasan diterima / disifatkan (tarikh)",
+          "• Komisen",
+          "X",
           "XX"
          ]
         },
         {
          "en": [
-          "Less: renovation and extension",
+          "Less: recoveries:",
+          "",
+          ""
+         ],
+         "ms": [
+          "Tolak: perolehan semula:",
+          "",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Insurance compensation",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan insurans",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Compensation for damage",
+          "(X)",
+          ""
+         ],
+         "ms": [
+          "• Pampasan kerosakan",
+          "(X)",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Deposit forfeited",
+          "(X)",
           "(XX)"
          ],
          "ms": [
-          "Tolak: ubah suai dan pembesaran",
+          "• Deposit dilucut hak",
+          "(X)",
           "(XX)"
          ]
         },
         {
          "en": [
-          "Less: advertisement",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: iklan",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Less: valuation fee",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: yuran penilaian",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Less: broker fee",
-          "(XX)"
-         ],
-         "ms": [
-          "Tolak: yuran broker",
-          "(XX)"
-         ]
-        },
-        {
-         "en": [
-          "Disposal price (DP)",
+          "Acquisition price",
+          "",
           "XX"
          ],
          "ms": [
-          "Harga pelupusan (DP)",
+          "Harga pemerolehan",
+          "",
           "XX"
          ]
         }
-       ],
+       ]
+      },
+      {
+       "k": "table",
        "title": {
         "en": "Step 2: disposal price",
         "ms": "Langkah 2: harga pelupusan"
-       }
+       },
+       "head": {
+        "en": [
+         "Item",
+         "RM"
+        ],
+        "ms": [
+         "Butiran",
+         "RM"
+        ]
+       },
+       "rows": [
+        {
+         "en": [
+          "Consideration received",
+          "XX"
+         ],
+         "ms": [
+          "Balasan diterima",
+          "XX"
+         ]
+        },
+        {
+         "en": [
+          "Less: permitted expenses:",
+          ""
+         ],
+         "ms": [
+          "Tolak: perbelanjaan dibenarkan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Enhancement cost",
+          "(X)"
+         ],
+         "ms": [
+          "• Kos penambahbaikan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees in defending title",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman mempertahankan hak milik",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Less: incidental costs:",
+          ""
+         ],
+         "ms": [
+          "Tolak: kos sampingan:",
+          ""
+         ]
+        },
+        {
+         "en": [
+          "• Commission",
+          "(X)"
+         ],
+         "ms": [
+          "• Komisen",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Legal fees",
+          "(X)"
+         ],
+         "ms": [
+          "• Yuran guaman",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "• Advertisement",
+          "(X)"
+         ],
+         "ms": [
+          "• Iklan",
+          "(X)"
+         ]
+        },
+        {
+         "en": [
+          "Disposal price",
+          "XX"
+         ],
+         "ms": [
+          "Harga pelupusan",
+          "XX"
+         ]
+        }
+       ]
       },
       {
        "k": "table",
@@ -5810,10 +7882,12 @@
      "head": {
       "en": [
        "Item",
+       "RM",
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
+       "RM",
        "RM"
       ]
      },
@@ -5821,30 +7895,60 @@
       {
        "en": [
         "Consideration paid / deemed (14/3/2026)",
-        "2,800,000"
+        "2,800,000",
+        ""
        ],
        "ms": [
         "Balasan dibayar / disifatkan (14/3/2026)",
-        "2,800,000"
+        "2,800,000",
+        ""
        ]
       },
       {
        "en": [
-        "Less: deposit forfeited",
+        "Plus: incidental costs:",
+        "",
+        "Nil"
+       ],
+       "ms": [
+        "Tambah: kos sampingan:",
+        "",
+        "Nil"
+       ]
+      },
+      {
+       "en": [
+        "Less: recoveries:",
+        "",
+        ""
+       ],
+       "ms": [
+        "Tolak: perolehan semula:",
+        "",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Deposit forfeited",
+        "(6,000)",
         "(6,000)"
        ],
        "ms": [
-        "Tolak: deposit dilucut hak",
+        "• Deposit dilucut hak",
+        "(6,000)",
         "(6,000)"
        ]
       },
       {
        "en": [
         "Acquisition price (AP)\n(2,800,000 − 6,000)",
+        "",
         "2,794,000"
        ],
        "ms": [
         "Harga pemerolehan (AP)\n(2,800,000 − 6,000)",
+        "",
         "2,794,000"
        ]
       }
@@ -5863,7 +7967,7 @@
        "RM"
       ],
       "ms": [
-       "Item",
+       "Butiran",
        "RM"
       ]
      },
@@ -5880,41 +7984,61 @@
       },
       {
        "en": [
-        "Less: renovation and extension",
+        "Less: permitted expenses:",
+        ""
+       ],
+       "ms": [
+        "Tolak: perbelanjaan dibenarkan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Renovation and extension",
         "(67,850)"
        ],
        "ms": [
-        "Tolak: ubah suai dan pembesaran",
+        "• Ubah suai dan pembesaran",
         "(67,850)"
        ]
       },
       {
        "en": [
-        "Less: advertisement",
+        "Less: incidental costs:",
+        ""
+       ],
+       "ms": [
+        "Tolak: kos sampingan:",
+        ""
+       ]
+      },
+      {
+       "en": [
+        "• Advertisement",
         "(1,764)"
        ],
        "ms": [
-        "Tolak: iklan",
+        "• Iklan",
         "(1,764)"
        ]
       },
       {
        "en": [
-        "Less: valuation fee",
+        "• Valuation fee",
         "(9,092)"
        ],
        "ms": [
-        "Tolak: yuran penilaian",
+        "• Yuran penilaian",
         "(9,092)"
        ]
       },
       {
        "en": [
-        "Less: broker fee",
+        "• Broker fee",
         "(20,355)"
        ],
        "ms": [
-        "Tolak: yuran broker",
+        "• Yuran broker",
         "(20,355)"
        ]
       },
