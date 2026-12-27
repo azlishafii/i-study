@@ -47,7 +47,11 @@
     {
      "k": "p",
      "en": "Four aspects: the **“you” attitude**, **etiquette**, **emphasising the positive** and **bias-free language**.",
-     "ms": "Empat aspek: **sikap “you”**, **etiket**, **menekankan yang positif** dan **bahasa bebas bias**."
+     "ms": "Empat aspek: **sikap “you”**, **etiket**, **menekankan yang positif** dan **bahasa bebas bias**.",
+     "x": {
+      "ms": "Empat cara menunjukkan anda peduli: tulis dari sudut pembaca, bersopan, tekankan yang positif, dan elakkan bahasa berat sebelah.",
+      "eg": "\"Kami tidak buka Ahad\" → \"Anda boleh datang dari Isnin hingga Sabtu.\""
+     }
     },
     {
      "k": "table",
@@ -102,6 +106,24 @@
         "Bias jantina, kaum dan etnik, umur dan kecacatan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Fokus pada \"anda\", bukan \"kami\". Tetapi jangan guna \"anda\" untuk menyalahkan.",
+       "eg": "\"Kami telah menghantar pesanan\" → \"Pesanan anda akan tiba esok.\""
+      },
+      {
+       "ms": "Sopan dan berhati-hati supaya pembaca tidak tersinggung.",
+       "eg": "\"Boleh kita semak semula angka ini?\" berbanding \"Angka awak salah.\""
+      },
+      {
+       "ms": "Beritahu apa yang boleh dibuat, tetapi tetap jujur. Euphemism = perkataan lembut bagi perkara sensitif.",
+       "eg": "\"Tidak boleh dihantar sebelum Jumaat\" → \"Kami akan menghantarnya pada Jumaat.\""
+      },
+      {
+       "ms": "Elakkan perkataan yang membezakan orang mengikut jantina, bangsa, umur atau keupayaan tanpa sebab.",
+       "eg": "\"Chairman\" → \"chairperson\"; \"OKU itu\" → nama atau jawatannya."
+      }
      ]
     }
    ]
@@ -139,6 +161,36 @@
       "Sokongan (endorsement)",
       "Prestasi",
       "Keikhlasan"
+     ],
+     "x": [
+      {
+       "ms": "Jujur walaupun tidak menguntungkan, kerana sekali menipu kepercayaan hilang.",
+       "eg": "\"Penghantaran akan lewat dua hari\" sebelum pelanggan bertanya."
+      },
+      {
+       "ms": "Tunjukkan kedua-dua belah, bukan yang menyokong anda sahaja.",
+       "eg": "\"Pilihan A lebih murah, tetapi jaminannya lebih pendek.\""
+      },
+      {
+       "ms": "Tunjukkan anda faham apa yang penting kepada pembaca.",
+       "eg": "\"Saya tahu puan perlukan ini sebelum majlis Sabtu.\""
+      },
+      {
+       "ms": "Kelayakan dan pengalaman memberi sebab untuk mempercayai anda.",
+       "eg": "\"Sebagai juruaudit berdaftar dengan 8 tahun pengalaman…\""
+      },
+      {
+       "ms": "Sokongan daripada pihak yang dipercayai pembaca.",
+       "eg": "Testimoni daripada pelanggan yang dikenali dalam industri itu."
+      },
+      {
+       "ms": "Rekod kerja lepas ialah bukti paling kuat.",
+       "eg": "\"Kami telah menyiapkan 12 projek serupa tepat pada masanya.\""
+      },
+      {
+       "ms": "Ikhlas; pujian berlebihan kedengaran palsu.",
+       "eg": "\"Laporan awak sangat membantu, terutama bahagian kos\" berbanding \"Awak memang luar biasa hebat!!!\""
+      }
      ]
     },
     {
@@ -155,6 +207,16 @@
      "ms": [
       "Gaya komunikasi",
       "Garis panduan komunikasi"
+     ],
+     "x": [
+      {
+       "ms": "Gaya setiap pekerja membentuk imej syarikat.",
+       "eg": "Bank bernada tenang dan kemas; jenama belia bernada santai."
+      },
+      {
+       "ms": "Panduan gaya memastikan semua orang bercakap dengan suara yang sama.",
+       "eg": "Panduan menetapkan ejaan nama produk dan cara menandatangani e-mel."
+      }
      ]
     }
    ]
@@ -186,6 +248,24 @@
       "Elak berkhutbah dan bermegah",
       "Berhati-hati dengan keakraban",
       "Berhati-hati dengan jenaka"
+     ],
+     "x": [
+      {
+       "ms": "Bahasa teks ringkas tidak sesuai untuk tulisan perniagaan, walaupun nadanya mesra.",
+       "eg": "\"thx, c u tmr\" → \"Terima kasih. Jumpa esok.\""
+      },
+      {
+       "ms": "Pembaca tidak suka diajar atau mendengar anda memuji diri.",
+       "eg": "\"Semua orang patut tahu…\" kedengaran berkhutbah."
+      },
+      {
+       "ms": "Jangan terlalu rapat dengan orang yang tidak dikenali.",
+       "eg": "Memanggil klien baru \"sis\" atau bertanya tentang keluarganya."
+      },
+      {
+       "ms": "Jenaka mudah disalah faham, terutama secara bertulis.",
+       "eg": "Gurauan tentang pemberhentian kerja menyinggung orang yang risau."
+      }
      ]
     },
     {
@@ -208,6 +288,28 @@
       "Tunjuk hormat kepada audiens",
       "Tingkatkan produktiviti",
       "Bantu audiens global yang pelbagai"
+     ],
+     "x": [
+      {
+       "ms": "Bahasa mudah difahami dalam sekali baca.",
+       "eg": "\"Bayar sebelum 5 Mei\" berbanding \"Pelunasan hendaklah disempurnakan tidak lewat daripada…\""
+      },
+      {
+       "ms": "Menulis dengan mudah bermakna mengutamakan pembaca.",
+       "eg": "Borang yang boleh diisi tanpa bertanya kaunter."
+      },
+      {
+       "ms": "Anda menghormati masa dan tahap pengetahuan mereka.",
+       "eg": "Tidak memaksa pelanggan mencari maksud istilah undang-undang."
+      },
+      {
+       "ms": "Kurang soalan dan kesilapan, jadi kerja lebih cepat.",
+       "eg": "Arahan jelas mengurangkan panggilan ke meja bantuan."
+      },
+      {
+       "ms": "Penutur bukan asli lebih mudah faham perkataan biasa.",
+       "eg": "\"Use\" lebih mudah daripada \"utilise\"."
+      }
      ]
     },
     {
@@ -218,7 +320,11 @@
     {
      "k": "p",
      "en": "In general, **avoid passive voice** to be lively and direct. Use passive when you need to be **diplomatic** or focus on **problems or solutions rather than people**.",
-     "ms": "Secara umum, **elak ayat pasif** supaya lincah dan terus. Guna pasif bila perlu **bijaksana** atau fokus pada **masalah atau penyelesaian, bukan orang**."
+     "ms": "Secara umum, **elak ayat pasif** supaya lincah dan terus. Guna pasif bila perlu **bijaksana** atau fokus pada **masalah atau penyelesaian, bukan orang**.",
+     "x": {
+      "ms": "Active: pelaku di depan, ayat hidup. Passive: tumpuan pada perbuatan, pelaku boleh disembunyikan. Pilih passive apabila mahu mengelakkan menyalahkan.",
+      "eg": "Active: \"Kerani memadam fail itu.\" Passive: \"Fail itu terpadam.\""
+     }
     },
     {
      "k": "table",
@@ -252,6 +358,16 @@
         "Legal problems are created by this contract.",
         "This contract creates legal problems."
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Active lebih pendek dan jelas siapa yang bertindak.",
+       "eg": "10 perkataan menjadi 8, dan \"operations team\" terus nampak."
+      },
+      {
+       "ms": "Letak punca sebagai subjek supaya ayat lebih kuat.",
+       "eg": "\"Kontrak ini menimbulkan masalah\" lebih tegas."
       }
      ]
     },
@@ -288,6 +404,16 @@
         "Seven engineers were recruited last month."
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "\"You lost\" menuduh. Passive memberitahu masalah tanpa menuding jari.",
+       "eg": "\"Penghantaran itu hilang. Mari kita kesan bersama.\""
+      },
+      {
+       "ms": "Passive juga membantu apabila anda mahu menonjolkan hasil, bukan diri sendiri.",
+       "eg": "\"Tujuh jurutera telah diambil\" menekankan pencapaian, bukan \"saya\"."
+      }
      ]
     }
    ]
@@ -304,7 +430,11 @@
     {
      "k": "p",
      "en": "Writing has **three levels**: strong **words**, effective **sentences** and coherent **paragraphs**.",
-     "ms": "Penulisan ada **tiga tahap**: **perkataan** kuat, **ayat** berkesan dan **perenggan** koheren."
+     "ms": "Penulisan ada **tiga tahap**: **perkataan** kuat, **ayat** berkesan dan **perenggan** koheren.",
+     "x": {
+      "ms": "Mulakan dengan perkataan yang tepat, bina ayat yang jelas, kemudian perenggan yang bersambung.",
+      "eg": "Seperti membina rumah: bata (perkataan), dinding (ayat), bilik (perenggan)."
+     }
     },
     {
      "k": "table",
@@ -328,6 +458,12 @@
         "Eksplisit; makna literal atau kamus",
         "Implisit; termasuk semua asosiasi dan perasaan yang ditimbulkan"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Denotation = maksud kamus. Connotation = perasaan yang dibawa oleh perkataan itu.",
+       "eg": "\"Murah\" dan \"berpatutan\" hampir sama maksudnya, tetapi \"murah\" boleh membayangkan mutu rendah."
       }
      ]
     },
@@ -354,6 +490,12 @@
         "Boleh disentuh, dilihat, divisualkan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Abstract = idea yang tidak boleh disentuh. Concrete = boleh dilihat atau dibayangkan. Campurkan, tetapi lebihkan concrete.",
+       "eg": "Abstract: \"servis cemerlang\". Concrete: \"jawapan dalam masa 10 minit\"."
+      }
      ]
     },
     {
@@ -374,6 +516,24 @@
       "Pilih perkataan biasa",
       "Elak klise dan buzzword",
       "Guna jargon dengan berhati-hati"
+     ],
+     "x": [
+      {
+       "ms": "Pilih perkataan yang tepat supaya tidak perlu banyak kata tambahan.",
+       "eg": "\"Jualan jatuh dengan sangat cepat\" → \"Jualan menjunam\"."
+      },
+      {
+       "ms": "Perkataan biasa lebih pantas difahami.",
+       "eg": "\"Commence\" → \"start\"; \"ascertain\" → \"find out\"."
+      },
+      {
+       "ms": "Clichés sudah basi; buzzwords kedengaran hebat tetapi kosong.",
+       "eg": "\"Think outside the box\" → \"Cari cara yang belum pernah kita cuba\"."
+      },
+      {
+       "ms": "Istilah teknikal sesuai antara pakar sahaja.",
+       "eg": "\"ROI\" boleh dengan pengurus kewangan; terangkan kepada orang awam."
+      }
      ]
     }
    ]
@@ -440,6 +600,24 @@
         "Dua klausa utama, sekurang-kurangnya satu mengandungi klausa subordinat"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Satu idea lengkap. Kuat untuk mesej penting.",
+       "eg": "\"Profits rose.\""
+      },
+      {
+       "ms": "Dua idea yang SAMA penting, disambung dengan and, but atau or.",
+       "eg": "\"Profits rose, and costs fell.\""
+      },
+      {
+       "ms": "Satu idea utama dan satu idea sokongan yang tidak boleh berdiri sendiri.",
+       "eg": "\"Although costs rose, profits increased.\" Utama: profits increased."
+      },
+      {
+       "ms": "Dua idea utama ditambah sekurang-kurangnya satu idea sokongan.",
+       "eg": "\"Although costs rose, profits increased, and we hired staff.\""
+      }
      ]
     },
     {
@@ -460,6 +638,24 @@
       "Letak idea utama di awal atau akhir ayat",
       "Jadikan fikiran utama sebagai subjek",
       "Letak idea kecil dalam klausa bergantung (untuk kurangkan penekanan)"
+     ],
+     "x": [
+      {
+       "ms": "Perkataan yang lebih banyak memberi isyarat bahawa idea itu penting.",
+       "eg": "Satu ayat penuh untuk faedah utama; separuh ayat untuk butiran kecil."
+      },
+      {
+       "ms": "Pembaca paling ingat permulaan dan penghujung ayat.",
+       "eg": "\"Potongan harga 30% tamat esok\" meletakkan kedua-dua isi di hujung."
+      },
+      {
+       "ms": "Subjek ayat mendapat perhatian pertama.",
+       "eg": "\"Komputer baru ini menjimatkan masa\" (fokus komputer) berbanding \"Saya boleh menulis lebih cepat dengan komputer baru\"."
+      },
+      {
+       "ms": "Idea kecil diletakkan dalam klausa sokongan supaya tidak menonjol.",
+       "eg": "\"Walaupun harganya naik RM2, bateri kini tahan dua kali lebih lama.\""
+      }
      ]
     },
     {
@@ -521,6 +717,20 @@
         "Bantu pembaca bergerak antara ayat dan perenggan; aliran lancar dan sekata"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Ayat topik memberitahu perenggan ini tentang apa, biasanya di awal.",
+       "eg": "\"Kos penghantaran kita meningkat kerana tiga sebab.\""
+      },
+      {
+       "ms": "Ayat sokongan memberi butiran, sebab dan bukti.",
+       "eg": "\"Pertama, harga minyak naik 15%…\""
+      },
+      {
+       "ms": "Kata penghubung memberitahu hubungan antara idea.",
+       "eg": "\"Oleh itu\", \"sebaliknya\", \"sebagai contoh\", \"selepas itu\"."
+      }
      ]
     },
     {
@@ -543,6 +753,28 @@
       "Sebab dan akibat",
       "Pengelasan",
       "Masalah dan penyelesaian"
+     ],
+     "x": [
+      {
+       "ms": "Kembangkan dengan contoh.",
+       "eg": "\"Pelanggan kita setia. Sebagai contoh, Kedai Lim sudah bersama kita 15 tahun.\""
+      },
+      {
+       "ms": "Tunjuk persamaan atau perbezaan.",
+       "eg": "\"Sistem lama mengambil 3 hari; sistem baru 3 jam.\""
+      },
+      {
+       "ms": "Terangkan sebab dan akibat.",
+       "eg": "\"Jalan ditutup, maka penghantaran lewat dua hari.\""
+      },
+      {
+       "ms": "Pecahkan idea besar kepada kategori.",
+       "eg": "\"Pelanggan kita ada tiga jenis: runcit, borong dan dalam talian.\""
+      },
+      {
+       "ms": "Nyatakan masalah, kemudian penyelesaiannya.",
+       "eg": "\"Barisan terlalu panjang. Kaunter layan diri boleh memendekkannya.\""
+      }
      ]
     },
     {
@@ -565,6 +797,28 @@
       "Tulis mesej lebih pendek dan fokus",
       "Guna baris subjek dan tajuk lebih pendek",
       "Guna perenggan lebih pendek"
+     ],
+     "x": [
+      {
+       "ms": "Susun lurus dari atas ke bawah supaya pembaca hanya perlu menatal.",
+       "eg": "Masalah, tarikh, tindakan. Tanpa kotak tepi atau lampiran bertindan."
+      },
+      {
+       "ms": "Letak perkara paling penting di atas kerana ramai tidak menatal habis.",
+       "eg": "Baris pertama: \"Mesyuarat dibatalkan.\""
+      },
+      {
+       "ms": "Satu mesej, satu tujuan.",
+       "eg": "Hantar dua e-mel pendek untuk dua topik berbeza."
+      },
+      {
+       "ms": "Tajuk panjang akan terpotong di telefon.",
+       "eg": "\"Bajet: jawab sebelum Rabu\" berbanding \"Permohonan maklum balas berkenaan cadangan bajet tahunan\"."
+      },
+      {
+       "ms": "Perenggan yang pendek di komputer pun nampak panjang di telefon.",
+       "eg": "Dua hingga tiga ayat setiap perenggan."
+      }
      ]
     },
     {

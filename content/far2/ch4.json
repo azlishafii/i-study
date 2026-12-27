@@ -51,12 +51,34 @@
       "**Dipegang untuk peningkatan nilai modal** → cth tanah dibeli & disimpan, harap harga naik.",
       "**BUKAN** digunakan untuk pengeluaran/bekalan barang atau perkhidmatan, atau pentadbiran (itu PPE).",
       "**BUKAN** dipegang untuk dijual dalam perniagaan biasa (itu inventori)."
+     ],
+     "x": [
+      {
+       "ms": "Pemilik mendapat wang daripada sewa, bukan daripada menggunakan bangunan itu untuk perniagaannya. Bangunan itu ialah pelaburan.",
+       "eg": "Syarikat perkapalan membeli 3 unit kedai dan menyewakannya kepada klinik dan bank."
+      },
+      {
+       "ms": "Tujuannya menunggu nilai naik dalam jangka panjang. Tiada penggunaan dan tiada niat menjual cepat.",
+       "eg": "Syarikat membeli tanah kosong berhampiran lebuh raya baru dan menyimpannya 10 tahun."
+      },
+      {
+       "ms": "Kalau syarikat menggunakan hartanah itu untuk operasinya sendiri, ia PPE. Tanya: \"Siapa yang menggunakan bangunan ini?\"",
+       "eg": "Gudang menyimpan barang syarikat sendiri = PPE. Gudang disewakan kepada syarikat lain = investment property."
+      },
+      {
+       "ms": "Bagi pemaju hartanah, rumah dan kedai ialah barang niaga, sama seperti baju bagi kedai pakaian. Jadi ia inventory.",
+       "eg": "Pemaju membina 100 rumah untuk dijual = inventory (MFRS 102)."
+      }
      ]
     },
     {
      "k": "p",
      "en": "**Includes:** property held by the owner, and property held by a lessee under a finance lease.",
-     "ms": "**Termasuk:** hartanah yang dipegang oleh pemilik, dan hartanah yang dipegang oleh pajakan (lessee) di bawah pajakan kewangan."
+     "ms": "**Termasuk:** hartanah yang dipegang oleh pemilik, dan hartanah yang dipegang oleh pajakan (lessee) di bawah pajakan kewangan.",
+     "x": {
+      "ms": "Bukan pemilik berdaftar sahaja boleh ada IP. Penyewa yang memegang hak menggunakan hartanah dan menyewakannya semula juga boleh mempunyai IP.",
+      "eg": "Syarikat menyewa bangunan 30 tahun, kemudian menyewakan setiap tingkat kepada orang lain untuk untung."
+     }
     },
     {
      "k": "note",
@@ -82,7 +104,11 @@
     {
      "k": "p",
      "en": "**Owner-occupied property (OOP)** = property held (by the owner, or by a lessee under a finance lease) for use in the production/supply of goods or services, or for administrative purposes. → Accounted for under **MFRS 116 (PPE)**.",
-     "ms": "**Hartanah diduduki pemilik (OOP)** = hartanah yang dipegang (oleh pemilik, atau lessee di bawah pajakan kewangan) untuk digunakan dalam pengeluaran/bekalan barang atau perkhidmatan, atau untuk tujuan pentadbiran. → Diakaunkan di bawah **MFRS 116 (PPE)**."
+     "ms": "**Hartanah diduduki pemilik (OOP)** = hartanah yang dipegang (oleh pemilik, atau lessee di bawah pajakan kewangan) untuk digunakan dalam pengeluaran/bekalan barang atau perkhidmatan, atau untuk tujuan pentadbiran. → Diakaunkan di bawah **MFRS 116 (PPE)**.",
+     "x": {
+      "ms": "OOP ialah lawan IP: hartanah yang digunakan oleh perniagaan sendiri. Kerana ia menyokong operasi seperti aset lain, ia ikut MFRS 116.",
+      "eg": "Pejabat tempat akauntan syarikat bekerja setiap hari."
+     }
     },
     {
      "k": "ul",
@@ -95,6 +121,20 @@
       "Hartanah diduduki oleh **pekerja** pemilik → OOP (walaupun pekerja bayar sewa kadar pasaran).",
       "Bangunan ibu pejabat yang syarikat guna → OOP.",
       "Kilang untuk pengeluaran → OOP."
+     ],
+     "x": [
+      {
+       "ms": "Rumah pekerja menyokong operasi syarikat: pekerja perlu tinggal berdekatan. Sewa bukan tujuan utamanya, jadi masih OOP walaupun sewa harga pasaran.",
+       "eg": "Ladang menyediakan rumah kepada pekerja dengan sewa RM500 sebulan. Tetap PPE."
+      },
+      {
+       "ms": "Digunakan untuk pentadbiran, iaitu salah satu kegunaan PPE.",
+       "eg": "Ibu pejabat bank yang menempatkan jabatan kewangan dan HR."
+      },
+      {
+       "ms": "Digunakan untuk pengeluaran barang, juga kegunaan PPE.",
+       "eg": "Kilang biskut milik syarikat biskut."
+      }
      ]
     },
     {
@@ -160,6 +200,24 @@
         "Model kos ATAU penilaian semula"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Tujuan ialah pembeza utama. IP = tunggu wang masuk; PPE = guna untuk buat kerja.",
+       "eg": "Bangunan yang sama: disewakan = IP, dijadikan pejabat sendiri = PPE."
+      },
+      {
+       "ms": "Sewa IP masuk tanpa bergantung pada aset lain. PPE pula memerlukan mesin, pekerja dan bahan bersama-sama untuk menghasilkan tunai.",
+       "eg": "Sewa kedai RM3,000 masuk setiap bulan sendiri. Kilang kosong tanpa mesin tidak menghasilkan apa-apa."
+      },
+      {
+       "ms": "Salah kelas bermaksud salah standard, dan semua ukuran selepas itu turut salah. Jadi kelaskan dahulu.",
+       "eg": "Soalan exam: langkah pertama ialah nyatakan IP (MFRS 140) atau PPE (MFRS 116)."
+      },
+      {
+       "ms": "Kedua-duanya ada pilihan kos. Bezanya: IP guna fair value (untung ke P/L, tiada susut nilai); PPE guna revaluation (surplus ke OCI, masih susut nilai).",
+       "eg": "Nilai naik RM100,000: IP fair value model → P/L; PPE revaluation → OCI."
+      }
      ]
     },
     {
@@ -198,6 +256,28 @@
       "Bangunan milik sendiri (atau di bawah pajakan kewangan) yang **disewakan** di bawah pajakan operasi.",
       "Bangunan yang **kosong** tetapi dipegang untuk disewakan di bawah pajakan operasi.",
       "Hartanah yang **sedang dibina/dibangunkan** untuk kegunaan masa depan sebagai IP."
+     ],
+     "x": [
+      {
+       "ms": "Kuncinya \"jangka panjang\". Kalau tujuannya beli dan jual cepat sebagai perniagaan, ia inventory.",
+       "eg": "Simpan tanah 15 tahun sebagai pelaburan = IP. Syarikat jual beli tanah setiap 3 bulan = inventory."
+      },
+      {
+       "ms": "Kalau belum ada keputusan, standard menganggap tanah itu dipegang untuk kenaikan nilai. Jadi ia IP.",
+       "eg": "Lembaga pengarah membeli tanah tetapi belum memutuskan sama ada mahu bina kilang atau jual."
+      },
+      {
+       "ms": "Operating lease bermaksud bangunan disewakan tetapi risiko dan ganjaran pemilikan kekal pada tuan punya.",
+       "eg": "Menara pejabat disewakan 3 tahun kepada beberapa penyewa."
+      },
+      {
+       "ms": "Kosong tidak mengubah tujuannya. Selagi ia dipegang untuk disewakan, ia IP.",
+       "eg": "Penyewa lama keluar pada Mac; pemilik mengiklankan unit itu. Sepanjang kosong, ia masih IP."
+      },
+      {
+       "ms": "Niat penggunaan masa depan menentukan kelas, walaupun bangunan belum siap.",
+       "eg": "Syarikat sedang membina pusat beli-belah untuk disewakan. Semasa pembinaan pun ia IP."
+      }
      ]
     },
     {
@@ -219,7 +299,11 @@
     {
      "k": "p",
      "en": "Some property has a portion for rental/appreciation AND a portion for own use (e.g. a building where the owner uses floors 1–2 and rents out floors 3–10).",
-     "ms": "Sesetengah hartanah ada satu bahagian untuk sewa/peningkatan nilai DAN satu bahagian untuk kegunaan sendiri (cth bangunan: pemilik guna tingkat 1–2, tingkat 3–10 disewakan)."
+     "ms": "Sesetengah hartanah ada satu bahagian untuk sewa/peningkatan nilai DAN satu bahagian untuk kegunaan sendiri (cth bangunan: pemilik guna tingkat 1–2, tingkat 3–10 disewakan).",
+     "x": {
+      "ms": "Satu bangunan boleh ada dua tujuan. Soalannya: dipisahkan kepada dua aset atau dianggap satu aset sahaja?",
+      "eg": "Bangunan 10 tingkat: tingkat 1 dan 2 pejabat sendiri, tingkat 3 hingga 10 disewakan."
+     }
     },
     {
      "k": "flow",
@@ -232,6 +316,20 @@
       "Boleh bahagian-bahagian dijual (atau dipajak kewangan) SECARA BERASINGAN?",
       "YA → akaun berasingan: satu bahagian sebagai IP, satu lagi sebagai PPE.",
       "TIDAK → hanya IP jika bahagian yang digunakan sendiri itu TIDAK SIGNIFIKAN."
+     ],
+     "x": [
+      {
+       "ms": "Uji sama ada setiap bahagian boleh ada geran atau pajakan sendiri. Itu menunjukkan ia sebenarnya dua aset.",
+       "eg": "Bangunan dengan strata title: setiap tingkat boleh dijual berasingan."
+      },
+      {
+       "ms": "Kalau boleh dipisahkan, setiap bahagian ikut standardnya sendiri.",
+       "eg": "Tingkat 1 dan 2 = PPE (RM2 juta), tingkat 3 hingga 10 = IP (RM8 juta)."
+      },
+      {
+       "ms": "Kalau tidak boleh dipisahkan, seluruh bangunan ikut kegunaan yang utama. IP hanya jika bahagian guna sendiri sangat kecil.",
+       "eg": "Guna sendiri 3% daripada keluasan: keseluruhan IP. Guna sendiri 40%: keseluruhan PPE."
+      }
      ]
     },
     {
@@ -253,7 +351,11 @@
     {
      "k": "p",
      "en": "If the owner provides services to the occupants, the question is: are the services **significant** to the whole arrangement?",
-     "ms": "Jika pemilik menyediakan perkhidmatan kepada penghuni, soalannya: adakah perkhidmatan itu **signifikan** kepada keseluruhan pengaturan?"
+     "ms": "Jika pemilik menyediakan perkhidmatan kepada penghuni, soalannya: adakah perkhidmatan itu **signifikan** kepada keseluruhan pengaturan?",
+     "x": {
+      "ms": "Tuan bangunan sering memberi perkhidmatan. Kalau kecil, wang utama masih sewa (IP). Kalau besar, dia sebenarnya menjalankan perniagaan perkhidmatan (PPE).",
+      "eg": "Tanya: \"Pelanggan membayar untuk ruang, atau untuk servis?\""
+     }
     },
     {
      "k": "table",
@@ -294,6 +396,16 @@
         "Diduduki pemilik (PPE)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Keselamatan dan penyelenggaraan hanya menyokong sewaan. Penyewa datang kerana mahukan ruang pejabat.",
+       "eg": "Menara pejabat menyediakan pengawal dan membaiki lif. Masih investment property."
+      },
+      {
+       "ms": "Tetamu hotel membayar untuk pengalaman: bilik dikemas, sarapan, kaunter 24 jam. Bangunan hotel jadi alat menjalankan perniagaan.",
+       "eg": "Hotel yang diurus sendiri oleh pemilik = PPE. Kalau pemilik hanya menyewakan bangunan kepada pengendali hotel, ia mungkin IP."
+      }
      ]
     },
     {
@@ -315,7 +427,11 @@
     {
      "k": "p",
      "en": "Recognise investment property as an asset **if and only if** BOTH conditions are met:",
-     "ms": "Iktiraf hartanah pelaburan sebagai aset **jika dan hanya jika** KEDUA-DUA syarat dipenuhi:"
+     "ms": "Iktiraf hartanah pelaburan sebagai aset **jika dan hanya jika** KEDUA-DUA syarat dipenuhi:",
+     "x": {
+      "ms": "\"If and only if\" bermaksud kedua-dua syarat wajib dan tiada jalan lain. Syaratnya sama seperti PPE.",
+      "eg": "Bangunan yang sudah dibeli dan disewakan: sewa akan masuk, kos ada dalam perjanjian jual beli. Direkod."
+     }
     },
     {
      "k": "ul",
@@ -326,6 +442,16 @@
      "ms": [
       "Adalah **berkemungkinan besar** manfaat ekonomi masa depan akan mengalir kepada entiti; DAN",
       "**Kos** IP boleh **diukur dengan pasti**."
+     ],
+     "x": [
+      {
+       "ms": "Manfaat ialah sewa yang diterima atau kenaikan nilai.",
+       "eg": "Sudah ada penyewa dengan kontrak 3 tahun."
+      },
+      {
+       "ms": "Ada harga beli atau kos pembinaan yang boleh disokong dokumen.",
+       "eg": "Perjanjian jual beli RM1.5 juta."
+      }
      ]
     }
    ]
@@ -347,7 +473,11 @@
     {
      "k": "p",
      "en": "At **cost**. **Transaction costs are included** (e.g. legal fees, property transfer tax/stamp duty, professional fees).",
-     "ms": "Pada **kos**. **Kos transaksi dimasukkan** (cth yuran guaman, duti setem/cukai pindah milik, yuran profesional)."
+     "ms": "Pada **kos**. **Kos transaksi dimasukkan** (cth yuran guaman, duti setem/cukai pindah milik, yuran profesional).",
+     "x": {
+      "ms": "Rekod pertama sentiasa pada kos, walaupun selepas itu syarikat memilih fair value. Kos urus niaga dimasukkan kerana perlu untuk mendapatkan hartanah.",
+      "eg": "Harga RM1,000,000 + duti setem RM24,000 + guaman RM10,000 = RM1,034,000."
+     }
     },
     {
      "k": "h",
@@ -357,7 +487,11 @@
     {
      "k": "p",
      "en": "Entity **chooses ONE accounting policy**: **Cost model** OR **Fair value (FV) model**, and applies it **consistently** (para 30) to all its investment property.",
-     "ms": "Entiti **pilih SATU dasar perakaunan**: **Model kos** ATAU **Model nilai saksama (FV)**, dan guna **secara konsisten** (para 30) untuk semua hartanah pelaburannya."
+     "ms": "Entiti **pilih SATU dasar perakaunan**: **Model kos** ATAU **Model nilai saksama (FV)**, dan guna **secara konsisten** (para 30) untuk semua hartanah pelaburannya.",
+     "x": {
+      "ms": "Satu dasar untuk semua IP. Tidak boleh memilih fair value untuk bangunan yang naik nilai dan kos untuk yang turun.",
+      "eg": "Syarikat ada 5 IP. Jika memilih fair value model, kelima-limanya dinilai setiap tahun."
+     }
     },
     {
      "k": "table",
@@ -434,6 +568,28 @@
         "Untung/rugi dalam untung atau rugi"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Cost model meminjam peraturan PPE. Fair value model ada peraturan sendiri dalam MFRS 140.",
+       "eg": "Soalan menyebut \"cost model\" = fikir susut nilai dan impairment."
+      },
+      {
+       "ms": "Kos: nilai lama tolak haus. Fair value: nilai pasaran pada hari laporan.",
+       "eg": "Beli RM1 juta, 5 tahun kemudian: kos RM900,000 (selepas susut nilai), fair value RM1.4 juta."
+      },
+      {
+       "ms": "Fair value sudah menggambarkan keadaan sebenar bangunan, termasuk usang. Menolak susut nilai lagi bermakna mengira dua kali.",
+       "eg": "Fair value turun daripada RM1 juta ke RM970,000 kerana bangunan makin lama. Kesan usang sudah ada di situ."
+      },
+      {
+       "ms": "Impairment mencari nilai yang terlalu tinggi. Di bawah fair value, nilai sudah dikemas kini, jadi tidak perlu.",
+       "eg": "Harga jatuh: cost model perlu ujian impairment; fair value model terus merekod kerugian."
+      },
+      {
+       "ms": "Fair value model membuat untung turun naik ikut pasaran, walaupun tiada hartanah dijual.",
+       "eg": "Nilai naik RM80,000: fair value model → untung RM80,000 dalam P/L. Cost model → tiada catatan."
+      }
      ]
     },
     {
@@ -465,6 +621,24 @@
       "Dibawa pada **kos** (atau amaun dinilai semula, ikut slide).",
       "Tertakluk kepada **susut nilai**.",
       "Tertakluk kepada **ujian rosot nilai**."
+     ],
+     "x": [
+      {
+       "ms": "MFRS 140 tidak mengulang peraturan kos; ia menyuruh anda guna MFRS 116.",
+       "eg": "Soalan IP dengan cost model dijawab dengan langkah yang sama seperti bangunan PPE."
+      },
+      {
+       "ms": "Carrying amount bermula dengan kos dan berkurang. Di bawah cost model yang sebenar, tiada kenaikan ke nilai pasaran.",
+       "eg": "Bangunan RM500,000 kekal berasaskan RM500,000 walaupun jiran menjual RM700,000."
+      },
+      {
+       "ms": "Bangunan disusutnilaikan sepanjang hayatnya; tanah tidak.",
+       "eg": "RM500,000 ÷ 50 tahun = RM10,000 setahun."
+      },
+      {
+       "ms": "Kalau ada tanda nilai jatuh, banding carrying amount dengan recoverable amount.",
+       "eg": "Kawasan sekitar banjir teruk, penyewa keluar. Buat ujian impairment."
+      }
      ]
     },
     {
@@ -744,6 +918,20 @@
       "IP diukur pada **nilai saksama**, mencerminkan keadaan pasaran pada **tarikh pelaporan** (para 38).",
       "**Tiada susut nilai** dicaj.",
       "**Untung atau rugi** daripada perubahan FV diiktiraf dalam **untung atau rugi** pada tempoh ia berlaku (para 35)."
+     ],
+     "x": [
+      {
+       "ms": "Nilai mesti mengikut pasaran pada tarikh laporan, bukan nilai tahun lepas atau jangkaan tahun depan.",
+       "eg": "Laporan 31 Disember: guna harga pasaran 31 Disember, walaupun harga dijangka naik selepas projek LRT siap."
+      },
+      {
+       "ms": "Tiada susut nilai kerana aset dinilai semula setiap tahun.",
+       "eg": "Perangkap exam: soalan memberi hayat 50 tahun tetapi menggunakan FV model. Abaikan hayat itu."
+      },
+      {
+       "ms": "Perubahan nilai terus masuk P/L, bukan OCI. Ini beza penting dengan PPE revaluation.",
+       "eg": "RM1,000,000 menjadi RM1,080,000. Dr Investment property 80,000, Cr Gain in P/L 80,000."
+      }
      ]
     },
     {
@@ -929,7 +1117,11 @@
     {
      "k": "p",
      "en": "Transfer to or from IP is made **when and only when there is a CHANGE IN USE**, evidenced by:",
-     "ms": "Pemindahan ke atau dari IP dibuat **apabila dan hanya apabila ada PERUBAHAN PENGGUNAAN**, dibuktikan oleh:"
+     "ms": "Pemindahan ke atau dari IP dibuat **apabila dan hanya apabila ada PERUBAHAN PENGGUNAAN**, dibuktikan oleh:",
+     "x": {
+      "ms": "Pindah kelas hanya apabila penggunaan BENAR-BENAR berubah dan ada bukti. Niat pengurusan sahaja tidak cukup.",
+      "eg": "\"Kami bercadang mahu guna bangunan itu nanti\" = belum boleh pindah. Syarikat sudah berpindah masuk = boleh."
+     }
     },
     {
      "k": "table",
@@ -984,6 +1176,24 @@
         "Mula pajakan operasi kepada pihak lain"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pemilik mula menduduki hartanah yang dulu disewakan.",
+       "eg": "Penyewa keluar, syarikat menjadikannya pejabat cawangan."
+      },
+      {
+       "ms": "Buktinya kerja pembangunan dimulakan untuk dijual. Kalau hanya mahu menjual tanpa pembangunan, ia kekal IP sehingga dijual.",
+       "eg": "Tanah pelaburan mula dibangunkan menjadi 50 rumah untuk dijual."
+      },
+      {
+       "ms": "Syarikat berhenti menggunakannya dan memegangnya untuk sewa.",
+       "eg": "Pejabat lama dikosongkan selepas berpindah ke bangunan baru, lalu disewakan."
+      },
+      {
+       "ms": "Barang niaga tidak jadi dijual, sebaliknya disewakan kepada pihak lain.",
+       "eg": "Pemaju tidak dapat menjual 5 unit kedai, lalu menandatangani perjanjian sewa 3 tahun."
+      }
      ]
     },
     {
@@ -1004,6 +1214,24 @@
       "**IP (pada FV) → PPE atau Inventori:** FV pada tarikh perubahan guna = **kos dianggap (deemed cost)** untuk MFRS 116 / MFRS 102 (para 60).",
       "**PPE → IP (pada FV):** beza antara amaun dibawa dengan FV = **lebihan/defisit penilaian semula** ikut MFRS 116 (para 61).",
       "**Inventori → IP (pada FV):** beza antara amaun dibawa dengan FV → **untung atau rugi** (para 63)."
+     ],
+     "x": [
+      {
+       "ms": "Di bawah kos, hanya nama kelas yang berubah. Angkanya dibawa tanpa untung atau rugi.",
+       "eg": "IP RM600,000 menjadi PPE RM600,000."
+      },
+      {
+       "ms": "\"Deemed cost\" bermaksud fair value hari itu dianggap kos permulaan bagi standard baru.",
+       "eg": "IP bernilai RM900,000 pada hari diduduki sendiri. PPE bermula dengan kos RM900,000 dan disusutnilaikan dari situ."
+      },
+      {
+       "ms": "Sebelum berpindah, layan ia seperti penilaian semula PPE. Kenaikan ke OCI, bukan P/L.",
+       "eg": "PPE carrying amount RM700,000, fair value RM850,000. Surplus RM150,000 ke OCI."
+      },
+      {
+       "ms": "Beza nilai dianggap seperti untung barang niaga, jadi ke P/L.",
+       "eg": "Unit kedai kos RM300,000, fair value RM380,000. Untung RM80,000 ke P/L."
+      }
      ]
     },
     {
@@ -1049,6 +1277,20 @@
         "Untung atau rugi"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "IP sudah berada pada fair value, jadi tiada beza pada tarikh pindah selepas nilainya dikemas kini.",
+       "eg": "Kemas kini fair value hingga tarikh pindah (perubahan ke P/L), kemudian pindah."
+      },
+      {
+       "ms": "Ikut peraturan MFRS 116 kerana aset itu PPE sebelum pindah.",
+       "eg": "Untung RM150,000 masuk ekuiti sebagai revaluation surplus."
+      },
+      {
+       "ms": "Ikut logik jualan barang niaga.",
+       "eg": "Untung RM80,000 menaikkan untung tahun itu."
+      }
      ]
     },
     {
@@ -1088,6 +1330,20 @@
       "Nyahiktiraf IP **semasa pelupusan** (jualan atau pajakan kewangan) atau apabila ia **ditarik balik secara kekal** dan tiada manfaat masa depan dijangka.",
       "Untung/rugi = **hasil pelupusan bersih − amaun dibawa**.",
       "Iktiraf untung/rugi dalam **untung atau rugi** pada tempoh persaraan/pelupusan."
+     ],
+     "x": [
+      {
+       "ms": "Keluarkan IP daripada akaun apabila dijual, atau tidak akan digunakan lagi dan tiada nilai.",
+       "eg": "Bangunan sewa dirobohkan kerana tidak selamat: dikeluarkan walaupun tidak dijual."
+      },
+      {
+       "ms": "\"Net\" bermaksud selepas ditolak kos jualan seperti komisen ejen.",
+       "eg": "Jual RM1,200,000, komisen RM24,000, carrying amount RM1,100,000. Untung = RM76,000."
+      },
+      {
+       "ms": "Untung direkod dalam tahun pelupusan, bukan disebar.",
+       "eg": "Dijual Mei 2026: untung masuk P/L 2026."
+      }
      ]
     },
     {
@@ -1121,6 +1377,28 @@
       "Setakat mana FV berdasarkan penilaian oleh **penilai bebas** yang berkelayakan profesional diiktiraf dan berpengalaman di lokasi & kategori hartanah. **Jika tiada penilaian sedemikian, dedahkan fakta itu.**",
       "Kewujudan dan amaun **sekatan ke atas kebolehrealisasian** IP atau pengiriman pendapatan dan hasil pelupusan.",
       "**Obligasi kontrak** untuk beli, bina atau bangunkan IP, atau untuk pembaikan, penyelenggaraan atau penambahbaikan."
+     ],
+     "x": [
+      {
+       "ms": "Dua model memberi angka yang sangat berbeza, jadi pembaca mesti tahu yang mana digunakan.",
+       "eg": "Syarikat A melaporkan RM5 juta (kos), B RM9 juta (fair value) untuk bangunan serupa. Tanpa pendedahan, perbandingan mengelirukan."
+      },
+      {
+       "ms": "Menunjukkan sama ada nilai datang daripada harga pasaran sebenar atau daripada anggaran.",
+       "eg": "\"Dinilai berdasarkan jualan hartanah serupa di jalan yang sama dalam 6 bulan lepas.\""
+      },
+      {
+       "ms": "Penilai bebas yang berkelayakan dan tahu kawasan itu lebih dipercayai. Kalau tiada penilai, mesti mengaku.",
+       "eg": "\"Nilai saksama dianggar oleh pengarah; tiada penilaian bebas dibuat.\""
+      },
+      {
+       "ms": "Pembaca perlu tahu kalau hartanah atau hasilnya tidak bebas digunakan.",
+       "eg": "Bangunan dicagar kepada bank, jadi tidak boleh dijual tanpa kebenaran."
+      },
+      {
+       "ms": "Ini bayaran masa depan yang sudah dijanjikan, jadi mempengaruhi tunai.",
+       "eg": "Kontrak pengubahsuaian RM2 juta sudah ditandatangani tetapi belum dibayar."
+      }
      ]
     },
     {

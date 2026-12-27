@@ -56,6 +56,24 @@
       "Kumpul maklumat untuk mesej perniagaan memujuk, pemasaran dan jualan",
       "Pilih media: analisis pilihan, gabungan kos efektif, guna pelbagai media dan saluran",
       "Susun: sikap “you”, skop terhad, terangkan sebab, bina minat, minta keputusan atau tindakan, pilih pendekatan"
+     ],
+     "x": [
+      {
+       "ms": "Fahami siapa mereka. Demographics = umur, jantina, pendapatan. Psychographics = nilai, minat, gaya hidup.",
+       "eg": "Demografi: ibu 30-an. Psikografi: mementingkan makanan sihat."
+      },
+      {
+       "ms": "Kumpul fakta yang akan meyakinkan pembaca itu.",
+       "eg": "Data penjimatan masa daripada cawangan percubaan."
+      },
+      {
+       "ms": "Gabungkan beberapa saluran yang berbaloi.",
+       "eg": "Poster di kafe, e-mel, dan taklimat ringkas."
+      },
+      {
+       "ms": "Satu permintaan, dari sudut pembaca, dengan sebab dan tindakan yang jelas.",
+       "eg": "\"Dengan sistem ini, anda balik setengah jam lebih awal. Boleh kita cuba pada Jun?\""
+      }
      ]
     },
     {
@@ -76,6 +94,24 @@
       "Hormati perbezaan budaya",
       "Peka terhadap budaya organisasi",
       "Bina kredibiliti anda"
+     ],
+     "x": [
+      {
+       "ms": "Nada positif membuka fikiran; nada memaksa menutupnya.",
+       "eg": "\"Jom jimatkan RM500\" berbanding \"Berhenti membazir!\""
+      },
+      {
+       "ms": "Apa yang meyakinkan satu budaya boleh menyinggung budaya lain.",
+       "eg": "Jualan agresif kurang sesuai di Jepun."
+      },
+      {
+       "ms": "Setiap syarikat ada cara membuat keputusan sendiri.",
+       "eg": "Ada syarikat perlukan kertas kerja formal; ada yang cukup dengan perbualan."
+      },
+      {
+       "ms": "Orang tidak akan bersetuju dengan orang yang tidak dipercayai.",
+       "eg": "Sebut pengalaman dan hasil terdahulu di awal."
+      }
      ]
     },
     {
@@ -96,6 +132,24 @@
       "Bina titik persamaan; tekankan kepercayaan, sikap dan pengalaman sama",
       "Objektif; hujah adil dan logik; fokus kepentingan terbaik audiens",
       "Memujuk dengan logik; bina kredibiliti sebelum membentang cadangan"
+     ],
+     "x": [
+      {
+       "ms": "Bahasa mudah dan bukti yang boleh disemak.",
+       "eg": "\"Menurut ujian SIRIM 2025, tahan 10,000 kitaran.\""
+      },
+      {
+       "ms": "Mulakan dengan persamaan supaya pembaca rasa di pihak yang sama.",
+       "eg": "\"Seperti anda, kami juga ibu bapa yang bekerja.\""
+      },
+      {
+       "ms": "Akui kelemahan dan utamakan kebaikan pembaca.",
+       "eg": "\"Kos awalnya tinggi, tetapi pulang modal dalam 14 bulan.\""
+      },
+      {
+       "ms": "Bina kepercayaan dahulu, kemudian barulah cadangkan.",
+       "eg": "Tunjuk hasil kajian sebelum menyebut harga."
+      }
      ]
     }
    ]
@@ -122,6 +176,24 @@
       "Mengimbangi rayuan emosi dan logik",
       "Menguatkan pendirian",
       "Menjangka bantahan"
+     ],
+     "x": [
+      {
+       "ms": "Framing = menyusun hujah supaya pembaca bergerak langkah demi langkah ke arah tindakan.",
+       "eg": "Iklan: tajuk menarik → fakta → faedah → butang \"Daftar\"."
+      },
+      {
+       "ms": "Perasaan menggerakkan, logik membenarkan. Guna kedua-duanya.",
+       "eg": "\"Lindungi anak anda (emosi). Mengurangkan kecederaan 40% (logik).\""
+      },
+      {
+       "ms": "Kuatkan hujah dengan bukti dan bahasa yang lebih baik.",
+       "eg": "Tambah testimoni dan angka selepas kenyataan utama."
+      },
+      {
+       "ms": "Jawab bantahan sebelum pembaca menyebutnya.",
+       "eg": "\"Mungkin anda bimbang tentang kos latihan. Ia ditanggung pembekal.\""
+      }
      ]
     },
     {
@@ -137,6 +209,24 @@
       "Minat (Interest)",
       "Keinginan (Desire)",
       "Tindakan (Action)"
+     ],
+     "x": [
+      {
+       "ms": "Tarik perhatian dengan sesuatu yang relevan kepada pembaca.",
+       "eg": "\"Berapa jam seminggu anda habiskan mencari fail?\""
+      },
+      {
+       "ms": "Terangkan bagaimana mesej berkaitan dengan hidup atau kerja mereka.",
+       "eg": "\"Staf kita menghabiskan 4 jam seminggu.\""
+      },
+      {
+       "ms": "Tunjuk faedah dan jawab bantahan supaya mereka mahu.",
+       "eg": "\"Sistem ini memendekkannya kepada 30 minit.\""
+      },
+      {
+       "ms": "Beri satu langkah mudah dengan tarikh.",
+       "eg": "\"Luluskan percubaan sebulan sebelum Jumaat.\""
+      }
      ]
     },
     {
@@ -157,6 +247,24 @@
       "Jangkaan pembaca",
       "Tahap tentangan",
       "Kedudukan dalam struktur kuasa organisasi"
+     ],
+     "x": [
+      {
+       "ms": "Tindakan kecil perlukan kurang pujukan.",
+       "eg": "Derma RM5 (emosi cukup) berbanding beli mesin RM50,000 (perlu logik)."
+      },
+      {
+       "ms": "Apa jenis hujah yang pembaca jangka?",
+       "eg": "Pengurus kewangan menjangka angka."
+      },
+      {
+       "ms": "Semakin kuat penentangan, semakin banyak bukti dan kesabaran diperlukan.",
+       "eg": "Mula dengan percubaan kecil jika ramai membantah."
+      },
+      {
+       "ms": "Kedudukan anda berbanding pembaca mempengaruhi nada.",
+       "eg": "Kepada bos: cadangkan. Kepada pasukan sendiri: jemput bersama."
+      }
      ]
     },
     {
@@ -181,6 +289,12 @@
         "Perasaan, emosi, simpati",
         "Analogi, pemikiran khusus-ke-umum, pemikiran umum-ke-khusus"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Analogy = banding dengan perkara serupa; induction = daripada contoh kepada kesimpulan; deduction = daripada prinsip umum kepada kes ini.",
+       "eg": "Induction: 3 cawangan berjaya, jadi mungkin berjaya di sini. Deduction: semua lesen mesti diperbaharui, ini lesen, jadi mesti diperbaharui."
       }
      ]
     },
@@ -208,6 +322,36 @@
       "Andaian sebab-akibat yang salah",
       "Analogi cacat",
       "Sokongan tidak logik"
+     ],
+     "x": [
+      {
+       "ms": "Membuat kesimpulan daripada bukti terlalu sedikit.",
+       "eg": "\"Dua pelanggan tidak suka, jadi semua orang tidak suka.\""
+      },
+      {
+       "ms": "Mengulang dakwaan sebagai buktinya.",
+       "eg": "\"Produk ini terbaik kerana tiada yang lebih baik.\""
+      },
+      {
+       "ms": "Menyerang orang, bukan hujah.",
+       "eg": "\"Dia baru setahun bekerja, abaikan cadangannya.\""
+      },
+      {
+       "ms": "Menjadikan masalah rumit terlalu mudah.",
+       "eg": "\"Turunkan harga, semua masalah selesai.\""
+      },
+      {
+       "ms": "Menganggap A menyebabkan B hanya kerana B berlaku selepas A.",
+       "eg": "\"Jualan naik selepas tukar logo, jadi logo itu puncanya.\""
+      },
+      {
+       "ms": "Membandingkan dua perkara yang sebenarnya tidak serupa.",
+       "eg": "\"Mengurus syarikat sama seperti mengurus rumah.\""
+      },
+      {
+       "ms": "Sebab yang diberi tidak menyokong kesimpulan.",
+       "eg": "\"Dia rajin bersukan, jadi dia akauntan yang baik.\""
+      }
      ]
     },
     {
@@ -228,6 +372,24 @@
       "Periksa bahasa anda",
       "Guna metafora dan analogi",
       "Manfaat audiens"
+     ],
+     "x": [
+      {
+       "ms": "Bukti yang boleh dipercayai: statistik, pakar, contoh.",
+       "eg": "Data 6 bulan dari dua cawangan."
+      },
+      {
+       "ms": "Pilih perkataan yang kuat tetapi jujur.",
+       "eg": "\"Menjimatkan\" lebih kuat daripada \"mungkin boleh membantu mengurangkan\"."
+      },
+      {
+       "ms": "Kiasan membantu orang membayangkan idea baru.",
+       "eg": "\"Backup data seperti tali pinggang keledar.\""
+      },
+      {
+       "ms": "Kaitkan setiap ciri dengan faedah kepada pembaca.",
+       "eg": "Ciri: bateri 10,000 mAh. Faedah: dua hari tanpa mengecas."
+      }
      ]
     },
     {
@@ -248,6 +410,24 @@
       "Cari penyelesaian kepada bantahan",
       "Bentang semua sisi cerita",
       "Terangkan kebaikan dan keburukan"
+     ],
+     "x": [
+      {
+       "ms": "Senaraikan sebab orang mungkin menolak.",
+       "eg": "Kos, masa latihan, takut perubahan."
+      },
+      {
+       "ms": "Sediakan jawapan bagi setiap satu.",
+       "eg": "Kos: bayar ansuran 12 bulan."
+      },
+      {
+       "ms": "Pembaca lebih percaya apabila anda menunjukkan semua pihak.",
+       "eg": "\"Sistem lama lebih murah, tetapi kerap rosak.\""
+      },
+      {
+       "ms": "Bentang kebaikan dan keburukan secara adil.",
+       "eg": "Jadual dua lajur sebelum cadangan anda."
+      }
      ]
     },
     {
@@ -268,6 +448,24 @@
       "Menolak kompromi",
       "Bergantung hanya pada hujah hebat",
       "Pendekatan “sekali cuba”"
+     ],
+     "x": [
+      {
+       "ms": "Hard sell = menekan. Ia membuat orang defensif.",
+       "eg": "\"Tandatangan sekarang atau rugi seumur hidup!\""
+      },
+      {
+       "ms": "Pujukan yang baik memberi ruang tolak ansur.",
+       "eg": "Bersetuju memulakan dengan satu jabatan dahulu."
+      },
+      {
+       "ms": "Hujah hebat gagal tanpa hubungan dan kepercayaan.",
+       "eg": "Data lengkap, tetapi pengurus belum pernah mengenali anda."
+      },
+      {
+       "ms": "Pujukan ialah proses, bukan satu mesej sahaja.",
+       "eg": "E-mel, perbincangan, demo, kemudian permintaan rasmi."
+      }
      ]
     }
    ]
@@ -324,6 +522,20 @@
         "Semak fakta dengan nada positif; garis masalah dan status; khusus tentang penyelesaian; beri sebab baik; tutup dengan hormat"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Kalau pembaca sudah menjangka, terus terang. Kalau tidak, guna AIDA.",
+       "eg": "Dijangka: \"Tolong hantar laporan bulanan.\" Tidak dijangka: minta derma untuk pasukan bola."
+      },
+      {
+       "ms": "Tujuannya mengubah cara berfikir, belum meminta tindakan.",
+       "eg": "Memo tentang kebaikan bekerja dari rumah sebelum sebarang cadangan rasmi."
+      },
+      {
+       "ms": "Tuntutan yang rumit atau diragui memerlukan pujukan: fakta, nada tenang, permintaan khusus.",
+       "eg": "\"Mesin rosak 3 kali dalam sebulan. Mohon ganti baru, bukan dibaiki lagi.\""
+      }
      ]
     }
    ]
@@ -370,6 +582,16 @@
         "Minta beli produk atau perkhidmatan tertentu"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Marketing memperkenalkan dan memanaskan minat. Sales meminta keputusan sekarang.",
+       "eg": "Marketing: \"Kenali koleksi raya.\" Sales: \"Beli hari ini, jimat 20%.\""
+      },
+      {
+       "ms": "Marketing lebih umum; sales khusus kepada satu barang atau perkhidmatan.",
+       "eg": "\"Inovasi dapur terkini\" berbanding \"Pesan blender X di sini\"."
+      }
      ]
     },
     {
@@ -390,6 +612,24 @@
       "Analisis pesaing",
       "Tentukan poin jualan dan manfaat utama",
       "Jangka pilihan pembelian"
+     ],
+     "x": [
+      {
+       "ms": "Apa masalah dan keinginan pembeli?",
+       "eg": "Pelajar mahu laptop ringan dan murah."
+      },
+      {
+       "ms": "Apa yang ditawarkan pesaing, dan apa kelebihan anda?",
+       "eg": "Pesaing lebih murah, tetapi jaminannya setahun sahaja."
+      },
+      {
+       "ms": "Selling point = ciri menarik produk; benefit = apa yang pembeli dapat.",
+       "eg": "Kalis air (selling point) → tidak risau hujan (benefit)."
+      },
+      {
+       "ms": "Fikirkan bantahan membeli: harga, mutu, serasi, risiko.",
+       "eg": "\"Tidak puas hati? Pulangkan dalam 14 hari.\""
+      }
      ]
     },
     {
@@ -410,6 +650,24 @@
       "Bina minat",
       "Tingkat keinginan",
       "Motivasi tindakan"
+     ],
+     "x": [
+      {
+       "ms": "Buka dengan soalan, faedah, berita atau tawaran.",
+       "eg": "\"Tidur lena walaupun jiran bising.\""
+      },
+      {
+       "ms": "Kembangkan janji pembukaan tadi.",
+       "eg": "\"Tingkap dua lapis menyekat bunyi hingga 35 desibel.\""
+      },
+      {
+       "ms": "Tambah bukti dan gambaran supaya mereka mahu.",
+       "eg": "Testimoni dan gambar bilik tidur yang tenang."
+      },
+      {
+       "ms": "Beritahu langkah seterusnya dan sebab bertindak sekarang.",
+       "eg": "\"WhatsApp untuk ukuran percuma sebelum 31 Mei.\""
+      }
      ]
     },
     {
@@ -436,6 +694,36 @@
       "Kenal pasti dan sokong juara anda",
       "Jadilah tulen",
       "Penggabungan strategi pemasaran dan jualan biasa"
+     ],
+     "x": [
+      {
+       "ms": "Bina tempat pengguna berhubung sesama mereka.",
+       "eg": "Kumpulan Facebook pemilik kopi mesin X."
+      },
+      {
+       "ms": "Mendengar memberi idea dan menunjukkan hormat.",
+       "eg": "Membaca komen sebelum mereka produk seterusnya."
+      },
+      {
+       "ms": "Mula dan balas perbualan.",
+       "eg": "\"Resipi kegemaran anda?\" dan balas setiap jawapan."
+      },
+      {
+       "ms": "Beri maklumat yang berguna, bukan hanya iklan.",
+       "eg": "Cara membersihkan mesin kopi."
+      },
+      {
+       "ms": "Champions = pelanggan setia yang mempromosikan anda secara rela.",
+       "eg": "Beri akses awal produk baru kepada mereka."
+      },
+      {
+       "ms": "Jadilah manusia yang jujur dan mengaku silap.",
+       "eg": "\"Kami salah letak harga semalam. Maaf!\""
+      },
+      {
+       "ms": "Media sosial melengkapkan cara biasa.",
+       "eg": "Iklan radio menyebut akaun Instagram."
+      }
      ]
     },
     {
@@ -452,6 +740,16 @@
      "ms": [
       "Iklan mudah alih: iklan teks pendek dan ringkas; video dioptimumkan; pantas dan terus",
       "Dagang mudah alih: cari ulasan produk dan kedai; cari kupon dan promosi; membuat pembelian"
+     ],
+     "x": [
+      {
+       "ms": "Pengguna telefon tidak sabar. Pendek, ringan, terus.",
+       "eg": "\"Diskaun 20% hari ini. Tunjuk SMS ini.\""
+      },
+      {
+       "ms": "Orang mencari ulasan, kupon dan membeli melalui telefon, malah semasa berada dalam kedai.",
+       "eg": "Membandingkan harga di Shopee sambil berdiri di kedai."
+      }
      ]
     }
    ]
@@ -468,7 +766,11 @@
     {
      "k": "p",
      "en": "Promotional messages are subject to **federal, state and international** laws and regulations.",
-     "ms": "Mesej promosi tertakluk kepada undang-undang dan peraturan **persekutuan, negeri dan antarabangsa**."
+     "ms": "Mesej promosi tertakluk kepada undang-undang dan peraturan **persekutuan, negeri dan antarabangsa**.",
+     "x": {
+      "ms": "Promosi dikawal undang-undang. (Slaid merujuk undang-undang Amerika; di Malaysia contohnya Akta Pelindungan Pengguna 1999.)",
+      "eg": "Dakwaan \"menyembuhkan kencing manis\" pada makanan tambahan boleh didenda."
+     }
     },
     {
      "k": "ul",
@@ -487,6 +789,32 @@
       "Mesej kanak-kanak tertakluk peraturan khas",
       "Boleh jadi **kontrak mengikat** di banyak negeri",
       "Mesti ada **kebenaran** menggunakan identiti seseorang"
+     ],
+     "x": [
+      {
+       "ms": "Mesej mesti benar dan tidak mengelirukan.",
+       "eg": "\"Percuma\" tetapi perlu membayar RM30 pengurusan = mengelirukan."
+      },
+      {
+       "ms": "Setiap dakwaan perlu bukti sebelum diterbitkan.",
+       "eg": "\"Tahan 48 jam\" mesti disokong ujian."
+      },
+      {
+       "ms": "Bait-and-switch: iklan barang murah yang sebenarnya tidak mahu dijual, kemudian menolak pembeli kepada barang mahal.",
+       "eg": "Iklan TV RM299; di kedai \"sudah habis, ambil yang RM1,500\"."
+      },
+      {
+       "ms": "Kanak-kanak mudah terpengaruh, jadi peraturannya lebih ketat.",
+       "eg": "Mengumpul data kanak-kanak memerlukan izin ibu bapa."
+      },
+      {
+       "ms": "Janji dalam iklan boleh menjadi kontrak yang mengikat.",
+       "eg": "\"Pulang wang 100%\" mesti ditunaikan."
+      },
+      {
+       "ms": "Perlu izin untuk menggunakan nama, gambar atau suara orang.",
+       "eg": "Gambar pelanggan dalam poster tanpa kebenaran."
+      }
      ]
     },
     {
@@ -505,6 +833,20 @@
       "Pendekatan berpusatkan audiens",
       "Guna teknologi untuk tunjuk kepekaan terhadap keperluan pengguna",
       "Surat berita e-mel opt-in"
+     ],
+     "x": [
+      {
+       "ms": "Utamakan keperluan pembaca, bukan keinginan menjual.",
+       "eg": "Tidak menawarkan pinjaman kepada orang yang jelas tidak mampu."
+      },
+      {
+       "ms": "Guna data untuk membantu, bukan mengganggu.",
+       "eg": "Peringatan hanya bagi kategori yang pelanggan pilih."
+      },
+      {
+       "ms": "Opt-in = pelanggan sendiri memilih untuk menerima.",
+       "eg": "Kotak \"Ya, hantar promosi\" dibiarkan kosong untuk ditanda pelanggan."
+      }
      ]
     }
    ]

@@ -94,12 +94,20 @@
     {
      "k": "p",
      "en": "Employers are often frustrated by poor communication skills, particularly in recent graduates who have not yet learned to adapt their style to a professional business environment. If you write well, speak well, listen well and recognise the appropriate way to communicate in any situation, you gain a major advantage throughout your career.",
-     "ms": "Majikan sering kecewa dengan kemahiran komunikasi yang lemah, terutama graduan baharu yang belum belajar menyesuaikan gaya dengan persekitaran perniagaan profesional. Jika anda menulis, bercakap dan mendengar dengan baik serta tahu cara berkomunikasi yang sesuai, anda mendapat kelebihan besar sepanjang kerjaya."
+     "ms": "Majikan sering kecewa dengan kemahiran komunikasi yang lemah, terutama graduan baharu yang belum belajar menyesuaikan gaya dengan persekitaran perniagaan profesional. Jika anda menulis, bercakap dan mendengar dengan baik serta tahu cara berkomunikasi yang sesuai, anda mendapat kelebihan besar sepanjang kerjaya.",
+     "x": {
+      "ms": "Ramai graduan bijak dalam bidangnya tetapi menulis dan bercakap di pejabat seperti dengan kawan. \"Adapt\" bermaksud ubah gaya mengikut keadaan. Yang pandai menyesuaikan diri lebih mudah dipercayai dan dinaikkan pangkat.",
+      "eg": "Kepada kawan: \"Bro, x siap lagi.\" Kepada bos: \"Laporan akan siap esok sebelum jam 12 tengah hari.\""
+     }
     },
     {
      "k": "p",
      "en": "In any role (employee, executive, consultant, freelancer, entrepreneur) you communicate, collaborate and share ideas with people **inside and outside** the organisation. Communication skills may be the **single most important skill** you have.",
-     "ms": "Dalam apa-apa peranan (pekerja, eksekutif, perunding, pekerja bebas, usahawan) anda berkomunikasi, bekerjasama dan berkongsi idea dengan orang **dalam dan luar** organisasi. Kemahiran komunikasi mungkin **kemahiran terpenting** anda."
+     "ms": "Dalam apa-apa peranan (pekerja, eksekutif, perunding, pekerja bebas, usahawan) anda berkomunikasi, bekerjasama dan berkongsi idea dengan orang **dalam dan luar** organisasi. Kemahiran komunikasi mungkin **kemahiran terpenting** anda.",
+     "x": {
+      "ms": "Apa pun jawatan anda, kerja siap melalui orang lain. Idea yang baik tidak berguna jika tidak dapat diterangkan.",
+      "eg": "Akauntan yang boleh menerangkan angka kepada pengurus jualan lebih berpengaruh daripada yang hanya menghantar jadual Excel."
+     }
     },
     {
      "k": "h",
@@ -123,6 +131,32 @@
       "**Produktiviti meningkat**",
       "**Pemasaran dan jualan**",
       "**Hubungan pekerja**"
+     ],
+     "x": [
+      {
+       "ms": "Komunikasi yang jujur dan jelas membuat orang percaya kepada syarikat. Kepercayaan memudahkan semua urusan lain.",
+       "eg": "Syarikat penerbangan terus memberitahu punca kelewatan. Penumpang kecewa, tetapi masih percaya."
+      },
+      {
+       "ms": "Syarikat yang berhubung dengan masyarakat setempat lebih disokong dan kurang dibantah.",
+       "eg": "Kilang memberitahu penduduk tentang kerja malam dan menyediakan nombor aduan."
+      },
+      {
+       "ms": "Klien kekal apabila mereka rasa difahami dan dimaklumkan.",
+       "eg": "Ejen menghantar perkembangan projek setiap Jumaat tanpa perlu ditanya."
+      },
+      {
+       "ms": "Arahan yang jelas mengurangkan kesilapan dan kerja ulang.",
+       "eg": "\"Hantar 20 salinan ke Bilik 3 jam 9\" siap sekali. \"Hantar salinan nanti\" menimbulkan tiga panggilan telefon."
+      },
+      {
+       "ms": "Mesej pemasaran yang tepat menarik pelanggan dan menerangkan sebab mereka patut membeli.",
+       "eg": "\"Jimat RM40 bil elektrik sebulan\" lebih berkesan daripada \"Teknologi canggih\"."
+      },
+      {
+       "ms": "Pekerja yang dimaklumkan dan didengar lebih gembira dan kurang berhenti.",
+       "eg": "Pengurus menerangkan sebab waktu kerja berubah, dan bukan hanya menampal notis."
+      }
      ]
     },
     {
@@ -146,6 +180,20 @@
       "Atas: makna penghantar sampai **utuh**; penerima menerimanya seadanya.",
       "Tengah: penghantar dan penerima **merunding** makna melalui perbincangan (setakat ini baik, tetapi risiko lewat jadual lebih tinggi).",
       "Bawah: penerima bertindak balas **negatif secara emosi** pada perkataan “think” dan mencipta **makna sendiri** (mungkin tidak baik)."
+     ],
+     "x": [
+      {
+       "ms": "Maksud sampai tepat seperti yang dihantar, dan penerima terus menerimanya.",
+       "eg": "\"Mesyuarat jam 3.\" Penerima faham jam 3, selesai."
+      },
+      {
+       "ms": "Maksud terbentuk melalui perbincangan. Kedua-dua pihak menjelaskan sehingga sama-sama faham.",
+       "eg": "\"Projek okey.\" \"Okey sepenuhnya?\" \"Setakat ini ya, tetapi risiko lewat sudah meningkat.\""
+      },
+      {
+       "ms": "Satu perkataan boleh menimbulkan reaksi emosi. Penerima membina maksud sendiri yang berbeza daripada niat penghantar.",
+       "eg": "\"Saya RASA kita boleh siap.\" Bos mendengar \"rasa\" dan terus menganggap projek bermasalah."
+      }
      ]
     }
    ]
@@ -172,6 +220,24 @@
       "Bentang maklumat secara **ringkas dan cekap** — Mesej ringkas menghormati masa dan meningkatkan peluang respons positif.",
       "**Jelaskan jangkaan dan tanggungjawab** — Reka mesej untuk respons tertentu daripada audiens tertentu.",
       "Tawarkan hujah dan cadangan yang **meyakinkan** — Tunjukkan dengan tepat bagaimana pembaca beruntung."
+     ],
+     "x": [
+      {
+       "ms": "Fakta boleh disemak; gambaran kabur menimbulkan soalan. Pendapat juga lebih kuat jika disertai bukti.",
+       "eg": "Kabur: \"Jualan sangat bagus.\" Fakta: \"Jualan Mac naik 18%, daripada RM50,000 ke RM59,000.\""
+      },
+      {
+       "ms": "Orang sibuk. Mesej pendek yang terus kepada maksud lebih mungkin dibaca dan dijawab.",
+       "eg": "Ganti \"Saya menulis untuk memaklumkan bahawa…\" dengan \"Mesyuarat ditunda ke Rabu, jam 10.\""
+      },
+      {
+       "ms": "Pembaca mesti tahu siapa perlu buat apa dan bila. Kalau tidak, semua orang menyangka orang lain yang buat.",
+       "eg": "\"Aina sediakan bajet sebelum Khamis; Farid tempah bilik hari ini.\""
+      },
+      {
+       "ms": "Jangan hanya beritahu apa yang anda mahu; tunjukkan faedah kepada pembaca.",
+       "eg": "\"Sistem baru ini menjimatkan 5 jam kerja anda setiap minggu\" lebih meyakinkan daripada \"Sila guna sistem baru\"."
+      }
      ]
     },
     {
@@ -191,6 +257,12 @@
      ],
      "ms": [
       "**Beri maklumat mudah dilaksanakan** untuk membantu penerima bertindak atau memahami dasar."
+     ],
+     "x": [
+      {
+       "ms": "Maklumat praktikal ialah maklumat yang boleh terus digunakan: apa perlu dibuat, bagaimana dan bila.",
+       "eg": "Notis cuti: \"Isi Borang A di portal, 7 hari sebelum tarikh cuti.\""
+      }
      ]
     }
    ]
@@ -262,7 +334,11 @@
     {
      "k": "p",
      "en": "**Professionalism** is the quality of performing at a high level and conducting oneself with purpose and pride. True professionals go beyond minimum expectations (more than putting in hours and collecting a paycheck) and commit to meaningful contributions.",
-     "ms": "**Profesionalisme** ialah kualiti melaksanakan tugas pada tahap tinggi dan membawa diri dengan tujuan dan bangga. Profesional sebenar melampaui jangkaan minimum dan komited membuat sumbangan bermakna."
+     "ms": "**Profesionalisme** ialah kualiti melaksanakan tugas pada tahap tinggi dan membawa diri dengan tujuan dan bangga. Profesional sebenar melampaui jangkaan minimum dan komited membuat sumbangan bermakna.",
+     "x": {
+      "ms": "Profesional bukan soal jawatan atau pakaian sahaja. Ia sikap mahu memberi hasil terbaik, bukan sekadar cukup syarat.",
+      "eg": "Pekerja biasa menghantar laporan. Pekerja profesional menyemak angka, membetulkan ralat dan menyertakan ringkasan."
+     }
     },
     {
      "k": "h",
@@ -286,6 +362,32 @@
       "Menunjukkan adab/etiket — Etiket baik tanda **hormat**; menghormati orang baik untuk kerjaya.",
       "Membuat keputusan beretika — Profesional bertanggungjawab elak kecuaian etika dan menimbang pilihan dengan teliti apabila berdepan dilema etika.",
       "Mengekalkan pandangan positif"
+     ],
+     "x": [
+      {
+       "ms": "Sentiasa berusaha memperbaiki diri, menepati janji dan mengaku salah apabila tersilap.",
+       "eg": "\"Saya tersilap memasukkan angka Mac. Saya sudah betulkan dan menambah langkah semakan.\""
+      },
+      {
+       "ms": "Orang boleh bergantung pada anda, dan anda bertanggungjawab atas hasil kerja sendiri.",
+       "eg": "Berjanji menghantar pada Jumaat dan menghantarnya, atau memaklumkan awal jika akan lewat."
+      },
+      {
+       "ms": "Mengutamakan kejayaan pasukan, bukan mencari pujian sendiri.",
+       "eg": "Siap awal, lalu membantu rakan yang masih mengejar tarikh akhir."
+      },
+      {
+       "ms": "Etika sopan menunjukkan hormat. Orang mudah bekerjasama dengan orang yang menghormati mereka.",
+       "eg": "Datang tepat masa, menyenyapkan telefon dan tidak memotong cakap orang."
+      },
+      {
+       "ms": "Memilih yang betul walaupun rugi atau susah, dan menimbang kesannya kepada semua pihak.",
+       "eg": "Menolak permintaan mengubah angka jualan supaya nampak cantik."
+      },
+      {
+       "ms": "Fokus kepada penyelesaian, bukan rungutan. Sikap positif menular kepada pasukan.",
+       "eg": "\"Pembekal lewat. Ini dua pilihan lain yang boleh kita guna hari ini.\""
+      }
      ]
     },
     {
@@ -318,6 +420,48 @@
       "Etiket perniagaan sepanjang masa",
       "Berkomunikasi secara beretika sepanjang masa",
       "Pengurusan masa dan pemikiran kritis"
+     ],
+     "x": [
+      {
+       "ms": "Tahu mencari, menilai dan menggunakan maklumat digital, bukan sekadar pandai menggunakan telefon.",
+       "eg": "Menemui statistik dalam talian, lalu menyemak sumber dan tarikhnya sebelum memetiknya."
+      },
+      {
+       "ms": "Menyusun idea supaya pembaca mudah mengikuti: isi utama, sokongan, tindakan.",
+       "eg": "E-mel bermula dengan permintaan, diikuti tiga sebab, kemudian tarikh akhir."
+      },
+      {
+       "ms": "Concise = pendek; coherent = tersusun dan bersambung; persuasive = meyakinkan. Ketiga-tiganya perlu serentak.",
+       "eg": "\"Kita patut tukar pembekal: harga 12% lebih rendah, dan penghantaran 2 hari lebih cepat.\""
+      },
+      {
+       "ms": "Mendengar untuk memahami, bukan menunggu giliran bercakap.",
+       "eg": "\"Jadi puan mahu pemulangan wang, bukan barang ganti. Betul?\""
+      },
+      {
+       "ms": "Menyesuaikan cara berkomunikasi dengan budaya, umur dan latar belakang berbeza.",
+       "eg": "Mengelakkan simpulan bahasa Inggeris apabila menulis kepada pelanggan di Jepun."
+      },
+      {
+       "ms": "Memilih alat yang betul dan menggunakannya dengan cekap.",
+       "eg": "Soalan cepat melalui chat; keputusan rasmi melalui e-mel."
+      },
+      {
+       "ms": "Tatabahasa, ejaan dan sebutan yang baik menunjukkan ketelitian.",
+       "eg": "Surat cadangan dengan 5 salah eja membuat klien ragu dengan mutu kerja anda."
+      },
+      {
+       "ms": "Adab perniagaan perlu sentiasa ada, termasuk dalam talian dan majlis sosial.",
+       "eg": "Tetap sopan dalam kumpulan WhatsApp kerja pada waktu malam."
+      },
+      {
+       "ms": "Jujur dan lengkap dalam setiap mesej, bukan hanya apabila diawasi.",
+       "eg": "Memberitahu pelanggan tentang caj tersembunyi sebelum mereka menandatangani."
+      },
+      {
+       "ms": "Mengurus masa dan berfikir dengan teliti sebelum membuat kesimpulan.",
+       "eg": "Menyusun tugas ikut keutamaan dan bertanya \"Apa buktinya?\" sebelum menerima dakwaan."
+      }
      ]
     }
    ]
@@ -371,7 +515,11 @@
     {
      "k": "p",
      "en": "Adopt an **audience-centred approach**: focus on the **“you” attitude**, use **emotional intelligence** and practise **business etiquette**.",
-     "ms": "Guna **pendekatan berpusatkan audiens**: fokus kepada **sikap “you”**, guna **kecerdasan emosi** dan amalkan **etiket perniagaan**."
+     "ms": "Guna **pendekatan berpusatkan audiens**: fokus kepada **sikap “you”**, guna **kecerdasan emosi** dan amalkan **etiket perniagaan**.",
+     "x": {
+      "ms": "Letakkan pembaca di tengah. \"You attitude\" bermaksud menulis dari sudut keperluan mereka, bukan keperluan anda.",
+      "eg": "\"Kami menawarkan 3 pakej\" menjadi \"Anda boleh memilih pakej yang sesuai dengan bajet anda\"."
+     }
     },
     {
      "k": "h",
@@ -391,6 +539,24 @@
       "Pendidikan, umur dan status",
       "Gaya",
       "Kebimbangan peribadi dan profesional"
+     ],
+     "x": [
+      {
+       "ms": "Prasangka mempengaruhi cara orang menerima mesej. Kenal pasti dahulu supaya anda boleh menanganinya.",
+       "eg": "Pengurus yang pernah ditipu vendor akan curiga. Mulakan dengan bukti dan rujukan pelanggan."
+      },
+      {
+       "ms": "Tahap pendidikan, umur dan kedudukan menentukan bahasa serta butiran yang sesuai.",
+       "eg": "Kepada jurutera: istilah teknikal. Kepada pelanggan biasa: bahasa mudah."
+      },
+      {
+       "ms": "Setiap orang ada gaya yang disukai: formal atau santai, ringkas atau terperinci.",
+       "eg": "Bos A mahu satu perenggan. Bos B mahu jadual penuh."
+      },
+      {
+       "ms": "Orang memberi perhatian kepada perkara yang menyentuh kerja atau hidup mereka.",
+       "eg": "Memaklumkan perpindahan pejabat: jawab terus tentang tempat letak kereta dan perjalanan."
+      }
      ]
     },
     {
@@ -406,7 +572,11 @@
     {
      "k": "p",
      "en": "Defined by the relationships between job positions. Messages flow **upward** (lower to higher level), **downward** (higher to lower) and **horizontally** (between employees at the same or similar levels).",
-     "ms": "Ditakrif oleh hubungan antara jawatan. Mesej mengalir **ke atas** (rendah ke tinggi), **ke bawah** (tinggi ke rendah) dan **mendatar** (antara pekerja pada tahap sama atau serupa)."
+     "ms": "Ditakrif oleh hubungan antara jawatan. Mesej mengalir **ke atas** (rendah ke tinggi), **ke bawah** (tinggi ke rendah) dan **mendatar** (antara pekerja pada tahap sama atau serupa).",
+     "x": {
+      "ms": "Ini laluan rasmi maklumat mengikut carta organisasi. Ada tiga arah.",
+      "eg": "Naik: kerani melapor kepada pengurus. Turun: pengurus memberi arahan. Mendatar: jualan berbincang dengan gudang."
+     }
     },
     {
      "k": "h",
@@ -422,6 +592,16 @@
      "ms": [
       "Jika tidak kenal audiens, letakkan diri dalam posisi mereka dengan akal dan bayangan. Kebolehan ini sebahagian daripada **kecerdasan emosi** (gabungan kemahiran emosi dan sosial).",
       "**Etiket** = norma tingkah laku yang dijangka dalam sesuatu situasi. Eksekutif mengharapkan tingkah laku anda melindungi nama baik syarikat."
+     ],
+     "x": [
+      {
+       "ms": "Bayangkan anda di tempat pembaca: apa yang dia risau, tahu dan mahu? Itulah emotional intelligence.",
+       "eg": "Menulis kepada pelanggan yang marah: mulakan dengan mengakui kesulitannya, bukan dengan polisi syarikat."
+      },
+      {
+       "ms": "Etiquette ialah kelakuan yang orang jangka dalam sesuatu keadaan. Anda membawa nama syarikat.",
+       "eg": "Memarahi pelayan semasa makan tengah hari dengan klien merosakkan imej syarikat anda."
+      }
      ]
     }
    ]
@@ -463,7 +643,11 @@
     {
      "k": "p",
      "en": "The basic model shows a **sender** encoding a message, sending it through a **channel**, and a **receiver** decoding it and giving **feedback**. (Slide 16 is a figure: Figure 1.5.)",
-     "ms": "Model asas menunjukkan **penghantar** mengekod mesej, menghantarnya melalui **saluran**, dan **penerima** menyahkod serta memberi **maklum balas**. (Slaid 16 ialah rajah: Rajah 1.5.)"
+     "ms": "Model asas menunjukkan **penghantar** mengekod mesej, menghantarnya melalui **saluran**, dan **penerima** menyahkod serta memberi **maklum balas**. (Slaid 16 ialah rajah: Rajah 1.5.)",
+     "x": {
+      "ms": "Encode = menukar idea kepada perkataan; channel = laluan mesej; decode = penerima mentafsir; feedback = maklum balas yang memberitahu sama ada mesej difahami.",
+      "eg": "Anda berfikir, menaip e-mel (encode), menghantar (channel), rakan membaca (decode), lalu membalas \"Noted\" (feedback)."
+     }
     },
     {
      "k": "note",
@@ -488,6 +672,24 @@
       "**Mesej bersaing**",
       "**Penapis (filters)**",
       "**Kegagalan saluran**"
+     ],
+     "x": [
+      {
+       "ms": "Gangguan luar atau dalam yang mengalihkan perhatian.",
+       "eg": "Bilik bising, telefon berbunyi, atau penerima sedang risau tentang hal keluarga."
+      },
+      {
+       "ms": "Mesej anda bersaing dengan banyak mesej lain.",
+       "eg": "E-mel anda ialah satu daripada 80 yang diterima pagi itu. Tajuk yang jelas membantu."
+      },
+      {
+       "ms": "Penapis, sama ada manusia atau sistem, menghalang mesej sampai.",
+       "eg": "E-mel masuk folder spam, atau setiausaha tidak menyampaikan pesanan."
+      },
+      {
+       "ms": "Saluran itu sendiri gagal.",
+       "eg": "Talian terputus semasa mesyuarat video, atau fail lampiran rosak."
+      }
      ]
     },
     {
@@ -498,7 +700,11 @@
     {
      "k": "p",
      "en": "Even with the best intentions, communication can fail: messages get lost or ignored, or the receiver interprets them in ways the sender never imagined. The process is studied in two stages: the **basic communication model** (one sender, one receiver) and then the **social communication model** (many messages and participants).",
-     "ms": "Walaupun niat baik, komunikasi boleh gagal: mesej hilang atau diabaikan, atau ditafsir cara yang tidak dijangka. Proses dikaji dalam dua peringkat: **model komunikasi asas** (satu penghantar, satu penerima) kemudian **model komunikasi sosial** (banyak mesej dan peserta)."
+     "ms": "Walaupun niat baik, komunikasi boleh gagal: mesej hilang atau diabaikan, atau ditafsir cara yang tidak dijangka. Proses dikaji dalam dua peringkat: **model komunikasi asas** (satu penghantar, satu penerima) kemudian **model komunikasi sosial** (banyak mesej dan peserta).",
+     "x": {
+      "ms": "Niat baik tidak menjamin mesej difahami. Model asas menerangkan satu penghantar dan satu penerima; model sosial menerangkan ramai orang serentak.",
+      "eg": "\"Nanti saya tengok\" difahami sebagai \"ya\" oleh seorang dan \"tidak\" oleh seorang lagi."
+     }
     },
     {
      "k": "tip",
@@ -508,7 +714,11 @@
     {
      "k": "p",
      "en": "Within any communication environment, messages can be disrupted by barriers. Minimising barriers and distractions is **everyone’s responsibility**.",
-     "ms": "Dalam mana-mana persekitaran komunikasi, mesej boleh terganggu oleh halangan. Meminimumkan halangan ialah **tanggungjawab semua orang**."
+     "ms": "Dalam mana-mana persekitaran komunikasi, mesej boleh terganggu oleh halangan. Meminimumkan halangan ialah **tanggungjawab semua orang**.",
+     "x": {
+      "ms": "Semua orang dalam organisasi boleh mengurangkan gangguan, bukan hanya penghantar.",
+      "eg": "Menghantar kepada orang yang perlu sahaja; menutup notifikasi semasa mesyuarat."
+     }
     }
    ]
   },
@@ -655,6 +865,20 @@
         "Audiens mesti ingat mesej, mampu bertindak balas seperti anda mahu, dan bermotivasi untuk bertindak balas"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pastikan mesej sampai dan disedari dahulu. Caranya: guna saluran biasa, mudah dibuka dan nampak dikenali.",
+       "eg": "Notis penting dihantar melalui e-mel syarikat yang disemak semua orang, bukan blog baru."
+      },
+      {
+       "ms": "Otak penerima mentafsir mengikut pengalaman dan kepercayaannya, bukan niat anda.",
+       "eg": "Ibu jari ke atas bermaksud \"bagus\" bagi ramai orang, tetapi boleh dianggap kasar di sesetengah tempat."
+      },
+      {
+       "ms": "Tiga syarat untuk bertindak: ingat, boleh dan mahu.",
+       "eg": "Jemputan kursus: tarikh jelas (ingat), pautan daftar (boleh), sijil percuma (mahu)."
+      }
      ]
     },
     {
@@ -675,7 +899,11 @@
     {
      "k": "p",
      "en": "To truly receive a message, the audience must **sense** it, **select** it, then **perceive** it as a message. Five ways to improve the odds:",
-     "ms": "Untuk benar-benar menerima mesej, audiens mesti **mengesan**, **memilih**, kemudian **mentafsir**nya sebagai mesej. Lima cara menambah peluang:"
+     "ms": "Untuk benar-benar menerima mesej, audiens mesti **mengesan**, **memilih**, kemudian **mentafsir**nya sebagai mesej. Lima cara menambah peluang:",
+     "x": {
+      "ms": "Tiga langkah: deria menangkapnya, otak memilihnya, kemudian menganggapnya mesej. Gagal satu, mesej hilang.",
+      "eg": "Papan iklan: anda nampak, anda beri perhatian, anda sedar ia mengiklankan kedai."
+     }
     },
     {
      "k": "ul",
@@ -692,6 +920,28 @@
       "**Keakraban**: perkataan, imej dan reka bentuk yang biasa (cth halaman “About Us”).",
       "**Empati**: tangani kehendak dan keperluan audiens, bukan anda.",
       "**Keserasian**: pastikan keserasian teknikal (cth perisian video untuk melihat laman web)."
+     ],
+     "x": [
+      {
+       "ms": "Orang mencari maklumat di tempat biasa. Menukar saluran tanpa memberitahu menyebabkan mereka terlepas.",
+       "eg": "Jadual selalu di WhatsApp, tiba-tiba diletak di portal. Separuh pekerja tidak tahu."
+      },
+      {
+       "ms": "Semakin susah dibaca atau dicari, semakin ramai yang berhenti.",
+       "eg": "Fail PDF 40 muka tanpa isi kandungan berbanding halaman ringkas dengan tajuk."
+      },
+      {
+       "ms": "Perkara yang dikenali cepat difahami.",
+       "eg": "Laman web menggunakan \"About Us\" dan \"Contact\", bukan nama kreatif yang mengelirukan."
+      },
+      {
+       "ms": "Tulis tentang masalah mereka, bukan kebanggaan anda.",
+       "eg": "\"Letih menunggu di kaunter? Bayar dalam 2 minit\" berbanding \"Kami melancarkan sistem baru\"."
+      },
+      {
+       "ms": "Pastikan alat penerima boleh membuka mesej anda.",
+       "eg": "Hantar PDF, bukan format perisian khas yang tidak ada pada klien."
+      }
      ]
     },
     {
@@ -714,6 +964,28 @@
       "Perbezaan bahasa: “secepat mungkin” boleh bermakna 10 saat, 10 minit atau 10 hari. Jelaskan jangkaan.",
       "**Lebih banyak pengalaman bersama**, lebih banyak makna dikongsi (Rajah 1.6).",
       "Gaya pemikiran: analisis objektif/logik berbanding emosi/gerak hati menghasilkan tafsiran berbeza."
+     ],
+     "x": [
+      {
+       "ms": "Maksud dalam kepala penerima tidak semestinya sama dengan maksud anda.",
+       "eg": "\"Laporan ini perlu diperbaiki sedikit\" difahami sebagai tukar satu ayat, sedangkan anda maksudkan tulis semula bahagian 2."
+      },
+      {
+       "ms": "Orang nampak apa yang mereka mahu nampak dan menolak yang bertentangan.",
+       "eg": "Pengurus yang sayang pada projeknya mengabaikan data jualan yang jatuh."
+      },
+      {
+       "ms": "Perkataan yang umum membawa maksud berbeza kepada orang berbeza. Guna angka dan tarikh.",
+       "eg": "Ganti \"secepat mungkin\" dengan \"sebelum jam 5 petang hari ini\"."
+      },
+      {
+       "ms": "Pengalaman yang sama memudahkan kefahaman. Kalau berbeza, jelaskan lebih banyak.",
+       "eg": "Dua akauntan faham \"accruals\" terus. Kepada pelukis grafik, anda perlu menerangkannya."
+      },
+      {
+       "ms": "Ada orang memutuskan dengan logik, ada dengan perasaan. Sediakan kedua-duanya.",
+       "eg": "Cadangan pejabat baru: jadual kos (logik) dan cerita pekerja lebih selesa (perasaan)."
+      }
      ]
     },
     {
@@ -734,6 +1006,24 @@
       "Maklumat jangka pendek hilang kecuali dipindahkan ke **jangka panjang**: secara aktif (menghafal) atau pasif (dikaitkan dengan yang sedia ada).",
       "Maklumat perlu **dipanggil semula** apabila diperlukan. Orang ingat perkara penting kepada mereka.",
       "Penerima mesti **mampu** bertindak balas dan **bermotivasi** (cth syarikat rakaman mungkin tidak menawarkan kontrak)."
+     ],
+     "x": [
+      {
+       "ms": "Ingatan deria hanya sekelip mata. Hanya yang diberi perhatian bergerak ke ingatan jangka pendek.",
+       "eg": "Anda melintasi 50 iklan, tetapi hanya mengingati satu yang menarik perhatian."
+      },
+      {
+       "ms": "Maklumat hilang kecuali dihafal atau dikaitkan dengan sesuatu yang sudah diketahui.",
+       "eg": "Nombor PIN baru lebih mudah diingat jika dikaitkan dengan tarikh lahir adik."
+      },
+      {
+       "ms": "Ingatan perlu boleh dipanggil semula. Orang mengingati perkara yang penting kepada mereka.",
+       "eg": "Pekerja lupa misi syarikat, tetapi ingat tarikh gaji."
+      },
+      {
+       "ms": "Selepas faham dan ingat, mereka mesti berkuasa dan berminat untuk bertindak.",
+       "eg": "Anda meyakinkan kerani, tetapi hanya pengurus boleh meluluskan. Hantar kepada pengurus."
+      }
      ]
     },
     {
@@ -752,6 +1042,20 @@
       "Dua hala, berbual dan biasanya **terbuka kepada semua** (berbeza dengan minda penerbitan tradisional).",
       "Manfaat: komunikasi lebih pantas, kos rendah, akses kepakaran lebih baik, kepuasan pekerja tinggi.",
       "Alat media sosial juga membawa cabaran komunikasi."
+     ],
+     "x": [
+      {
+       "ms": "Komunikasi dua hala dan terbuka. Pelanggan bukan lagi hanya membaca, mereka turut bersuara.",
+       "eg": "Dulu: iklan akhbar sehala. Sekarang: pelanggan mengulas di Instagram dan syarikat membalas."
+      },
+      {
+       "ms": "Maklumat bergerak cepat, murah, dan orang mudah mencari pakar dalam syarikat.",
+       "eg": "Pekerja bertanya dalam ruang dalaman dan mendapat jawapan daripada pakar di cawangan lain dalam 10 minit."
+      },
+      {
+       "ms": "Kawalan mesej berkurang, dan kesilapan tersebar cepat.",
+       "eg": "Satu komen kasar pekerja menjadi viral dalam beberapa jam."
+      }
      ]
     }
    ]
@@ -841,6 +1145,20 @@
       "Syarikat menggabungkan mudah alih dalam platform komunikasi, perbankan dan runcit; meningkatkan produktiviti, hubungan pelanggan dan inovasi.",
       "Sambungan mudah alih seperti **aliran perbualan berterusan**; peranti boleh pakai menambahnya.",
       "Media sosial dan mudah alih selari: mengubah sifat komunikasi, hubungan penghantar-penerima, ada peluang dan cabaran, dan perlukan kemahiran baharu."
+     ],
+     "x": [
+      {
+       "ms": "Telefon bukan sekadar alat bercakap; ia menjadi tempat bekerja, membayar dan membeli.",
+       "eg": "Aplikasi bank membolehkan pelanggan membayar bil tanpa ke cawangan."
+      },
+      {
+       "ms": "Perbualan tidak bermula dan tamat dengan jelas; ia bersambung sepanjang hari.",
+       "eg": "Perbincangan bermula di pejabat, bersambung di WhatsApp dan disambung esok pagi."
+      },
+      {
+       "ms": "Mobile mengubah komunikasi sama besarnya seperti media sosial, jadi perlukan kemahiran baru.",
+       "eg": "Menulis mesej yang jelas untuk skrin kecil ialah satu kemahiran tersendiri."
+      }
      ]
     },
     {
@@ -858,6 +1176,28 @@
       "**E-mel** dan **layari web** ialah kegunaan bukan suara paling biasa telefon pintar",
       "Lebih banyak e-mel dibuka pada **peranti mudah alih berbanding PC**",
       "Kira-kira **separuh** pengguna AS guna mudah alih **sepenuhnya** untuk carian dalam talian"
+     ],
+     "x": [
+      {
+       "ms": "Kebanyakan orang melayari web dengan peranti mudah alih, jadi reka bentuk mesti sesuai dengan telefon.",
+       "eg": "Laman yang hanya cantik di komputer akan hilang pelanggan telefon."
+      },
+      {
+       "ms": "Bagi ramai profesional, telefon ialah alat kerja utama, terutama eksekutif muda.",
+       "eg": "CEO meluluskan cadangan melalui telefon semasa di lapangan terbang."
+      },
+      {
+       "ms": "Selain panggilan, telefon paling banyak digunakan untuk e-mel dan web.",
+       "eg": "Sebab itu e-mel dan laman web perlu diuji di telefon dahulu."
+      },
+      {
+       "ms": "Andaikan pembaca membuka e-mel anda di telefon. Letak perkara penting pada baris pertama.",
+       "eg": "Baris pertama: \"Sila sahkan kehadiran sebelum Isnin.\""
+      },
+      {
+       "ms": "Sebahagian besar pengguna mencari melalui telefon sahaja (angka ini untuk Amerika Syarikat).",
+       "eg": "Kedai tanpa maklumat yang mesra telefon sukar ditemui oleh mereka."
+      }
      ]
     },
     {
@@ -928,6 +1268,28 @@
         "(lihat lajur kiri)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Sentiasa berhubung boleh memenatkan, tetapi membantu orang bekerja dari mana-mana.",
+       "eg": "Boleh menjawab klien semasa dalam LRT, tetapi juga diganggu pada hujung minggu."
+      },
+      {
+       "ms": "Skrin kecil menyukarkan bacaan panjang, tetapi aplikasi khas memudahkan tugas tertentu.",
+       "eg": "Laporan 30 muka susah dibaca; aplikasi stok menunjukkan satu angka yang diperlukan."
+      },
+      {
+       "ms": "Pengguna tidak memberi perhatian penuh, tetapi keputusan boleh dibuat lebih cepat.",
+       "eg": "Pengurus membaca sambil berjalan, tetapi boleh meluluskan pembelian dalam 5 minit."
+      },
+      {
+       "ms": "Bahasa ringkas menjejaskan tatabahasa, tetapi penglibatan pembaca meningkat.",
+       "eg": "\"Tq, ok boss\" cepat, tetapi tidak sesuai untuk klien."
+      },
+      {
+       "ms": "Telefon hilang boleh membocorkan data. Telefon juga menjadi sambungan ingatan dan deria pengguna.",
+       "eg": "Telefon kerja tanpa kata laluan tertinggal di kafe bersama senarai pelanggan."
+      }
      ]
     },
     {
@@ -955,6 +1317,28 @@
       "**Multitugas**: kira-kira separuh penggunaan semasa berjalan; perhatian berpecah.",
       "**Tekanan tatabahasa**: teks menekan standard tatabahasa dan penulisan.",
       "**Lanjutan deria dan daya fikir**: realiti terimbuh, akses maklumat segera, kandungan sedar lokasi."
+     ],
+     "x": [
+      {
+       "ms": "Ada baik dan buruknya: bebas bekerja di mana-mana, tetapi kerja mengikut anda ke rumah.",
+       "eg": "Boleh bekerja dari kampung, tetapi e-mel bos masuk jam 11 malam."
+      },
+      {
+       "ms": "Menulis dan membaca di skrin kecil lebih sukar, jadi mesej perlu pendek dan berformat kemas.",
+       "eg": "Perenggan 2 hingga 3 baris dan tajuk kecil, bukan blok teks panjang."
+      },
+      {
+       "ms": "Perhatian terbahagi, jadi mesej mesti difahami dengan sekali imbas.",
+       "eg": "Pembaca berjalan ke mesyuarat sambil membaca. Letak masa dan tempat di atas sekali."
+      },
+      {
+       "ms": "Kebiasaan berteks boleh terbawa-bawa ke dalam penulisan rasmi.",
+       "eg": "\"u\" dan \"pls\" dalam surat permohonan kerja memberi gambaran tidak serius."
+      },
+      {
+       "ms": "Telefon memberi maklumat tambahan tentang dunia sekeliling pengguna.",
+       "eg": "Halakan kamera ke perabot dan lihat rupanya dalam bilik anda (augmented reality)."
+      }
      ]
     },
     {
@@ -977,6 +1361,28 @@
       "**Aplikasi**: dari penyelidikan hingga pembentangan; syarikat boleh cipta apl khas.",
       "**Keputusan lebih pantas**: maklumat betul kepada orang betul pada masa betul; akses kepakaran; perkhidmatan pelanggan; komunikasi krisis.",
       "**Penglibatan**: guna kamera, pecutan, kompas dan GPS untuk pengalaman lebih menarik."
+     ],
+     "x": [
+      {
+       "ms": "BYOD = Bring Your Own Device. Mudah untuk pekerja, tetapi syarikat susah mengawal keselamatannya.",
+       "eg": "Pekerja menyimpan fail pelanggan dalam telefon peribadi yang turut dipakai anaknya."
+      },
+      {
+       "ms": "Masa yang terbuang boleh digunakan untuk kerja kecil.",
+       "eg": "Meluluskan dokumen sementara menunggu penerbangan."
+      },
+      {
+       "ms": "Pelbagai aplikasi menyokong kerja, dan syarikat boleh membina aplikasi sendiri.",
+       "eg": "Aplikasi jualan memaparkan katalog dan stok semasa berjumpa pelanggan."
+      },
+      {
+       "ms": "Maklumat sampai segera kepada orang yang boleh bertindak.",
+       "eg": "Mesin rosak: juruteknik menghantar gambar kepada pakar dan mendapat arahan serta-merta."
+      },
+      {
+       "ms": "Sensor telefon membolehkan pengalaman yang tidak boleh dibuat dengan kertas.",
+       "eg": "Aplikasi pelancong menunjukkan maklumat tempat apabila anda berdiri di hadapannya (GPS)."
+      }
      ]
     }
    ]
@@ -1078,6 +1484,16 @@
      "ms": [
       "Perniagaan bergantung kuat kepada teknologi; reka bentuk buruk atau penggunaan tidak sesuai menghalang.",
       "Untuk berkesan: letak teknologi dalam sudut pandangan, **elak beban dan ketagihan maklumat**, guna secara berhasil, dan kerap bersemuka."
+     ],
+     "x": [
+      {
+       "ms": "Teknologi yang salah atau direka dengan buruk menambah kerja, bukan mengurangkannya.",
+       "eg": "Sistem tuntutan yang memerlukan 12 langkah lebih lambat daripada borang kertas."
+      },
+      {
+       "ms": "Empat kebiasaan: letak teknologi pada tempatnya, kawal lambakan maklumat, guna dengan produktif, dan kerap berjumpa orang.",
+       "eg": "Tutup e-mel selama sejam untuk menulis, kemudian berjalan ke meja rakan untuk berbincang."
+      }
      ]
     },
     {
@@ -1123,6 +1539,20 @@
         "Bukan pengganti komunikasi"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Teknologi membantu, tetapi keputusan masih kerja anda.",
+       "eg": "Pembetul ejaan tidak tahu bahawa anda menulis nama klien yang salah."
+      },
+      {
+       "ms": "Ia mempercepat komunikasi, tetapi tidak menampung kemahiran yang tiada.",
+       "eg": "Templat slaid cantik tidak menolong orang yang tidak faham topiknya."
+      },
+      {
+       "ms": "Ia alat menyiapkan kerja, bukan ganti perbualan sebenar.",
+       "eg": "Sepuluh e-mel tidak dapat menyelesaikan salah faham yang boleh selesai dengan satu panggilan."
+      }
      ]
     },
     {
@@ -1143,6 +1573,24 @@
       "**Elak beban maklumat berlebihan** — Anda kawal jenis dan bilangan mesej; tapis mesej keutamaan, berhati-hati dengan terlalu banyak aliran.",
       "**Guna alat teknologi secara berhasil** — Perlu kecekapan teknikal asas. Media sosial membazir masa; penggunaan web tidak sesuai boleh membawa **saman gangguan seksual**; pengurus perlu membimbing.",
       "**Berhubung semula dengan orang** — Komunikasi tetap tentang manusia; keluar dari belakang teknologi untuk mengenali rakan sekerja."
+     ],
+     "x": [
+      {
+       "ms": "Jangan biarkan kecanggihan alat menenggelamkan mesej.",
+       "eg": "Animasi berpusing-pusing membuat penonton lupa isi slaid."
+      },
+      {
+       "ms": "Terlalu banyak mesej menyebabkan yang penting terlepas. Anda sendiri boleh mengawalnya.",
+       "eg": "Berhenti melanggan 15 newsletter dan menanda e-mel bos sebagai keutamaan."
+      },
+      {
+       "ms": "Pelajari alat dengan cukup baik, dan elakkan penyalahgunaan masa atau kandungan tidak sesuai.",
+       "eg": "Setengah jam belajar pintasan Excel menjimatkan berjam-jam. Menghantar gambar lucah di pejabat boleh membawa saman."
+      },
+      {
+       "ms": "Hubungan dibina antara manusia. Berjumpa membantu orang mengenali anda.",
+       "eg": "Makan tengah hari bersama rakan jabatan lain memudahkan kerjasama kemudian."
+      }
      ]
     },
     {
@@ -1165,6 +1613,28 @@
       "Urus langganan",
       "Elak hantar mesej tidak perlu — Sebagai penghantar, jangan hantar mesej tidak perlu; tanda mesej tidak segera; guna “urgent” hanya jika benar-benar perlu.",
       "Tanda dan simpan mesej penting"
+     ],
+     "x": [
+      {
+       "ms": "Anda yang menentukan apa dan bila anda menerima mesej.",
+       "eg": "Matikan notifikasi kumpulan yang tidak berkaitan kerja."
+      },
+      {
+       "ms": "Guna peraturan automatik supaya mesej tersusun sendiri.",
+       "eg": "Tetapkan semua e-mel \"newsletter\" masuk ke satu folder."
+      },
+      {
+       "ms": "Semak langganan dan buang yang tidak lagi dibaca.",
+       "eg": "Berhenti melanggan promosi yang tidak pernah dibuka selama 3 bulan."
+      },
+      {
+       "ms": "Kawalan bermula dengan penghantar. Perkataan \"urgent\" yang kerap digunakan akan hilang kesannya.",
+       "eg": "Jangan tekan \"Reply all\" untuk menulis \"Terima kasih\" kepada 60 orang."
+      },
+      {
+       "ms": "Supaya maklumat penting mudah dicari semula.",
+       "eg": "Beri bintang pada e-mel kelulusan bajet dan simpan dalam folder projek."
+      }
      ]
     },
     {
@@ -1185,6 +1655,24 @@
       "Bersemuka atau telefon boleh kurangkan salah faham",
       "Guna teknologi sebagai **bantuan, bukan pengganti**",
       "Tunjukkan diri anda yang sebenar"
+     ],
+     "x": [
+      {
+       "ms": "Medium mesti sesuai dengan mesej. Perkara sensitif memerlukan medium yang lebih peribadi.",
+       "eg": "Berita pemberhentian kerja disampaikan bersemuka, bukan melalui WhatsApp."
+      },
+      {
+       "ms": "Nada suara dan riak muka mengurangkan salah faham.",
+       "eg": "\"Okey.\" dalam teks nampak marah; dalam panggilan jelas ia biasa sahaja."
+      },
+      {
+       "ms": "Teknologi menyokong hubungan, tidak menggantikannya.",
+       "eg": "Mesyuarat video setiap minggu, tetapi tetap berjumpa klien besar setiap suku tahun."
+      },
+      {
+       "ms": "Orang mempercayai manusia sebenar, bukan mesej kaku.",
+       "eg": "Berkongsi sedikit tentang diri dan mengaku apabila tidak tahu jawapan."
+      }
      ]
     },
     {
@@ -1301,6 +1789,36 @@
       "**Kecuaian etika**: pilihan jelas tidak beretika. Contoh: berjanji tarikh siap yang anda tahu tidak boleh dipenuhi.",
       "Tiga elemen mesti berfungsi **harmoni**. Jika eksekutif melanggar garis panduan, pekerja anggap ia tidak bermakna.",
       "Jika ragu tentang kesahan undang-undang mesej, tanya **jabatan undang-undang**."
+     ],
+     "x": [
+      {
+       "ms": "Etika ialah prinsip betul dan salah yang diterima masyarakat. Komunikasi ialah wajah syarikat, jadi ia diperhatikan ramai pihak.",
+       "eg": "Satu iklan yang menipu boleh menarik perhatian pengawal selia, pelanggan dan pelabur serentak."
+      },
+      {
+       "ms": "Beri semua maklumat yang diperlukan supaya orang boleh membuat keputusan yang adil, termasuk memberitahu bahawa sesuatu itu iklan.",
+       "eg": "Influencer menulis \"Paid partnership\" pada hantarannya."
+      },
+      {
+       "ms": "Pengiklanan terselindung: orang mempromosikan produk tanpa memberitahu mereka mendapat ganjaran.",
+       "eg": "Rakan memuji krim muka kepada anda tanpa memberitahu dia mendapat krim percuma."
+      },
+      {
+       "ms": "Dilema: dua pilihan yang kedua-duanya ada kebenaran, jadi sukar memilih.",
+       "eg": "Naikkan gaji pekerja atau beri dividen lebih kepada pelabur? Kedua-duanya permintaan yang munasabah."
+      },
+      {
+       "ms": "Lapse: anda TAHU ia salah tetapi tetap melakukannya.",
+       "eg": "Berjanji siap Jumaat untuk mendapatkan kontrak, walaupun tahu mustahil."
+      },
+      {
+       "ms": "Individu, pemimpin dan polisi saling bergantung. Satu lemah, yang lain hilang kesan.",
+       "eg": "Polisi melarang hadiah, tetapi pengarah menerimanya. Pekerja akan meniru."
+      },
+      {
+       "ms": "Kesilapan undang-undang mahal. Bertanya dahulu lebih selamat.",
+       "eg": "Sebelum menulis dakwaan \"terbaik di Malaysia\", semak dengan bahagian undang-undang."
+      }
      ]
     },
     {
@@ -1319,6 +1837,20 @@
       "Termasuk **semua maklumat relevan**",
       "**Benar dalam semua segi**",
       "**Tidak mengelirukan** dalam apa cara pun"
+     ],
+     "x": [
+      {
+       "ms": "Tidak meninggalkan perkara yang akan mengubah keputusan pembaca.",
+       "eg": "Iklan pinjaman menyebut kadar faedah DAN caj pemprosesan."
+      },
+      {
+       "ms": "Benar dari semua sudut, bukan benar secara teknikal sahaja.",
+       "eg": "\"9 daripada 10 doktor\" hanya jujur jika benar-benar 10 doktor yang mewakili telah ditanya."
+      },
+      {
+       "ms": "Tidak menimbulkan gambaran salah, walaupun setiap ayatnya benar.",
+       "eg": "Tidak memaparkan gambar bilik suite untuk harga bilik biasa."
+      }
      ]
     },
     {
@@ -1343,6 +1875,32 @@
       "Salah nyata nombor",
       "Memutarbelit visual",
       "Tidak menghormati privasi atau keselamatan"
+     ],
+     "x": [
+      {
+       "ms": "Mengambil ayat atau idea orang lain seolah-olah milik sendiri.",
+       "eg": "Menyalin perenggan daripada laman web ke dalam laporan tanpa sumber."
+      },
+      {
+       "ms": "Menyembunyikan fakta penting.",
+       "eg": "Menjual kereta terpakai tanpa memberitahu ia pernah ditenggelami banjir."
+      },
+      {
+       "ms": "Memetik sebahagian ayat supaya maksudnya berubah.",
+       "eg": "Asal: \"Filem ini hebat, kalau anda mahu tidur.\" Dipetik: \"Filem ini hebat.\""
+      },
+      {
+       "ms": "Mengubah atau memilih angka supaya nampak lebih baik.",
+       "eg": "\"Untung naik 100%\" padahal daripada RM100 kepada RM200."
+      },
+      {
+       "ms": "Mengubah carta atau gambar supaya mengelirukan.",
+       "eg": "Paksi carta bermula pada 95, jadi beza 96 dan 98 nampak seperti dua kali ganda."
+      },
+      {
+       "ms": "Mendedahkan maklumat orang tanpa izin atau cuai menjaganya.",
+       "eg": "Menghantar e-mel kepada 300 pelanggan dengan semua alamat kelihatan di ruang \"To\"."
+      }
      ]
     },
     {
@@ -1368,6 +1926,12 @@
         "Pilihan yang **jelas tidak beretika**"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Ujian mudah: kalau anda ragu mana yang betul = dilema. Kalau anda tahu ia salah = lapse.",
+       "eg": "Memilih antara dua pekerja layak untuk dinaikkan pangkat = dilema. Menerima rasuah = lapse."
+      }
      ]
     },
     {
@@ -1386,6 +1950,20 @@
       "**Individu beretika**",
       "**Kepimpinan syarikat beretika**",
       "**Dasar dan struktur sesuai** (cth kod etika, audit etika) — Sebahagian program latihan dan saluran bertanya/melapor; **audit etika** memantau kemajuan dan kelemahan."
+     ],
+     "x": [
+      {
+       "ms": "Semuanya bermula dengan orang yang jujur.",
+       "eg": "Kerani memulangkan lebihan bayaran walaupun tiada siapa yang perasan."
+      },
+      {
+       "ms": "Pekerja meniru tindakan pemimpin, bukan ucapannya.",
+       "eg": "Pengarah mengakui kesilapan syarikat secara terbuka."
+      },
+      {
+       "ms": "Peraturan bertulis, latihan dan saluran aduan membantu orang membuat pilihan betul. Ethics audit menyemak sama ada ia berjalan.",
+       "eg": "Buku kod etika dan talian aduan tanpa nama."
+      }
      ]
     },
     {
@@ -1396,7 +1974,11 @@
     {
      "k": "p",
      "en": "Laws and regulations govern: promotional communication, contracts, employment communication, intellectual property, financial reporting, defamation and transparency requirements.",
-     "ms": "Undang-undang dan peraturan mengawal: komunikasi promosi, kontrak, komunikasi pekerjaan, harta intelek, pelaporan kewangan, fitnah (defamation) dan keperluan ketelusan."
+     "ms": "Undang-undang dan peraturan mengawal: komunikasi promosi, kontrak, komunikasi pekerjaan, harta intelek, pelaporan kewangan, fitnah (defamation) dan keperluan ketelusan.",
+     "x": {
+      "ms": "Setiap bidang ini ada undang-undang sendiri. Kesilapan komunikasi boleh menjadi kes mahkamah.",
+      "eg": "Promosi: iklan palsu. Pekerjaan: iklan jawatan diskriminasi. Defamation: menuduh pesaing menipu tanpa bukti. IP: guna lagu tanpa lesen."
+     }
     },
     {
      "k": "note",
@@ -1430,6 +2012,32 @@
       "Adakah ia mencapai kebaikan terbesar dengan kemudaratan paling kecil?",
       "Adakah andaian anda berubah dari masa ke masa?",
       "Adakah anda selesa? Adakah anda malu jika tersiar dalam akhbar atau tersebar di Internet? Apa pendapat orang yang anda kagumi?"
+     ],
+     "x": [
+      {
+       "ms": "Pastikan anda faham keadaan sebenar dari semua pihak dahulu.",
+       "eg": "Sebelum menuduh rakan lewat, semak sama ada dia menerima fail daripada anda."
+      },
+      {
+       "ms": "Jujur dengan diri: membantu, atau memanipulasi?",
+       "eg": "Menghantar e-mel kepada bos rakan: mahu menyelesaikan masalah, atau mahu memalukannya?"
+      },
+      {
+       "ms": "Fikirkan semua orang yang terkesan, bukan penerima sahaja.",
+       "eg": "Pengumuman penutupan kilang memberi kesan kepada pekerja, keluarga mereka dan kedai berhampiran."
+      },
+      {
+       "ms": "Pilih cara yang paling banyak manfaat dan paling sedikit mudarat.",
+       "eg": "Menegur kesilapan secara peribadi, bukan di hadapan semua orang."
+      },
+      {
+       "ms": "Sesuatu yang nampak betul hari ini mungkin salah esok apabila keadaan berubah.",
+       "eg": "\"Data pelanggan ini selamat disimpan\" mungkin tidak lagi benar selepas sistem digodam."
+      },
+      {
+       "ms": "Ujian surat khabar: kalau anda malu apabila semua orang tahu, jangan lakukan.",
+       "eg": "Bayangkan e-mel anda menjadi tajuk berita esok. Masih selesa?"
+      }
      ]
     }
    ]

@@ -58,6 +58,16 @@
      "ms": [
       "**Aset biologi** (haiwan dan tumbuhan hidup)",
       "Hasil pertanian **pada titik tuai** sahaja"
+     ],
+     "x": [
+      {
+       "ms": "\"Living\" ialah kata kunci. Selagi haiwan atau tumbuhan itu hidup dan terlibat dalam aktiviti pertanian, ia di bawah MFRS 141.",
+       "eg": "Lembu, ayam, ikan ternakan dan pokok balak yang masih tumbuh."
+      },
+      {
+       "ms": "Hasil hanya disentuh MFRS 141 pada SAAT ia dituai atau dipetik. Selepas itu standard lain mengambil alih.",
+       "eg": "Susu pada saat diperah = MFRS 141. Susu dalam tangki kilang keju = MFRS 102."
+      }
      ]
     },
     {
@@ -118,6 +128,24 @@
         "MFRS 138"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Bearer plant berfungsi seperti mesin: ia menghasilkan buah bertahun-tahun dan pokoknya sendiri tidak dijual.",
+       "eg": "Pokok sawit = PPE. Buah sawit yang tumbuh padanya = MFRS 141."
+      },
+      {
+       "ms": "Selepas dituai, hasil menjadi stok untuk dijual atau diproses, sama seperti barang niaga lain.",
+       "eg": "Bulu biri-biri dalam gudang menunggu dijadikan benang = inventory."
+      },
+      {
+       "ms": "Tanah tidak hidup, jadi ia ikut standard tanah biasa walaupun digunakan untuk ladang.",
+       "eg": "Tanah ladang sendiri = MFRS 116. Tanah ladang yang disewakan kepada orang lain = MFRS 140."
+      },
+      {
+       "ms": "Hak dan lesen tiada bentuk fizikal, jadi ikut standard intangible.",
+       "eg": "Lesen menggunakan baka benih berpaten = MFRS 138."
+      }
      ]
     },
     {
@@ -154,6 +182,24 @@
       "**Transformasi biologi** = proses **pertumbuhan, kemerosotan, pengeluaran dan pembiakan** yang menyebabkan perubahan kualitatif atau kuantitatif pada aset biologi.",
       "**Hasil pertanian** = hasil **yang dituai** daripada aset biologi entiti.",
       "**Tuaian (harvest)** = **pemisahan** hasil daripada aset biologi, atau **berhentinya proses hayat** aset biologi."
+     ],
+     "x": [
+      {
+       "ms": "Mesti ada PENGURUSAN oleh manusia ke atas perubahan benda hidup, untuk tujuan jualan atau hasil.",
+       "eg": "Menternak ikan dalam sangkar = ya. Menangkap ikan liar di laut = tidak, kerana tiada siapa menguruskan pembesarannya."
+      },
+      {
+       "ms": "Empat jenis perubahan: membesar, merosot, mengeluarkan hasil dan membiak. Perubahan ini mengubah nilai aset.",
+       "eg": "Anak lembu membesar (growth), lembu tua lemah (degeneration), memberi susu (production), beranak (procreation)."
+      },
+      {
+       "ms": "Produce ialah hasil yang sudah dipisahkan daripada aset hidup.",
+       "eg": "Telur, susu, bulu, buah yang sudah dipetik."
+      },
+      {
+       "ms": "Harvest berlaku dalam dua cara: hasil dipisahkan daripada tumbuhan atau haiwan, atau nyawanya ditamatkan.",
+       "eg": "Memetik buah (dipisahkan). Menyembelih lembu (hayat tamat)."
+      }
      ]
     },
     {
@@ -231,6 +277,28 @@
         "Minyak sawit"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Baca dari kiri ke kanan: hidup → hasil semasa dituai → barang diproses.",
+       "eg": "Biri-biri hidup dan bulu yang baru dicukur = 141. Benang dan permaidani = 102."
+      },
+      {
+       "ms": "Lembu tenusu kekal hidup dan memberi hasil berulang kali.",
+       "eg": "Susu semasa diperah = 141; keju = 102."
+      },
+      {
+       "ms": "Haiwan daging menghasilkan produce apabila disembelih.",
+       "eg": "Carcass sejurus selepas sembelih = 141; sosej = 102."
+      },
+      {
+       "ms": "Tebu dituai dengan memotong tanamannya.",
+       "eg": "Tebu yang baru dipotong = 141; gula = 102."
+      },
+      {
+       "ms": "Perhatikan: yang disenaraikan ialah BUAH yang tumbuh, bukan pokok sawit (pokok ialah PPE).",
+       "eg": "Buah di pokok dan FFB semasa dituai = 141; minyak sawit = 102; pokok = 116."
+      }
      ]
     },
     {
@@ -303,6 +371,20 @@
         "Perubahan kualiti (baka, kematangan, kekuatan gentian) atau kuantiti (anak, berat, panjang gentian, tunas) diukur dan dipantau sebagai rutin pengurusan",
         "Timbang haiwan secara berkala"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Hanya benda hidup boleh berubah secara biologi. Ini yang membezakan pertanian daripada pembuatan.",
+       "eg": "Anak ayam menjadi ayam dewasa. Papan kayu tidak membesar."
+      },
+      {
+       "ms": "Pengurusan mesti campur tangan supaya proses hidup itu berjalan baik. Tanpa campur tangan, ia bukan aktiviti pertanian.",
+       "eg": "Beri makanan, vaksin dan kandang. Memburu rusa liar di hutan tidak dikira."
+      },
+      {
+       "ms": "Perubahan mesti boleh diukur, sama ada mutu atau jumlah, dan memang dipantau sebagai kerja biasa.",
+       "eg": "Timbang lembu setiap bulan; semak tahap masak buah sebelum dituai."
       }
      ]
     },
@@ -429,7 +511,11 @@
     {
      "k": "p",
      "en": "Recognise a biological asset or agricultural produce when ALL three conditions are met:",
-     "ms": "Iktiraf aset biologi atau hasil pertanian apabila KETIGA-TIGA syarat dipenuhi:"
+     "ms": "Iktiraf aset biologi atau hasil pertanian apabila KETIGA-TIGA syarat dipenuhi:",
+     "x": {
+      "ms": "Ketiga-tiga syarat wajib. Bandingkan dengan PPE: di sini ada syarat kawalan yang disebut khas dan ukuran boleh berdasarkan fair value.",
+      "eg": "Ladang membeli 100 kambing: dimiliki, boleh dijual, harga pasaran diketahui. Direkod."
+     }
     },
     {
      "k": "ul",
@@ -442,6 +528,20 @@
       "Entiti **mengawal** aset hasil **peristiwa lepas**;",
       "**Berkemungkinan besar** **manfaat ekonomi masa depan** mengalir kepada entiti; DAN",
       "**Nilai saksama atau kos** aset boleh **diukur dengan pasti**."
+     ],
+     "x": [
+      {
+       "ms": "Kawalan datang daripada peristiwa yang sudah berlaku seperti beli, terima atau lahir di ladang.",
+       "eg": "Anak lembu yang lahir daripada lembu milik ladang dikawal oleh ladang."
+      },
+      {
+       "ms": "Haiwan atau hasil itu dijangka membawa wang melalui jualan atau pengeluaran.",
+       "eg": "Lembu sihat dijangka memberi susu. Lembu yang dijangkiti dan mesti dimusnahkan tidak memberi manfaat."
+      },
+      {
+       "ms": "Salah satu sudah mencukupi: nilai pasaran ATAU kos yang boleh dipercayai.",
+       "eg": "Kambing ada harga pasar borong, jadi fair value boleh diukur."
+      }
      ]
     },
     {
@@ -460,6 +560,20 @@
       "**Pemilikan sah** (boleh jual atau cagar aset)",
       "Pendedahan kepada **risiko dan ganjaran** pemilikan (cth di bawah pajakan)",
       "Contoh: miliki lembu dan **cop/tanda** anak biri-biri semasa dibeli, lahir atau berhenti susu"
+     ],
+     "x": [
+      {
+       "ms": "Pemilik sah boleh menjual atau mencagar aset itu.",
+       "eg": "Resit pembelian dan daftar ternakan atas nama syarikat."
+      },
+      {
+       "ms": "Walaupun bukan pemilik sah, jika syarikat menanggung untung dan rugi aset itu, ia menunjukkan kawalan.",
+       "eg": "Syarikat memajak kawanan lembu, menanggung kematian dan menyimpan semua hasil susu."
+      },
+      {
+       "ms": "Tanda pada haiwan ialah bukti fizikal pemilikan.",
+       "eg": "Lembu dicap dengan logo ladang; anak kambing dipasang tag telinga semasa lahir."
+      }
      ]
     },
     {
@@ -533,6 +647,20 @@
         "Selepas tuai"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Diukur semula setiap tarikh laporan kerana haiwan dan tanaman sentiasa berubah. Costs to sell ditolak kerana itulah wang bersih yang akan diterima.",
+       "eg": "Harga pasaran kambing RM800, komisen RM20. Direkod RM780."
+      },
+      {
+       "ms": "Hasil diukur SEKALI sahaja, iaitu pada saat dituai.",
+       "eg": "1,000 kg buah dituai, harga RM3 sekilogram, kos jual RM100. Nilai = RM2,900."
+      },
+      {
+       "ms": "Nilai semasa dituai dianggap \"kos\" inventory. Selepas itu ikut peraturan MFRS 102.",
+       "eg": "Buah RM2,900 tadi masuk inventory pada kos RM2,900."
+      }
      ]
     },
     {
@@ -556,6 +684,20 @@
       "Untung/rugi semasa **pengiktirafan awal** dan daripada **perubahan FVLCTS** → **untung atau rugi** (para 26).",
       "Untung/rugi semasa pengiktirafan awal **hasil semasa tuai** → **untung atau rugi** (para 28).",
       "**Rugi** boleh berlaku semasa pengiktirafan awal kerana kos menjual ditolak."
+     ],
+     "x": [
+      {
+       "ms": "Semua perubahan nilai masuk untung atau rugi tahun itu, walaupun haiwan belum dijual.",
+       "eg": "Lembu daripada RM3,000 menjadi RM3,600. Untung RM600 dalam P/L."
+      },
+      {
+       "ms": "Apabila hasil muncul, ia terus diberi nilai, jadi timbul untung pada saat tuaian.",
+       "eg": "Susu bernilai bersih RM500 diperah. Dr Inventory 500, Cr Gain (P/L) 500."
+      },
+      {
+       "ms": "Anda membayar harga pasaran penuh, tetapi merekod pada harga tolak kos jual. Bezanya terus jadi rugi.",
+       "eg": "Beli lembu RM3,000, kos jual RM100. Direkod RM2,900, rugi RM100 pada hari pertama."
+      }
      ]
     },
     {
@@ -585,6 +727,20 @@
       "**Nilai saksama** = amaun aset boleh ditukar antara pihak **berpengetahuan dan sanggup** dalam transaksi **arm's length**.",
       "Berdasarkan **lokasi dan keadaan semasa** aset.",
       "**Kumpulkan** aset ikut atribut penting (umur, kualiti) yang sepadan dengan atribut pasaran, cth semua anak biri-biri gred \"A\" dikumpul bersama."
+     ],
+     "x": [
+      {
+       "ms": "Harga yang adil antara dua pihak yang faham, rela dan tiada hubungan istimewa. Bukan jualan terdesak dan bukan harga adik-beradik.",
+       "eg": "Menjual lembu kepada abang pada separuh harga bukan fair value."
+      },
+      {
+       "ms": "Nilaikan aset seadanya, di tempatnya sekarang. Kos membawa ke pasar perlu diambil kira.",
+       "eg": "Lembu di ladang pedalaman: harga pasar RM3,000 tolak pengangkutan RM150 = RM2,850."
+      },
+      {
+       "ms": "Mengumpulkan yang serupa memudahkan penilaian kerana pasaran juga menetapkan harga ikut kumpulan.",
+       "eg": "50 kambing gred A umur 1 tahun dan 30 ekor gred B dinilai sebagai dua kumpulan."
+      }
      ]
     },
     {
@@ -644,6 +800,24 @@
         "FV TIDAK boleh diukur dengan pasti",
         "Kos tolak susut nilai terkumpul dan rosot nilai"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Paling mudah: hanya satu pasaran, jadi guna harganya.",
+       "eg": "Hanya ada satu pasar ternakan di daerah itu: guna harga pasar itu."
+      },
+      {
+       "ms": "Pilih pasaran yang paling relevan, iaitu yang memang akan digunakan oleh syarikat.",
+       "eg": "Pasar A RM800, pasar B RM850. Kalau ladang selalu menjual di A, guna RM800."
+      },
+      {
+       "ms": "Tiada pasaran aktif bukan alasan untuk berhenti. Guna bukti lain yang terbaik.",
+       "eg": "Jualan terakhir bulan lepas, harga baka yang serupa, atau nilai kini aliran tunai daripada hasil tuaian."
+      },
+      {
+       "ms": "Jalan terakhir sahaja. Guna kos seperti PPE sehingga fair value boleh diukur.",
+       "eg": "Baka ikan hiasan jarang yang tiada pasaran dan tiada anggaran munasabah."
       }
      ]
     },
@@ -1101,7 +1275,11 @@
     {
      "k": "p",
      "en": "A **bearer plant** is a **living plant** that (a) is used in the production or supply of agricultural produce, (b) is expected to bear produce for **more than one period**, and (c) has a **remote likelihood of being sold** as agricultural produce (except incidental scrap sales).",
-     "ms": "**Bearer plant** ialah **tumbuhan hidup** yang (a) digunakan untuk pengeluaran atau bekalan hasil pertanian, (b) dijangka menghasilkan buah **lebih daripada satu tempoh**, dan (c) **kecil kemungkinan dijual** sebagai hasil pertanian (kecuali jualan sisa sampingan)."
+     "ms": "**Bearer plant** ialah **tumbuhan hidup** yang (a) digunakan untuk pengeluaran atau bekalan hasil pertanian, (b) dijangka menghasilkan buah **lebih daripada satu tempoh**, dan (c) **kecil kemungkinan dijual** sebagai hasil pertanian (kecuali jualan sisa sampingan).",
+     "x": {
+      "ms": "Tiga syarat bearer plant: menghasilkan produce, berbuah lebih satu tempoh, dan pokoknya hampir tidak mungkin dijual sebagai hasil. Semua mesti dipenuhi.",
+      "eg": "Pokok getah: memberi lateks 25 tahun. Pokok tua dijual sebagai kayu buangan masih dibenarkan (scrap)."
+     }
     },
     {
      "k": "table",
@@ -1154,6 +1332,20 @@
         "P/L bila FVLCTS berubah"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pokok dan buah pada pokok yang sama menggunakan dua standard berbeza.",
+       "eg": "Ladang sawit: pokok dalam PPE, buah yang tumbuh dalam biological assets."
+      },
+      {
+       "ms": "Pokok haus seperti mesin, jadi disusutnilaikan. Buah berubah ikut pasaran, jadi guna fair value.",
+       "eg": "Pokok RM500,000 dengan hayat 25 tahun = RM20,000 setahun. Buah dinilai pada harga FFB semasa."
+      },
+      {
+       "ms": "Untung daripada buah lebih kerap turun naik kerana harga pasaran berubah.",
+       "eg": "Harga FFB naik: untung buah naik. Nilai pokok dalam buku tidak berubah."
+      }
      ]
     },
     {
@@ -1202,6 +1394,48 @@
       "**Komitmen** untuk pembangunan atau perolehan aset biologi.",
       "**Strategi pengurusan risiko kewangan** berkaitan aktiviti pertanian.",
       "**Penyesuaian (reconciliation)** perubahan amaun dibawa antara awal dan akhir tempoh."
+     ],
+     "x": [
+      {
+       "ms": "Menunjukkan berapa banyak untung datang daripada perubahan nilai, bukan jualan sebenar.",
+       "eg": "Untung RM5 juta, tetapi RM3 juta daripadanya hanya kenaikan nilai ternakan."
+      },
+      {
+       "ms": "Pembaca perlu tahu jenis aset hidup yang dimiliki.",
+       "eg": "\"Lembu tenusu matang, lembu tenusu muda, kambing pedaging.\""
+      },
+      {
+       "ms": "Menerangkan apa yang dibuat dengan setiap kumpulan.",
+       "eg": "\"Lembu tenusu dipelihara untuk pengeluaran susu segar.\""
+      },
+      {
+       "ms": "Bilangan dan berat membantu pembaca memeriksa sama ada nilai ringgit itu munasabah.",
+       "eg": "\"1,200 ekor lembu; 3 juta liter susu dikeluarkan tahun ini.\""
+      },
+      {
+       "ms": "Sama seperti IP: nilai bergantung pada kaedah dan andaian.",
+       "eg": "\"Berdasarkan harga lelong ternakan pada 31 Disember, ikut umur dan berat.\""
+      },
+      {
+       "ms": "Menunjukkan nilai hasil yang dituai tahun itu sebelum diproses.",
+       "eg": "\"FFB dituai tahun ini: RM12 juta pada saat tuaian.\""
+      },
+      {
+       "ms": "Sebahagian ternakan mungkin tidak bebas dijual kerana dicagar.",
+       "eg": "\"Lembu bernilai RM800,000 dicagar kepada bank.\""
+      },
+      {
+       "ms": "Janji belanja masa depan yang perlu diketahui pembaca.",
+       "eg": "Kontrak membeli 200 baka lembu dari Australia tahun depan."
+      },
+      {
+       "ms": "Pertanian terdedah kepada harga, cuaca dan penyakit. Pembaca ingin tahu cara syarikat mengurusnya.",
+       "eg": "Insurans ternakan dan kontrak jualan harga tetap."
+      },
+      {
+       "ms": "Menerangkan bagaimana baki awal menjadi baki akhir.",
+       "eg": "Awal RM1,000 + beli RM200 + untung nilai RM150 − jual RM300 = akhir RM1,050 (ribu)."
+      }
      ]
     },
     {
@@ -1226,6 +1460,32 @@
       "**Kaedah susut nilai** digunakan.",
       "**Hayat berguna atau kadar susut nilai** digunakan.",
       "**Amaun dibawa kasar dan susut nilai terkumpul** (dengan rosot nilai) pada awal dan akhir tempoh."
+     ],
+     "x": [
+      {
+       "ms": "Walaupun nilainya tidak diketahui, pembaca masih perlu tahu apa asetnya.",
+       "eg": "\"Baka ikan arowana eksperimen.\""
+      },
+      {
+       "ms": "Menggunakan kos ialah pengecualian, jadi mesti diberi sebab.",
+       "eg": "\"Tiada pasaran dan aliran tunai masa depan tidak dapat dianggar.\""
+      },
+      {
+       "ms": "Kalau tidak boleh memberi satu angka, julat pun membantu.",
+       "eg": "\"Dianggarkan antara RM50,000 hingga RM120,000.\""
+      },
+      {
+       "ms": "Guna kos bermakna ada susut nilai, jadi kaedahnya mesti dinyatakan.",
+       "eg": "\"Straight-line.\""
+      },
+      {
+       "ms": "Membolehkan pembaca menilai sama ada belanja susut nilai munasabah.",
+       "eg": "\"Hayat 8 tahun\" atau \"kadar 12.5%\"."
+      },
+      {
+       "ms": "Format sama seperti PPE: kos dan pengurangan terkumpul, awal dan akhir tahun.",
+       "eg": "Kos RM80,000; susut nilai terkumpul awal RM20,000, akhir RM30,000."
+      }
      ]
     },
     {

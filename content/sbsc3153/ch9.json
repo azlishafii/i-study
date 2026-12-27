@@ -64,6 +64,32 @@
       "Menarik dan mengekalkan perhatian",
       "Berkomunikasi lebih baik dengan audiens pelbagai",
       "Menyampaikan makna bermakna tersirat"
+     ],
+     "x": [
+      {
+       "ms": "Gambar menguatkan apa yang ditulis.",
+       "eg": "Resipi dengan gambar setiap langkah."
+      },
+      {
+       "ms": "Sesetengah perkara lebih mudah ditunjuk daripada diterangkan.",
+       "eg": "Gambar rajah memasang meja."
+      },
+      {
+       "ms": "Angka menjadi bentuk yang boleh dibandingkan sekali pandang.",
+       "eg": "Bar jualan utara dua kali lebih tinggi daripada selatan."
+      },
+      {
+       "ms": "Mata tertarik kepada imej dahulu.",
+       "eg": "Hantaran bergambar mendapat lebih perhatian daripada teks."
+      },
+      {
+       "ms": "Imej membantu orang yang berbeza bahasa.",
+       "eg": "Simbol tandas dan pintu kecemasan di lapangan terbang."
+      },
+      {
+       "ms": "Imej membawa perasaan, bukan hanya maklumat.",
+       "eg": "Gambar keluarga ketawa dalam iklan insurans."
+      }
      ]
     },
     {
@@ -84,6 +110,24 @@
       "Peralatan lebih baik dan murah",
       "Kemajuan teknologi",
       "Literasi visual"
+     ],
+     "x": [
+      {
+       "ms": "Pembaca kini menjangka visual, terutama generasi muda.",
+       "eg": "Laporan tanpa carta nampak ketinggalan."
+      },
+      {
+       "ms": "Telefon biasa sudah boleh menghasilkan foto dan video yang baik.",
+       "eg": "Kedai kecil merakam video produknya sendiri."
+      },
+      {
+       "ms": "Perisian memudahkan sesiapa membuat grafik.",
+       "eg": "Infografik dibuat dengan Canva dalam 20 minit."
+      },
+      {
+       "ms": "Visual literacy = keupayaan mencipta dan mentafsir imej. Kini ia kemahiran kerja.",
+       "eg": "Menyedari bahawa paksi carta tidak bermula pada sifar."
+      }
      ]
     },
     {
@@ -108,6 +152,32 @@
       "Penekanan",
       "Konvensyen",
       "Kesederhanaan"
+     ],
+     "x": [
+      {
+       "ms": "Elemen sama kelihatan sama supaya pembaca tidak keliru.",
+       "eg": "Merah sentiasa bermaksud rugi dalam semua carta."
+      },
+      {
+       "ms": "Yang berbeza dibuat jelas berbeza.",
+       "eg": "Produk anda oren, pesaing kelabu."
+      },
+      {
+       "ms": "Susunan yang stabil. Formal = simetri; informal = tidak simetri tetapi seimbang.",
+       "eg": "Gambar besar di kiri, dua teks kecil di kanan."
+      },
+      {
+       "ms": "Tonjolkan yang paling penting.",
+       "eg": "Hanya bar tahun ini berwarna terang."
+      },
+      {
+       "ms": "Ikut kebiasaan yang orang sudah faham.",
+       "eg": "Masa di paksi mendatar, dari kiri ke kanan."
+      },
+      {
+       "ms": "Buang yang tidak membantu.",
+       "eg": "Tanpa kesan 3D, bayang dan garisan berlebihan."
+      }
      ]
     },
     {
@@ -141,6 +211,40 @@
       "Jangan tersirat hubungan sebab-akibat",
       "Elak mempermainkan emosi",
       "Berhati-hati dengan kaedah mengagregat data"
+     ],
+     "x": [
+      {
+       "ms": "Imej boleh ditafsir berbeza daripada niat anda.",
+       "eg": "Burung hantu bermaksud bijak di Barat, tetapi petanda buruk di sesetengah budaya."
+      },
+      {
+       "ms": "Beri latar yang cukup untuk memahami data.",
+       "eg": "Jualan jatuh 20%, tetapi seluruh industri jatuh 35%."
+      },
+      {
+       "ms": "Berita buruk mesti kelihatan, bukan ditulis halus.",
+       "eg": "Jangan letak kerugian dalam nota kaki kecil."
+      },
+      {
+       "ms": "Jangan besarkan data yang menyokong anda.",
+       "eg": "Memendekkan paksi supaya kenaikan 2% nampak mendadak."
+      },
+      {
+       "ms": "Memudahkan boleh, tetapi jangan sampai mengelirukan.",
+       "eg": "\"Satu punca\" sedangkan ada empat faktor besar."
+      },
+      {
+       "ms": "Dua garisan naik bersama tidak bermaksud satu menyebabkan yang lain.",
+       "eg": "Jualan ais krim dan kes lemas naik serentak: puncanya cuaca panas."
+      },
+      {
+       "ms": "Jangan guna gambar untuk menekan emosi sehingga orang tidak berfikir.",
+       "eg": "Gambar kanak-kanak menangis untuk menjual insurans."
+      },
+      {
+       "ms": "Cara data dikumpulkan boleh menyembunyikan perkara penting.",
+       "eg": "Purata gaji RM8,000 kerana seorang mendapat RM50,000."
+      }
      ]
     },
     {
@@ -162,7 +266,11 @@
     {
      "k": "p",
      "en": "Think of the **5 Cs**: a visual should be **clear, complete, concise, connected and compelling**.",
-     "ms": "Fikir **5 C**: visual patut **jelas (clear), lengkap (complete), ringkas (concise), bersambung (connected) dan meyakinkan (compelling)**."
+     "ms": "Fikir **5 C**: visual patut **jelas (clear), lengkap (complete), ringkas (concise), bersambung (connected) dan meyakinkan (compelling)**.",
+     "x": {
+      "ms": "Uji setiap visual: jelas? lengkap? ringkas? berkaitan dengan teks? menarik?",
+      "eg": "Gambar bangunan syarikat dalam laporan kos: tidak \"connected\", jadi buang."
+     }
     }
    ]
   },
@@ -197,6 +305,32 @@
       "Pisahkan lajur dan baris dengan garisan atau ruang",
       "Beri jumlah atau purata",
       "Dokumenkan sumber data"
+     ],
+     "x": [
+      {
+       "ms": "Guna unit yang pembaca faham.",
+       "eg": "Kilogram, bukan \"tan pendek\", untuk pembaca Malaysia."
+      },
+      {
+       "ms": "Satu lajur, satu unit.",
+       "eg": "Semua dalam RM ribu, bukan campur RM dan RM juta."
+      },
+      {
+       "ms": "Setiap lajur mesti ada tajuk yang jelas.",
+       "eg": "\"Jualan (RM'000)\"."
+      },
+      {
+       "ms": "Garisan atau ruang mengelakkan salah baca baris.",
+       "eg": "Warna selang-seli bagi setiap baris."
+      },
+      {
+       "ms": "Jumlah dan purata membantu pembaca membuat kesimpulan.",
+       "eg": "Baris terakhir: \"Jumlah 4,250\"."
+      },
+      {
+       "ms": "Sumber membolehkan pembaca menyemak.",
+       "eg": "\"Sumber: Jabatan Perangkaan Malaysia, 2025\"."
+      }
      ]
     },
     {
@@ -272,6 +406,32 @@
         "Tunjuk pengagihan bahagian keseluruhan; serlah bahagian dominan; label setiap hirisan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Garis sesuai untuk melihat perubahan mengikut masa.",
+       "eg": "Jualan bulanan sepanjang 2025."
+      },
+      {
+       "ms": "Garis bertindan yang jumlahnya ialah garis paling atas.",
+       "eg": "Jumlah penggunaan tenaga daripada elektrik, gas dan solar."
+      },
+      {
+       "ms": "Bar sesuai untuk membandingkan saiz. Pictogram guna simbol; Gantt menunjukkan jadual projek.",
+       "eg": "Jualan 5 cawangan. Gantt: reka bentuk Jan hingga Feb, bina Mac hingga Jun."
+      },
+      {
+       "ms": "Setiap titik ialah satu item dengan dua ukuran, untuk mencari hubungan.",
+       "eg": "Harga rumah (x) dan keluasan (y)."
+      },
+      {
+       "ms": "Sama seperti scatter, tetapi saiz bulatan menunjukkan ukuran ketiga.",
+       "eg": "Harga, mutu, dan saiz bulatan = jumlah jualan."
+      },
+      {
+       "ms": "Untuk bahagian daripada 100%. Hadkan bilangan hirisan.",
+       "eg": "Belanja: gaji 60%, sewa 25%, lain-lain 15%."
+      }
      ]
     },
     {
@@ -292,6 +452,24 @@
       "Meletakkan data dalam konteks",
       "Bekerja dengan data besar",
       "Menyampaikan data dinamik"
+     ],
+     "x": [
+      {
+       "ms": "Mencari corak dalam data yang terlalu banyak untuk dibaca.",
+       "eg": "Peta haba menunjukkan waktu sibuk restoran."
+      },
+      {
+       "ms": "Meletakkan data bersama perkara lain supaya bermakna.",
+       "eg": "Jualan setiap cawangan ditunjuk di atas peta negeri."
+      },
+      {
+       "ms": "Big data = data sangat banyak, laju dan pelbagai jenis.",
+       "eg": "Berjuta transaksi e-dompet setiap hari."
+      },
+      {
+       "ms": "Data yang berubah dipaparkan secara langsung.",
+       "eg": "Papan pemuka trafik yang dikemas kini setiap minit."
+      }
      ]
     },
     {
@@ -323,6 +501,24 @@
       "**Peta**: kawasan geografi, hubungan ruang, lokasi, wilayah pasaran, jarak, laluan pengedaran, tempat menarik, kemudahan, taburan data; Sistem Maklumat Geografi (GIS)",
       "**Ilustrasi, rajah dan gambar**: pertimbang rajah atau gambar lebih berkesan; belajar pemprosesan imej asas; pastikan gambar bernilai komunikasi; sedar hak cipta dan kebenaran model",
       "**Infografik**: sampaikan data dan konsep; dokumen berdiri sendiri; carta atau graf bergaya; naratif berstruktur"
+     ],
+     "x": [
+      {
+       "ms": "Flowchart menunjukkan langkah dan keputusan dalam satu proses.",
+       "eg": "Pesanan masuk → stok ada? → ya: hantar; tidak: pesan pembekal."
+      },
+      {
+       "ms": "Peta untuk maklumat yang berkaitan dengan tempat. GIS menggabungkan peta dengan data.",
+       "eg": "Menentukan lokasi cawangan baru mengikut kepadatan pelanggan."
+      },
+      {
+       "ms": "Diagram boleh memudahkan dan menunjukkan bahagian dalam; foto menunjukkan rupa sebenar. Jaga hak cipta dan kebenaran.",
+       "eg": "Manual enjin: diagram. Katalog baju: foto."
+      },
+      {
+       "ms": "Infografik menggabungkan data, gambar dan cerita, dan boleh difahami sendiri.",
+       "eg": "\"Perjalanan sebutir biji kopi\" dalam satu poster."
+      }
      ]
     }
    ]
@@ -354,6 +550,24 @@
       "Maksimumkan ciri perisian",
       "Guna templat",
       "Cipta gaya dan kualiti seragam"
+     ],
+     "x": [
+      {
+       "ms": "Guna enam prinsip tadi dalam setiap visual.",
+       "eg": "Semak contrast dan simplicity sebelum menyimpan."
+      },
+      {
+       "ms": "Belajar fungsi perisian supaya hasil lebih baik dan cepat.",
+       "eg": "Carta Excel yang dikemas kini sendiri apabila data berubah."
+      },
+      {
+       "ms": "Templat menjimatkan masa dan menjaga gaya.",
+       "eg": "Templat slaid rasmi syarikat."
+      },
+      {
+       "ms": "Semua visual dalam satu dokumen patut nampak sekeluarga.",
+       "eg": "Warna dan jenis huruf sama untuk semua 8 carta."
+      }
      ]
     },
     {
@@ -374,6 +588,24 @@
       "Merujuk visual dalam teks",
       "Meletakkan visual dalam dokumen",
       "Menulis tajuk, kapsyen dan legenda"
+     ],
+     "x": [
+      {
+       "ms": "Tentukan berapa banyak visual berbanding teks.",
+       "eg": "Laporan data: banyak carta. Surat dasar: mungkin tiada."
+      },
+      {
+       "ms": "Teks mesti menyebut visual itu.",
+       "eg": "\"Seperti ditunjukkan dalam Rajah 2, jualan menurun.\""
+      },
+      {
+       "ms": "Letak visual dekat dengan teks yang menerangkannya.",
+       "eg": "Rajah 2 betul-betul selepas perenggan yang menyebutnya."
+      },
+      {
+       "ms": "Tajuk, kapsyen dan petunjuk membantu visual difahami sendiri.",
+       "eg": "Tajuk: \"Jualan 2025\"; petunjuk: biru = runcit, hijau = borong."
+      }
      ]
     },
     {
@@ -389,6 +621,24 @@
       "Rujukan: tetapkan nombor rujukan (jadual, pameran, rajah), nombor konsisten, tekankan poin utama, rujuk secara ringkas",
       "Penempatan: kurangkan ulang-alik; elak menggumpal visual; guna fleksibiliti perisian",
       "Tajuk kenal pasti kandungan dan tujuan; kapsyen beri butiran; legenda bantu grafik kompleks"
+     ],
+     "x": [
+      {
+       "ms": "Terlalu banyak visual memutuskan bacaan; terlalu sedikit membosankan.",
+       "eg": "Tiga rajah berturut-turut tanpa teks menyebabkan pembaca hilang arah."
+      },
+      {
+       "ms": "Nombor dan sebut isi utamanya, bukan semua angka.",
+       "eg": "\"Jadual 1 menunjukkan utara mendahului\" bukan \"Utara 50, selatan 40…\"."
+      },
+      {
+       "ms": "Jangan paksa pembaca membelek ke depan dan ke belakang.",
+       "eg": "Rajah di muka yang sama dengan penerangannya."
+      },
+      {
+       "ms": "Title = apa ini; caption = penerangan tambahan; legend = maksud warna dan simbol.",
+       "eg": "Caption: \"Jualan jatuh pada Mac kerana cuti panjang.\""
+      }
      ]
     },
     {
@@ -407,6 +657,20 @@
       "Adakah tepat?",
       "Adakah didokumenkan dengan betul?",
       "Adakah jujur?"
+     ],
+     "x": [
+      {
+       "ms": "Semak angka, label dan skala.",
+       "eg": "Bar 45 dilukis pada 54."
+      },
+      {
+       "ms": "Sumber data dan gambar mesti disebut.",
+       "eg": "\"Foto: Jabatan Pertanian, dengan izin.\""
+      },
+      {
+       "ms": "Adakah ia memberi gambaran yang betul?",
+       "eg": "Paksi bermula pada sifar atau dinyatakan jika tidak."
+      }
      ]
     },
     {
@@ -429,6 +693,28 @@
       "Guna alat paparan",
       "Beri perhatian keperluan audiens",
       "Sedar keadaan menonton"
+     ],
+     "x": [
+      {
+       "ms": "Perincian kecil hilang di telefon.",
+       "eg": "Pecahkan infografik panjang kepada beberapa kad."
+      },
+      {
+       "ms": "Pilih visual yang benar-benar perlu sahaja.",
+       "eg": "Satu carta utama, bukan enam."
+      },
+      {
+       "ms": "Guna fungsi zum, tatal dan ketik untuk butiran.",
+       "eg": "Ketik pada bar untuk melihat angka tepat."
+      },
+      {
+       "ms": "Apa yang pengguna telefon mahu ketika itu?",
+       "eg": "Pelanggan di jalan mahu peta kedai, bukan sejarah syarikat."
+      },
+      {
+       "ms": "Cahaya, gerakan dan bunyi berbeza di luar pejabat.",
+       "eg": "Kontras tinggi supaya boleh dibaca di bawah matahari."
+      }
      ]
     }
    ]
@@ -484,6 +770,20 @@
         "3 Pascaproduksi",
         "Pindah rakaman; nilai bahan; potong dan tampal bahagian; sisip B-roll; tambah peralihan; segerakkan audio utama; tambah intro; tambah tajuk teks; cipta fail boleh diedar"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Merancang sebelum merakam. B-roll = klip sokongan yang ditayang semasa suara utama bercakap.",
+       "eg": "Senarai syot: pengurus bercakap, tangan membungkus, lori bertolak."
+      },
+      {
+       "ms": "Rakam dengan stabil dan mudah. Kesan khas dibuat kemudian, bukan pada kamera.",
+       "eg": "Guna tripod; jangan zum keluar masuk."
+      },
+      {
+       "ms": "Menyunting: pilih, potong, susun, tambah bunyi, tajuk dan peralihan, kemudian eksport.",
+       "eg": "20 minit rakaman menjadi video 90 saat dengan intro dan sari kata."
       }
      ]
     }

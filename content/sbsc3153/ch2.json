@@ -76,12 +76,26 @@
      "ms": [
       "**Kerjasama** = bekerjasama menyelesaikan masalah kompleks; kemahiran penting hampir semua profesion.",
       "Ahli pasukan berkongsi misi dan **bertanggungjawab secara bersama-sama**."
+     ],
+     "x": [
+      {
+       "ms": "Masalah besar jarang boleh diselesaikan seorang diri. Setiap orang membawa kemahiran berbeza dan hasilnya digabungkan.",
+       "eg": "Melancarkan produk: jurutera, akauntan dan pemasar bekerja bersama."
+      },
+      {
+       "ms": "Kejayaan dan kegagalan dikongsi. Tiada siapa boleh berkata \"bahagian saya siap, yang lain bukan urusan saya\".",
+       "eg": "Laporan kumpulan lewat: semua ahli kehilangan markah, bukan seorang sahaja."
+      }
      ]
     },
     {
      "k": "p",
      "en": "A **team** is a unit of **two or more people** who share a **mission** and the **responsibility** for working to achieve a **common goal**.",
-     "ms": "**Pasukan** ialah unit **dua orang atau lebih** yang berkongsi **misi** dan **tanggungjawab** untuk mencapai **matlamat bersama**."
+     "ms": "**Pasukan** ialah unit **dua orang atau lebih** yang berkongsi **misi** dan **tanggungjawab** untuk mencapai **matlamat bersama**.",
+     "x": {
+      "ms": "Tiga unsur: dua orang atau lebih, misi yang sama, dan tanggungjawab bersama. Orang yang duduk sebilik tanpa matlamat bersama bukan pasukan.",
+      "eg": "Lima orang menunggu lif = kumpulan. Lima orang membina aplikasi = pasukan."
+     }
     },
     {
      "k": "table",
@@ -125,6 +139,20 @@
         "Jawatankuasa",
         "Berhimpun secara tetap untuk isu berterusan dan berulang; pasukan fokus (cth perancangan strategi); pasukan formal berjangka hayat panjang"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Dibentuk untuk menyelesaikan satu masalah, dengan ahli daripada pelbagai jabatan (\"cross-functional\"), kemudian dibubarkan.",
+       "eg": "Aduan penghantaran lewat meningkat. Wakil gudang, jualan dan IT dikumpulkan selama sebulan."
+      },
+      {
+       "ms": "Hampir sama dengan problem-solving team: satu tugas khusus, tamat apabila siap.",
+       "eg": "Task force perpindahan pejabat dibubarkan selepas semua berpindah."
+      },
+      {
+       "ms": "Kekal lama dan bermesyuarat secara berkala untuk isu yang sentiasa berulang.",
+       "eg": "Jawatankuasa keselamatan bermesyuarat setiap bulan, tahun demi tahun."
       }
      ]
     },
@@ -215,7 +243,11 @@
     {
      "k": "p",
      "en": "Effective teams pool knowledge, use diverse viewpoints, increase acceptance of solutions and achieve higher performance. They can improve productivity, creativity, employee involvement and even job security, and sit at the core of **participative management** (involving employees in decisions).",
-     "ms": "Pasukan berkesan menghimpun pengetahuan, memanfaat pandangan pelbagai, meningkatkan penerimaan penyelesaian dan prestasi. Ia teras **pengurusan penyertaan**."
+     "ms": "Pasukan berkesan menghimpun pengetahuan, memanfaat pandangan pelbagai, meningkatkan penerimaan penyelesaian dan prestasi. Ia teras **pengurusan penyertaan**.",
+     "x": {
+      "ms": "Pasukan yang baik menghasilkan lebih daripada jumlah individu kerana idea digabung. \"Participative management\" bermaksud pekerja turut serta membuat keputusan.",
+      "eg": "Pengurus kilang bertanya kepada operator cara mengurangkan pembaziran, lalu melaksanakan cadangan mereka."
+     }
     },
     {
      "k": "ul",
@@ -230,6 +262,24 @@
       "**Pandangan pelbagai**: asalkan dipandu matlamat bersama.",
       "**Penerimaan**: yang terlibat lebih menyokong keputusan.",
       "**Prestasi tinggi**: kreativiti dan tenaga daripada tujuan bersama."
+     ],
+     "x": [
+      {
+       "ms": "Pengalaman yang dikumpulkan memberi gambaran lebih lengkap.",
+       "eg": "Orang jualan tahu kehendak pelanggan; orang gudang tahu had stok."
+      },
+      {
+       "ms": "Pandangan berbeza membantu melihat perkara yang terlepas, asalkan semua menuju matlamat sama.",
+       "eg": "Pekerja muda mencadangkan TikTok, pekerja senior mengingatkan pelanggan lama masih menelefon."
+      },
+      {
+       "ms": "Orang menyokong perkara yang mereka bantu bina.",
+       "eg": "Jadual kerja yang dibincang bersama kurang dibantah berbanding jadual yang tiba-tiba ditampal."
+      },
+      {
+       "ms": "Ahli saling mendorong dan saling mengawasi, jadi tenaga dan kreativiti meningkat.",
+       "eg": "Pasukan 4 orang menemui punca ralat sistem yang gagal ditemui oleh pakar seorang diri."
+      }
      ]
     },
     {
@@ -285,6 +335,24 @@
         "Beban berlebihan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Baik: lebih banyak maklumat. Buruk: groupthink, iaitu semua bersetuju kerana takut berbeza.",
+       "eg": "Semua mengangguk walaupun tiga orang sebenarnya ragu dengan rancangan itu."
+      },
+      {
+       "ms": "Baik: pandangan pelbagai. Buruk: hidden agenda, iaitu niat peribadi yang disembunyikan.",
+       "eg": "Seorang ahli menolak setiap idea kerana mahu projeknya sendiri dipilih."
+      },
+      {
+       "ms": "Baik: keputusan lebih diterima. Buruk: kos masa dan wang untuk menyelaras.",
+       "eg": "Lapan orang bermesyuarat 2 jam = 16 jam kerja."
+      },
+      {
+       "ms": "Baik: prestasi lebih tinggi. Buruk: ahli terbaik dibebani terlalu banyak pasukan.",
+       "eg": "Pekerja cemerlang menyertai 5 projek dan menyiapkan kerjanya sendiri pada malam hari."
+      }
      ]
     },
     {
@@ -307,6 +375,28 @@
       "Keputusan berasaskan konsensus",
       "Kreativiti",
       "Penyelesaian konflik berkesan"
+     ],
+     "x": [
+      {
+       "ms": "Semua tahu mengapa pasukan itu wujud dan apa hasil yang dikehendaki.",
+       "eg": "\"Kurangkan aduan kepada bawah 10 sebulan menjelang Jun.\""
+      },
+      {
+       "ms": "Ahli bebas menyuarakan masalah tanpa takut dimarahi.",
+       "eg": "\"Saya rasa jadual ini tidak realistik\" diterima sebagai maklumat, bukan serangan."
+      },
+      {
+       "ms": "Consensus bermaksud semua boleh menyokong keputusan itu, walaupun bukan pilihan pertama setiap orang.",
+       "eg": "Bincang sehingga semua berkata \"saya boleh terima\", bukan terus mengundi."
+      },
+      {
+       "ms": "Idea baru digalakkan, termasuk yang nampak pelik.",
+       "eg": "Sesi sumbang saran di mana kritikan ditangguhkan dahulu."
+      },
+      {
+       "ms": "Konflik diurus dengan adil dan cepat, bukan dibiarkan.",
+       "eg": "Dua ahli berselisih tentang reka bentuk; pasukan menguji kedua-dua versi kepada pelanggan."
+      }
      ]
     },
     {
@@ -327,6 +417,24 @@
       "**Agenda tersembunyi**: motif peribadi menjejaskan (kawal kumpulan, menjatuhkan orang).",
       "**Kos**: menyelaras jadual, mesyuarat dan kerja memakan masa dan wang.",
       "**Beban berlebihan**: penyumbang terbaik dijemput ke lebih banyak pasukan; kerja individu ditolak ke malam/hujung minggu."
+     ],
+     "x": [
+      {
+       "ms": "Tekanan untuk sependapat membuat orang menyimpan bantahan, dan risiko tidak dibincangkan.",
+       "eg": "Bos sudah suka satu idea, jadi tiada siapa menyebut bahawa kosnya dua kali ganda."
+      },
+      {
+       "ms": "Niat tersembunyi yang merugikan pasukan.",
+       "eg": "Ahli melambatkan kerja supaya ketua pasukan nampak gagal."
+      },
+      {
+       "ms": "Menyelaras orang ramai memakan masa dan wang.",
+       "eg": "Mencari satu waktu kosong untuk 9 orang mengambil 20 e-mel."
+      },
+      {
+       "ms": "Orang yang baik selalu dipanggil, akhirnya letih dan produktiviti jatuh.",
+       "eg": "Pakar data dijemput ke semua projek sehingga bekerja setiap hujung minggu."
+      }
      ]
     },
     {
@@ -441,6 +549,28 @@
       "**Fasa Tuckman**: forming, storming, norming, performing, adjourning. Pasukan boleh bergerak ke depan dan belakang.",
       "**Punca konflik**: persaingan sumber, percanggahan matlamat/tanggungjawab, komunikasi lemah, perebutan kuasa, perbezaan nilai.",
       "Konflik **membina** jika membawa isu terbuka dan idea kreatif; **memusnah** jika mengalih tenaga, merosakkan moral atau memecahbelahkan."
+     ],
+     "x": [
+      {
+       "ms": "\"Dynamics\" ialah cara ahli saling mempengaruhi. Norms ialah peraturan tidak bertulis yang diikuti semua orang.",
+       "eg": "Tiada siapa menulisnya, tetapi semua tahu mesyuarat mesti bermula tepat jam 9."
+      },
+      {
+       "ms": "Bakat individu tidak menjamin pasukan yang hebat. Yang menyumbang ialah ahli yang fokus pada tugas atau menjaga hubungan.",
+       "eg": "Lima penyerang bintang tanpa penjaga gol masih boleh kalah."
+      },
+      {
+       "ms": "Lima fasa: berkenalan, bercanggah, menetapkan cara kerja, menghasilkan, berpisah. Pasukan boleh berundur ke fasa sebelumnya.",
+       "eg": "Kumpulan tugasan: malu-malu → bergaduh tentang topik → bahagi tugas → siapkan → bentang dan bubar."
+      },
+      {
+       "ms": "Konflik biasanya ada sebab yang jelas. Kenal pasti sebabnya sebelum mencari jalan keluar.",
+       "eg": "Dua jabatan berebut satu van (sumber), atau dua orang menyangka tugas itu milik yang lain (tanggungjawab)."
+      },
+      {
+       "ms": "Konflik tidak semestinya buruk. Baik jika membincangkan isu; buruk jika menyerang orang.",
+       "eg": "Baik: \"Data ini tidak menyokong cadangan awak.\" Buruk: \"Awak memang selalu cuai.\""
+      }
      ]
     },
     {
@@ -461,6 +591,24 @@
       "Fasa semasa pembangunan pasukan",
       "Kemahiran menyelesaikan konflik",
       "Keberkesanan mengatasi tentangan"
+     ],
+     "x": [
+      {
+       "ms": "Setiap ahli memainkan peranan berbeza yang membantu atau mengganggu.",
+       "eg": "Seorang selalu meringkaskan perbincangan; seorang lagi selalu mengubah topik."
+      },
+      {
+       "ms": "Kelakuan pasukan bergantung pada fasa perkembangannya.",
+       "eg": "Pasukan baru (forming) masih segan, jadi jangan sangka mereka tiada idea."
+      },
+      {
+       "ms": "Kemahiran menyelesaikan konflik menentukan sama ada pasukan maju atau berpecah.",
+       "eg": "Ketua mendengar kedua-dua pihak sebelum membuat keputusan."
+      },
+      {
+       "ms": "Ahli sering menentang perubahan. Pasukan yang boleh mengatasinya bergerak lebih cepat.",
+       "eg": "Menerangkan faedah sistem baru dan memberi latihan sebelum menukarnya."
+      }
      ]
     },
     {
@@ -511,6 +659,20 @@
         "Controlling (menguasai); Withdrawing (diam/enggan); Attention seeking (mahu perhatian); Diverting (topik minat sendiri)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Peranan yang menolak KERJA ke hadapan: memulakan, memberi maklumat, menyelaras, menetapkan cara.",
+       "eg": "\"Mari kita mulakan dengan senarai masalah\" (initiating)."
+      },
+      {
+       "ms": "Peranan yang menjaga HUBUNGAN supaya ahli terus selesa bekerjasama.",
+       "eg": "\"Idea Ali bagus, mungkin boleh digabung dengan idea Mei\" (harmonizing)."
+      },
+      {
+       "ms": "Peranan yang mementingkan DIRI SENDIRI dan mengganggu pasukan.",
+       "eg": "Ahli yang asyik bercerita tentang percutiannya semasa mesyuarat (diverting)."
+      }
      ]
     },
     {
@@ -542,6 +704,36 @@
       "Fleksibiliti — Jangan terkunci pada satu pendirian.",
       "Permainan adil — Tuntut hasil adil.",
       "Pakatan — Satukan pihak bertentangan menentang “kuasa luar”."
+     ],
+     "x": [
+      {
+       "ms": "Selesaikan ketika masih kecil.",
+       "eg": "Bercakap terus selepas rakan lewat kali pertama, bukan selepas kali kesepuluh."
+      },
+      {
+       "ms": "Libatkan orang yang terlibat secara langsung dan jaga kata-kata.",
+       "eg": "Berbincang dengan Siti sendiri, bukan mengadu kepada semua orang kecuali Siti."
+      },
+      {
+       "ms": "Beri ruang untuk meluahkan perasaan dahulu; selepas itu lebih mudah berfikir.",
+       "eg": "\"Saya faham awak kecewa. Ceritakan dahulu apa yang berlaku.\""
+      },
+      {
+       "ms": "Cari fakta sebelum membuat keputusan.",
+       "eg": "Semak log e-mel: adakah fail itu benar-benar tidak dihantar?"
+      },
+      {
+       "ms": "Jangan berkeras pada satu jawapan sahaja.",
+       "eg": "\"Saya mahu Jumaat, tetapi Isnin pun boleh jika ringkasan dihantar dahulu.\""
+      },
+      {
+       "ms": "Hasilnya mesti adil dan tidak berselindung di sebalik peraturan.",
+       "eg": "Bukan \"polisi kata begitu\", tetapi mencari pembahagian kerja yang seimbang."
+      },
+      {
+       "ms": "Satukan pihak yang bertelagah dengan cabaran bersama dari luar.",
+       "eg": "\"Pesaing akan melancarkan produk bulan depan. Kita perlu bekerja bersama.\""
+      }
      ]
     },
     {
@@ -562,6 +754,24 @@
       "Tunjuk minat",
       "Tanya soalan",
       "Bergerak ke penyelesaian melalui kerjasama"
+     ],
+     "x": [
+      {
+       "ms": "Dengar betul-betul sebab penolakannya. Orang kurang menentang selepas didengar.",
+       "eg": "\"Jadi awak bimbang sistem baru melambatkan kerja?\""
+      },
+      {
+       "ms": "Tunjukkan anda benar-benar peduli.",
+       "eg": "Mengetepikan telefon dan mencatat apa yang disebut."
+      },
+      {
+       "ms": "Soalan membantu menemui punca sebenar.",
+       "eg": "\"Bahagian mana yang paling merisaukan?\""
+      },
+      {
+       "ms": "Cari penyelesaian bersama supaya semua rasa memilikinya.",
+       "eg": "\"Bagaimana kalau kita cuba di satu cawangan dahulu, dan awak menilai hasilnya?\""
+      }
      ]
     },
     {
@@ -572,7 +782,11 @@
     {
      "k": "p",
      "en": "**Resistance to change** can be irrational (resisting any change) or logical (giving up authority or comfortable ways). Overcome it by actively listening, expressing interest, asking questions and moving toward resolution via collaboration.",
-     "ms": "**Penentangan terhadap perubahan** boleh tidak rasional atau logik (kehilangan kuasa/cara selesa). Atasi dengan mendengar aktif, tunjuk minat, bertanya dan bergerak ke arah penyelesaian."
+     "ms": "**Penentangan terhadap perubahan** boleh tidak rasional atau logik (kehilangan kuasa/cara selesa). Atasi dengan mendengar aktif, tunjuk minat, bertanya dan bergerak ke arah penyelesaian.",
+     "x": {
+      "ms": "Penentangan logik ada sebab nyata (kehilangan kuasa atau kebiasaan). Penentangan irrational menolak semua perubahan. Kedua-duanya dimulakan dengan mendengar.",
+      "eg": "Penyelia menolak sistem automatik kerana takut jawatannya tidak diperlukan. Jawab kebimbangan itu, bukan hanya menerangkan sistem."
+     }
     }
    ]
   },
@@ -671,7 +885,11 @@
     {
      "k": "p",
      "en": "Team collaboration can produce results beyond what individuals do alone, but needs special effort and planning. Members must be flexible and open, focusing on team objectives and avoiding a “my way is best” attitude.",
-     "ms": "Kerjasama boleh menghasilkan lebih daripada kerja individu tetapi perlukan usaha dan perancangan. Ahli mesti fleksibel dan elak sikap “cara saya terbaik”."
+     "ms": "Kerjasama boleh menghasilkan lebih daripada kerja individu tetapi perlukan usaha dan perancangan. Ahli mesti fleksibel dan elak sikap “cara saya terbaik”.",
+     "x": {
+      "ms": "Menulis berkumpulan memerlukan kerendahan hati: ayat anda mungkin diubah demi hasil yang lebih baik.",
+      "eg": "Perenggan kegemaran anda dipadam kerana tidak sesuai dengan tujuan laporan. Terima."
+     }
     },
     {
      "k": "h",
@@ -699,6 +917,40 @@
       "**Elak mengarang sebagai kumpulan** — Rancang, kaji dan buat rangka bersama, kemudian satu orang menulis atau bahagikan; satu orang semak akhir.",
       "Pastikan alat sedia dan serasi — **Pastikan alat serasi**.",
       "Semak kemajuan kumpulan — ; tiada aduan tidak bermakna semuanya baik."
+     ],
+     "x": [
+      {
+       "ms": "Pilih ahli berdasarkan gabungan pengetahuan dan kemahiran, bukan persahabatan sahaja.",
+       "eg": "Seorang pakar data, seorang pandai menulis, seorang faham pelanggan."
+      },
+      {
+       "ms": "Setuju dahulu apa hasil akhirnya supaya tiada kerja terbuang.",
+       "eg": "\"Laporan 10 muka untuk pengarah, tentang kos sahaja.\""
+      },
+      {
+       "ms": "Orang yang saling mengenali lebih selesa memberi pendapat jujur.",
+       "eg": "Minum kopi bersama sebelum memulakan projek."
+      },
+      {
+       "ms": "Setiap bahagian ada seorang yang bertanggungjawab.",
+       "eg": "\"Bab 2: Hana, siap 5 Mac.\""
+      },
+      {
+       "ms": "Tetapkan cara kerja: di mana fail disimpan, siapa menyemak, bila tarikh akhir.",
+       "eg": "Semua draf dalam satu folder Drive, nama fail ikut tarikh."
+      },
+      {
+       "ms": "Merancang bersama bagus, tetapi menulis ayat bersama lambat. Bahagikan penulisan dan biarkan seorang menyelaras gaya akhir.",
+       "eg": "Lima orang berdebat tentang satu ayat selama 20 minit. Lebih baik seorang menulis, yang lain menyemak."
+      },
+      {
+       "ms": "Alat yang tidak serasi membuang masa. Uji sebelum mula.",
+       "eg": "Fail dibuka dalam versi lama Word dan formatnya bersepah."
+      },
+      {
+       "ms": "Jangan andaikan semuanya baik kerana tiada siapa bersuara.",
+       "eg": "Semakan ringkas setiap Rabu: siap, tersekat, perlukan bantuan."
+      }
      ]
     },
     {
@@ -725,6 +977,36 @@
       "Ruang kerja dalam talian dikongsi — = pejabat maya; **intranet** (pekerja sahaja) dan **extranet** (pekerja dan pihak luar dijemput).",
       "Rangkaian sosial dan komuniti maya — Menghapus sempadan geografi.",
       "Kerjasama pada peranti mudah alih — Menyokong hampir semua ciri komputer; dikaitkan dengan **komunikasi bersepadu**."
+     ],
+     "x": [
+      {
+       "ms": "Alat asas untuk memberi komen dan menunjukkan perubahan tanpa merosakkan teks asal.",
+       "eg": "Pensyarah menulis komen di tepi draf tugasan anda dalam Word."
+      },
+      {
+       "ms": "Track changes menunjukkan siapa mengubah apa, dan setiap perubahan boleh diterima atau ditolak.",
+       "eg": "Perkataan yang dipadam nampak bergaris merah sehingga anda tekan \"Accept\"."
+      },
+      {
+       "ms": "Satu tempat untuk berkongsi fail, tugas dan perbualan.",
+       "eg": "Microsoft Teams atau Google Workspace."
+      },
+      {
+       "ms": "CMS membolehkan ramai orang mengurus kandungan laman web dengan kawalan.",
+       "eg": "WordPress: penulis menghantar artikel, editor meluluskannya sebelum terbit."
+      },
+      {
+       "ms": "Pejabat maya. Intranet untuk pekerja sahaja; extranet membenarkan orang luar yang dijemput.",
+       "eg": "Intranet: borang cuti. Extranet: pembekal menyemak status pesanan."
+      },
+      {
+       "ms": "Menghubungkan orang merentas tempat dan jabatan.",
+       "eg": "Jurutera di Penang bertanya kepada komuniti jurutera syarikat di Jerman."
+      },
+      {
+       "ms": "Kerjasama boleh diteruskan melalui telefon. \"Unified communication\" menyatukan panggilan, mesej dan video.",
+       "eg": "Menyunting dokumen kongsi dan menyertai panggilan video daripada telefon."
+      }
      ]
     },
     {
@@ -753,6 +1035,40 @@
       "Sahkan kefahaman",
       "Pilih masa maklum balas dengan teliti",
       "Nyatakan had maklum balas anda"
+     ],
+     "x": [
+      {
+       "ms": "Fikir dahulu supaya cadangan anda membantu dan tidak terburu-buru.",
+       "eg": "Baca keseluruhan draf sebelum mengkritik muka pertama."
+      },
+      {
+       "ms": "Cakap tentang cara memperbaiki, bukan keburukan sahaja.",
+       "eg": "\"Contoh di sini akan menguatkan hujah\" berbanding \"Hujah ini lemah\"."
+      },
+      {
+       "ms": "Tegur perkara yang boleh diubah oleh orang itu.",
+       "eg": "\"Sila cakap lebih perlahan\" boleh diubah. \"Suara awak pelik\" tidak membantu."
+      },
+      {
+       "ms": "Tunjuk tempat dan cara dengan tepat.",
+       "eg": "\"Perenggan 3 perlukan sumber bagi angka 40%\", bukan \"tambah baik lagi\"."
+      },
+      {
+       "ms": "Komen kerja, bukan orangnya.",
+       "eg": "\"Jadual ini kurang jelas\" berbanding \"Awak tidak kemas\"."
+      },
+      {
+       "ms": "Pastikan maksud anda difahami betul.",
+       "eg": "\"Boleh ulang apa yang akan awak ubah?\""
+      },
+      {
+       "ms": "Masa yang salah boleh merosakkan teguran yang baik.",
+       "eg": "Bukan 5 minit sebelum pembentangan; beri sehari lebih awal."
+      },
+      {
+       "ms": "Jujur tentang had pengetahuan anda.",
+       "eg": "\"Saya bukan pakar cukai, jadi saya hanya mengulas bahasanya.\""
+      }
      ]
     },
     {
@@ -853,7 +1169,11 @@
     {
      "k": "p",
      "en": "Well-run meetings solve problems, develop ideas, find opportunities and promote team building. Prepare carefully, conduct efficiently and use meeting technology wisely.",
-     "ms": "Mesyuarat baik menyelesaikan masalah, membangun idea, mencari peluang dan membina pasukan."
+     "ms": "Mesyuarat baik menyelesaikan masalah, membangun idea, mencari peluang dan membina pasukan.",
+     "x": {
+      "ms": "Mesyuarat ialah pelaburan masa ramai orang. Sediakan dengan baik supaya berbaloi.",
+      "eg": "Mesyuarat 30 minit dengan agenda jelas mengalahkan 2 jam tanpa tujuan."
+     }
     },
     {
      "k": "h",
@@ -873,6 +1193,24 @@
       "Pilih peserta — Jemput yang perlu sahaja; lebih 10–12 sukar diurus.",
       "Pilih masa dan tempat — Dalam talian untuk lokasi berbeza; semak tempat duduk, suhu, cahaya; pagi lebih berhasil.",
       "Tetapkan agenda — Menjawab: apa perlu dibuat? isu paling penting? maklumat diperlukan? Guna agenda perancangan terperinci, kemudian agenda paparan ringkas bermasa."
+     ],
+     "x": [
+      {
+       "ms": "Tahu hasil yang dikehendaki sebelum memanggil orang.",
+       "eg": "\"Selepas mesyuarat ini, kita sudah memilih satu pembekal.\""
+      },
+      {
+       "ms": "Setiap tambahan orang melambatkan keputusan. Jemput yang perlu sahaja.",
+       "eg": "Jemput 6 orang yang membuat keputusan dan hantar minit kepada 10 yang lain."
+      },
+      {
+       "ms": "Keselesaan dan masa mempengaruhi tumpuan.",
+       "eg": "Jam 10 pagi di bilik sejuk dan terang lebih baik daripada jam 2 petang selepas makan."
+      },
+      {
+       "ms": "Agenda memberitahu topik, tujuan dan had masa setiap satu.",
+       "eg": "\"1. Bajet, putuskan, 15 minit. 2. Jadual, bincang, 10 minit.\""
+      }
      ]
     },
     {
@@ -897,6 +1235,32 @@
       "Sertai secara aktif — Sertai aktif tetapi jangan bercakap sekadar menunjuk pandai.",
       "Guna peranti mudah alih dengan hormat — Guna peranti dengan hormat.",
       "Tutup dengan berkesan — Sahkan objektif, ringkaskan tindakan."
+     ],
+     "x": [
+      {
+       "ms": "Pengerusi mengembalikan perbincangan apabila tersasar.",
+       "eg": "\"Itu penting, tetapi kita catat untuk mesyuarat lain. Kembali kepada bajet.\""
+      },
+      {
+       "ms": "Peraturan membantu semua mendapat giliran. Mesyuarat besar lebih formal.",
+       "eg": "Mesyuarat agung: usul dibawa, disokong, kemudian diundi."
+      },
+      {
+       "ms": "Tarik keluar pendapat orang yang senyap dan kawal yang terlalu banyak bercakap.",
+       "eg": "\"Lina, apa pandangan dari sudut gudang?\""
+      },
+      {
+       "ms": "Menyumbang apabila ada nilai, bukan untuk menunjuk-nunjuk.",
+       "eg": "Berkongsi data yang belum diketahui, bukan mengulang apa yang sudah disebut."
+      },
+      {
+       "ms": "Peranti boleh digunakan untuk tujuan mesyuarat sahaja.",
+       "eg": "Mencatat nota di telefon boleh; menatal Facebook tidak."
+      },
+      {
+       "ms": "Tutup dengan ringkasan: apa diputuskan, siapa buat, bila.",
+       "eg": "\"Jadi: Raj mendapatkan sebut harga sebelum Selasa. Ada soalan?\""
+      }
      ]
     },
     {
@@ -911,6 +1275,12 @@
      ],
      "ms": [
       "Termasuk: pesanan segera, telesidang, telepresence, webinar — IM, telesidang, sidang video, **telepresence**, sistem web dengan papan putih maya, webinar, sumbang saran dalam talian."
+     ],
+     "x": [
+      {
+       "ms": "Pilih teknologi mengikut kerumitan: IM untuk ringkas, telepresence untuk rundingan yang memerlukan riak muka.",
+       "eg": "Semakan cepat = IM. Rundingan kontrak antarabangsa = telepresence. Taklimat kepada 300 orang = webinar."
+      }
      ]
     },
     {
@@ -928,6 +1298,28 @@
       "Pastikan peserta terlibat",
       "Pastikan peserta bersedia",
       "Beri peluang peserta menyertai"
+     ],
+     "x": [
+      {
+       "ms": "Mesyuarat maya kurang isyarat badan, jadi perlu lebih persediaan.",
+       "eg": "Hantar slaid sehari awal supaya masa dalam talian digunakan untuk berbincang."
+      },
+      {
+       "ms": "Sambungan boleh terputus dan bunyi boleh lewat.",
+       "eg": "Sediakan nombor telefon ganti jika video gagal."
+      },
+      {
+       "ms": "Orang mudah leka di belakang skrin.",
+       "eg": "Guna undian atau sebut nama setiap 5 minit."
+      },
+      {
+       "ms": "Pastikan semua sudah ada bahan dan tahu cara masuk.",
+       "eg": "Hantar pautan, agenda dan fail sehari sebelumnya."
+      },
+      {
+       "ms": "Beri giliran bercakap yang jelas.",
+       "eg": "\"Kita pusing seorang demi seorang, bermula dengan Johor.\""
+      }
      ]
     },
     {
@@ -947,6 +1339,12 @@
      ],
      "ms": [
       "**Minit** = ringkasan bertulis maklumat dan keputusan; rekod tanggungjawab; perisian boleh hantar tindakan."
+     ],
+     "x": [
+      {
+       "ms": "Minutes bukan rakaman setiap ayat, tetapi catatan keputusan dan tugasan.",
+       "eg": "\"Keputusan: guna Pembekal B. Tindakan: Raj, sebelum 12 Mei.\""
+      }
      ]
     }
    ]
@@ -1059,6 +1457,12 @@
      ],
      "ms": [
       "Kira-kira **80%** eksekutif kata mendengar ialah kemahiran terpenting. Pendengaran lemah merugikan berjuta."
+     ],
+     "x": [
+      {
+       "ms": "Kebanyakan masalah kerja bermula kerana tidak mendengar betul-betul.",
+       "eg": "Salah dengar \"15\" sebagai \"50\" dan memesan stok berlebihan."
+      }
      ]
     },
     {
@@ -1079,6 +1483,24 @@
       "**Mendengar kritis** — Nilai logik, bukti, motif, kecuaian; bezakan fakta dan pendapat.",
       "**Mendengar empati** — Faham perasaan dan keperluan penutur.",
       "**Mendengar aktif** — Matikan penapis dan bias; tanya untuk sahkan."
+     ],
+     "x": [
+      {
+       "ms": "Matlamatnya menerima dan mengingat maklumat. Belum masa menilai.",
+       "eg": "Mendengar taklimat keselamatan atau kuliah."
+      },
+      {
+       "ms": "Matlamatnya menilai: logik? ada bukti? ada yang disembunyikan?",
+       "eg": "Mendengar jurujual mendakwa \"jimat 50%\" dan bertanya \"berbanding apa?\""
+      },
+      {
+       "ms": "Matlamatnya memahami perasaan, bukan terus memberi nasihat.",
+       "eg": "Rakan yang kecewa tidak naik pangkat: \"Mesti berat, lebih-lebih lagi selepas usaha awak.\""
+      },
+      {
+       "ms": "Teknik melibatkan diri: ketepikan prasangka, tanya untuk mengesahkan, tunjuk bahasa badan positif.",
+       "eg": "Mengangguk, bertentang mata dan berkata \"Maksud awak, stok habis esok?\""
+      }
      ]
     },
     {
@@ -1106,6 +1528,28 @@
       "Mengingat",
       "Menilai",
       "Bertindak balas"
+     ],
+     "x": [
+      {
+       "ms": "Dengar secara fizikal dan sedar ada mesej.",
+       "eg": "Mematikan radio supaya dapat mendengar panggilan."
+      },
+      {
+       "ms": "Memberi makna kepada bunyi itu.",
+       "eg": "Mendengar \"bagus sangatlah\" dan menyedari ia sindiran."
+      },
+      {
+       "ms": "Menyimpan maklumat untuk digunakan.",
+       "eg": "Mencatat tarikh akhir sebaik sahaja mendengarnya."
+      },
+      {
+       "ms": "Menimbang mutu maklumat: fakta atau pendapat?",
+       "eg": "\"Semua orang suka\" ialah pendapat, bukan data."
+      },
+      {
+       "ms": "Memberi reaksi supaya penutur tahu anda faham.",
+       "eg": "\"Baik, saya hantar esok pagi.\""
+      }
      ]
     },
     {
@@ -1231,6 +1675,52 @@
         "Anggap sudah tahu semua"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pendengar baik mengambil bahagian; pendengar lemah hanya duduk.",
+       "eg": "Bertanya satu soalan penjelasan berbanding termenung."
+      },
+      {
+       "ms": "Nota membantu ingatan dan tumpuan.",
+       "eg": "Menulis 3 isi utama, bukan menyalin semua ayat."
+      },
+      {
+       "ms": "Pandangan mata menunjukkan minat, tetapi kadarnya bergantung pada budaya.",
+       "eg": "Di sesetengah budaya, merenung orang lebih tua dianggap biadab."
+      },
+      {
+       "ms": "Otak lebih laju daripada percakapan, jadi mudah merayau. Bawa ia kembali.",
+       "eg": "Apabila teringat makan tengah hari, fokus semula kepada isi terakhir yang disebut."
+      },
+      {
+       "ms": "Ulang dalam kepala dengan ayat sendiri untuk memastikan faham.",
+       "eg": "\"Jadi intinya: kos naik kerana minyak.\""
+      },
+      {
+       "ms": "Cara mendengar mesti sesuai dengan keadaan.",
+       "eg": "Kuliah: content. Cadangan jualan: critical. Rakan bersedih: empathic."
+      },
+      {
+       "ms": "Isyarat kecil memberitahu penutur bahawa anda mengikuti.",
+       "eg": "Mengangguk atau condong sedikit ke hadapan."
+      },
+      {
+       "ms": "Mencelah memutuskan aliran penutur.",
+       "eg": "Tulis soalan dan tanya pada akhir bahagian itu."
+      },
+      {
+       "ms": "Jangan menolak isi hanya kerana loghat, pakaian atau gaya.",
+       "eg": "Penutur gugup, tetapi datanya sangat berguna."
+      },
+      {
+       "ms": "Cari idea besar dan bezakan daripada contoh kecil.",
+       "eg": "Isi utama: jualan jatuh. Butiran: angka setiap cawangan."
+      },
+      {
+       "ms": "Setiap orang ada sesuatu yang boleh dipelajari.",
+       "eg": "Pekerja baru mungkin tahu jalan pintas yang anda belum tahu."
+      }
      ]
     },
     {
@@ -1258,6 +1748,28 @@
       "**Mengingat**: memori jangka pendek ke panjang.",
       "**Menilai**: pemikiran kritis.",
       "**Bertindak balas**: maklum balas lisan; tepukan, ketawa atau senyap; kemudian tindakan."
+     ],
+     "x": [
+      {
+       "ms": "Kalau tidak didengar, langkah lain tidak akan berlaku.",
+       "eg": "Mesin bising menyebabkan arahan penyelia tidak sampai."
+      },
+      {
+       "ms": "Makna dibina dengan nilai, jangkaan dan isyarat bukan lisan.",
+       "eg": "\"Cantiklah tu\" dengan mata berguling bermaksud sebaliknya."
+      },
+      {
+       "ms": "Maklumat perlu bergerak daripada ingatan pendek ke panjang.",
+       "eg": "Mengulang nama orang baru: \"Selamat berkenalan, Kumar.\""
+      },
+      {
+       "ms": "Gunakan pemikiran kritis sebelum menerima.",
+       "eg": "\"Produk ini terbaik\": mana buktinya?"
+      },
+      {
+       "ms": "Respons berbeza ikut keadaan: ayat, tepukan, ketawa atau tindakan.",
+       "eg": "Penonton senyap mungkin bermaksud tidak faham."
+      }
      ]
     },
     {
@@ -1276,6 +1788,20 @@
       "Sesetengah faktor di luar kawalan; yang lain boleh dikawal. Menghantar teks atau melihat jam juga mengganggu penutur.",
       "**Mendengar terpilih**: fikiran melayang, kemudian anda ingat apa yang disangka.",
       "**Mendengar secara bertahan**: melindungi ego dengan mengabaikan apa yang tidak sepadan kepercayaan."
+     ],
+     "x": [
+      {
+       "ms": "Ada halangan yang tidak boleh dikawal; fokus pada yang boleh.",
+       "eg": "Tidak boleh mengubah bunyi pembinaan, tetapi boleh menutup tingkap dan menyimpan telefon."
+      },
+      {
+       "ms": "Anda mendengar sebahagian, kemudian otak \"mengisi\" yang tertinggal dengan tekaan.",
+       "eg": "Terlepas \"kecuali Jumaat\" dan menyangka diskaun setiap hari."
+      },
+      {
+       "ms": "Menutup telinga kerana mesej itu mencabar ego atau kepercayaan anda.",
+       "eg": "Bos menegur, dan anda sibuk menyusun jawapan membela diri."
+      }
      ]
     }
    ]
@@ -1337,7 +1863,11 @@
     {
      "k": "p",
      "en": "Nonverbal communication can supplement or even replace verbal messages.",
-     "ms": "Komunikasi bukan lisan boleh menambah atau menggantikan mesej lisan."
+     "ms": "Komunikasi bukan lisan boleh menambah atau menggantikan mesej lisan.",
+     "x": {
+      "ms": "Orang membaca muka, nada dan gerak badan serentak dengan kata-kata. Apabila bercanggah, mereka lebih percaya bahasa badan.",
+      "eg": "Berkata \"Saya okey\" sambil menunduk dan bersuara perlahan."
+     }
     },
     {
      "k": "tip",
@@ -1366,6 +1896,32 @@
       "Penampilan peribadi — Orang bertindak balas pada penampilan, kadang tidak adil.",
       "Sentuhan — Kemesraan dan kawalan; ikut budaya. Jika ragu, jangan sentuh.",
       "Masa dan ruang — Tunjuk kuasa atau keakraban; berbeza mengikut budaya."
+     ],
+     "x": [
+      {
+       "ms": "Muka menunjukkan jenis dan kekuatan emosi. Mata menunjukkan perhatian atau kuasa.",
+       "eg": "Senyuman yang tidak sampai ke mata nampak dibuat-buat."
+      },
+      {
+       "ms": "Ada yang sengaja, ada yang tanpa sedar.",
+       "eg": "Melambai = sengaja. Menyilang tangan apabila tidak selesa = tanpa sedar."
+      },
+      {
+       "ms": "Nada, kelajuan dan tekanan suara mengubah maksud ayat yang sama.",
+       "eg": "\"SAYA tidak kata dia curi\" lawan \"Saya tidak kata DIA curi\"."
+      },
+      {
+       "ms": "Orang membuat tanggapan awal daripada rupa, walaupun tidak adil.",
+       "eg": "Datang temuduga dengan baju kemas memberi kesan sebelum anda bercakap."
+      },
+      {
+       "ms": "Sentuhan sangat bergantung pada budaya dan agama. Kalau ragu, jangan.",
+       "eg": "Tunggu orang itu menghulur tangan dahulu sebelum bersalam."
+      },
+      {
+       "ms": "Jarak dan masa membawa mesej kuasa atau rapat.",
+       "eg": "Datang lewat 20 minit boleh dibaca sebagai \"masa awak tidak penting\"."
+      }
      ]
     },
     {
@@ -1384,6 +1940,20 @@
       "Semasa anda bercakap",
       "Semasa anda tidak bercakap",
       "Semasa anda mendengar"
+     ],
+     "x": [
+      {
+       "ms": "Selaraskan isyarat badan dengan kata-kata.",
+       "eg": "Menyampaikan berita baik sambil tersenyum, bukan bermuka masam."
+      },
+      {
+       "ms": "Anda tetap berkomunikasi walaupun senyap.",
+       "eg": "Bersandar dan melihat jam semasa orang membentang."
+      },
+      {
+       "ms": "Perhatikan isyarat penutur; tanya dengan sopan jika sesuatu tidak kena.",
+       "eg": "\"Nampaknya puan kurang yakin dengan tarikh itu. Boleh saya tahu sebabnya?\""
+      }
      ]
     },
     {
@@ -1512,6 +2082,12 @@
      ],
      "ms": [
       "Etiket ialah sebahagian setiap aspek komunikasi. Sedar kesan anda, hormati semua orang. “Hormat, pertimbangan dan kejujuran sejagat dan abadi.”"
+     ],
+     "x": [
+      {
+       "ms": "Etiquette menunjukkan hormat, dan kesan kecil kekal lama dalam ingatan orang.",
+       "eg": "Orang mungkin lupa slaid anda, tetapi ingat anda memegang pintu untuk mereka."
+      }
      ]
     },
     {
@@ -1530,6 +2106,20 @@
       "Penampilan peribadi — Padankan gaya pakaian; kekemasan penting; elak wangian kuat; kemahiran telefon tetap penting.",
       "Dandanan diri",
       "Kemahiran telefon"
+     ],
+     "x": [
+      {
+       "ms": "Padankan gaya dengan tempat kerja dan elakkan bau yang terlalu kuat.",
+       "eg": "Pejabat memakai kemeja: jangan datang dengan baju-T berkolar lusuh."
+      },
+      {
+       "ms": "Kebersihan diri ialah asas hormat kepada orang sekeliling.",
+       "eg": "Rambut kemas, kuku bersih, pakaian bergosok."
+      },
+      {
+       "ms": "Dalam telefon, orang tidak nampak anda, jadi suara membawa seluruh imej.",
+       "eg": "Menjawab dengan jelas dan menyebut nama syarikat."
+      }
      ]
     },
     {
@@ -1554,6 +2144,32 @@
       "Tamat panggilan dengan sopan dan jelas — Tamat dengan sopan; semak butiran penting.",
       "Guna mesej peti suara untuk bantu pemanggil — Mesej peti suara ringkas; tinggalkan nama, nombor, sebab dan masa; cakap perlahan.",
       "Bertimbang rasa dan jelas bila tinggalkan peti suara"
+     ],
+     "x": [
+      {
+       "ms": "Suara mendatar kedengaran bosan. Ubah nada dan perlahan apabila perlu.",
+       "eg": "Bercakap perlahan kepada pelanggan yang bukan penutur asli bahasa itu."
+      },
+      {
+       "ms": "Beritahu siapa anda, sebab menelefon, dan tanya jika masa itu sesuai.",
+       "eg": "\"Saya Nora dari ABC, tentang invois Mei. Boleh bercakap sekarang?\""
+      },
+      {
+       "ms": "Jawab cepat dengan suara mesra. Senyuman boleh kedengaran dalam suara.",
+       "eg": "\"Selamat pagi, Syarikat ABC, Nora bercakap. Boleh saya bantu?\""
+      },
+      {
+       "ms": "Tutup dengan jelas dan sahkan butiran penting.",
+       "eg": "\"Jadi 40 kotak, hantar Khamis. Terima kasih, encik.\""
+      },
+      {
+       "ms": "Mesej suara keluar memberitahu pemanggil apa yang patut dibuat.",
+       "eg": "\"Saya bercuti hingga 5 Mei. Untuk hal segera, hubungi Azman di sambungan 210.\""
+      },
+      {
+       "ms": "Tinggalkan maklumat lengkap dengan perlahan supaya boleh dicatat.",
+       "eg": "\"Nora, ABC, 012-345 6789, tentang invois. Saya ada selepas jam 2.\""
+      }
      ]
     },
     {
@@ -1572,6 +2188,20 @@
       "Berjumpa orang: perkenal diri, perkenal orang lain, patuhi adat (terutama perniagaan antarabangsa)",
       "Jamuan perniagaan: pilih makanan mudah dimakan, elak alkohol, pilih topik sesuai",
       "Mewakili syarikat; mematuhi etiket makan"
+     ],
+     "x": [
+      {
+       "ms": "Pengenalan diri yang baik memulakan hubungan. Semak adat negara lain.",
+       "eg": "Di Jepun, kad nama diterima dengan dua tangan dan dibaca dahulu."
+      },
+      {
+       "ms": "Anda di situ untuk berniaga, bukan untuk makan. Elakkan makanan berselerak dan topik sensitif.",
+       "eg": "Pilih nasi dengan ikan fillet, bukan ketam bercangkerang. Elakkan politik."
+      },
+      {
+       "ms": "Di mana-mana pun, orang melihat anda sebagai wakil syarikat.",
+       "eg": "Berterima kasih kepada pelayan dan menunggu semua orang dihidang."
+      }
      ]
     },
     {
@@ -1602,6 +2232,44 @@
       "JANGAN guna “Reply All” sewenang-wenangnya — Jangan guna **Reply All** kecuali semua mendapat manfaat; hormati sempadan masa dan ruang maya; hati-hati komen dalam talian.",
       "Jangan bazirkan masa orang dengan mesej cuai; hormati sempadan",
       "Berhati-hati dengan ruang komen dalam talian"
+     ],
+     "x": [
+      {
+       "ms": "Serang isu, bukan orang. Mulakan mesej baru untuk topik baru.",
+       "eg": "\"Angka ini berbeza daripada laporan\" dan bukan \"Awak memang tidak pandai mengira\"."
+      },
+      {
+       "ms": "Penulisan cuai memberi gambaran kerja cuai. Keselamatan komputer juga satu bentuk hormat.",
+       "eg": "Semak ejaan nama penerima sebelum menekan Send."
+      },
+      {
+       "ms": "Satu akaun yang digodam menjejaskan semua orang.",
+       "eg": "Jangan guna \"password123\"; hidupkan pengesahan dua langkah."
+      },
+      {
+       "ms": "IM masih mengganggu kerja orang. Tanya dahulu dan andaikan mesej anda boleh disimpan.",
+       "eg": "\"Ada 2 minit?\" sebelum menghantar lima soalan."
+      },
+      {
+       "ms": "Bahasa kesat dan emoji berlebihan kurang sesuai di tempat kerja.",
+       "eg": "Kepada klien: \"Terima kasih atas maklum balas.\" Tanpa tiga emoji ketawa."
+      },
+      {
+       "ms": "Mesej peribadi boleh ditangkap layar dan disebarkan.",
+       "eg": "Umpatan tentang bos dalam chat sampai kepada bos."
+      },
+      {
+       "ms": "Reply All hanya jika semua benar-benar perlu tahu.",
+       "eg": "120 orang menerima \"Noted, thanks\" sebanyak 40 kali."
+      },
+      {
+       "ms": "Mesej tidak kemas memaksa orang bertanya balik. Hormati juga waktu rehat orang.",
+       "eg": "Lengkapkan maklumat dalam satu mesej, dan jadualkan penghantaran untuk pagi."
+      },
+      {
+       "ms": "Komen di laman awam boleh mendedahkan nama syarikat anda.",
+       "eg": "Mengutuk pesaing menggunakan akaun Facebook yang memaparkan jawatan anda."
+      }
      ]
     },
     {
@@ -1620,6 +2288,20 @@
       "Amalkan tabiat penggunaan peribadi yang baik — Nada dering kuat, bercakap kuat, panggilan peribadi berlebihan, guna kamera tanpa izin, teks semasa makan atau orang bercakap.",
       "Berhati-hati guna pembantu maya",
       "Sedar jangkaan dan dasar — Pekerja lebih tua, pengurus dan pelanggan kurang bertoleransi. Pembantu maya (cth Siri) boleh mengganggu."
+     ],
+     "x": [
+      {
+       "ms": "Tabiat telefon yang mengganggu nampak tidak hormat.",
+       "eg": "Senyapkan telefon dalam mesyuarat; keluar bilik jika perlu menjawab."
+      },
+      {
+       "ms": "Bercakap dengan pembantu suara di pejabat terbuka mengganggu orang lain dan mendedahkan maklumat.",
+       "eg": "Menyebut \"Hey Siri, mesej klien ABC…\" dengan kuat di pejabat."
+      },
+      {
+       "ms": "Tahap toleransi berbeza mengikut umur dan tempat. Ketahui polisi syarikat.",
+       "eg": "Klien berumur mungkin tersinggung apabila anda membaca mesej semasa berbual."
+      }
      ]
     },
     {

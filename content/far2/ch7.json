@@ -55,6 +55,24 @@
       "Ia meliputi pengiktirafan, pengukuran, pembentangan dan pendedahan pajakan untuk **lessor** dan **lessee**.",
       "**Perubahan utama:** **satu model perakaunan lessee**. Lessee mengiktiraf hampir semua pajakan dalam kunci kira-kira sebagai **aset hak guna (ROU)** dan **liabiliti pajakan**.",
       "**Perakaunan lessor hampir tidak berubah**: lessor masih mengelaskan setiap pajakan sebagai **pajakan kewangan** atau **pajakan operasi**."
+     ],
+     "x": [
+      {
+       "ms": "MFRS 16 menggantikan peraturan lama MFRS 117. Kandungannya sama dengan standard antarabangsa IFRS 16.",
+       "eg": "Soalan bertarikh 2019 ke atas mesti dijawab dengan MFRS 16. Jangan guna peraturan lama untuk lessee."
+      },
+      {
+       "ms": "Standard ini melihat sewaan dari dua pihak dan merangkumi empat perkara: bila direkod, berapa nilainya, di mana ditunjukkan, dan apa nota yang perlu.",
+       "eg": "Satu kontrak sewa lori: syarikat pemilik lori ialah lessor, syarikat pengguna lori ialah lessee."
+      },
+      {
+       "ms": "Dulu banyak sewaan tidak nampak dalam balance sheet. Kini penyewa merekod HAK menggunakan aset (ROU asset) dan HUTANG sewa (lease liability).",
+       "eg": "Sewa bangunan 5 tahun: walaupun bukan pemilik, syarikat merekod aset hak guna dan hutang sewa untuk 5 tahun itu."
+      },
+      {
+       "ms": "Bagi pemilik, peraturan hampir sama seperti dulu: tentukan dahulu sama ada finance lease atau operating lease.",
+       "eg": "Sewa kereta seminggu = operating. Sewa mesin sepanjang hayatnya = finance."
+      }
      ]
     },
     {
@@ -106,6 +124,16 @@
         "Fleksibiliti menggunakan aset; pembiayaan kurang mahal"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Lessor mendapat pendapatan berterusan dan masih memiliki aset. Sewaan juga membantu menjual barang kepada pelanggan yang tidak mampu bayar tunai.",
+       "eg": "Syarikat mesin fotostat menyewakan mesin RM300 sebulan kepada pejabat yang tidak mahu membeli RM12,000."
+      },
+      {
+       "ms": "Lessee tidak perlu membayar jumlah besar sekali gus dan boleh menukar aset apabila keperluan berubah.",
+       "eg": "Syarikat baru menyewa 10 laptop, lalu menggunakan tunainya untuk stok."
+      }
      ]
     },
     {
@@ -119,6 +147,20 @@
       "**Teknologi maklumat:** cepat menyesuaikan diri dengan perubahan teknologi.",
       "**Pengangkutan:** komitmen kewangan besar; pajakan ialah pilihan pembiayaan yang baik.",
       "**Pembinaan dan pertanian:** mengurangkan kemungkinan aset terbiar pada tempoh tertentu."
+     ],
+     "x": [
+      {
+       "ms": "Teknologi cepat lapuk. Menyewa membolehkan syarikat bertukar kepada model baru tanpa terperangkap dengan aset lama.",
+       "eg": "Sewa server 3 tahun, kemudian tukar kepada model terkini."
+      },
+      {
+       "ms": "Kapal terbang dan kapal terlalu mahal untuk dibeli tunai, jadi sewaan menjadi cara pembiayaan.",
+       "eg": "Syarikat penerbangan menyewa pesawat dan membayar setiap bulan."
+      },
+      {
+       "ms": "Jentera digunakan ikut projek atau musim. Menyewa mengelakkan jentera menganggur.",
+       "eg": "Kontraktor menyewa kren 4 bulan sahaja. Petani menyewa jentera tuai pada musim menuai."
+      }
      ]
     }
    ]
@@ -135,7 +177,11 @@
     {
      "k": "p",
      "en": "A contract is (or contains) a **lease** if it conveys the **right to control the use of an identified asset** for a period of time in exchange for consideration.",
-     "ms": "Satu kontrak ialah (atau mengandungi) **pajakan** jika ia memberi **hak mengawal penggunaan aset yang dikenal pasti** untuk suatu tempoh sebagai balasan."
+     "ms": "Satu kontrak ialah (atau mengandungi) **pajakan** jika ia memberi **hak mengawal penggunaan aset yang dikenal pasti** untuk suatu tempoh sebagai balasan.",
+     "x": {
+      "ms": "Tidak semua kontrak \"sewa\" ialah lease. Kuncinya KAWALAN: anda mengawal satu aset tertentu untuk satu tempoh dan membayar untuknya.",
+      "eg": "Menyewa lori nombor plat tertentu untuk 3 tahun = lease. Membayar syarikat kurier menghantar barang = perkhidmatan."
+     }
     },
     {
      "k": "ul",
@@ -148,6 +194,20 @@
       "Ada **aset dikenal pasti** (dan pembekal tiada hak penggantian yang substantif).",
       "Pelanggan memperoleh **hampir semua manfaat ekonomi** daripada penggunaan aset.",
       "Pelanggan **mengarahkan bagaimana dan untuk tujuan apa** aset digunakan."
+     ],
+     "x": [
+      {
+       "ms": "Aset mesti khusus. Kalau pembekal boleh menukarnya sesuka hati dan mendapat faedah daripada pertukaran itu, tiada aset yang dikenal pasti.",
+       "eg": "\"Lori ABC 1234\" = khusus. \"Mana-mana lori yang ada\" = tidak khusus."
+      },
+      {
+       "ms": "Pelanggan mendapat hampir semua manfaat daripada aset itu sepanjang tempoh.",
+       "eg": "Lori itu hanya membawa barang syarikat anda, tidak dikongsi dengan pelanggan lain."
+      },
+      {
+       "ms": "Pelanggan yang menentukan bagaimana dan untuk apa aset digunakan, bukan pembekal.",
+       "eg": "Anda memutuskan bila lori bergerak, ke mana dan membawa apa."
+      }
      ]
     },
     {
@@ -169,7 +229,11 @@
     {
      "k": "p",
      "en": "There is **no finance/operating split for the lessee**. At the **commencement date** the lessee recognises:",
-     "ms": "**Tiada pembahagian kewangan/operasi untuk lessee**. Pada **tarikh permulaan** lessee mengiktiraf:"
+     "ms": "**Tiada pembahagian kewangan/operasi untuk lessee**. Pada **tarikh permulaan** lessee mengiktiraf:",
+     "x": {
+      "ms": "Lessee tidak perlu lagi bertanya \"finance atau operating?\". Hampir semua sewaan direkod dengan cara yang sama pada hari aset boleh mula digunakan.",
+      "eg": "Kontrak ditandatangani 1 Mac, kunci diserahkan 1 April. Commencement date = 1 April."
+     }
     },
     {
      "k": "ul",
@@ -180,6 +244,16 @@
      "ms": [
       "Satu **aset hak guna (ROU)**.",
       "Satu **liabiliti pajakan**."
+     ],
+     "x": [
+      {
+       "ms": "Aset ini ialah HAK menggunakan, bukan pemilikan benda itu.",
+       "eg": "Menyewa kedai 5 tahun: aset anda ialah \"hak guna kedai 5 tahun\"."
+      },
+      {
+       "ms": "Hutang ini ialah semua bayaran sewa yang masih perlu dibayar, pada nilai hari ini.",
+       "eg": "Sewa RM10,000 setahun untuk 5 tahun = hutang, tetapi direkod pada present value, bukan RM50,000."
+      }
      ]
     },
     {
@@ -196,6 +270,16 @@
      "ms": [
       "**Liabiliti pajakan** = **nilai kini bayaran pajakan yang belum dibayar**, didiskaun pada **kadar tersirat dalam pajakan**, atau **kadar pinjaman tambahan** lessee jika kadar tersirat tidak mudah ditentukan.",
       "**Aset ROU (kos)** = liabiliti pajakan awal + bayaran pajakan pada atau sebelum permulaan − insentif pajakan diterima + kos langsung awal + anggaran kos membuka/memulihkan aset."
+     ],
+     "x": [
+      {
+       "ms": "Bayaran masa depan ditukar kepada nilai hari ini. Guna kadar dalam sewaan dahulu; jika tidak diketahui, guna kadar pinjaman syarikat sendiri.",
+       "eg": "RM10,000 setahun, 3 tahun, 8%: PV = 10,000 × 2.5771 = RM25,771."
+      },
+      {
+       "ms": "Bermula dengan hutang sewa, kemudian tambah semua kos lain untuk mendapatkan hak guna, dan tolak insentif daripada tuan punya.",
+       "eg": "25,771 + bayaran awal 2,000 + kos guaman 500 − insentif 1,000 = RM27,271."
+      }
      ]
     },
     {
@@ -218,6 +302,28 @@
       "Amaun dijangka dibayar di bawah **jaminan nilai sisa**.",
       "**Harga laksana opsyen belian** jika hampir pasti dilaksanakan.",
       "**Penalti penamatan** jika tempoh pajakan mencerminkan lessee melaksanakan opsyen penamatan."
+     ],
+     "x": [
+      {
+       "ms": "Bayaran yang pasti jumlahnya. Insentif yang akan diterima ditolak.",
+       "eg": "Sewa RM10,000 setahun tetap."
+      },
+      {
+       "ms": "Bayaran yang berubah ikut indeks atau kadar masuk. Bayaran yang berubah ikut jualan atau penggunaan TIDAK masuk; ia belanja.",
+       "eg": "Sewa naik ikut CPI = masuk. Sewa 5% daripada jualan = belanja semasa berlaku."
+      },
+      {
+       "ms": "Penyewa menjamin nilai aset pada akhir sewaan. Hanya jumlah yang DIJANGKA perlu dibayar dimasukkan.",
+       "eg": "Dijamin RM5,000, dijangka bernilai RM4,000. Masukkan RM1,000."
+      },
+      {
+       "ms": "Kalau hampir pasti penyewa akan membeli, harga beli itu ialah sebahagian daripada bayaran.",
+       "eg": "Pilihan membeli pada RM100 sedangkan aset bernilai RM8,000: hampir pasti digunakan."
+      },
+      {
+       "ms": "Kalau tempoh sewaan mengambil kira penamatan awal, penaltinya mesti dimasukkan.",
+       "eg": "Dijangka tamat pada tahun ke-3 dengan penalti RM3,000: masukkan RM3,000."
+      }
      ]
     },
     {
@@ -236,6 +342,20 @@
       "**Aset ROU:** kos tolak **susut nilai** dan **rosot nilai** terkumpul (MFRS 136). Susut nilai dari permulaan hingga **yang lebih awal** antara akhir hayat berguna atau akhir tempoh pajakan (guna hayat berguna jika pemilikan berpindah atau opsyen belian hampir pasti).",
       "**Liabiliti pajakan:** ditambah **faedah** (kaedah faedah efektif), dikurangkan **bayaran**; diukur semula bila pajakan dinilai semula atau diubah suai.",
       "**P/L:** susut nilai dan belanja faedah ditunjuk **berasingan** (bukan satu belanja sewa)."
+     ],
+     "x": [
+      {
+       "ms": "ROU asset disusutnilaikan seperti PPE. Pilih tempoh yang lebih pendek, kecuali aset akan jadi milik penyewa.",
+       "eg": "Hayat mesin 8 tahun, sewaan 5 tahun: susut nilai 5 tahun. Kalau milik berpindah: 8 tahun."
+      },
+      {
+       "ms": "Berfungsi seperti pinjaman bank: faedah menambah hutang, bayaran mengurangkannya.",
+       "eg": "Baki 25,771 + faedah 8% 2,062 − bayaran 10,000 = RM17,833."
+      },
+      {
+       "ms": "Belanja sewa tunggal digantikan dengan dua baris: susut nilai dan faedah. Jumlahnya lebih tinggi pada tahun awal kerana faedah lebih besar.",
+       "eg": "Tahun 1: susut nilai 8,590 + faedah 2,062 = RM10,652, berbanding bayaran RM10,000."
+      }
      ]
     },
     {
@@ -252,6 +372,16 @@
      "ms": [
       "**Pajakan jangka pendek:** tempoh pajakan **12 bulan atau kurang** tanpa opsyen belian.",
       "**Aset bernilai rendah:** aset asas bernilai rendah apabila baharu (cth tablet, peralatan pejabat kecil)."
+     ],
+     "x": [
+      {
+       "ms": "Untuk memudahkan syarikat, sewaan pendek boleh terus dibelanjakan. Kalau ada pilihan membeli, tidak layak.",
+       "eg": "Sewa khemah 6 bulan RM600 sebulan: terus Dr Rental expense."
+      },
+      {
+       "ms": "Dinilai berdasarkan harga aset semasa BARU, bukan nilainya sekarang.",
+       "eg": "Sewa tablet dan telefon pejabat. Kereta terpakai tidak layak kerana kereta baru mahal."
+      }
      ]
     },
     {
@@ -839,7 +969,11 @@
     {
      "k": "p",
      "en": "The **lessor** classifies each lease at **inception**. The classification depends on **substance**, not legal form.",
-     "ms": "**Lessor** mengelaskan setiap pajakan pada **permulaan**. Pengelasan bergantung pada **substansi**, bukan bentuk undang-undang."
+     "ms": "**Lessor** mengelaskan setiap pajakan pada **permulaan**. Pengelasan bergantung pada **substansi**, bukan bentuk undang-undang.",
+     "x": {
+      "ms": "\"Substance over form\": lihat apa yang sebenarnya berlaku, bukan nama kontrak. \"Inception\" ialah tarikh perjanjian, lebih awal daripada commencement.",
+      "eg": "Kontrak bertajuk \"Rental Agreement\" tetapi aset dipindahkan kepada penyewa pada akhir tempoh: ia finance lease."
+     }
     },
     {
      "k": "table",
@@ -880,6 +1014,16 @@
         "Lessor ialah **pemilik sah DAN benefisial**"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Risiko = rosak, lapuk, menganggur. Ganjaran = keuntungan dan kenaikan nilai. Kalau hampir semuanya berpindah kepada penyewa, ia finance lease.",
+       "eg": "Penyewa menggunakan mesin 9 daripada 10 tahun hayatnya dan menanggung semua kerosakan."
+      },
+      {
+       "ms": "Dalam finance lease, pemilik di atas kertas dan penikmat sebenar ialah dua pihak berbeza. Dalam operating lease, lessor ialah kedua-duanya.",
+       "eg": "Sewa kereta di lapangan terbang: syarikat kereta kekal pemilik sepenuhnya."
+      }
      ]
     },
     {
@@ -897,6 +1041,28 @@
       "Tempoh pajakan meliputi **sebahagian besar hayat ekonomi** aset.",
       "**PV bayaran pajakan** mencapai **hampir keseluruhan nilai saksama** aset.",
       "Aset **begitu khusus** hingga hanya lessee boleh guna tanpa ubah suai besar."
+     ],
+     "x": [
+      {
+       "ms": "Kalau aset akhirnya menjadi milik penyewa, jelas ganjaran pemilikan berpindah.",
+       "eg": "Selepas 5 tahun bayaran, lori dipindah milik tanpa bayaran tambahan."
+      },
+      {
+       "ms": "Harga pilihan yang sangat murah hampir memastikan penyewa akan membeli.",
+       "eg": "Boleh beli pada RM1,000 sedangkan nilai pasaran RM20,000."
+      },
+      {
+       "ms": "Penyewa menggunakan sebahagian besar hayat aset, jadi hampir tiada manfaat tinggal untuk lessor. MFRS 16 tidak menetapkan peratus.",
+       "eg": "Hayat 10 tahun, sewaan 9 tahun."
+      },
+      {
+       "ms": "Nilai hari ini bagi semua sewa hampir sama dengan harga aset. Seolah-olah penyewa membelinya secara ansuran.",
+       "eg": "PV sewa RM95,000, fair value aset RM100,000."
+      },
+      {
+       "ms": "Kalau hanya penyewa itu boleh menggunakannya, lessor tidak boleh menyewakannya kepada orang lain.",
+       "eg": "Mesin acuan khas untuk bentuk botol satu jenama minuman."
+      }
      ]
     },
     {
@@ -929,6 +1095,16 @@
      "ms": [
       "Pada **permulaan**, **nyahiktiraf** aset asas dan iktiraf **belum terima pajakan** sama dengan **pelaburan bersih dalam pajakan** (PV bayaran pajakan tambah nilai sisa tidak dijamin, pada kadar tersirat).",
       "**Selepas itu:** setiap penerimaan ialah **penerimaan prinsipal + pendapatan kewangan**; pendapatan kewangan mencerminkan **kadar pulangan berkala tetap** atas pelaburan bersih."
+     ],
+     "x": [
+      {
+       "ms": "Lessor seolah-olah telah \"menjual\" aset dan memberi pinjaman. Aset keluar, penghutang sewa masuk.",
+       "eg": "Dr Lease receivable 25,771, Cr Equipment 25,771 (jika tiada untung jualan)."
+      },
+      {
+       "ms": "Setiap bayaran dipecah dua: sebahagian bayaran balik pokok, sebahagian faedah. Kadar pulangan tetap atas baki.",
+       "eg": "Terima RM10,000: finance income 2,062 (8% × 25,771) dan pokok 7,938."
+      }
      ]
     },
     {
@@ -947,6 +1123,20 @@
       "Lessor **mengekalkan aset** dalam rekod dan **menyusutnilainya** mengikut sifatnya.",
       "Iktiraf **pendapatan pajakan secara garis lurus** sepanjang tempoh pajakan (atau asas sistematik lain).",
       "**Kos memperoleh pendapatan** (cth susut nilai, kos langsung awal) dibelanjakan."
+     ],
+     "x": [
+      {
+       "ms": "Aset masih milik lessor, jadi dia terus menyusutnilaikannya seperti PPE lain.",
+       "eg": "Syarikat kereta sewa menyusutnilaikan keretanya setiap tahun."
+      },
+      {
+       "ms": "Pendapatan disebar sama rata walaupun bayaran tidak sama setiap tahun.",
+       "eg": "3 tahun: RM0, RM15,000, RM15,000. Jumlah 30,000 ÷ 3 = RM10,000 setahun."
+      },
+      {
+       "ms": "Kos dipadankan dengan pendapatan sewa. Initial direct costs ditambah pada aset dan dibelanjakan sepanjang tempoh sewaan.",
+       "eg": "Komisen ejen RM3,000 untuk sewaan 3 tahun: RM1,000 setahun."
+      }
      ]
     },
     {
@@ -1000,6 +1190,20 @@
         "Ya, oleh lessor"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Finance: aset bertukar menjadi penghutang. Operating: aset kekal.",
+       "eg": "Tengok balance sheet lessor: \"lease receivable\" bermaksud finance lease."
+      },
+      {
+       "ms": "Finance income mengecil setiap tahun kerana baki pinjaman berkurang. Rental income sama setiap tahun.",
+       "eg": "Finance: 2,062 → 1,427 → 741. Operating: RM10,000 setiap tahun."
+      },
+      {
+       "ms": "Tidak boleh menyusutnilaikan aset yang sudah dikeluarkan daripada akaun.",
+       "eg": "Perangkap exam: jangan kira depreciation untuk lessor dalam finance lease."
+      }
      ]
     },
     {
@@ -1040,6 +1244,32 @@
       "**Jumlah aliran tunai keluar** untuk pajakan; **tambahan** aset ROU; **amaun dibawa** aset ROU mengikut kelas.",
       "**Analisis kematangan** liabiliti pajakan (MFRS 7).",
       "**Penerangan am** pengaturan pajakan: asas bayaran berubah, opsyen pembaharuan/pembelian, sekatan."
+     ],
+     "x": [
+      {
+       "ms": "Pembaca perlu membezakan aset yang dimiliki dengan aset yang hanya disewa.",
+       "eg": "\"Right-of-use assets RM500,000\" pada baris sendiri; \"Lease liabilities: current RM80,000, non-current RM350,000\"."
+      },
+      {
+       "ms": "Dua kesan sewaan kepada untung ditunjukkan berasingan.",
+       "eg": "Susut nilai ROU: bangunan RM60,000, kenderaan RM20,000. Faedah sewa RM15,000."
+      },
+      {
+       "ms": "Sewaan yang dikecualikan daripada balance sheet tetap didedahkan supaya tiada yang tersembunyi.",
+       "eg": "\"Sewaan jangka pendek RM7,200; sewaan mengikut jualan RM12,000.\""
+      },
+      {
+       "ms": "Menunjukkan jumlah tunai sebenar yang dibayar dan pertambahan hak guna tahun itu.",
+       "eg": "\"Jumlah tunai keluar untuk sewaan: RM110,000.\""
+      },
+      {
+       "ms": "Menunjukkan bila hutang sewa perlu dibayar, supaya pembaca menilai keupayaan tunai.",
+       "eg": "Kurang 1 tahun RM80,000; 1 hingga 5 tahun RM250,000; lebih 5 tahun RM100,000."
+      },
+      {
+       "ms": "Penerangan syarat penting yang boleh mempengaruhi bayaran masa depan.",
+       "eg": "\"Sewaan kedai boleh dilanjutkan 3 tahun lagi atas pilihan syarikat.\""
+      }
      ]
     },
     {
@@ -1056,6 +1286,16 @@
      "ms": [
       "Pajakan kewangan: **untung/rugi jualan**, **pendapatan kewangan** atas pelaburan bersih, dan **analisis kematangan** bayaran pajakan belum terima.",
       "Pajakan operasi: **pendapatan pajakan** dan **analisis kematangan** bayaran akan diterima; aset di bawah pajakan operasi dibentang mengikut kelas."
+     ],
+     "x": [
+      {
+       "ms": "Lessor finance lease menunjukkan untung jualan, faedah dan jadual kutipan akan datang.",
+       "eg": "\"Bayaran sewa akan diterima: tahun 1 RM10,000, tahun 2 RM10,000.\""
+      },
+      {
+       "ms": "Lessor operating lease menunjukkan sewa yang akan diterima dan aset yang sedang disewakan.",
+       "eg": "\"Bangunan disewakan kepada pihak lain: RM4 juta.\""
+      }
      ]
     },
     {
@@ -1087,6 +1327,24 @@
       "**Lessor:** menilai **tanah dan bangunan secara berasingan** untuk pengelasan kewangan/operasi.",
       "**Tanah** (hayat ekonomi tidak terhad) biasanya **pajakan operasi** kecuali hak milik dijangka berpindah kepada lessee.",
       "Jika **elemen tanah tidak material**, lessor boleh layan tanah dan bangunan sebagai **satu unit** dan guna hayat ekonomi bangunan."
+     ],
+     "x": [
+      {
+       "ms": "Bagi penyewa, tanah dan bangunan sama-sama direkod sebagai ROU asset. Boleh diasingkan mengikut harga masing-masing.",
+       "eg": "Sewa kilang dengan tanahnya: ROU tanah RM200,000, ROU bangunan RM600,000."
+      },
+      {
+       "ms": "Lessor menilai dua bahagian itu sendiri-sendiri kerana sifat hayatnya berbeza.",
+       "eg": "Bangunan mungkin finance lease, tanahnya operating lease."
+      },
+      {
+       "ms": "Tanah tidak habis hayat, jadi sewaan jarang meliputi \"sebahagian besar\" hayatnya, kecuali miliknya akan berpindah.",
+       "eg": "Sewa tanah 30 tahun tanpa pindah milik: biasanya operating lease."
+      },
+      {
+       "ms": "Kalau nilai tanah terlalu kecil, tidak berbaloi mengasingkannya.",
+       "eg": "Tanah 2% daripada jumlah nilai: anggap semuanya bangunan."
+      }
      ]
     }
    ]
@@ -1103,7 +1361,11 @@
     {
      "k": "p",
      "en": "A manufacturer or dealer lessor that grants a **finance lease** recognises **selling profit** at commencement, plus finance income over the term:",
-     "ms": "Lessor pengilang atau peniaga yang memberi **pajakan kewangan** mengiktiraf **untung jualan** pada permulaan, serta pendapatan kewangan sepanjang tempoh:"
+     "ms": "Lessor pengilang atau peniaga yang memberi **pajakan kewangan** mengiktiraf **untung jualan** pada permulaan, serta pendapatan kewangan sepanjang tempoh:",
+     "x": {
+      "ms": "Pengilang atau pengedar mendapat DUA jenis pendapatan: untung menjual barang (sekarang) dan faedah memberi pembiayaan (sepanjang tempoh).",
+      "eg": "Pengedar traktor menyewakan traktor selama hayatnya: untung jualan hari pertama, faedah setiap tahun."
+     }
     },
     {
      "k": "table",
@@ -1157,6 +1419,24 @@
         "Belum terima pajakan",
         "Pelaburan bersih = PV bayaran pajakan + PV nilai sisa tidak dijamin"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Ambil yang LEBIH RENDAH supaya hasil tidak terlebih nyata.",
+       "eg": "Fair value RM100,000, PV bayaran RM97,000. Revenue = RM97,000."
+      },
+      {
+       "ms": "Bahagian aset yang akan kembali kepada lessor (unguaranteed residual) belum dijual, jadi ditolak daripada kos.",
+       "eg": "Kos RM70,000 − PV residual RM3,000 = RM67,000."
+      },
+      {
+       "ms": "Untung kasar biasa.",
+       "eg": "97,000 − 67,000 = RM30,000."
+      },
+      {
+       "ms": "Penghutang meliputi bayaran sewa dan nilai aset yang dijangka kembali.",
+       "eg": "97,000 + 3,000 = RM100,000."
       }
      ]
     },
@@ -1428,7 +1708,11 @@
     {
      "k": "p",
      "en": "The seller-lessee first asks: **does the transfer satisfy MFRS 15 as a sale?**",
-     "ms": "Penjual-lessee mula-mula bertanya: **adakah pemindahan memenuhi MFRS 15 sebagai jualan?**"
+     "ms": "Penjual-lessee mula-mula bertanya: **adakah pemindahan memenuhi MFRS 15 sebagai jualan?**",
+     "x": {
+      "ms": "Syarikat menjual asetnya, kemudian menyewanya balik. Tanya dahulu: adakah kawalan benar-benar berpindah (jualan sebenar), atau ini hanya pinjaman yang disamarkan?",
+      "eg": "Syarikat menjual pejabatnya RM5 juta untuk mendapatkan tunai dan terus menggunakannya dengan menyewa 10 tahun."
+     }
     },
     {
      "k": "table",
@@ -1468,6 +1752,16 @@
         "Akaun pembelian di bawah piawaian berkenaan, dan pajakan menggunakan perakaunan lessor (kewangan/operasi).",
         "Iktiraf **aset kewangan** sama dengan amaun dibayar."
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Kalau jualan sebenar, untung hanya diiktiraf bagi bahagian hak yang benar-benar diserahkan, kerana sebahagian hak masih dipegang. Kalau bukan jualan, anggap sebagai pinjaman.",
+       "eg": "CA RM800,000, fair value RM1,000,000, PV sewa RM600,000. Hak dikekalkan 60%: ROU = RM480,000; untung = 200,000 × 40% = RM80,000."
+      },
+      {
+       "ms": "Pembeli merekod aset yang dibeli dan menjadi lessor. Kalau bukan jualan, dia sebenarnya memberi pinjaman.",
+       "eg": "Bukan jualan: pembeli merekod Dr Financial asset RM1,000,000, bukan Dr Building."
       }
      ]
     },
@@ -1758,7 +2052,11 @@
     {
      "k": "p",
      "en": "Lease accounting applies **substance over form**: what matters is who has the **risks and rewards** and **control of use**, not who holds legal title.",
-     "ms": "Perakaunan pajakan guna **substansi mengatasi bentuk**: yang penting ialah siapa ada **risiko dan ganjaran** dan **kawalan penggunaan**, bukan siapa pegang hak milik sah."
+     "ms": "Perakaunan pajakan guna **substansi mengatasi bentuk**: yang penting ialah siapa ada **risiko dan ganjaran** dan **kawalan penggunaan**, bukan siapa pegang hak milik sah.",
+     "x": {
+      "ms": "Hak milik di atas kertas tidak menentukan perakaunan. Yang dilihat ialah siapa yang benar-benar menikmati dan mengawal aset.",
+      "eg": "Geran atas nama bank, tetapi syarikat menggunakan mesin itu sepanjang hayatnya. Mesin nampak dalam buku syarikat."
+     }
     },
     {
      "k": "h",
@@ -1782,6 +2080,32 @@
       "Perlu membezakan **kontrak pajakan daripada kontrak perkhidmatan**.",
       "Model hak guna terpakai juga untuk **sub-pajakan**.",
       "**Jual dan pajak balik:** jualan mesti memenuhi keperluan piawaian hasil (MFRS 15)."
+     ],
+     "x": [
+      {
+       "ms": "\"Off-balance-sheet\" bermaksud hutang yang wujud tetapi tidak ditunjukkan. Pelabur tertipu kerana syarikat nampak kurang berhutang.",
+       "eg": "Syarikat penerbangan dengan 100 pesawat sewa dahulu boleh menunjukkan hampir tiada hutang sewa."
+      },
+      {
+       "ms": "Satu kaedah untuk semua sewaan menghapuskan ruang memilih kelas yang \"cantik\".",
+       "eg": "Dulu kontrak direka supaya menjadi operating lease. Kini caranya tidak memberi kesan."
+      },
+      {
+       "ms": "Hampir semua sewaan kini nampak dalam penyata, kecuali dua pengecualian kecil.",
+       "eg": "Sewa 40 cawangan kedai kini semuanya masuk balance sheet."
+      },
+      {
+       "ms": "Sekarang garisan penting ialah lease atau service, kerana service kekal di luar balance sheet.",
+       "eg": "Sewa ruang gudang tertentu = lease. Bayar syarikat menyimpan barang di mana-mana ruang = service."
+      },
+      {
+       "ms": "Sublease ialah menyewakan semula aset yang anda sendiri sewa. Peraturan yang sama digunakan.",
+       "eg": "Anda menyewa 3 tingkat dan menyewakan 1 tingkat kepada syarikat lain."
+      },
+      {
+       "ms": "Ini menghalang syarikat merekod \"untung jualan\" apabila aset sebenarnya tidak dijual.",
+       "eg": "Kalau penjual masih ada hak membeli balik aset, biasanya ia bukan jualan."
+      }
      ]
     },
     {

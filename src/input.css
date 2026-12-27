@@ -348,3 +348,15 @@ mark.hl.ask { background: #86efac; } mark.hl.ask sup { color: #14532d; }
 #view a, #view button, #view summary { -webkit-touch-callout: none; }
 #view button, #view summary { -webkit-user-select: none; user-select: none; }
 .opt:disabled { pointer-events: none; }
+
+/* 💡 explanation under each point of the full notes */
+.xp { margin: .35rem 0 .6rem; border-left: 3px solid #f59e0b; border-radius: 0 12px 12px 0; background: #fffbeb; font-size: .92rem; }
+.xp summary { display: block; min-height: 40px; padding: .55rem .8rem; font-weight: 600; color: #92400e; cursor: pointer; list-style: none; }
+.xp summary::-webkit-details-marker { display: none; }
+.xp summary::after { content: '▾'; float: right; margin-left: .5rem; } .xp[open] > summary::after { content: '▴'; }
+.xp summary small { display: block; font-weight: 400; opacity: .8; }
+.xp-b { padding: 0 .8rem .7rem; color: #1e293b; line-height: 1.6; } .xp-b p { margin: 0; }
+.xp-b .xp-e { margin-top: .5rem; padding: .5rem .7rem; border-radius: 10px; background: #fef3c7; }
+.xp-i { min-width: 0; flex: 1; } .xp-t { margin: 0 0 1.25rem; } .xp-h { margin: 0 0 .4rem; font-size: .85rem; font-weight: 700; color: #92400e; }
+.xp-all { margin: 0 0 .75rem; }
+.dark .xp { background: #1f1a0c; border-color: #b45309; } .dark .xp summary, .dark .xp-h { color: #fcd34d; } .dark .xp-b { color: #e2e8f0; } .dark .xp-b .xp-e { background: #33270d; }

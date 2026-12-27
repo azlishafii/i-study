@@ -43,12 +43,20 @@
     {
      "k": "p",
      "en": "Corporate tax is imposed on resident companies (private and public limited) that earn income in Malaysia and from outside Malaysia.",
-     "ms": "Cukai korporat dikenakan ke atas syarikat residen (berhad dan sendirian berhad) yang memperoleh pendapatan di Malaysia dan dari luar Malaysia."
+     "ms": "Cukai korporat dikenakan ke atas syarikat residen (berhad dan sendirian berhad) yang memperoleh pendapatan di Malaysia dan dari luar Malaysia.",
+     "x": {
+      "ms": "Syarikat pemastautin dicukai atas pendapatannya di Malaysia dan pendapatan luar yang dibawa masuk.",
+      "eg": "Syarikat di KL menjual di Johor (dicukai) dan menerima sewa dari Jakarta ke bank KL (dicukai juga)."
+     }
     },
     {
      "k": "p",
      "en": "A company is tax resident in Malaysia if its management and control are exercised in Malaysia, normally where the directors’ meetings on management and control are held.",
-     "ms": "Syarikat ialah residen cukai Malaysia jika pengurusan dan kawalannya dijalankan di Malaysia, lazimnya di tempat mesyuarat pengarah mengenai pengurusan dan kawalan diadakan."
+     "ms": "Syarikat ialah residen cukai Malaysia jika pengurusan dan kawalannya dijalankan di Malaysia, lazimnya di tempat mesyuarat pengarah mengenai pengurusan dan kawalan diadakan.",
+     "x": {
+      "ms": "Yang dilihat ialah DI MANA keputusan besar dibuat, bukan di mana syarikat didaftarkan.",
+      "eg": "Syarikat didaftarkan di Singapura, tetapi lembaga pengarah bermesyuarat di Kuala Lumpur: boleh menjadi pemastautin Malaysia."
+     }
     },
     {
      "k": "h",
@@ -66,6 +74,20 @@
       "Dari 1 Januari 2022, pendapatan sumber luar negara yang diterima di Malaysia dicukai ke atas residen Malaysia",
       "Pengecualian Jadual 6 para 28 hanya terpakai kepada bukan residen",
       "Pendapatan dividen luar negara yang diterima di Malaysia oleh syarikat residen ialah pendapatan luar negara diterima di Malaysia yang layak dikecualikan [P.U.(A) 235/2022]"
+     ],
+     "x": [
+      {
+       "ms": "Dua syarat: pendapatan dari luar DAN diterima di Malaysia.",
+       "eg": "Sewa rumah di Australia RM50,000 dipindahkan ke bank Malaysia pada 2026: dicukai."
+      },
+      {
+       "ms": "Pengecualian lama kini hanya untuk bukan pemastautin.",
+       "eg": "Syarikat pemastautin tidak boleh lagi berkata \"wang luar negara, jadi dikecualikan\"."
+      },
+      {
+       "ms": "Bagi syarikat pemastautin, dividen luar negara dikecualikan (tertakluk syarat perintah itu), tetapi faedah dan sewa luar tidak.",
+       "eg": "Dividen dari anak syarikat di Vietnam: dikecualikan. Sewa dari Vietnam: dicukai."
+      }
      ]
     },
     {
@@ -76,7 +98,11 @@
     {
      "k": "p",
      "en": "Slide 6 shows Form C (CP5, YA2025), the return form under section 77A. Its Basic Particulars section asks:",
-     "ms": "Slaid 6 menunjukkan Borang C (CP5, YA2025), borang nyata di bawah seksyen 77A. Bahagian Butiran Asas bertanya:"
+     "ms": "Slaid 6 menunjukkan Borang C (CP5, YA2025), borang nyata di bawah seksyen 77A. Bahagian Butiran Asas bertanya:",
+     "x": {
+      "ms": "Form C ialah penyata cukai tahunan syarikat. Bahagian pertama mengenal pasti siapa syarikat itu.",
+      "eg": "Seperti mengisi maklumat diri sebelum menjawab soalan kira-kira."
+     }
     },
     {
      "k": "table",
@@ -171,6 +197,40 @@
         "Tuntut atau serah kerugian di bawah pelepasan kumpulan (1 = Tuntut, 2 = Serah); tuntutan guna Borang C (RK-T), serahan guna Borang C (RK-S)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pengenalan syarikat: nama, nombor SSM dan nombor cukai.",
+       "eg": "TIN syarikat bermula dengan huruf C."
+      },
+      {
+       "ms": "Tempat diperbadankan dan tempat bermastautin ialah dua soalan berbeza.",
+       "eg": "Diperbadankan di Singapura (2), bermastautin di Malaysia."
+      },
+      {
+       "ms": "Adakah syarikat masih berniaga?",
+       "eg": "Kedai yang tidak lagi beroperasi tetapi belum ditutup: 2 = dormant."
+      },
+      {
+       "ms": "Tempoh akaun dan basis period biasanya sama, tetapi berbeza apabila tarikh tutup ditukar.",
+       "eg": "Akaun 1.7.2025 hingga 30.6.2026 = basis period YA2026."
+      },
+      {
+       "ms": "Semua syarat SME mesti dipenuhi serentak untuk mendapat kadar rendah.",
+       "eg": "Modal RM1 juta tetapi jualan RM60 juta: gagal, kadar 24%."
+      },
+      {
+       "ms": "Menanda jenis syarikat yang ada peraturan khas.",
+       "eg": "Controlled company = syarikat yang dikawal oleh beberapa orang sahaja, contohnya syarikat keluarga."
+      },
+      {
+       "ms": "Jika pemilik bertukar dengan ketara, kerugian lama mungkin tidak boleh digunakan.",
+       "eg": "Membeli syarikat dormant semata-mata untuk menggunakan kerugiannya."
+      },
+      {
+       "ms": "Group relief: syarikat sekumpulan boleh memindahkan kerugian.",
+       "eg": "Syarikat A rugi (surrender), Syarikat B untung (claim)."
+      }
      ]
     },
     {
@@ -197,7 +257,11 @@
     {
      "k": "p",
      "en": "There are two ways to start the computation. Slide 4 shows both: begin from gross income, or begin from the net profit in the accounts. Both reach the same adjusted income.",
-     "ms": "Ada dua cara memulakan pengiraan. Slaid 4 menunjukkan kedua-duanya: mula daripada pendapatan kasar, atau mula daripada keuntungan bersih dalam akaun. Kedua-duanya sampai kepada pendapatan diselaraskan yang sama."
+     "ms": "Ada dua cara memulakan pengiraan. Slaid 4 menunjukkan kedua-duanya: mula daripada pendapatan kasar, atau mula daripada keuntungan bersih dalam akaun. Kedua-duanya sampai kepada pendapatan diselaraskan yang sama.",
+     "x": {
+      "ms": "Dua jalan ke tempat yang sama. Method 1 membina dari atas; Method 2 membetulkan untung akaun.",
+      "eg": "Jualan 100, belanja layak 60, belanja tidak layak 10. M1: 100 − 60 = 40. M2: untung 30 + 10 = 40."
+     }
     },
     {
      "k": "table",
@@ -250,6 +314,20 @@
         "Pendapatan diselaraskan sebelum elaun modal"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Lihat angka yang diberi dalam soalan untuk memilih permulaan.",
+       "eg": "Soalan memberi untung sebelum cukai: guna Method 2."
+      },
+      {
+       "ms": "M1 menolak apa yang DIBENARKAN. M2 menambah balik apa yang TIDAK dibenarkan.",
+       "eg": "Denda RM5,000: M1 tidak menolaknya; M2 menambahnya balik."
+      },
+      {
+       "ms": "Kedua-duanya berhenti pada angka yang sama.",
+       "eg": "Jika berbeza, ada item yang tertinggal."
+      }
      ]
     },
     {
@@ -268,6 +346,20 @@
       "Tambah caj imbangan; tolak elaun modal / elaun imbangan = pendapatan diselaraskan",
       "Tolak kerugian perniagaan dibawa ke hadapan; tambah pendapatan berkanun lain = pendapatan agregat (selepas pendapatan berkanun)",
       "Tolak kerugian perniagaan tahun semasa, perbelanjaan pra-operasi, derma diluluskan, zakat (perniagaan) = jumlah / pendapatan bercukai"
+     ],
+     "x": [
+      {
+       "ms": "Tambah balancing charge, tolak capital allowance.",
+       "eg": "Adjusted 500,000 + charge 22,000 − elaun 80,000 = 442,000."
+      },
+      {
+       "ms": "Tolak kerugian lama daripada pendapatan perniagaan, kemudian tambah pendapatan lain.",
+       "eg": "442,000 − 42,000 + faedah 10,000 = aggregate income 410,000."
+      },
+      {
+       "ms": "Akhir sekali tolak kerugian tahun ini, derma yang diluluskan dan zakat.",
+       "eg": "410,000 − derma 10,000 = chargeable income 400,000."
+      }
      ]
     },
     {
@@ -350,6 +442,28 @@
         "Pendapatan berkanun lain (kotak 3)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pendapatan daripada perniagaan itu sendiri.",
+       "eg": "Kedai perabot menjual meja."
+      },
+      {
+       "ms": "Gaji. Syarikat tidak bekerja makan gaji, jadi tidak berkaitan.",
+       "eg": "Hanya individu ada pendapatan 4(b)."
+      },
+      {
+       "ms": "Pulangan daripada pelaburan atau simpanan.",
+       "eg": "Faedah simpanan tetap RM8,000 dilaporkan berasingan daripada perniagaan."
+      },
+      {
+       "ms": "Sewa atau royalti.",
+       "eg": "Kilang menyewakan ruang kedai kosong RM24,000 setahun."
+      },
+      {
+       "ms": "Bayaran berkala.",
+       "eg": "Bayaran anuiti RM1,000 sebulan."
+      }
      ]
     },
     {
@@ -381,7 +495,11 @@
     {
      "k": "p",
      "en": "Gross income is under sections 22–32 ITA. Business gross income includes:",
-     "ms": "Pendapatan kasar di bawah seksyen 22–32 ITA. Pendapatan kasar perniagaan termasuk:"
+     "ms": "Pendapatan kasar di bawah seksyen 22–32 ITA. Pendapatan kasar perniagaan termasuk:",
+     "x": {
+      "ms": "Pendapatan kasar perniagaan bukan jualan tunai sahaja. Tujuh jenis di bawah turut dikira.",
+      "eg": "Jualan yang belum dibayar pelanggan pun sudah dikira."
+     }
     },
     {
      "k": "ul",
@@ -402,6 +520,36 @@
       "Penerimaan tunai bagi barangan dijual atau perkhidmatan diberi",
       "Perolehan semula kerugian perniagaan (insurans, perjanjian pekerja, tindakan undang-undang, perolehan lain) yang dibenarkan dalam pendapatan diselaraskan (PR 4/2012)",
       "Hutang dilepaskan apabila potongan dibuat dalam YA terdahulu"
+     ],
+     "x": [
+      {
+       "ms": "Jualan secara kredit dikira apabila barang atau perkhidmatan sudah diberi.",
+       "eg": "Invois RM20,000 pada Disember 2026, dibayar Februari 2027: masuk 2026."
+      },
+      {
+       "ms": "Bayaran pendahuluan dicukai walaupun khidmat belum diberi.",
+       "eg": "Gim menerima yuran setahun RM1,200 pada Disember: semuanya masuk tahun ini."
+      },
+      {
+       "ms": "Pemilik mengambil stok untuk kegunaan sendiri. Ia dikira seperti dijual pada harga pasaran.",
+       "eg": "Ambil sofa kos RM1,000, harga pasaran RM1,800: tambah RM1,800."
+      },
+      {
+       "ms": "Hutang yang dahulunya ditolak sebagai lapuk, kini dibayar semula.",
+       "eg": "Hutang RM5,000 dihapus kira pada 2024 (ditolak), dibayar pada 2026: pendapatan 2026."
+      },
+      {
+       "ms": "Jualan tunai.",
+       "eg": "Wang dalam laci kaunter setiap hari."
+      },
+      {
+       "ms": "Pampasan bagi kerugian yang sudah ditolak.",
+       "eg": "Juruwang mencuri RM15,000 (ditolak), insurans membayar RM12,000: pendapatan RM12,000."
+      },
+      {
+       "ms": "Pembekal menghapuskan hutang anda bagi belanja yang sudah anda tolak.",
+       "eg": "Berhutang sewa RM10,000 yang sudah ditolak, tuan rumah memaafkannya: pendapatan RM10,000."
+      }
      ]
     }
    ]
@@ -423,7 +571,11 @@
     {
      "k": "p",
      "en": "Slide 11 gives the general test for a deduction. An expense is deductible under s33(1) only if it passes all five parts; failing any one part means no deduction, whatever the amount.",
-     "ms": "Slaid 11 memberi ujian am bagi potongan. Perbelanjaan boleh ditolak di bawah s33(1) hanya jika ia lulus kelima-lima bahagian; gagal satu bahagian bermakna tiada potongan, berapa pun jumlahnya."
+     "ms": "Slaid 11 memberi ujian am bagi potongan. Perbelanjaan boleh ditolak di bawah s33(1) hanya jika ia lulus kelima-lima bahagian; gagal satu bahagian bermakna tiada potongan, berapa pun jumlahnya.",
+     "x": {
+      "ms": "s33(1) ialah penapis lima lapis. Gagal satu, gagal semuanya.",
+      "eg": "Sewa pejabat bulan ini lulus kelima-limanya. Denda lalu lintas tidak."
+     }
     },
     {
      "k": "table",
@@ -500,6 +652,28 @@
         "Faedah pinjaman membeli saham yang dividennya dikecualikan (Health Best); derma kepada parti politik (Styles, Eco)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Mesti belanja harian (hasil), bukan membeli aset yang tahan lama (modal).",
+       "eg": "Dakwat pencetak: ditolak. Pencetak baru: modal, tuntut capital allowance."
+      },
+      {
+       "ms": "Mesti sepenuhnya untuk perniagaan, tanpa tujuan peribadi.",
+       "eg": "Bil telefon peribadi pengarah: tidak."
+      },
+      {
+       "ms": "Mesti sudah menjadi kewajipan membayar, bukan sekadar anggaran.",
+       "eg": "Bil elektrik belum dibayar: sudah incurred. Peruntukan \"mungkin perlu membaiki tahun depan\": belum."
+      },
+      {
+       "ms": "Mesti milik tahun itu.",
+       "eg": "Insurans RM12,000 dari Oktober 2026 hingga September 2027: hanya 3 bulan (RM3,000) bagi 2026."
+      },
+      {
+       "ms": "Mesti ada kaitan dengan menghasilkan pendapatan yang dicukai.",
+       "eg": "Iklan produk: ada kaitan. Derma parti politik: tiada."
+      }
      ]
     },
     {
@@ -525,6 +699,24 @@
       "Faedah pinjaman atau overdraf yang digunakan semata-mata untuk perniagaan atau membeli aset perniagaan",
       "Sewa tanah atau bangunan yang diduduki untuk perniagaan",
       "Pembaikan premis, loji, jentera atau lekapan, dan pembaharuan, pembaikan atau ubahan perkakas, tidak termasuk kos membina semula premis yang bersifat kekal"
+     ],
+     "x": [
+      {
+       "ms": "Gaji pekerja ialah belanja harian perniagaan.",
+       "eg": "Gaji kerani RM30,000 setahun."
+      },
+      {
+       "ms": "Faedah layak jika pinjaman digunakan untuk perniagaan.",
+       "eg": "Pinjam untuk membeli mesin: layak. Pinjam untuk membeli rumah pengarah: tidak."
+      },
+      {
+       "ms": "Sewa premis perniagaan.",
+       "eg": "Sewa kedai RM4,000 sebulan."
+      },
+      {
+       "ms": "Membaiki = mengembalikan kepada keadaan asal. Membina semula = modal.",
+       "eg": "Ganti genting bocor: layak. Bina semula seluruh bumbung dengan reka bentuk baru: tidak."
+      }
      ]
     },
     {
@@ -645,6 +837,48 @@
         "PR 5/2022"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Hutang lapuk yang dihapus kira, atau peruntukan KHUSUS bagi pelanggan tertentu yang jelas diragui.",
+       "eg": "Pelanggan X muflis berhutang RM8,000: layak. \"5% daripada semua hutang\": tidak."
+      },
+      {
+       "ms": "Caruman majikan ke KWSP dan skim diluluskan, had 19% daripada saraan.",
+       "eg": "Gaji setahun RM100,000: maksimum RM19,000. Jika mencarum RM22,000, tambah balik RM3,000."
+      },
+      {
+       "ms": "Galakan mengambil pekerja OKU.",
+       "eg": "Memasang tanjakan kerusi roda RM6,000. Biasanya modal, tetapi s34 membenarkannya."
+      },
+      {
+       "ms": "Menterjemah atau menerbitkan ke dalam bahasa kebangsaan.",
+       "eg": "Menterjemah buku teknikal ke Bahasa Melayu."
+      },
+      {
+       "ms": "Kemudahan perpustakaan yang terbuka kepada orang awam, had RM100,000.",
+       "eg": "Belanja RM120,000: hanya RM100,000 ditolak."
+      },
+      {
+       "ms": "Penyelidikan yang berkaitan dengan perniagaan, bahagian hasil sahaja.",
+       "eg": "Bahan ujian makmal: ya. Bangunan makmal: tidak di sini."
+      },
+      {
+       "ms": "Taska untuk anak pekerja.",
+       "eg": "Gaji pengasuh di taska kilang."
+      },
+      {
+       "ms": "Kumpulan muzik atau budaya yang diluluskan.",
+       "eg": "Pasukan gamelan syarikat yang mendapat kelulusan Menteri."
+      },
+      {
+       "ms": "Penajaan seni dan budaya: had RM1 juta, dan daripadanya bahagian asing maksimum RM300,000.",
+       "eg": "Taja tempatan RM600,000 dan asing RM400,000: ditolak 600,000 + 300,000 = RM900,000."
+      },
+      {
+       "ms": "Latihan amali kepada bukan pekerja yang bermastautin.",
+       "eg": "Melatih pelajar politeknik di bengkel syarikat."
+      }
      ]
     },
     {
@@ -655,7 +889,11 @@
     {
      "k": "p",
      "en": "Revenue R&D expenditure approved by the Minister of Finance gets a double deduction. A double deduction is also allowed for a resident’s revenue expenditure on a cash contribution to an approved research institute, payment for the services of an approved research institute or approved research company, or payment for the services of an R&D company or contract R&D company (PR 5/2020).",
-     "ms": "Perbelanjaan hasil R&D yang diluluskan Menteri Kewangan mendapat potongan berganda. Potongan berganda juga dibenarkan bagi perbelanjaan hasil residen untuk sumbangan tunai kepada institusi penyelidikan diluluskan, bayaran bagi perkhidmatan institusi atau syarikat penyelidikan diluluskan, atau bayaran bagi perkhidmatan syarikat R&D atau syarikat R&D kontrak (PR 5/2020)."
+     "ms": "Perbelanjaan hasil R&D yang diluluskan Menteri Kewangan mendapat potongan berganda. Potongan berganda juga dibenarkan bagi perbelanjaan hasil residen untuk sumbangan tunai kepada institusi penyelidikan diluluskan, bayaran bagi perkhidmatan institusi atau syarikat penyelidikan diluluskan, atau bayaran bagi perkhidmatan syarikat R&D atau syarikat R&D kontrak (PR 5/2020).",
+     "x": {
+      "ms": "Double deduction = belanja RM1 ditolak RM2. Dalam Method 2, akaun sudah menolak sekali, jadi tolak SEKALI LAGI sahaja.",
+      "eg": "R&D diluluskan RM40,000 dalam akaun: tolak RM40,000 lagi, jumlah RM80,000."
+     }
     },
     {
      "k": "ul",
@@ -666,6 +904,16 @@
      "ms": [
       "S34 dan S34A (sebelah kiri slaid 15): R&D hasil yang dijalankan sendiri atau bagi pihaknya, dan R&D hasil diluluskan Menteri Kewangan yang mendapat potongan berganda",
       "S34B (sebelah kanan): potongan berganda bagi perbelanjaan hasil residen Malaysia untuk sumbangan tunai kepada institut penyelidikan diluluskan, bayaran bagi perkhidmatan institut atau syarikat penyelidikan diluluskan, atau bayaran bagi perkhidmatan syarikat R&D atau syarikat R&D kontrak (PR 5/2020)"
+     ],
+     "x": [
+      {
+       "ms": "R&D yang dibuat SENDIRI: s34 tolak sekali; s34A (diluluskan Menteri) tolak dua kali.",
+       "eg": "Makmal syarikat sendiri mendapat kelulusan Menteri: s34A."
+      },
+      {
+       "ms": "R&D yang dibayar kepada ORANG LAIN yang diluluskan: s34B, tolak dua kali.",
+       "eg": "Membayar institut penyelidikan yang diluluskan RM20,000: jumlah tolakan RM40,000."
+      }
      ]
     }
    ]
@@ -792,6 +1040,48 @@
         "100% dibenarkan bagi proviso (i)–(viii), cth. keraian pekerja (jamuan tahunan, lawatan, hari keluarga), keraian yang dijual dalam perniagaan biasa, sampel promosi, hadiah pameran dagang di luar Malaysia, acara budaya/sukan awam (PR 4/2015)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Belanja peribadi tidak pernah ditolak.",
+       "eg": "Bil elektrik rumah pengarah."
+      },
+      {
+       "ms": "Belanja yang gagal ujian \"wholly and exclusively\".",
+       "eg": "Percutian keluarga yang dimasukkan sebagai \"lawatan kerja\"."
+      },
+      {
+       "ms": "Membeli aset bukan belanja harian.",
+       "eg": "Beli kereta RM120,000: tuntut capital allowance."
+      },
+      {
+       "ms": "Caruman kepada tabung yang tidak diluluskan.",
+       "eg": "Tabung persaraan dalaman tanpa kelulusan."
+      },
+      {
+       "ms": "Sudah ada elaun sendiri, jadi tidak boleh ditolak dua kali.",
+       "eg": "Kos kilang dituntut sebagai IBA, bukan belanja."
+      },
+      {
+       "ms": "Bayar faedah atau royalti kepada bukan pemastautin tanpa membayar withholding tax: belanja itu tidak boleh ditolak.",
+       "eg": "Royalti RM50,000 ke Amerika tanpa WHT: tambah balik RM50,000."
+      },
+      {
+       "ms": "Bayaran lesen balak kepada kerajaan.",
+       "eg": "Perkara khusus industri pembalakan."
+      },
+      {
+       "ms": "Sama seperti (f), tetapi bagi bayaran kontrak s107A.",
+       "eg": "Bayar kontraktor asing tanpa 10% + 3%: tambah balik."
+      },
+      {
+       "ms": "Sewa kereta penumpang ada had jumlah: RM50,000, atau RM100,000 bagi kereta baru berharga RM150,000 ke bawah.",
+       "eg": "Sewa RM65,000 bagi kereta baru berharga RM200,000: tolak RM50,000, tambah balik RM15,000."
+      },
+      {
+       "ms": "Hiburan pelanggan 50% sahaja; hiburan pekerja 100%.",
+       "eg": "Makan malam pelanggan RM4,000: tambah balik RM2,000. Jamuan tahunan staf RM10,000: tiada tambah balik."
+      }
      ]
     },
     {
@@ -813,7 +1103,11 @@
     {
      "k": "p",
      "en": "These come from the PR files in your TAX2 folder and explain the adjustments used in the lecturer’s worked answers.",
-     "ms": "Ini datang daripada fail PR dalam folder TAX2 anda dan menerangkan pelarasan yang digunakan dalam jawapan kerja pensyarah."
+     "ms": "Ini datang daripada fail PR dalam folder TAX2 anda dan menerangkan pelarasan yang digunakan dalam jawapan kerja pensyarah.",
+     "x": {
+      "ms": "Public Ruling (PR) ialah tafsiran rasmi LHDN tentang undang-undang. Jawapan yang menyebut sebabnya mengikut PR lebih kukuh.",
+      "eg": "\"Kecurian oleh pengarah tidak layak (PR 4/2012).\""
+     }
     },
     {
      "k": "table",
@@ -888,6 +1182,32 @@
         "Saraan dibenarkan di bawah s33(1) dan potongan tambahan sama jumlahnya dibenarkan (pekerja mesti memenuhi syarat PR, cth. kad OKU); melatih orang kurang upaya bukan pekerja dalam program diluluskan mendapat potongan berganda"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Tanya dua soalan: adakah ia untuk perniagaan? Jika ya, adakah untuk pekerja (100%) atau orang luar (50%)?",
+       "eg": "Makan dengan pembekal RM50,000: tambah balik 25,000. Lawatan staf: 0."
+      },
+      {
+       "ms": "Dua ujian: hasil atau modal, dan realised atau unrealised. Hanya HASIL + REALISED yang dikira.",
+       "eg": "Pelanggan luar membayar dan rugi tukaran RM3,000: ditolak. Hutang belum dibayar pada akhir tahun: tambah balik."
+      },
+      {
+       "ms": "Pekerja biasa mencuri = risiko perniagaan. Pengarah mencuri = seperti mengambil wang sendiri.",
+       "eg": "Juruwang RM15,000: ditolak. Pengarah kewangan RM92,000: tambah balik."
+      },
+      {
+       "ms": "Hutang dagangan yang benar-benar tidak dapat dikutip layak. Peruntukan am dan pinjaman pekerja tidak.",
+       "eg": "Pelanggan hilang selepas tiga surat peringatan: layak. Pinjaman kepada pekerja yang lari: tidak."
+      },
+      {
+       "ms": "Baiki kepada asal = hasil. Naik taraf atau baiki sebelum mula digunakan = modal.",
+       "eg": "Ganti lantai simen yang retak dengan simen: hasil. Tukar kepada marmar: modal."
+      },
+      {
+       "ms": "Gaji pekerja OKU ditolak dua kali (belanja biasa + tambahan sama banyak).",
+       "eg": "Gaji OKU RM24,000 dalam akaun: tolak RM24,000 lagi."
+      }
      ]
     },
     {
@@ -953,6 +1273,28 @@
         "Perbelanjaan sebelum perniagaan bermula dikendalikan di bawah Jadual 4B (perbelanjaan pra-operasi layak, perbelanjaan pemerbadanan dan latihan diluluskan); ia tidak ditolak biasa di bawah s33"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Stok yang diambil atau dihadiahkan dinilai pada harga PASARAN, bukan kos.",
+       "eg": "Batik kos RM1,000, pasaran RM2,000: pendapatan RM2,000."
+      },
+      {
+       "ms": "Kaedah nilai stok mesti sama pada awal dan akhir tahun.",
+       "eg": "Awal FIFO, akhir weighted average: tidak boleh."
+      },
+      {
+       "ms": "Bayaran awal menjadi pendapatan apabila pembayar WAJIB membayar.",
+       "eg": "Kontrak menuntut deposit khidmat RM30,000 pada Disember 2026, kerja dibuat 2027: pendapatan 2026."
+      },
+      {
+       "ms": "Percutian dalam negara untuk pekerja ditolak sepenuhnya.",
+       "eg": "Percutian staf ke Langkawi RM20,000: tiada tambah balik."
+      },
+      {
+       "ms": "Belanja sebelum mula berniaga tidak lulus s33, tetapi sebahagiannya layak di bawah Schedule 4B.",
+       "eg": "Latihan diluluskan sebelum hotel dibuka: Schedule 4B."
+      }
      ]
     },
     {
@@ -980,6 +1322,16 @@
      "ms": [
       "Elaun modal tidak terserap (dari YA2019) boleh dibawa ke hadapan maksimum 10 YA berturut-turut terhadap pendapatan sumber perniagaan yang sama",
       "Kerugian perniagaan boleh ditolak daripada semua sumber dalam tahun semasa; kerugian tidak terguna boleh dibawa ke hadapan terhadap pendapatan sumber perniagaan mana-mana"
+     ],
+     "x": [
+      {
+       "ms": "Elaun yang tidak habis boleh dibawa ke depan 10 tahun, tetapi hanya untuk perniagaan yang SAMA.",
+       "eg": "Elaun kilang roti tidak boleh ditolak daripada untung hotel."
+      },
+      {
+       "ms": "Kerugian lebih fleksibel. Tahun ini: tolak semua sumber. Tahun depan: tolak mana-mana PERNIAGAAN.",
+       "eg": "Rugi kedai RM50,000, sewa RM80,000: tahun ini tinggal RM30,000."
+      }
      ]
     },
     {
@@ -1026,6 +1378,16 @@
         "Ditambah kepada pendapatan diselaraskan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Dijual lebih murah daripada baki: anda rugi lagi, jadi mendapat tolakan tambahan.",
+       "eg": "RE 20,000, SP 15,000: balancing allowance 5,000."
+      },
+      {
+       "ms": "Dijual lebih mahal daripada baki: elaun dahulu terlebih, jadi ditambah balik.",
+       "eg": "RE 48,000, SP 70,000: balancing charge 22,000."
+      }
      ]
     },
     {
@@ -1052,7 +1414,11 @@
     {
      "k": "p",
      "en": "From YA2009 the company limit is 10% of aggregate income.",
-     "ms": "Dari YA2009 had untuk syarikat ialah 10% daripada pendapatan agregat."
+     "ms": "Dari YA2009 had untuk syarikat ialah 10% daripada pendapatan agregat.",
+     "x": {
+      "ms": "Derma kepada badan yang diluluskan ditolak, tetapi untuk syarikat maksimum 10% daripada aggregate income.",
+      "eg": "Aggregate income RM400,000: had RM40,000. Derma RM55,000: tolak RM40,000 sahaja."
+     }
     },
     {
      "k": "table",
@@ -1183,12 +1549,50 @@
         "Bukan hadiah berasingan; peraturan penilaian"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Derma TUNAI kepada kerajaan tiada had.",
+       "eg": "RM100,000 kepada kerajaan negeri: tolak semuanya."
+      },
+      {
+       "ms": "Jenis paling biasa dalam soalan. Mesti diluluskan oleh DGIR.",
+       "eg": "Rumah anak yatim yang diluluskan: layak. Yang tidak diluluskan: Nil."
+      },
+      {
+       "ms": "Aktiviti sukan yang diluluskan.",
+       "eg": "Menyumbang kepada kejohanan badminton yang diluluskan."
+      },
+      {
+       "ms": "Projek kepentingan negara, wang atau barangan.",
+       "eg": "Menyumbang peralatan kepada projek yang diluluskan Menteri Kewangan."
+      },
+      {
+       "ms": "Wakaf atau endowmen kepada universiti awam.",
+       "eg": "Wakaf tunai RM10,000 kepada tabung universiti."
+      },
+      {
+       "ms": "Memberi artifak atau lukisan kepada kerajaan, pada nilai yang disahkan.",
+       "eg": "Manuskrip lama bernilai RM30,000 kepada muzium negeri."
+      },
+      {
+       "ms": "Derma perpustakaan, had RM20,000. Jangan tuntut dua kali dengan s34(6)(g).",
+       "eg": "Derma RM25,000 kepada perpustakaan sekolah: tolak RM20,000."
+      },
+      {
+       "ms": "Ini bukan derma lain, tetapi cara menetapkan nilai lukisan.",
+       "eg": "Balai seni menilai lukisan RM15,000: guna RM15,000, bukan harga belian."
+      }
      ]
     },
     {
      "k": "p",
      "en": "Slide 23: gifts 02, 03, 04 and 05 are restricted to 10% of aggregate income. Gift 01 (Government), 06 (artefacts) and 07 (library, RM20,000) are not in the 10% group.",
-     "ms": "Slaid 23: hadiah 02, 03, 04 dan 05 dihadkan kepada 10% daripada pendapatan agregat. Hadiah 01 (Kerajaan), 06 (artifak) dan 07 (perpustakaan, RM20,000) tidak termasuk dalam kumpulan 10%."
+     "ms": "Slaid 23: hadiah 02, 03, 04 dan 05 dihadkan kepada 10% daripada pendapatan agregat. Hadiah 01 (Kerajaan), 06 (artifak) dan 07 (perpustakaan, RM20,000) tidak termasuk dalam kumpulan 10%.",
+     "x": {
+      "ms": "Jumlahkan 02, 03, 04 dan 05 dahulu, kemudian bandingkan SEKALI dengan 10%.",
+      "eg": "Had RM40,000. Derma 02 RM30,000 + 03 RM20,000 = 50,000: tolak 40,000. Derma 01 ditolak berasingan sepenuhnya."
+     }
     },
     {
      "k": "note",
@@ -1259,12 +1663,34 @@
         "24%"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Syarikat besar: satu kadar sahaja.",
+       "eg": "Chargeable income RM500,000 × 24% = RM120,000."
+      },
+      {
+       "ms": "SME: RM150,000 pertama pada kadar paling rendah.",
+       "eg": "150,000 × 15% = RM22,500."
+      },
+      {
+       "ms": "RM450,000 seterusnya.",
+       "eg": "450,000 × 17% = RM76,500."
+      },
+      {
+       "ms": "Baki dikenakan kadar biasa.",
+       "eg": "Chargeable income RM700,000: 100,000 × 24% = 24,000. Jumlah 22,500 + 76,500 + 24,000 = RM123,000."
+      }
      ]
     },
     {
      "k": "p",
      "en": "The SME company must not be part of a group in which a related company has paid-up capital above RM2.5m, and from YA2024 no more than 20% of its paid-up capital may be owned (directly or indirectly) by companies incorporated outside Malaysia or non-Malaysian citizens.",
-     "ms": "Syarikat PKS tidak boleh menjadi sebahagian kumpulan yang mana syarikat berkaitan mempunyai modal berbayar melebihi RM2.5j, dan dari YA2024 tidak lebih 20% modal berbayarnya dimiliki (secara langsung atau tidak langsung) oleh syarikat diperbadankan di luar Malaysia atau bukan warganegara Malaysia."
+     "ms": "Syarikat PKS tidak boleh menjadi sebahagian kumpulan yang mana syarikat berkaitan mempunyai modal berbayar melebihi RM2.5j, dan dari YA2024 tidak lebih 20% modal berbayarnya dimiliki (secara langsung atau tidak langsung) oleh syarikat diperbadankan di luar Malaysia atau bukan warganegara Malaysia.",
+     "x": {
+      "ms": "Syarikat kecil milik kumpulan besar tidak mendapat kadar SME. Pemilikan asing pun maksimum 20%.",
+      "eg": "Modal RM1 juta, tetapi 30% dimiliki syarikat Singapura: kadar 24%."
+     }
     },
     {
      "k": "tip",

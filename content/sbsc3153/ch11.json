@@ -64,6 +64,28 @@
       "Kekalkan muhibah audiens",
       "Kekalkan imej baik organisasi",
       "Kurangkan keperluan surat-menyurat susulan"
+     ],
+     "x": [
+      {
+       "ms": "Berita buruk mesti jelas. Kalau terlalu berlapik, pembaca mungkin tidak sedar jawapannya \"tidak\".",
+       "eg": "\"Permohonan pinjaman ini tidak dapat diluluskan\" berbanding \"Kami sedang mempertimbangkan pelbagai faktor…\""
+      },
+      {
+       "ms": "Pembaca lebih menerima jika mereka faham sebabnya.",
+       "eg": "\"Kuota 20 pelajar sudah penuh sejak 1 Mei.\""
+      },
+      {
+       "ms": "Mereka mungkin kecewa dengan keputusan, tetapi tidak membenci anda.",
+       "eg": "Calon yang ditolak dengan hormat memohon semula tahun depan."
+      },
+      {
+       "ms": "Cara menyampaikan berita buruk mencerminkan nilai syarikat.",
+       "eg": "Surat penolakan yang kasar dikongsi di media sosial dan menjejaskan jenama."
+      },
+      {
+       "ms": "Mesej lengkap mengelakkan panggilan dan e-mel susulan.",
+       "eg": "Jawab terus \"Bolehkah saya merayu?\" dalam surat yang sama."
+      }
      ]
     },
     {
@@ -109,6 +131,20 @@
         "Semak kandungan; hasilkan dokumen profesional; semak bukti; hantar mesej segera"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Fikir siapa penerima dan bagaimana mereka akan rasa sebelum memilih saluran dan susunan.",
+       "eg": "Memberhentikan pekerja: bersemuka, bukan e-mel."
+      },
+      {
+       "ms": "Jelas tetapi lembut. Nyatakan mengapa anda layak membuat keputusan itu, dan guna perkataan positif.",
+       "eg": "\"Selepas menilai 60 permohonan, jawatankuasa memilih calon lain.\""
+      },
+      {
+       "ms": "Ralat dalam berita buruk menambah luka. Hantar segera supaya mereka boleh merancang.",
+       "eg": "Tersalah eja nama calon dalam surat penolakan nampak tidak menghormati."
+      }
      ]
     },
     {
@@ -129,6 +165,24 @@
       "Betapa penting berita kepada pembaca?",
       "Apa keutamaan audiens?",
       "Adakah berita buruk mengejutkan?"
+     ],
+     "x": [
+      {
+       "ms": "Kalau pembaca mungkin mengabaikannya, terus terang di baris pertama.",
+       "eg": "\"Lesen anda tamat dalam 3 hari.\""
+      },
+      {
+       "ms": "Berita kecil boleh terus terang; berita besar memerlukan penyediaan.",
+       "eg": "\"Warna biru habis\" (terus) berbanding \"Kontrak anda tidak disambung\" (berhati-hati)."
+      },
+      {
+       "ms": "Ada orang mahu terus kepada maksud.",
+       "eg": "Bos yang selalu berkata \"Beritahu sahaja intinya\"."
+      },
+      {
+       "ms": "Kalau mengejutkan, buffer memberi masa untuk bersedia.",
+       "eg": "Pelanggan lama yang tidak menyangka permohonannya ditolak."
+      }
      ]
     },
     {
@@ -165,6 +219,24 @@
       "Kekalkan nada tenang dan profesional",
       "Fokus pada berita, bukan individu",
       "Terangkan atau ingatkan sebab anda menulis"
+     ],
+     "x": [
+      {
+       "ms": "Pembaca terus tahu isi mesej tanpa mencari.",
+       "eg": "\"Penghantaran pesanan 220 akan lewat 5 hari.\""
+      },
+      {
+       "ms": "Tenang dan sopan; emosi memburukkan keadaan.",
+       "eg": "Tiada tanda seru, tiada huruf besar semua."
+      },
+      {
+       "ms": "Ceritakan masalah, jangan tuding orang.",
+       "eg": "\"Fail tidak lengkap\" berbanding \"Awak tidak lengkapkan fail\"."
+      },
+      {
+       "ms": "Beri konteks ringkas supaya pembaca tahu ini tentang apa.",
+       "eg": "\"Merujuk pesanan anda pada 3 Mei…\""
+      }
      ]
     },
     {
@@ -185,6 +257,24 @@
       "Pertimbang jenis berita",
       "Nilai hubungan dengan pembaca",
       "Tentukan sama ada perlu memohon maaf"
+     ],
+     "x": [
+      {
+       "ms": "Sebab yang jelas membantu orang menerima.",
+       "eg": "\"Kapal tertahan di pelabuhan akibat ribut.\""
+      },
+      {
+       "ms": "Banyaknya butiran bergantung pada kesan berita itu.",
+       "eg": "Kelewatan sehari: satu ayat. Penarikan balik produk: penjelasan penuh."
+      },
+      {
+       "ms": "Hubungan rapat memerlukan penerangan lebih peribadi.",
+       "eg": "Pelanggan 10 tahun ditelefon; pelanggan sekali beli menerima e-mel."
+      },
+      {
+       "ms": "Minta maaf jika syarikat bersalah. Jika melibatkan liabiliti, semak dengan peguam.",
+       "eg": "Barang pecah semasa penghantaran: minta maaf. Kemalangan serius: dapatkan nasihat dahulu."
+      }
      ]
     },
     {
@@ -203,6 +293,20 @@
       "Maaf daripada orang yang betul dalam organisasi",
       "Hanya minta maaf jika ikhlas",
       "Minta maaf dengan cepat"
+     ],
+     "x": [
+      {
+       "ms": "Pangkat orang yang meminta maaf menunjukkan keseriusan.",
+       "eg": "Kebocoran data pelanggan: CEO, bukan kerani."
+      },
+      {
+       "ms": "Maaf separuh hati lebih buruk daripada tiada.",
+       "eg": "\"Maaf jika anda tersinggung\" menyalahkan pembaca. \"Kami silap\" tidak."
+      },
+      {
+       "ms": "Lagi lama ditangguh, lagi kurang nilainya.",
+       "eg": "Minta maaf pada hari yang sama, bukan sebulan kemudian."
+      }
      ]
     },
     {
@@ -221,6 +325,20 @@
       "Pertimbang pilihan lain",
       "Sertakan pernyataan positif",
       "Nyatakan bagaimana kesilapan akan dielak"
+     ],
+     "x": [
+      {
+       "ms": "Tawarkan jalan lain jika ada.",
+       "eg": "\"Model X habis, tetapi model Y ada dan lebih murah.\""
+      },
+      {
+       "ms": "Beri sesuatu yang benar-benar positif, bukan janji kosong.",
+       "eg": "\"Akaun anda kekal aktif seperti biasa.\""
+      },
+      {
+       "ms": "Tunjukkan syarikat belajar daripada kesilapan.",
+       "eg": "\"Mulai hari ini setiap pesanan disemak dua kali.\""
+      }
      ]
     }
    ]
@@ -247,6 +365,24 @@
       "Beri sebab",
       "Nyatakan berita buruk dengan jelas dan berhati-hati",
       "Tutup dengan hormat"
+     ],
+     "x": [
+      {
+       "ms": "Mula dengan ayat neutral yang berkaitan supaya pembaca bersedia.",
+       "eg": "\"Terima kasih atas minat anda menyertai program ini.\""
+      },
+      {
+       "ms": "Sebab dahulu, supaya keputusan nanti nampak munasabah.",
+       "eg": "\"Tahun ini kami menerima 300 permohonan untuk 10 tempat.\""
+      },
+      {
+       "ms": "Berita buruk mesti jelas walaupun dilembutkan.",
+       "eg": "\"Oleh itu, kami tidak dapat menawarkan tempat kepada anda kali ini.\""
+      },
+      {
+       "ms": "Tutup dengan hormat tanpa memberi harapan palsu.",
+       "eg": "\"Kami doakan kejayaan anda dalam pengajian.\""
+      }
      ]
     },
     {
@@ -274,6 +410,28 @@
       "Nyatakan penghargaan",
       "Yakinkan anda faham keperluan mereka",
       "Relevan dan ikhlas"
+     ],
+     "x": [
+      {
+       "ms": "Neutral: tidak memberi harapan \"ya\" dan tidak membocorkan \"tidak\".",
+       "eg": "\"Cadangan anda tentang waktu kerja telah dibincangkan pada Isnin.\""
+      },
+      {
+       "ms": "Mula dengan perkara yang dipersetujui bersama.",
+       "eg": "\"Kita sama-sama mahu tempat kerja yang selamat.\""
+      },
+      {
+       "ms": "Hargai usaha mereka.",
+       "eg": "\"Terima kasih kerana meluangkan masa menyediakan cadangan yang teliti.\""
+      },
+      {
+       "ms": "Tunjukkan anda faham keperluannya.",
+       "eg": "\"Kami faham pentingnya tempat letak kereta kepada penyewa.\""
+      },
+      {
+       "ms": "Buffer yang tidak berkaitan nampak seperti mengelak.",
+       "eg": "Bercakap tentang cuaca sebelum menolak pinjaman = tidak sesuai."
+      }
      ]
     },
     {
@@ -292,6 +450,20 @@
       "Kurangkan penekanan berita buruk",
       "Guna pernyataan bersyarat",
       "Nyatakan apa yang anda BUAT, bukan yang tidak dibuat"
+     ],
+     "x": [
+      {
+       "ms": "Letak berita buruk di tengah ayat atau perenggan, dan ringkaskan.",
+       "eg": "\"Walaupun bajet tahun ini sudah habis, kami akan mempertimbangkannya pada Januari.\""
+      },
+      {
+       "ms": "\"Jika… maka\" memberi pembaca jalan ke depan.",
+       "eg": "\"Jika resit asal dihantar, kami boleh memproses pemulangan.\""
+      },
+      {
+       "ms": "Ayat positif menerangkan apa yang berlaku, bukan apa yang gagal.",
+       "eg": "\"Kami memilih calon dengan 5 tahun pengalaman\" berbanding \"Anda tidak layak\"."
+      }
      ]
     },
     {
@@ -314,6 +486,28 @@
       "Urus surat-menyurat masa depan",
       "Nyatakan sikap yakin",
       "Ikhlas"
+     ],
+     "x": [
+      {
+       "ms": "Cari satu perkara baik yang benar.",
+       "eg": "\"Kemahiran analisis anda sangat baik.\""
+      },
+      {
+       "ms": "Jangan tutup dengan keraguan.",
+       "eg": "Buang \"Harap penjelasan ini memuaskan hati anda\"."
+      },
+      {
+       "ms": "Jangan jemput surat-menyurat jika keputusan muktamad.",
+       "eg": "Jangan tulis \"Hubungi kami untuk berbincang lagi\" jika tiada apa yang akan berubah."
+      },
+      {
+       "ms": "Pandang ke hadapan dengan yakin.",
+       "eg": "\"Kami berharap dapat melayan anda di cawangan baru.\""
+      },
+      {
+       "ms": "Kata-kata positif mesti jujur.",
+       "eg": "Jangan tulis \"Jumpa lagi!\" kepada calon yang tidak akan dipanggil semula."
+      }
      ]
     }
    ]
@@ -345,6 +539,24 @@
       "Kesan mesej kepada penerima",
       "Mengurus emosi penghantar dan penerima",
       "Menetapkan masa mesej dengan sesuai"
+     ],
+     "x": [
+      {
+       "ms": "Berita buruk boleh membawa kesan undang-undang.",
+       "eg": "Alasan pemecatan yang silap boleh dibawa ke Mahkamah Perusahaan."
+      },
+      {
+       "ms": "Fikirkan kesan sebenar pada hidup penerima.",
+       "eg": "Pemberhentian sebelum perayaan amat berat kepada keluarga."
+      },
+      {
+       "ms": "Kedua-dua pihak ada emosi. Tenangkan diri sebelum menulis.",
+       "eg": "Tulis draf, berjalan 10 minit, baca semula."
+      },
+      {
+       "ms": "Jangan terlalu lewat dan jangan pada saat yang salah.",
+       "eg": "Beritahu pembatalan acara sebelum tetamu membeli tiket."
+      }
      ]
     },
     {
@@ -369,6 +581,32 @@
       "Komunikasi tepat pada masa",
       "Mendengar aktif",
       "Perlindungan dalaman dan luaran"
+     ],
+     "x": [
+      {
+       "ms": "Pekerja dan pengurus mesti boleh menyampaikan berita buruk. Whistleblower ialah orang yang melaporkan salah laku.",
+       "eg": "Kerani melaporkan invois palsu."
+      },
+      {
+       "ms": "Budaya terbuka membolehkan masalah diketahui awal.",
+       "eg": "Mesyuarat mingguan dengan ruang \"Apa yang tidak menjadi?\""
+      },
+      {
+       "ms": "Perlu saluran rasmi dalam syarikat dan juga pihak luar.",
+       "eg": "Talian aduan dalaman, dan agensi seperti SPRM."
+      },
+      {
+       "ms": "Berita buruk yang lewat menjadi krisis.",
+       "eg": "Memberitahu projek lewat pada minggu ke-2, bukan sehari sebelum tarikh akhir."
+      },
+      {
+       "ms": "Dengar tanpa terus membela diri.",
+       "eg": "\"Ceritakan lagi apa yang kamu nampak.\""
+      },
+      {
+       "ms": "Pelapor mesti dilindungi daripada balasan.",
+       "eg": "Nama pelapor dirahsiakan dan dia tidak boleh dipecat kerana melapor."
+      }
      ]
     }
    ]
@@ -445,6 +683,28 @@
         "BUAT: maklumat tepat, rujuk penasihat undang-undang, jujur, tekankan hubungan masa depan. JANGAN: bahasa kesat, marah atau berniat jahat, nada negatif, tuduhan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Untuk perubahan yang menjejaskan ramai orang sedikit sahaja.",
+       "eg": "Tempat letak kereta mula dikenakan bayaran: hargai pekerja, jelaskan kos, umum, tawarkan pas bulanan."
+      },
+      {
+       "ms": "Cadangan yang DIMINTA perlu jawapan lebih lengkap daripada yang tidak diminta.",
+       "eg": "Anda meminta cadangan daripada pasukan: terangkan sebab ditolak."
+      },
+      {
+       "ms": "Tidak boleh berkata ya kepada semua. Tolak dengan jelas dan beri pilihan jika benar-benar ada.",
+       "eg": "\"Saya tidak dapat berceramah pada 5 Mei. Puan Lina mungkin boleh.\""
+      },
+      {
+       "ms": "Uruskan jangkaan, terangkan penyelesaian, pulihkan hubungan.",
+       "eg": "\"Pesanan lewat 3 hari. Kami hantar melalui ekspres percuma dan beri diskaun 10%.\""
+      },
+      {
+       "ms": "Menolak tuntutan mudah mencetuskan kemarahan. Kekal pada fakta dan elakkan tuduhan.",
+       "eg": "\"Waranti tidak meliputi kerosakan air\" berbanding \"Anda merosakkannya sendiri\"."
+      }
      ]
     }
    ]
@@ -480,6 +740,32 @@
       "Rancang dan urus respons",
       "Cari sudut positif",
       "Dapatkan nasihat pakar"
+     ],
+     "x": [
+      {
+       "ms": "Situasi berbeza memerlukan cara berbeza.",
+       "eg": "Kenaikan harga 5%: e-mel. Penutupan kilang: perjumpaan."
+      },
+      {
+       "ms": "Setiap kumpulan ada kebimbangan sendiri.",
+       "eg": "Pekerja: gaji. Pelanggan: bekalan. Pelabur: untung."
+      },
+      {
+       "ms": "Beri masa untuk bersedia.",
+       "eg": "Umum penutupan 3 bulan lebih awal."
+      },
+      {
+       "ms": "Sediakan jawapan sebelum soalan datang.",
+       "eg": "Senarai soal jawab untuk pengurus sebelum pengumuman."
+      },
+      {
+       "ms": "Cari sudut positif yang jujur, bukan putar belit.",
+       "eg": "Cawangan ditutup, tetapi semua pekerja ditawarkan pertukaran."
+      },
+      {
+       "ms": "Dapatkan nasihat peguam atau pakar komunikasi untuk perkara besar.",
+       "eg": "Penarikan balik makanan yang tercemar."
+      }
      ]
     },
     {
@@ -500,6 +786,24 @@
       "Pantau perbualan",
       "Nilai mesej negatif",
       "Balas dengan sesuai"
+     ],
+     "x": [
+      {
+       "ms": "Bina hubungan sebelum ada masalah supaya orang mendengar apabila khabar angin timbul.",
+       "eg": "Jenama yang selalu berbual dengan pengikut lebih dipercayai."
+      },
+      {
+       "ms": "Pantau apa yang disebut tentang syarikat.",
+       "eg": "Google Alerts untuk nama syarikat."
+      },
+      {
+       "ms": "Tidak semua kritikan perlu dijawab. Nilai siapa, betul atau salah, dan sejauh mana ia tersebar.",
+       "eg": "Aduan sebenar: jawab. Troll tanpa pengikut: biarkan."
+      },
+      {
+       "ms": "Jawab dengan sopan dan fakta; betulkan jika salah sendiri.",
+       "eg": "\"Maklumat itu tidak tepat. Laporan makmal di sini: [pautan].\""
+      }
      ]
     },
     {
@@ -520,6 +824,24 @@
       "Takrif tatacara operasi",
       "Garis tugas dan tanggungjawab komunikasi",
       "Senarai saluran berita dan media sosial"
+     ],
+     "x": [
+      {
+       "ms": "Rancang sebelum krisis, kerana semasa krisis tiada masa berfikir.",
+       "eg": "Pelan kebakaran, penggodaman dan kemalangan disimpan dan dilatih setiap tahun."
+      },
+      {
+       "ms": "Siapa buat apa, dan mengikut urutan apa.",
+       "eg": "1. Selamatkan orang 2. Hubungi 999 3. Maklum pengurusan."
+      },
+      {
+       "ms": "Tetapkan jurucakap supaya mesej tidak bercanggah.",
+       "eg": "Hanya Puan Rina bercakap dengan media."
+      },
+      {
+       "ms": "Senarai saluran sedia untuk menyebarkan maklumat pantas.",
+       "eg": "Nombor wartawan, akaun Facebook rasmi, sistem SMS pekerja."
+      }
      ]
     }
    ]
@@ -595,6 +917,28 @@
         "Menamatkan pekerjaan",
         "Reka sebab jelas dan berkecuali; ikut dasar dan undang-undang; elak serangan peribadi; rakan semak surat; sampaikan secara peribadi"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Menolak memberi rujukan: ringkas dan sopan, kerana komen negatif boleh membawa risiko undang-undang.",
+       "eg": "\"Polisi kami hanya mengesahkan tarikh dan jawatan.\""
+      },
+      {
+       "ms": "Permintaan di LinkedIn tidak wajib dijawab dengan \"ya\".",
+       "eg": "\"Saya tidak menulis cadangan untuk orang yang belum pernah bekerja dengan saya.\""
+      },
+      {
+       "ms": "Peribadi, sopan, pendek, dan jangan beri harapan palsu.",
+       "eg": "\"Encik Tan, terima kasih kerana memohon. Kami telah memilih calon lain. Semoga berjaya.\""
+      },
+      {
+       "ms": "Berdasarkan rekod dan fokus pada pembaikan, bukan sikap peribadi.",
+       "eg": "\"Lewat 8 kali pada suku ini (tarikh dilampirkan). Sasaran: tidak lebih 1 kali.\""
+      },
+      {
+       "ms": "Berhati-hati, neutral, ikut undang-undang, dan sampaikan bersemuka.",
+       "eg": "Rakan HR menyemak surat dan turut hadir."
       }
      ]
     },

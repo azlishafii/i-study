@@ -53,6 +53,24 @@
       "Aset **rosot nilai** bila **amaun dibawanya melebihi amaun boleh pulih** (amaun yang akan dipulihkan melalui **penggunaan atau jualan**).",
       "**MFRS 136 Rosot Nilai Aset** (berasaskan IAS 36) menetapkan prosedur supaya aset dibawa pada **tidak lebih daripada amaun boleh pulih**.",
       "Bila rosot nilai, entiti mengiktiraf **kerugian rosot nilai**."
+     ],
+     "x": [
+      {
+       "ms": "Aset kehilangan sebahagian kemampuannya untuk memberi manfaat, lebih daripada haus biasa (susut nilai).",
+       "eg": "Mesin rosak akibat banjir dan hanya mampu separuh pengeluaran."
+      },
+      {
+       "ms": "Banding nilai dalam buku dengan jumlah terbaik yang boleh diperoleh semula melalui guna atau jual.",
+       "eg": "CA RM100,000, RA RM85,000: impaired RM15,000."
+      },
+      {
+       "ms": "Tujuannya menghalang aset ditunjukkan pada nilai yang terlalu tinggi.",
+       "eg": "Macam menjual telefon retak: tidak boleh mendakwa ia masih bernilai harga baru."
+      },
+      {
+       "ms": "Lebihan nilai itu dijadikan kerugian.",
+       "eg": "Dr Impairment loss 15,000, Cr Accumulated impairment 15,000."
+      }
      ]
     },
     {
@@ -83,7 +101,11 @@
     {
      "k": "p",
      "en": "MFRS 136 applies to **all assets** except those covered by other standards:",
-     "ms": "MFRS 136 terpakai kepada **semua aset** kecuali yang diliputi piawaian lain:"
+     "ms": "MFRS 136 terpakai kepada **semua aset** kecuali yang diliputi piawaian lain:",
+     "x": {
+      "ms": "MFRS 136 ialah standard umum. Aset yang ada ujian nilai sendiri tidak perlu diuji dua kali.",
+      "eg": "PPE, intangible dan goodwill menggunakan MFRS 136."
+     }
     },
     {
      "k": "table",
@@ -208,6 +230,44 @@
         "MFRS 5"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Inventory sudah ada ujian sendiri: lower of cost and net realisable value.",
+       "eg": "Baju kos RM50 hanya boleh dijual RM40: turunkan di bawah MFRS 102."
+      },
+      {
+       "ms": "Hak menerima bayaran daripada kontrak pelanggan diukur dalam standard hasil.",
+       "eg": "Contract asset projek jalan raya RM2 juta: ikut MFRS 15."
+      },
+      {
+       "ms": "DTA diuji melalui soalan \"adakah untung bercukai akan ada?\".",
+       "eg": "DTA dikurangkan apabila syarikat dijangka terus rugi (MFRS 112)."
+      },
+      {
+       "ms": "Aset pelan persaraan diukur dengan kaedah aktuari sendiri.",
+       "eg": "Lebihan dana pencen pekerja: MFRS 119."
+      },
+      {
+       "ms": "Hutang dan pelaburan kewangan menggunakan kaedah jangkaan kerugian (ECL).",
+       "eg": "Penghutang yang lambat bayar: MFRS 9, bukan MFRS 136."
+      },
+      {
+       "ms": "Sudah dibawa pada fair value, jadi penurunan terus ke P/L. IP dengan cost model masih ikut MFRS 136.",
+       "eg": "Perangkap exam: baca sama ada IP itu cost atau fair value model."
+      },
+      {
+       "ms": "Sudah diukur pada fair value tolak kos jual setiap tahun.",
+       "eg": "Lembu yang jatuh nilainya: rugi direkod terus di bawah MFRS 141."
+      },
+      {
+       "ms": "Kontrak insurans mempunyai model pengukuran sendiri.",
+       "eg": "Syarikat insurans menggunakan MFRS 17."
+      },
+      {
+       "ms": "Sudah diukur pada yang lebih rendah antara CA dan fair value tolak kos jual.",
+       "eg": "Bangunan yang akan dijual: MFRS 5."
+      }
      ]
     },
     {
@@ -224,6 +284,16 @@
      "ms": [
       "MFRS 136 **terpakai** kepada pelaburan dalam **subsidiari, syarikat bersekutu dan usaha sama** (rosot nilai pelaburan itu sendiri).",
       "MFRS 136 juga terpakai kepada aset pada **amaun dinilai semula** (cth model penilaian semula MFRS 116); sama ada aset dinilai semula rosot nilai bergantung bagaimana nilai saksamanya ditentukan."
+     ],
+     "x": [
+      {
+       "ms": "Walaupun pelaburan dalam syer, pelaburan dalam anak syarikat dalam penyata ibu syarikat tetap diuji MFRS 136.",
+       "eg": "Ibu melabur RM5 juta dalam anak syarikat yang terus rugi: uji impairment."
+      },
+      {
+       "ms": "Aset yang dinilai semula pun boleh impaired, contohnya jika kos pelupusan besar atau nilainya jatuh selepas penilaian.",
+       "eg": "Bangunan dinilai semula Januari, terbakar separuh pada Oktober: perlu diuji."
+      }
      ]
     }
    ]
@@ -250,6 +320,24 @@
       "Senarai petunjuk **tidak lengkap**. Lihat sumber maklumat **luaran** dan **dalaman**.",
       "Jika ada petunjuk, **anggar amaun boleh pulih**.",
       "Penilaian biasanya dibuat untuk **aset individu** (jentera, peralatan, hartanah)."
+     ],
+     "x": [
+      {
+       "ms": "Setiap tahun, tanya dahulu \"ada tanda atau tidak?\". Ini semakan ringan, belum ujian penuh.",
+       "eg": "Akauntan menyemak senarai mesin pada 31 Disember dan bertanya pengurus kilang jika ada masalah."
+      },
+      {
+       "ms": "Senarai dalam standard hanya contoh. Tanda lain yang munasabah juga perlu dikira.",
+       "eg": "Media sosial memboikot produk syarikat: tidak disenaraikan, tetapi jelas satu tanda."
+      },
+      {
+       "ms": "Ada tanda = teruskan ke pengiraan RA. Tiada tanda = berhenti (kecuali aset yang wajib diuji setiap tahun).",
+       "eg": "Mesin rosak: kira FVLCD dan VIU."
+      },
+      {
+       "ms": "Mulakan dengan satu aset. Kalau aset itu tidak menjana tunai sendiri, baru lihat kumpulannya (CGU).",
+       "eg": "Teksi menjana tunai sendiri: uji satu teksi. Oven dalam restoran: uji restoran."
+      }
      ]
     },
     {
@@ -305,6 +393,24 @@
         ""
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Luar: harga pasaran jatuh lebih daripada haus biasa. Dalam: aset rosak atau ketinggalan zaman.",
+       "eg": "Harga kereta diesel terpakai jatuh mendadak; mesin ditenggelami banjir."
+      },
+      {
+       "ms": "Luar: persekitaran berubah dan menjejaskan syarikat. Dalam: cara aset digunakan berubah ke arah buruk.",
+       "eg": "Undang-undang mengharamkan plastik sekali guna; akibatnya mesin dibiarkan menganggur."
+      },
+      {
+       "ms": "Kadar faedah naik menaikkan discount rate, jadi VIU turun. Dalam: prestasi aset lebih teruk daripada bajet.",
+       "eg": "Aliran RM10,000 setahun 3 tahun: PV pada 5% = 27,232; pada 10% = 24,869."
+      },
+      {
+       "ms": "Pasaran menilai seluruh syarikat lebih rendah daripada aset bersih dalam buku, tanda ada aset yang terlebih nilai.",
+       "eg": "Aset bersih RM50 juta, nilai syer di bursa RM35 juta."
+      }
      ]
     },
     {
@@ -326,7 +432,11 @@
     {
      "k": "p",
      "en": "Normally an impairment test is done **only when there is an indication**. But these must be tested **every year, even without an indication**:",
-     "ms": "Biasanya ujian rosot nilai dibuat **hanya bila ada petunjuk**. Tetapi ini mesti diuji **setiap tahun, walaupun tiada petunjuk**:"
+     "ms": "Biasanya ujian rosot nilai dibuat **hanya bila ada petunjuk**. Tetapi ini mesti diuji **setiap tahun, walaupun tiada petunjuk**:",
+     "x": {
+      "ms": "Aset ini lebih berisiko terlebih nilai kerana tidak diamortisasi, jadi tidak boleh menunggu tanda.",
+      "eg": "Goodwill RM1 juta kekal RM1 juta selama-lamanya kalau tidak diuji."
+     }
     },
     {
      "k": "ul",
@@ -339,6 +449,20 @@
       "**Aset tak ketara hayat tidak terhad**.",
       "**Aset tak ketara belum sedia digunakan**.",
       "**Muhibah (goodwill)** yang diperoleh dalam penggabungan perniagaan."
+     ],
+     "x": [
+      {
+       "ms": "Tiada amortisation yang mengurangkan nilainya, jadi ujian tahunan menjadi kawalan.",
+       "eg": "Trademark yang diperbaharui tanpa had."
+      },
+      {
+       "ms": "Belum memberi manfaat dan masa depannya belum terbukti.",
+       "eg": "Perisian dalam pembangunan, belum dilancarkan."
+      },
+      {
+       "ms": "Goodwill tidak diamortisasi dan nilainya bergantung pada kejayaan pembelian.",
+       "eg": "Membeli syarikat pesaing dengan goodwill RM3 juta: uji setiap tahun."
+      }
      ]
     },
     {
@@ -352,6 +476,20 @@
       "Ujian tahunan boleh dibuat **pada bila-bila masa dalam tahun**, asalkan dibuat **pada masa sama setiap tahun**.",
       "Aset tak ketara berbeza boleh diuji pada **masa berbeza**; aset tak ketara **diiktiraf pertama kali dalam tempoh semasa** mesti diuji **sebelum akhir tempoh itu**.",
       "Bila aset ada petunjuk rosot nilai, **hayat berguna, kaedah susut nilai atau nilai sisa**nya juga mungkin perlu disemak dan dilaraskan."
+     ],
+     "x": [
+      {
+       "ms": "Tidak wajib pada akhir tahun, tetapi mesti konsisten supaya syarikat tidak memilih bulan yang \"cantik\".",
+       "eg": "Uji setiap 30 September setiap tahun."
+      },
+      {
+       "ms": "Setiap intangible boleh ada tarikh ujian sendiri. Yang baru dibeli mesti diuji sebelum tahun itu tamat.",
+       "eg": "Trademark A diuji Jun, B diuji Oktober. C dibeli November: uji sebelum 31 Disember."
+      },
+      {
+       "ms": "Tanda impairment mungkin bermaksud hayat aset juga lebih pendek, walaupun akhirnya tiada kerugian.",
+       "eg": "Mesin ketinggalan zaman: hayat tinggal 6 tahun disemak menjadi 3 tahun."
+      }
      ]
     },
     {
@@ -381,6 +519,20 @@
       "Kenal pasti **amaun boleh pulih (RA)**.",
       "Jika **CA > RA** → kurangkan amaun dibawa kepada RA dan iktiraf **kerugian rosot nilai**.",
       "Jika **RA ≥ CA** → **tiada tulis turun**."
+     ],
+     "x": [
+      {
+       "ms": "RA ialah yang lebih tinggi antara FVLCD dan VIU.",
+       "eg": "FVLCD RM80,000, VIU RM85,000: RA RM85,000."
+      },
+      {
+       "ms": "Turunkan sehingga sama dengan RA.",
+       "eg": "CA 100,000, RA 85,000: rugi RM15,000, CA baru RM85,000."
+      },
+      {
+       "ms": "Nilai dalam buku masih boleh diperoleh semula, jadi tiada tindakan. Jangan naikkan CA kepada RA.",
+       "eg": "CA RM70,000, RA RM85,000: kekal RM70,000."
+      }
      ]
     },
     {
@@ -402,6 +554,16 @@
      "ms": [
       "Harga daripada **perjanjian jualan mengikat** dalam **transaksi arm's length** antara pihak berpengetahuan dan sanggup, **tolak kos pelupusan**.",
       "Dahulu dipanggil \"nilai saksama tolak kos jualan\". **Nilai saksama** ditentukan di bawah **MFRS 13** (tempoh bermula 1 Januari 2013)."
+     ],
+     "x": [
+      {
+       "ms": "Wang bersih kalau aset dijual hari ini kepada pihak bebas.",
+       "eg": "Harga jual RM84,000 − guaman dan pengangkutan RM4,000 = RM80,000."
+      },
+      {
+       "ms": "Istilah lama dan baru membawa maksud hampir sama. Dalam exam guna istilah baru FVLCD.",
+       "eg": "Buku lama menulis \"fair value less costs to sell\": baca sebagai FVLCD."
+      }
      ]
     },
     {
@@ -420,6 +582,20 @@
       "**Nilai kini aliran tunai masa depan** yang dijangka daripada aset, biasanya daripada **unit penjana tunai (CGU)**nya.",
       "**CGU** ialah **kumpulan aset terkecil yang boleh dikenal pasti** yang menjana aliran tunai masuk **hampir bebas** daripada aset atau kumpulan aset lain.",
       "Dua input: **unjuran aliran tunai** (anggaran aliran tunai masa depan, termasuk variasi amaun atau masa) dan **kadar diskaun** (mencerminkan penilaian pasaran semasa **nilai masa wang** dan **risiko khusus aset**, serta pulangan yang pelabur mahu)."
+     ],
+     "x": [
+      {
+       "ms": "Nilai kepada syarikat kalau aset TERUS digunakan, ditukar kepada nilai hari ini.",
+       "eg": "RM30,000 setahun 3 tahun pada 10%: 30,000 × 2.4869 = RM74,607."
+      },
+      {
+       "ms": "Kumpulan aset terkecil yang boleh \"cari makan sendiri\".",
+       "eg": "Satu cawangan restoran: dapur, meja dan oven bersama-sama menjana jualan."
+      },
+      {
+       "ms": "Dua perkara diperlukan: berapa tunai dan bila, serta kadar yang menggambarkan masa dan risiko.",
+       "eg": "Tunai: 30,000 setahun. Kadar 10%. Kadar lebih tinggi = VIU lebih rendah."
+      }
      ]
     },
     {
@@ -1084,6 +1260,28 @@
       "Setiap unit yang diperuntukkan muhibah mesti **tahap terendah muhibah dipantau untuk pengurusan dalaman** dan **tidak lebih besar daripada segmen operasi** (MFRS 8) sebelum pengagregatan.",
       "Banding **amaun dibawa unit, termasuk muhibah**, dengan **amaun boleh pulih unit**: jika RA > CA tiada rosot nilai muhibah; jika CA > RA iktiraf kerugian rosot nilai.",
       "**Pengiraan RA tempoh lalu boleh digunakan semula** hanya jika aset dan liabiliti unit tidak berubah ketara, RA terakhir melebihi amaun dibawa dengan jauh, dan, mengikut peristiwa semasa, amat jarang RA semasa di bawah amaun dibawa."
+     ],
+     "x": [
+      {
+       "ms": "Goodwill ialah bayaran lebih untuk manfaat yang tidak boleh diasingkan, seperti sinergi. Ia tidak menjana tunai sendiri, jadi diuji melalui CGU.",
+       "eg": "Goodwill membeli rangkaian 5 klinik diuji bersama klinik-klinik itu."
+      },
+      {
+       "ms": "Agihkan goodwill kepada unit yang akan mendapat manfaat daripada pembelian, termasuk unit lama pembeli.",
+       "eg": "Goodwill RM500,000: Unit A RM300,000, Unit B RM200,000."
+      },
+      {
+       "ms": "Jangan sebarkan goodwill pada kumpulan terlalu besar, kerana kerugian satu unit boleh disembunyikan oleh untung unit lain.",
+       "eg": "Pengurusan memantau ikut negeri, jadi uji ikut negeri dan bukan seluruh syarikat."
+      },
+      {
+       "ms": "Sama seperti ujian biasa, tetapi CA termasuk goodwill.",
+       "eg": "Aset bersih RM400,000 + goodwill RM100,000 = 500,000; RA 450,000: rugi RM50,000."
+      },
+      {
+       "ms": "Jalan pintas untuk menjimatkan kerja, tetapi hanya jika ketiga-tiga syarat dipenuhi.",
+       "eg": "Tahun lepas RA RM10 juta, CA RM4 juta, tiada perubahan besar: boleh guna semula."
+      }
      ]
     },
     {
@@ -1105,7 +1303,11 @@
     {
      "k": "p",
      "en": "If the **unit's RA is below its carrying amount**, allocate the loss in this order:",
-     "ms": "Jika **RA unit di bawah amaun dibawanya**, peruntukkan kerugian mengikut susunan ini:"
+     "ms": "Jika **RA unit di bawah amaun dibawanya**, peruntukkan kerugian mengikut susunan ini:",
+     "x": {
+      "ms": "Kerugian CGU tidak dibahagi sesuka hati. Goodwill dahulu, kemudian aset lain.",
+      "eg": "Kerugian RM150,000, goodwill RM100,000: goodwill habis, baki RM50,000 ke aset lain."
+     }
     },
     {
      "k": "flow",
@@ -1118,6 +1320,20 @@
       "Pertama, kurangkan amaun dibawa **sebarang muhibah** yang diperuntukkan kepada unit.",
       "Kemudian kurangkan **aset lain** unit **secara pro rata** mengikut amaun dibawanya.",
       "Pengurangan ialah **kerugian rosot nilai pada aset individu**, diiktiraf dalam **untung atau rugi**."
+     ],
+     "x": [
+      {
+       "ms": "Goodwill paling tidak pasti nilainya, jadi ia menyerap kerugian dahulu.",
+       "eg": "Goodwill RM100,000 menjadi RM0."
+      },
+      {
+       "ms": "\"Pro rata\" bermaksud ikut nisbah carrying amount masing-masing.",
+       "eg": "Baki rugi 50,000: Bangunan 300,000 (75%) = 37,500; Mesin 100,000 (25%) = 12,500."
+      },
+      {
+       "ms": "Setiap pengurangan direkod seperti impairment biasa dalam P/L.",
+       "eg": "Dr Impairment loss 150,000; Cr Goodwill 100,000; Cr Building 37,500; Cr Machine 12,500."
+      }
      ]
     },
     {
@@ -1640,6 +1856,24 @@
       "Pembalikan diiktiraf dalam **untung atau rugi**, **kecuali berkaitan aset dinilai semula** (kemudian dilayan sebagai kenaikan penilaian semula).",
       "Pembalikan **dihadkan**: amaun dibawa tidak boleh naik melebihi apa yang **sepatutnya (bersih daripada susut nilai) jika tiada kerugian rosot nilai diiktiraf**.",
       "Tambahan: kerugian rosot nilai **muhibah tidak pernah dibalikkan**. Bagi CGU, pembalikan diperuntukkan pro rata kepada aset **selain muhibah**."
+     ],
+     "x": [
+      {
+       "ms": "Keadaan boleh pulih. Setiap tahun, semak sama ada sebab kerugian dulu sudah hilang.",
+       "eg": "Harga kelapa sawit pulih, jadi kilang yang dulu impaired mungkin bernilai semula."
+      },
+      {
+       "ms": "Kerugian dulu ke P/L, jadi pembalikannya juga ke P/L. Bagi aset revalued, ia dilayan sebagai kenaikan penilaian semula.",
+       "eg": "Dr Accumulated impairment 6,000, Cr Reversal of impairment (P/L) 6,000."
+      },
+      {
+       "ms": "Hadnya: nilai seolah-olah impairment tidak pernah berlaku. Tujuannya supaya pembalikan tidak menjadi penilaian semula secara tersembunyi.",
+       "eg": "Tanpa impairment CA sepatutnya RM60,000. Sekarang CA 50,000, RA 70,000. Naikkan hanya ke RM60,000: reversal RM10,000."
+      },
+      {
+       "ms": "Kenaikan goodwill selepas itu dianggap goodwill baru yang dibina sendiri, dan itu dilarang direkod.",
+       "eg": "RA cawangan naik semula: bangunan boleh dibalikkan, goodwill kekal sifar."
+      }
      ]
     },
     {
@@ -2122,6 +2356,20 @@
       "**Kerugian rosot nilai** diiktiraf dalam **untung atau rugi** dan **baris item** yang memasukkannya.",
       "**Pembalikan** kerugian rosot nilai diiktiraf dalam untung atau rugi dan baris item.",
       "Kerugian rosot nilai **aset dinilai semula** diiktiraf dalam **OCI**, dan **pembalikannya** dalam OCI."
+     ],
+     "x": [
+      {
+       "ms": "Pembaca perlu tahu jumlah kerugian dan di baris mana ia disembunyikan dalam P/L.",
+       "eg": "\"Impairment loss RM15,000, termasuk dalam other expenses.\""
+      },
+      {
+       "ms": "Pembalikan menaikkan untung, jadi mesti ditunjukkan berasingan supaya tidak disangka untung jualan.",
+       "eg": "\"Reversal RM10,000, termasuk dalam other income.\""
+      },
+      {
+       "ms": "Aset revalued menggunakan surplus dalam OCI dahulu, jadi jumlahnya didedahkan di OCI.",
+       "eg": "\"Impairment tanah RM40,000 ditolak daripada revaluation surplus.\""
+      }
      ]
     },
     {
@@ -2136,6 +2384,12 @@
      ],
      "ms": [
       "Kerugian rosot nilai dan pembalikan diiktiraf dalam untung atau rugi dan dalam OCI."
+     ],
+     "x": [
+      {
+       "ms": "Menunjukkan bahagian perniagaan mana yang bermasalah.",
+       "eg": "Segmen runcit rugi impairment RM2 juta; segmen dalam talian tiada."
+      }
      ]
     },
     {
@@ -2152,6 +2406,16 @@
      "ms": [
       "**Peristiwa dan keadaan** yang membawa kepada pengiktirafan atau pembalikan.",
       "**Amaun** kerugian atau pembalikan."
+     ],
+     "x": [
+      {
+       "ms": "Angka sahaja tidak cukup; pembaca perlu tahu SEBABNYA.",
+       "eg": "\"Kilang Pahang ditutup sementara akibat banjir pada Disember.\""
+      },
+      {
+       "ms": "Jumlah setiap kerugian besar ditunjukkan satu per satu.",
+       "eg": "\"Kerugian kilang Pahang: RM3.2 juta.\""
+      }
      ]
     }
    ]

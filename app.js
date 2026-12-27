@@ -104,6 +104,10 @@ function validate(o) {
       const q = p + '.blocks[' + j + ']';
       if (!isO(b) || !(b.k in KINDS)) return err(q + '.k', 'must be one of: ' + Object.keys(KINDS).join(', '));
       const kind = KINDS[b.k];
+      if (b.x !== undefined) { // explanations: one {ms, eg} for a text block, one per item or row for ul, flow and table
+        const okX = (x) => isO(x) && str(x.ms) && (x.eg === undefined || str(x.eg)), n = b.k === 'table' ? (b.rows || []).length : (b.en || []).length;
+        if (kind === 's' ? !okX(b.x) : !['a', 't'].includes(kind) || !Array.isArray(b.x) || b.x.length !== n || !b.x.every(x => x === null || okX(x))) err(q + '.x', kind === 's' ? 'must be {"ms": "...", "eg": "..."}' : 'must be an array with one {"ms": "...", "eg": "..."} (or null) per item or row');
+      }
       if (kind === 's' || kind === 'a') bi(b, q, kind);
       else if (kind === 'f') { if (!Array.isArray(b.tables) || !b.tables.length || b.tables.some(t => !isO(t) || !['table', 'je'].includes(t.k))) err(q + '.tables', 'must be an array of table or je blocks'); }
       else if (kind === 'p') {
@@ -460,17 +464,34 @@ function askBox(q, extra) {
   const L = S.lang === 'ms' && q.ms && q.ms !== q.en ? 'ms' : 'en', a = ASK.parse(q[L] || q.en, L, extra);
   return `<div class="ask-q">${md(a.text)}</div>${a.keys.length ? `<ol class="co-q">${a.keys.map(k => `<li data-l="${k.l}"><span><mark class="hl ask">${esc(k.w)}</mark> ${two(k.en, k.ms)}</span></li>`).join('')}</ol>` : ''}`;
 }
+/* 💡 explanation of one point (Malay only): x = {ms, eg}; opened with a tap, or all at once with the button on top of the full notes */
+const xpBody = (x) => `<div class="xp-b" lang="ms"><p>${md(x.ms)}</p>${x.eg ? `<p class="xp-e"><b>${T('Example', 'Contoh')}:</b> ${md(x.eg)}</p>` : ''}</div>`;
+const xp = (x) => x ? `<details class="xp" ${S.xp ? 'open' : ''}><summary>💡 ${T('Explanation', 'Penerangan')}</summary>${xpBody(x)}</details>` : '';
+const hasX = (s) => s.blocks.some(b => b.x);
+/* a list where every point is followed by its explanation; dual mode keeps English and Malay of a point together */
+function listX(b, tag) {
+  const li = (e, m) => S.lang === 'en' || (S.lang === 'dual' && e === m) ? md(e) : S.lang === 'ms' ? md(m) : `<div class="en">${md(e)}</div><div class="ms">${md(m)}</div>`;
+  return `<div class="blk">${tag}${b.en.map((e, i) => `<li><div class="xp-i">${li(e, (b.ms || b.en)[i])}${xp(b.x[i])}</div></li>`).join('')}${tag.startsWith('<ol') ? '</ol>' : '</ul>'}</div>`;
+}
+/* under a table: one explanation per row, named by the first filled cell */
+const rowsX = (b) => `<div class="xp-t"><p class="xp-h">💡 ${T('Explanation of each row', 'Penerangan setiap baris')}</p>${b.rows.map((r, i) => {
+  if (!b.x[i]) return '';
+  const nm = (l) => ((r[l] || r.en).find(c => c.trim()) || '').split('\n')[0], e = nm('en'), m = nm('ms');
+  return `<details class="xp" ${S.xp ? 'open' : ''}><summary>${md(S.lang === 'en' ? e : m)}${S.lang === 'dual' && e !== m ? `<small>${md(e)}</small>` : ''}</summary>${xpBody(b.x[i])}</details>`;
+}).join('')}</div>`;
 function renderBlock(b) {
+  if (b.x && !Array.isArray(b.x)) { const { x, ...rest } = b; return renderBlock(rest) + xp(x); }
   switch (b.k) {
     case 'p': return `<div class="blk">${B(b)}</div>`;
     case 'h': return `<h3>${B(b, 'span')}</h3>`;
     case 'h2': return `<h2 class="mb-2 mt-8 border-b border-slate-200 pb-2 text-xl dark:border-slate-700">${B(b, 'span')}</h2>`;
-    case 'ul': return `<div class="blk">${BL(b)}</div>`;
+    case 'ul': return b.x ? listX(b, '<ul>') : `<div class="blk">${BL(b)}</div>`;
     case 'tip': return `<div class="callout tip"><span class="ico">💡</span><div>${B(b)}</div></div>`;
     case 'note': return `<div class="callout note"><span class="ico">ℹ️</span><div>${B(b)}</div></div>`;
     case 'ex': return `<div class="callout ex"><span class="ico">📌</span><div>${B(b)}</div></div>`;
     case 'calc': return `<div class="callout calc"><span class="ico">🧮</span><div>${B(b)}</div></div>`;
     case 'flow': {
+      if (b.x) return listX(b, '<ol class="steps">');
       const n = S.lang === 'en' ? b.en : S.lang === 'ms' ? b.ms : null;
       const mk = (l) => `<ol class="steps">${l.map(i => `<li>${md(i)}</li>`).join('')}</ol>`;
       return n ? `<div class="blk">${mk(n)}</div>` : `<div class="blk en">${mk(b.en)}</div><div class="blk ms">${mk(b.ms)}</div>`;
@@ -517,7 +538,7 @@ function renderBlock(b) {
       const cell = (c) => { const [a, ...f] = c.split('\n'); return md(esc(a)) + (f.length ? `<small class="fx">${esc(f.join(' '))}</small>` : ''); }; // "436,500\n(485,000 − 48,500)": the calculation goes under the amount
       const mkT = (L) => `${b.title ? `<div class="tt">${esc(b.title[L])}</div>` : ''}<div class="tw"><table><thead><tr>${b.head[L].map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r[L].map((c, i) => `<${i ? 'td' : 'th'}>${cell(c)}</${i ? 'td' : 'th'}>`).join('')}</tr>`).join('')}</tbody></table></div>`;
       const sameT = same(b.head.en, b.head.ms) && (!b.title || b.title.en === b.title.ms) && same(b.rows.map(r => r.en), b.rows.map(r => r.ms));
-      return S.lang === 'en' || (S.lang === 'dual' && sameT) ? mkT('en') : S.lang === 'ms' ? mkT('ms') : `<div class="en">${mkT('en')}</div><div class="ms">${mkT('ms')}</div>`;
+      return (S.lang === 'en' || (S.lang === 'dual' && sameT) ? mkT('en') : S.lang === 'ms' ? mkT('ms') : `<div class="en">${mkT('en')}</div><div class="ms">${mkT('ms')}</div>`) + (b.x ? rowsX(b) : '');
     }
   }
   return '';
@@ -557,6 +578,7 @@ function slideFinder(c) {
     }
   };
 }
+const xpLab = () => S.xp ? '🙈 ' + T('Hide all explanations', 'Tutup semua penerangan') : '💡 ' + T('Show all explanations', 'Buka semua penerangan');
 const wireNv = (v) => v.querySelectorAll('[data-nv]').forEach(b => { b.onclick = () => { S[nvK] = b.dataset.nv; save(); render(); }; });
 routes.notes = function (v, a) {
   const c = curCh(), sec = a[0] && c.sections.find(s => s.id === a[0]);
@@ -586,6 +608,7 @@ routes.notes = function (v, a) {
   <h1>${s.icon} ${B(s.title, 'span')}</h1>
   ${s.big ? `<div class="big">${B(s.big)}</div>` : ''}
   ${nvSeg()}
+  ${!map && hasX(s) ? `<button class="btn ghost xp-all" id="xpa" aria-pressed="${!!S.xp}">${xpLab()}</button>` : ''}
   ${map ? '<div id="mm"></div>' : s.blocks.map(b => (b.s ? slideChip(MM.ofBlock(b)) : '') + renderBlock(b)).join('')}
   <div class="actions">
     <button class="btn ${S.read[s.id] ? 'ghost' : ''}" id="rd">${S.read[s.id] ? '✓ ' + u('read') : u('mark')}</button>
@@ -593,6 +616,7 @@ routes.notes = function (v, a) {
   </div>
   <div class="pager">${prev ? `<a href="#/notes/${encodeURIComponent(prev.id)}">← ${esc(prev.title.en)}</a>` : '<span></span>'}${next ? `<a href="#/notes/${encodeURIComponent(next.id)}">${esc(next.title.en)} →</a>` : '<span></span>'}</div>`;
   wireNv(v);
+  if ($('#xpa')) $('#xpa').onclick = (e) => { S.xp = !S.xp; save(); v.querySelectorAll('details.xp').forEach(d => { d.open = S.xp; }); e.currentTarget.innerHTML = xpLab(); e.currentTarget.setAttribute('aria-pressed', S.xp); };
   if (map) { const m = MM.build(s); $('#mm').innerHTML = MM.html(m, s, mmH(c)); MM.mount($('#mm'), m, mmH(c)); }
   if (map && a[1]) setTimeout(() => { const n = v.querySelector(`.bm-n[data-i="${+a[1]}"]`); if (n) { n.scrollIntoView({ block: 'center' }); n.classList.add('hit'); } }, 60);
   $('#rd').onclick = () => { S.read[s.id] = !S.read[s.id]; if (S.read[s.id]) bump(1); save(); render(); };

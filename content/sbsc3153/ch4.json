@@ -83,6 +83,20 @@
         "Semak semula, hasilkan, semak bukti, edarkan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Fikir sebelum menaip: apa keadaannya, siapa pembaca, maklumat apa yang perlu, saluran mana, dan susunan isi.",
+       "eg": "Mahu meminta tambahan bajet: kumpul angka, tahu bos suka ringkas, pilih e-mel, letak permintaan di atas."
+      },
+      {
+       "ms": "Sesuaikan nada dengan pembaca, kemudian bina mesej daripada perkataan, ayat dan perenggan.",
+       "eg": "Tukar \"Anda gagal menghantar borang\" kepada \"Kami masih memerlukan borang anda\"."
+      },
+      {
+       "ms": "Semak isi, kemaskan rupa, betulkan ralat, kemudian hantar.",
+       "eg": "Baca semula, betulkan ejaan nama klien, tukar kepada PDF, barulah tekan Send."
+      }
      ]
     },
     {
@@ -133,6 +147,20 @@
         "25%"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Separuh masa untuk merancang. Rancangan yang baik menjadikan penulisan cepat dan kurang pembetulan.",
+       "eg": "Ada 2 jam: gunakan 1 jam untuk merancang."
+      },
+      {
+       "ms": "Menulis hanya suku masa kerana isi dan susunannya sudah jelas.",
+       "eg": "30 minit menaip draf tanpa berhenti membetulkan setiap ayat."
+      },
+      {
+       "ms": "Suku lagi untuk menyemak dan menghantar. Jangan habiskan semua masa menulis.",
+       "eg": "30 minit terakhir untuk menyunting dan proofread."
+      }
      ]
     },
     {
@@ -153,6 +181,24 @@
       "Sampaikan maklumat dengan ringkas",
       "Menulis dengan lebih cekap",
       "Elak kesilapan memalukan"
+     ],
+     "x": [
+      {
+       "ms": "Merancang memaksa anda bertanya siapa yang benar-benar perlu tahu apa.",
+       "eg": "Pengarah perlu jumlah kos sahaja; pasukan teknikal perlu butiran mesin."
+      },
+      {
+       "ms": "Bila tujuan jelas, isi yang tidak perlu mudah dibuang.",
+       "eg": "E-mel 3 perenggan menjadi 5 baris."
+      },
+      {
+       "ms": "Tidak perlu berhenti dan bermula semula kerana arah sudah ada.",
+       "eg": "Dengan rangka, laporan siap dalam sehari, bukan tiga hari."
+      },
+      {
+       "ms": "Masa berfikir mengelakkan kesilapan yang memalukan.",
+       "eg": "Menyedari anda hampir menghantar senarai gaji kepada semua staf."
+      }
      ]
     },
     {
@@ -219,6 +265,20 @@
         "Apa yang audiens akan fikir"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "General purpose ialah tujuan umum; specific purpose ialah hasil tertentu yang anda mahu. Inform bermaksud memberi maklumat.",
+       "eg": "Umum: memaklumkan. Khusus: semua staf tahu waktu pejabat baru sebelum 1 Jun."
+      },
+      {
+       "ms": "Persuade bermaksud membuat orang bersetuju atau bertindak.",
+       "eg": "Umum: memujuk. Khusus: pengurus meluluskan RM5,000 untuk latihan minggu ini."
+      },
+      {
+       "ms": "Collaborate bermaksud bekerjasama mencari jawapan atau keputusan.",
+       "eg": "Umum: bekerjasama. Khusus: pasukan memilih satu daripada tiga reka bentuk."
+      }
      ]
     },
     {
@@ -244,6 +304,24 @@
       "Adakah tujuan munasabah?",
       "Adakah masanya sesuai?",
       "Adakah tujuan diterima organisasi?"
+     ],
+     "x": [
+      {
+       "ms": "Kalau tiada apa berubah, mesej itu mungkin tidak perlu dihantar.",
+       "eg": "E-mel \"sekadar peringatan\" yang ketiga dalam sehari tidak mengubah apa-apa."
+      },
+      {
+       "ms": "Tujuan terlalu besar akan gagal. Kecilkan kepada langkah yang boleh dicapai.",
+       "eg": "Minta satu cawangan percubaan, bukan terus 40 cawangan."
+      },
+      {
+       "ms": "Mesej baik pada masa buruk tetap ditolak.",
+       "eg": "Jangan minta kenaikan gaji pada hari syarikat mengumumkan kerugian."
+      },
+      {
+       "ms": "Pastikan mesej selari dengan polisi dan matlamat syarikat.",
+       "eg": "Menawarkan diskaun 50% kepada pelanggan tanpa kelulusan boleh menimbulkan masalah."
+      }
      ]
     },
     {
@@ -268,6 +346,32 @@
       "Nilai tahap kefahaman audiens",
       "Fahami jangkaan dan keutamaan audiens",
       "Jangka reaksi audiens"
+     ],
+     "x": [
+      {
+       "ms": "Primary audience ialah orang yang membuat keputusan atau paling terkesan. Utamakan mereka.",
+       "eg": "Dibaca oleh 10 orang, tetapi hanya pengurus kewangan yang meluluskan. Tulis untuknya."
+      },
+      {
+       "ms": "Bilangan dan lokasi mempengaruhi format dan masa.",
+       "eg": "Seorang: telefon. 500 orang di 5 negara: laporan bertulis atau webinar dengan dua waktu."
+      },
+      {
+       "ms": "Lihat campuran umur, budaya, jawatan dan sikap mereka.",
+       "eg": "Kumpulan bercampur antara jurutera dan akauntan: terangkan istilah kedua-dua bidang."
+      },
+      {
+       "ms": "Nilai apa yang mereka sudah tahu supaya tidak terlalu asas atau terlalu susah.",
+       "eg": "Kepada pelajar tahun 1, terangkan \"accrual\" dahulu."
+      },
+      {
+       "ms": "Ketahui format, panjang dan gaya yang mereka suka.",
+       "eg": "Bos suka satu muka dengan carta, bukan 12 muka teks."
+      },
+      {
+       "ms": "Reaksi menentukan susunan: positif = terus terang; negatif = sediakan sebab dahulu.",
+       "eg": "Berita potongan bonus: terangkan keadaan dahulu sebelum keputusan."
+      }
      ]
     }
    ]
@@ -301,6 +405,28 @@
       "Baca laporan dan dokumen syarikat",
       "Bercakap dengan penyelia, rakan sekerja atau pelanggan",
       "Minta input audiens"
+     ],
+     "x": [
+      {
+       "ms": "Letakkan diri di tempat pembaca dan bayangkan soalan mereka.",
+       "eg": "\"Kalau saya pelanggan, saya mahu tahu: bila wang saya dipulangkan?\""
+      },
+      {
+       "ms": "Dengar perbualan pengguna dan masyarakat, termasuk di media sosial.",
+       "eg": "Membaca ulasan Google untuk mengetahui rungutan sebenar."
+      },
+      {
+       "ms": "Jawapan sering sudah ada dalam dokumen syarikat.",
+       "eg": "Laporan tahun lepas sudah mengandungi kos penyelenggaraan."
+      },
+      {
+       "ms": "Bertanya kepada orang yang tahu lebih cepat daripada meneka.",
+       "eg": "Tanya juruwang soalan apa yang paling kerap diterima."
+      },
+      {
+       "ms": "Kalau tidak pasti keperluan mereka, tanya terus.",
+       "eg": "\"Untuk laporan ini, tuan mahu fokus kos atau masa?\""
+      }
      ]
     },
     {
@@ -317,6 +443,16 @@
      "ms": [
       "Dengar keperluan ketara",
       "Kesan keperluan tersembunyi"
+     ],
+     "x": [
+      {
+       "ms": "Apparent needs = apa yang disebut dengan jelas. Dengar betul-betul.",
+       "eg": "\"Saya mahu senarai jualan bulan Mei.\""
+      },
+      {
+       "ms": "Hidden needs = apa yang sebenarnya dikehendaki tetapi tidak disebut. Bertanya untuk menemuinya.",
+       "eg": "Bos meminta jualan Mei kerana mahu tahu mengapa untung jatuh. Sertakan sebabnya."
+      }
      ]
     },
     {
@@ -333,6 +469,16 @@
      "ms": [
       "Penulisan bebas: nyatakan idea sebaik terlintas",
       "Lakaran: berfikir secara visual"
+     ],
+     "x": [
+      {
+       "ms": "Tulis tanpa berhenti dan tanpa menilai, kemudian cari idea yang menarik.",
+       "eg": "Taip 10 minit tentang topik, lalu gariskan dua ayat terbaik."
+      },
+      {
+       "ms": "Melukis kotak dan anak panah membantu melihat hubungan idea.",
+       "eg": "Lukis aliran pesanan pelanggan di atas kertas untuk mencari di mana ia tersangkut."
+      }
      ]
     },
     {
@@ -357,6 +503,32 @@
       "Di mana?",
       "Kenapa?",
       "Bagaimana?"
+     ],
+     "x": [
+      {
+       "ms": "Siapa yang terlibat atau terkesan?",
+       "eg": "\"Semua staf syif malam.\""
+      },
+      {
+       "ms": "Apa yang berlaku atau perlu dibuat?",
+       "eg": "\"Kad akses akan ditukar.\""
+      },
+      {
+       "ms": "Bila?",
+       "eg": "\"Isnin, 3 Ogos, jam 8 pagi.\""
+      },
+      {
+       "ms": "Di mana?",
+       "eg": "\"Kaunter keselamatan, tingkat bawah.\""
+      },
+      {
+       "ms": "Mengapa? Sebab membantu orang menerima.",
+       "eg": "\"Kad lama mudah disalin.\""
+      },
+      {
+       "ms": "Bagaimana? Langkah yang perlu diambil.",
+       "eg": "\"Bawa kad lama dan kad pengenalan.\""
+      }
      ]
     },
     {
@@ -375,6 +547,20 @@
       "Adakah **tepat**?",
       "Adakah **beretika**?",
       "Adakah **berkaitan**?"
+     ],
+     "x": [
+      {
+       "ms": "Semak fakta, angka dan nama. Satu ralat merosakkan kepercayaan.",
+       "eg": "Menulis tarikh mesyuarat yang salah menyebabkan 20 orang datang pada hari yang salah."
+      },
+      {
+       "ms": "Jangan sembunyikan perkara penting.",
+       "eg": "Memberitahu produk itu perlu bateri yang dijual berasingan."
+      },
+      {
+       "ms": "Pertinent = berkaitan dan penting kepada pembaca. Buang yang lain.",
+       "eg": "Untuk tempahan hotel, pembaca perlu harga dan tarikh, bukan sejarah hotel."
+      }
      ]
     }
    ]
@@ -439,6 +625,20 @@
         "Infografik, rajah boleh diklik dan animasi, video digital"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Lisan sesuai untuk maklum balas segera, emosi dan perbincangan.",
+       "eg": "Selesaikan salah faham melalui panggilan, bukan 12 e-mel."
+      },
+      {
+       "ms": "Bertulis sesuai untuk maklumat terperinci dan rekod.",
+       "eg": "Terma kontrak dihantar secara bertulis supaya boleh dirujuk semula."
+      },
+      {
+       "ms": "Visual sesuai untuk menunjukkan trend, hubungan dan proses dengan cepat.",
+       "eg": "Carta garis jualan 12 bulan lebih jelas daripada satu perenggan angka."
+      }
      ]
     },
     {
@@ -459,6 +659,24 @@
       "Teknologi input",
       "Had lebar jalur, kelajuan dan sambungan",
       "Penggunaan data dan kos operasi"
+     ],
+     "x": [
+      {
+       "ms": "Skrin kecil memaparkan sedikit teks pada satu masa.",
+       "eg": "Jadual 10 lajur tidak boleh dibaca di telefon; tukar kepada senarai."
+      },
+      {
+       "ms": "Menaip di telefon perlahan, jadi jangan minta pembaca menulis panjang.",
+       "eg": "Sediakan butang \"Setuju / Tidak\" menggantikan kotak jawapan."
+      },
+      {
+       "ms": "Talian lemah menyebabkan fail besar gagal dibuka.",
+       "eg": "Kecilkan gambar sebelum dihantar kepada pekerja di ladang."
+      },
+      {
+       "ms": "Data berbayar. Video panjang boleh membebankan penerima.",
+       "eg": "Hantar pautan video dan ringkasan teks sebagai pilihan."
+      }
      ]
     },
     {
@@ -485,6 +703,36 @@
       "Kos",
       "Keutamaan audiens",
       "Keselamatan dan privasi"
+     ],
+     "x": [
+      {
+       "ms": "Richness = sebanyak mana medium membawa isyarat (suara, muka, maklum balas segera). Mesej rumit atau sensitif perlu medium kaya.",
+       "eg": "Bersemuka paling kaya; notis bercetak paling kurang."
+      },
+      {
+       "ms": "Formaliti medium menghantar mesej tentang kepentingan perkara itu.",
+       "eg": "Surat lantikan berkepala surat, bukan SMS."
+      },
+      {
+       "ms": "Setiap medium ada had.",
+       "eg": "IM tidak sesuai untuk menerangkan bajet 5 muka."
+      },
+      {
+       "ms": "Segera perlukan saluran pantas.",
+       "eg": "Kebocoran gas: telefon atau penggera, bukan e-mel."
+      },
+      {
+       "ms": "Pertimbangkan kos sebenar dan juga kesan imej.",
+       "eg": "Brosur berkilat untuk notis dalaman nampak membazir."
+      },
+      {
+       "ms": "Guna saluran yang penerima suka dan periksa.",
+       "eg": "Pelanggan warga emas mungkin lebih selesa dengan panggilan telefon."
+      },
+      {
+       "ms": "Mesej sulit perlukan saluran yang terkawal.",
+       "eg": "Hantar slip gaji melalui portal berkata laluan, bukan kumpulan WhatsApp."
+      }
      ]
     },
     {
@@ -545,6 +793,20 @@
         "Jimat masa",
         "Bina nama baik"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Susunan logik membantu pembaca faham dan membantu penulis berfikir jelas.",
+       "eg": "Masalah → sebab → penyelesaian mudah diikuti."
+      },
+      {
+       "ms": "Pembaca lebih menerima hujah yang tersusun; penulis pula menulis lebih ringkas.",
+       "eg": "Permintaan diikuti tiga sebab lebih meyakinkan daripada cerita berpusing-pusing."
+      },
+      {
+       "ms": "Pembaca jimat masa; penulis mendapat reputasi baik.",
+       "eg": "Orang membuka e-mel anda dahulu kerana selalu jelas."
       }
      ]
     },
@@ -609,6 +871,20 @@
         "Mengaitkan gaji dengan keuntungan memotivasi pekerja dan kurangkan kos pampasan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Topic = subjek umum. Main idea = apa yang anda MAHU KATA tentang subjek itu, dalam satu ayat lengkap.",
+       "eg": "Topik: wiki sokongan. Idea utama: suntingan teliti pada wiki membantu kita melayan pelanggan lebih baik."
+      },
+      {
+       "ms": "Untuk memujuk, main idea mesti memberi sebab yang mendorong tindakan.",
+       "eg": "Topik: dana R&D. Idea utama: pesaing membelanjakan lebih, jadi kita ketinggalan."
+      },
+      {
+       "ms": "Untuk bekerjasama, main idea membuka cadangan untuk dibincangkan.",
+       "eg": "Topik: bayaran insentif. Idea utama: gaji dikaitkan dengan untung memotivasi pekerja dan menjimatkan kos."
+      }
      ]
     },
     {
@@ -631,6 +907,28 @@
       "Rantai soal-jawab",
       "Lawatan pencerita",
       "Peta minda"
+     ],
+     "x": [
+      {
+       "ms": "Kumpulkan sebanyak mungkin idea tanpa mengkritik dahulu.",
+       "eg": "Sepuluh minit menulis semua idea nama produk di papan putih."
+      },
+      {
+       "ms": "Guna enam soalan who, what, when, where, why, how.",
+       "eg": "Untuk notis acara, jawab keenam-enamnya dan isi sudah lengkap."
+      },
+      {
+       "ms": "Mula dengan satu soalan utama pembaca, jawab, kemudian fikir soalan seterusnya.",
+       "eg": "\"Berapa harganya?\" → RM200 → \"Kenapa lebih mahal?\" → tahan 5 tahun."
+      },
+      {
+       "ms": "Rakam diri menceritakan mesej itu secara lisan, kemudian ambil isi pentingnya.",
+       "eg": "Ceritakan projek kepada telefon seperti kepada rakan, lalu dengar semula."
+      },
+      {
+       "ms": "Letak idea utama di tengah dan cabangkan idea berkaitan.",
+       "eg": "Tengah: \"Pelancaran\". Cabang: tarikh, bajet, tempat, jemputan. (Sama seperti paparan Brainstorm app ini.)"
+      }
      ]
     },
     {
@@ -649,6 +947,20 @@
       "Maklumat yang dibentang",
       "Panjang keseluruhan",
       "Tahap perincian"
+     ],
+     "x": [
+      {
+       "ms": "Pilih maklumat yang menyokong idea utama sahaja.",
+       "eg": "Untuk cadangan mesin fotostat, tinggalkan sejarah syarikat pembekal."
+      },
+      {
+       "ms": "Panjang mesti sesuai dengan topik dan masa pembaca.",
+       "eg": "Taklimat 5 minit: maksimum 3 isi."
+      },
+      {
+       "ms": "Kepada pengurusan atasan, ringkas; kepada pelaksana, terperinci.",
+       "eg": "Pengarah: \"Jimat RM20,000\". Juruteknik: spesifikasi dan langkah pemasangan."
+      }
      ]
     },
     {
@@ -665,6 +977,16 @@
      "ms": [
       "Rangka: poin utama, butiran sokongan, visualkan hubungan; pilihan lain: carta organisasi, peta minda",
       "Struktur: idea utama, poin utama, contoh dan bukti"
+     ],
+     "x": [
+      {
+       "ms": "Outline ialah rangka yang menunjukkan isi besar dan isi kecil sebelum menulis.",
+       "eg": "I. Kos (a. mesin, b. latihan) II. Faedah (a. masa, b. mutu)."
+      },
+      {
+       "ms": "Tiga aras: satu idea utama, beberapa isi besar, dan bukti bagi setiap isi.",
+       "eg": "Idea: tukar pembekal. Isi: harga. Bukti: sebut harga 12% lebih rendah."
+      }
      ]
     },
     {
@@ -683,6 +1005,20 @@
       "Permulaan: berhubung dengan audiens",
       "Tengah: kejar matlamat atau selesaikan masalah",
       "Penghujung: jawab soalan atau beri pengajaran"
+     ],
+     "x": [
+      {
+       "ms": "Kenalkan watak yang serupa dengan pembaca supaya mereka rasa berkaitan.",
+       "eg": "\"Aminah, pemilik kedai kek, menjawab 50 mesej setiap malam.\""
+      },
+      {
+       "ms": "Tunjukkan cabaran dan usaha menyelesaikannya.",
+       "eg": "\"Dia mencuba aplikasi tempahan, walaupun mula-mula kekok.\""
+      },
+      {
+       "ms": "Tutup dengan hasil atau pengajaran.",
+       "eg": "\"Kini dia tidur awal, dan tempahan naik 30%. Anda pun boleh.\""
+      }
      ]
     },
     {

@@ -54,6 +54,20 @@
       "Memaklumkan",
       "Memujuk",
       "Bekerjasama"
+     ],
+     "x": [
+      {
+       "ms": "Tujuan: penonton TAHU sesuatu selepas anda bercakap.",
+       "eg": "Taklimat prosedur kebakaran."
+      },
+      {
+       "ms": "Tujuan: penonton BERSETUJU atau bertindak.",
+       "eg": "Meyakinkan pengurusan membeli sistem baru."
+      },
+      {
+       "ms": "Tujuan: penonton TURUT menyumbang idea.",
+       "eg": "Bengkel merangka jadual kerja baru."
+      }
      ]
     },
     {
@@ -70,6 +84,16 @@
      "ms": [
       "Keadaan emosi",
       "Tahap keselesaan dengan bahasa anda"
+     ],
+     "x": [
+      {
+       "ms": "Perasaan penonton menentukan nada anda.",
+       "eg": "Selepas berita pemberhentian, jangan mula dengan jenaka."
+      },
+      {
+       "ms": "Kalau bahasa itu bukan bahasa utama mereka, permudah dan perlahankan.",
+       "eg": "Elakkan simpulan bahasa; letak kata kunci pada slaid."
+      }
      ]
     },
     {
@@ -90,6 +114,24 @@
       "Meja persidangan",
       "Bentuk ladam atau U",
       "Tempat duduk kafe"
+     ],
+     "x": [
+      {
+       "ms": "Semua menghadap hadapan. Baik untuk ramai orang, kurang untuk perbincangan.",
+       "eg": "Kuliah 100 pelajar."
+      },
+      {
+       "ms": "Semua duduk mengelilingi meja. Baik untuk kumpulan kecil.",
+       "eg": "Mesyuarat 8 orang."
+      },
+      {
+       "ms": "Bentuk U: penyampai boleh bergerak dan semua saling nampak.",
+       "eg": "Latihan 20 orang."
+      },
+      {
+       "ms": "Meja kecil berkumpulan. Baik untuk aktiviti.",
+       "eg": "Bengkel dengan 6 kumpulan."
+      }
      ]
     },
     {
@@ -110,6 +152,24 @@
       "Webcast atau screencast",
       "Perisian mesyuarat dalam talian",
       "Twebinar (webinar dengan Twitter)"
+     ],
+     "x": [
+      {
+       "ms": "Bersemuka memberi hubungan paling kuat.",
+       "eg": "Pembentangan tender kepada lembaga pengarah."
+      },
+      {
+       "ms": "Webcast = siaran; screencast = rakaman skrin dengan suara.",
+       "eg": "Tutorial menggunakan sistem HR."
+      },
+      {
+       "ms": "Berkongsi slaid dan berbual dari jauh.",
+       "eg": "Zoom atau Teams."
+      },
+      {
+       "ms": "Webinar yang disertai perbincangan di Twitter.",
+       "eg": "Peserta bertanya melalui hashtag semasa ceramah."
+      }
      ]
     },
     {
@@ -161,6 +221,16 @@
         "Tiada arah tertentu; penyampai boleh berpindah antara topik"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Linear = satu jalan dari awal ke akhir. Mudah dirancang.",
+       "eg": "Laporan suku tahun: hasil, kos, untung."
+      },
+      {
+       "ms": "Nonlinear = boleh melompat ikut minat penonton.",
+       "eg": "Demo produk: pelanggan memilih ciri mana mahu dilihat dahulu."
+      }
      ]
     },
     {
@@ -177,6 +247,16 @@
      "ms": [
       "Tentukan idea utama: **ringkasan satu ayat** merangkumi subjek, tujuan dan audiens",
       "Hadkan skop: ikut kekangan masa; kekalkan perhatian audiens"
+     ],
+     "x": [
+      {
+       "ms": "Kalau tidak boleh diringkaskan dalam satu ayat, ia belum jelas.",
+       "eg": "\"Meyakinkan pengurusan bahawa kerja hibrid menjimatkan RM200,000 setahun.\""
+      },
+      {
+       "ms": "Pilih sedikit isi dan buat dengan baik.",
+       "eg": "15 minit = 3 isi, bukan 9."
+      }
      ]
     },
     {
@@ -223,6 +303,16 @@
         "Menganalisis, memujuk atau bekerjasama"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pendek: terus terang untuk biasa atau berita baik; berlapik untuk berita buruk atau pujukan.",
+       "eg": "\"Kita capai sasaran!\" (direct)."
+      },
+      {
+       "ms": "Panjang: direct untuk memotivasi atau memaklumkan; indirect untuk menganalisis dan memujuk.",
+       "eg": "Bentang tiga pilihan dahulu, kemudian cadangkan satu."
+      }
      ]
     },
     {
@@ -247,6 +337,32 @@
       "Rancang peralihan antara bahagian",
       "Sediakan bibliografi atau nota sumber",
       "Pilih tajuk menarik"
+     ],
+     "x": [
+      {
+       "ms": "Tulis tujuan dan idea utama di atas rangka sebagai panduan.",
+       "eg": "\"Tujuan: dapatkan kelulusan RM10,000.\""
+      },
+      {
+       "ms": "Setiap isi besar disokong 2 hingga 3 isi kecil.",
+       "eg": "I. Kos: a. mesin b. latihan."
+      },
+      {
+       "ms": "Tandakan isi besar di pembuka, badan dan penutup.",
+       "eg": "Sebut \"tiga sebab\" di awal, bincang, dan ulang di akhir."
+      },
+      {
+       "ms": "Tulis ayat penghubung, kerana penonton tidak nampak tajuk seperti pembaca.",
+       "eg": "\"Itu tentang kos. Sekarang, faedahnya.\""
+      },
+      {
+       "ms": "Sediakan sumber sekiranya ditanya.",
+       "eg": "\"Angka ini daripada Bank Negara, 2025.\""
+      },
+      {
+       "ms": "Tajuk menarik orang datang dan memberi janji.",
+       "eg": "\"Jimat 5 jam seminggu\" berbanding \"Taklimat Sistem\"."
+      }
      ]
     },
     {
@@ -267,6 +383,24 @@
       "Padatkan poin",
       "Tambah isyarat penyampaian",
       "Susun nota"
+     ],
+     "x": [
+      {
+       "ms": "Speaking outline ialah nota semasa bercakap, jadi hanya kata kunci.",
+       "eg": "\"Kos: 45k → 30k\"."
+      },
+      {
+       "ms": "Ringkaskan ayat kepada frasa supaya anda tidak membaca.",
+       "eg": "\"Cerita Kedai Lim\" sebagai peringatan."
+      },
+      {
+       "ms": "Tulis peringatan untuk diri sendiri.",
+       "eg": "[SENYUM], [BERHENTI 3 SAAT], [SLAID 4]."
+      },
+      {
+       "ms": "Nombor dan susun nota supaya tidak bercampur.",
+       "eg": "Kad bernombor 1 hingga 10."
+      }
      ]
     }
    ]
@@ -318,6 +452,16 @@
         "Nada formal; hadkan penyertaan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Kumpulan kecil: seperti perbualan, dan soalan boleh ditanya bila-bila masa.",
+       "eg": "\"Ada yang pernah mengalaminya?\""
+      },
+      {
+       "ms": "Ramai orang: lebih formal, dan soalan dikumpulkan di akhir.",
+       "eg": "Soal jawab 10 minit terakhir."
+      }
      ]
     },
     {
@@ -336,6 +480,20 @@
       "Pengenalan",
       "Isi",
       "Penutup"
+     ],
+     "x": [
+      {
+       "ms": "Pembuka: 10 hingga 15% masa untuk menarik perhatian dan memberi arah.",
+       "eg": "Dalam 20 minit, kira-kira 2 minit."
+      },
+      {
+       "ms": "Badan: isi utama dengan bukti.",
+       "eg": "Kira-kira 15 minit."
+      },
+      {
+       "ms": "Penutup: ulang inti dan minta tindakan.",
+       "eg": "Kira-kira 2 hingga 3 minit."
+      }
      ]
     },
     {
@@ -354,6 +512,20 @@
       "Bangkitkan minat audiens",
       "Bina kredibiliti (diperkenalkan orang lain; perkenal diri dengan rendah hati dan ringkas; nyatakan kenapa anda sesuai)",
       "Pratonton mesej (ringkaskan idea utama, kenal pasti poin sokongan, nyatakan susunan)"
+     ],
+     "x": [
+      {
+       "ms": "Mula dengan cerita, soalan, objek atau fakta mengejutkan.",
+       "eg": "\"Dalam masa saya bercakap ini, kita membuang RM50.\""
+      },
+      {
+       "ms": "Beritahu mengapa patut mendengar anda, tanpa bermegah.",
+       "eg": "\"Saya sudah mengurus gudang ini selama 6 tahun.\""
+      },
+      {
+       "ms": "Beri peta ringkas.",
+       "eg": "\"Tiga perkara: masalah, kos, cadangan.\""
+      }
      ]
     },
     {
@@ -372,6 +544,20 @@
       "Bentang poin utama",
       "Sambungkan idea anda",
       "Kekalkan perhatian audiens"
+     ],
+     "x": [
+      {
+       "ms": "Setiap isi dinyatakan jelas sebelum butirannya.",
+       "eg": "\"Isi pertama: masa menunggu.\""
+      },
+      {
+       "ms": "Penghubung lisan membantu penonton tidak sesat.",
+       "eg": "\"Oleh sebab itu…\", \"Sebaliknya…\""
+      },
+      {
+       "ms": "Tukar rentak setiap beberapa minit.",
+       "eg": "Soalan, video pendek, contoh setempat."
+      }
      ]
     },
     {
@@ -390,6 +576,20 @@
       "Nyatakan semula poin utama",
       "Tamat dengan jelas dan yakin",
       "Beri rumusan jelas"
+     ],
+     "x": [
+      {
+       "ms": "Ulang isi utama kerana penonton paling ingat yang terakhir.",
+       "eg": "\"Ingat tiga perkara: pantas, murah, selamat.\""
+      },
+      {
+       "ms": "Tutup dengan ayat kuat, bukan \"Itu sahaja kot\".",
+       "eg": "\"Mari kita mulakan esok.\""
+      },
+      {
+       "ms": "Jelaskan siapa buat apa selepas ini.",
+       "eg": "\"Borang percubaan akan dihantar petang ini.\""
+      }
      ]
     },
     {
@@ -426,6 +626,24 @@
       "Membaca",
       "Bercakap daripada rangka atau nota",
       "Bercakap spontan (impromptu)"
+     ],
+     "x": [
+      {
+       "ms": "Menghafal berisiko: terlupa satu ayat, semuanya terhenti. Hafal pembuka sahaja.",
+       "eg": "Hafal dua ayat pertama dan ayat penutup."
+      },
+      {
+       "ms": "Membaca skrip kedengaran kaku. Sesuai untuk kenyataan rasmi sahaja.",
+       "eg": "Kenyataan undang-undang syarikat."
+      },
+      {
+       "ms": "Pilihan terbaik biasanya: semula jadi tetapi masih ada panduan.",
+       "eg": "Kad kecil dengan 5 kata kunci."
+      },
+      {
+       "ms": "Bercakap tanpa persediaan. Ambil beberapa saat untuk memilih satu isi.",
+       "eg": "Tiba-tiba diminta memberi pandangan: \"Satu perkara: kos.\""
+      }
      ]
     },
     {
@@ -450,6 +668,32 @@
       "Adakah masa mengikut jadual?",
       "Boleh sebut semua perkataan?",
       "Sudah jangka soalan dan bantahan?"
+     ],
+     "x": [
+      {
+       "ms": "Kalau kedengaran seperti membaca, berlatih lagi.",
+       "eg": "Rakam diri dan dengar semula."
+      },
+      {
+       "ms": "Uji alat sebelum hari itu.",
+       "eg": "Sambung laptop ke projektor sehari awal."
+      },
+      {
+       "ms": "Sediakan rancangan tanpa slaid.",
+       "eg": "Elektrik terputus: teruskan dengan nota dan papan putih."
+      },
+      {
+       "ms": "Ukur masa sebenar.",
+       "eg": "Latihan 24 minit untuk slot 20 minit: buang satu contoh."
+      },
+      {
+       "ms": "Semak sebutan nama dan istilah.",
+       "eg": "Tanya cara menyebut nama tetamu kehormat."
+      },
+      {
+       "ms": "Senaraikan soalan sukar dan jawapannya.",
+       "eg": "\"Kenapa tidak guna sistem percuma?\""
+      }
      ]
     },
     {
@@ -470,6 +714,24 @@
       "Semak susunan tempat duduk",
       "Semak peralatan dan bekalan",
       "Rancang untuk audiens pelbagai budaya"
+     ],
+     "x": [
+      {
+       "ms": "Datang awal dan bersedia.",
+       "eg": "Tiba 45 minit lebih awal."
+      },
+      {
+       "ms": "Susunan kerusi mempengaruhi suasana. Ubah jika boleh.",
+       "eg": "Tukar barisan kepada bentuk U."
+      },
+      {
+       "ms": "Bawa ganti.",
+       "eg": "Bateri pemancar, kabel, salinan slaid dalam USB."
+      },
+      {
+       "ms": "Permudah bahasa dan semak maksud warna atau isyarat.",
+       "eg": "Bercakap perlahan dan elakkan jenaka tempatan."
+      }
      ]
     },
     {
@@ -494,6 +756,32 @@
       "Sedia dengan ayat pembukaan; selesa",
       "Berhenti tiga saat",
       "Fokus pada mesej dan audiens; kekalkan pandangan mata; teruskan"
+     ],
+     "x": [
+      {
+       "ms": "Penonton mahu anda berjaya. Tidak perlu sempurna.",
+       "eg": "Tersilap satu perkataan? Teruskan."
+      },
+      {
+       "ms": "Keyakinan datang daripada persediaan.",
+       "eg": "Berlatih 5 kali di hadapan rakan."
+      },
+      {
+       "ms": "Bayangkan berjaya dan bernafas perlahan.",
+       "eg": "Tarik nafas 4 saat, hembus 6 saat."
+      },
+      {
+       "ms": "Pembuka yang sudah dihafal mengatasi minit paling menakutkan.",
+       "eg": "\"Selamat pagi. Izinkan saya bermula dengan satu cerita.\""
+      },
+      {
+       "ms": "Senyap 3 saat nampak yakin, bukan lemah.",
+       "eg": "Berhenti, pandang nota, sambung."
+      },
+      {
+       "ms": "Fikirkan penonton, bukan diri sendiri.",
+       "eg": "\"Apa yang mereka perlu tahu?\" berbanding \"Bagaimana rupa saya?\""
+      }
      ]
     },
     {
@@ -514,6 +802,24 @@
       "Postur yakin",
       "Pandang mata",
       "Hantar isyarat bukan lisan yang yakin"
+     ],
+     "x": [
+      {
+       "ms": "Jangan tergesa-gesa. Berdiri, pandang, barulah bercakap.",
+       "eg": "Tunggu semua duduk sebelum bermula."
+      },
+      {
+       "ms": "Berdiri tegak dengan berat badan seimbang.",
+       "eg": "Jangan bersandar pada podium."
+      },
+      {
+       "ms": "Pandang seorang demi seorang selama beberapa saat.",
+       "eg": "Kiri belakang, tengah, kanan hadapan."
+      },
+      {
+       "ms": "Gerak tangan dan suara yang selari dengan isi.",
+       "eg": "Tunjuk tiga jari semasa berkata \"tiga sebab\"."
+      }
      ]
     },
     {
@@ -538,6 +844,32 @@
       "Jawab soalan sukar",
       "Kawal pembentangan",
       "Kawal emosi"
+     ],
+     "x": [
+      {
+       "ms": "Beritahu peraturan soalan di awal.",
+       "eg": "\"Satu soalan seorang, di akhir sesi.\""
+      },
+      {
+       "ms": "Anggap soal jawab sebahagian daripada pembentangan.",
+       "eg": "Sediakan slaid tambahan untuk butiran kos."
+      },
+      {
+       "ms": "Baca bahasa badan untuk faham maksud soalan.",
+       "eg": "Penyoal kelihatan risau: jawab kebimbangannya, bukan teknikalnya sahaja."
+      },
+      {
+       "ms": "Akui jika tidak tahu dan janji menyusul.",
+       "eg": "\"Soalan baik. Saya semak dan e-mel esok.\""
+      },
+      {
+       "ms": "Jangan biarkan seorang memonopoli.",
+       "eg": "\"Mari berbincang selepas ini. Soalan seterusnya?\""
+      },
+      {
+       "ms": "Tenang walaupun diserang. Ulang soalan dengan neutral.",
+       "eg": "\"Soalannya ialah sama ada kos ini berbaloi. Ya, kerana…\""
+      }
      ]
     },
     {
@@ -559,7 +891,11 @@
     {
      "k": "p",
      "en": "The **backchannel** is a line of communication that the **audience creates** (for example through social media) during a presentation.",
-     "ms": "**Backchannel** ialah talian komunikasi yang **dicipta audiens** (contohnya melalui media sosial) semasa pembentangan."
+     "ms": "**Backchannel** ialah talian komunikasi yang **dicipta audiens** (contohnya melalui media sosial) semasa pembentangan.",
+     "x": {
+      "ms": "Penonton berbual sesama sendiri dalam talian semasa anda bercakap. Ia boleh membantu atau menjatuhkan anda.",
+      "eg": "Tweet dengan hashtag acara: \"Slaid terlalu kecil!\""
+     }
     },
     {
      "k": "table",
@@ -594,6 +930,16 @@
         "Maklum balas bernilai"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Risiko: kritikan terbuka. Peluang: penonton menyebarkan sokongan.",
+       "eg": "\"Isi terbaik hari ini!\" dikongsi kepada ribuan orang."
+      },
+      {
+       "ms": "Risiko: perbualan di luar kawalan. Peluang: maklum balas segera.",
+       "eg": "Ramai bertanya perkara sama, jadi anda menerangkannya semula."
+      }
      ]
     },
     {
@@ -616,6 +962,28 @@
       "Semak komen",
       "Tweet poin utama secara automatik",
       "Tetapkan jangkaan dengan audiens"
+     ],
+     "x": [
+      {
+       "ms": "Masukkan media sosial dalam rancangan dan jangan lawan.",
+       "eg": "Letak hashtag pada slaid pertama."
+      },
+      {
+       "ms": "Minta seseorang memantau untuk anda.",
+       "eg": "Rakan memberi isyarat apabila ada soalan penting."
+      },
+      {
+       "ms": "Baca komen selepas acara untuk memperbaiki diri.",
+       "eg": "Ramai kata contoh kurang: tambah lain kali."
+      },
+      {
+       "ms": "Jadualkan mesej isi utama supaya mudah dikongsi.",
+       "eg": "Tweet automatik ketika slaid 5 dipaparkan."
+      },
+      {
+       "ms": "Beritahu bila soalan dalam talian akan dijawab.",
+       "eg": "\"Saya semak Twitter setiap 15 minit.\""
+      }
      ]
     }
    ]
@@ -662,6 +1030,16 @@
         "Kehilangan “detik manusiawi”"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Jimat perjalanan, tetapi tidak semua orang ada peranti atau talian yang baik (digital divide).",
+       "eg": "Peserta di pedalaman sering terputus."
+      },
+      {
+       "ms": "Mudah disertai, tetapi hilang perbualan kecil yang membina hubungan.",
+       "eg": "Tiada minum kopi bersama selepas sesi."
+      }
      ]
     },
     {
@@ -686,6 +1064,32 @@
       "Minta maklum balas kerap",
       "Pertimbang sudut pandangan audiens",
       "Beri masa semua orang bersambung"
+     ],
+     "x": [
+      {
+       "ms": "Hantar bahan awal sebagai sandaran.",
+       "eg": "PDF slaid dihantar sehari sebelumnya."
+      },
+      {
+       "ms": "Berlatih dengan sistem sebenar.",
+       "eg": "Cuba share screen dan mikrofon bersama rakan."
+      },
+      {
+       "ms": "Slaid mudah kerana skrin peserta kecil dan talian mungkin perlahan.",
+       "eg": "Tiada animasi berat."
+      },
+      {
+       "ms": "Anda tidak nampak muka mereka, jadi tanya.",
+       "eg": "\"Taip 1 jika jelas, 2 jika perlu ulang.\""
+      },
+      {
+       "ms": "Bayangkan apa yang mereka nampak dan dengar.",
+       "eg": "Beritahu \"Saya sekarang di slaid 6\"."
+      },
+      {
+       "ms": "Mula sedikit lewat untuk masalah sambungan.",
+       "eg": "Buka bilik 10 minit awal."
+      }
      ]
     }
    ]

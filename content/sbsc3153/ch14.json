@@ -81,6 +81,20 @@
         "Kategori khas; komunikasi memujuk"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Memberi maklumat sahaja, tanpa cadangan.",
+       "eg": "Laporan jualan bulanan."
+      },
+      {
+       "ms": "Maklumat + analisis + cadangan untuk menyelesaikan masalah atau merebut peluang.",
+       "eg": "\"Mengapa jualan utara jatuh dan apa patut dibuat.\""
+      },
+      {
+       "ms": "Memujuk pembaca meluluskan, membeli atau membiayai.",
+       "eg": "Cadangan membekalkan 200 komputer kepada sekolah."
+      }
      ]
     },
     {
@@ -102,6 +116,16 @@
      "ms": [
       "Penting: pernyataan masalah atau peluang; pernyataan tujuan dan skop siasatan",
       "Tambahan: tugas, huraian hasil, tugasan projek, pelan susulan, rangka kerja"
+     ],
+     "x": [
+      {
+       "ms": "Work plan ialah peta kerja. Dua yang wajib: apa masalahnya, dan apa yang akan (dan tidak akan) dikaji.",
+       "eg": "Masalah: aduan naik. Skop: cawangan Selangor, Januari hingga Jun sahaja."
+      },
+      {
+       "ms": "Butiran tambahan memudahkan kerja berkumpulan.",
+       "eg": "Hana: tinjauan (5 Mac). Raj: data (8 Mac). Rangka bab dilampirkan."
+      }
      ]
     },
     {
@@ -118,6 +142,16 @@
      "ms": [
       "Rancang penyelidikan; utamakan maklumat; fokus soalan terpenting; sesuaikan maklumat sedia ada",
       "Media: patuhi keperluan, cara audiens beri maklum balas, boleh dicari atau disunting, mesej yang dihantar pilihan media"
+     ],
+     "x": [
+      {
+       "ms": "Jawab soalan paling penting dahulu dan guna semula maklumat yang ada.",
+       "eg": "Ambil data tinjauan tahun lepas sebelum membuat yang baru."
+      },
+      {
+       "ms": "Pilih media dengan bertanya bagaimana pembaca akan menggunakannya.",
+       "eg": "Perlu diulas: Word. Perlu rasmi: PDF. Perlu dicari semula: laman dalaman."
+      }
      ]
     },
     {
@@ -142,6 +176,12 @@
         "Laporan perniagaan, mesej pendek; mula dengan dapatan utama",
         "Boleh digabung dengan terus; laporan lebih tegas; selang-seli kesimpulan sepanjang laporan"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Direct: penemuan utama dahulu, kebanyakan pembaca perniagaan suka. Indirect: bukti dahulu apabila pembaca ragu.",
+       "eg": "Direct: \"Tutup cawangan X.\" Indirect: bukti kerugian 3 tahun, kemudian \"maka, tutup cawangan X.\""
       }
      ]
     },
@@ -179,6 +219,24 @@
       "Laksana dasar dan tatacara",
       "Tunjuk pematuhan",
       "Dokumenkan kemajuan"
+     ],
+     "x": [
+      {
+       "ms": "Untuk memantau dan mengawal kerja: rancangan, jualan, belanja.",
+       "eg": "Laporan belanja mingguan berbanding bajet."
+      },
+      {
+       "ms": "Menerangkan cara sesuatu mesti dilakukan.",
+       "eg": "Manual prosedur tuntutan perjalanan."
+      },
+      {
+       "ms": "Membuktikan syarikat mematuhi undang-undang.",
+       "eg": "Laporan pelepasan air sisa kepada Jabatan Alam Sekitar."
+      },
+      {
+       "ms": "Memberitahu perkembangan projek.",
+       "eg": "\"Siap 60%, dua hari di belakang jadual.\""
+      }
      ]
     },
     {
@@ -205,6 +263,36 @@
       "Urutan masa",
       "Geografi",
       "Kategori"
+     ],
+     "x": [
+      {
+       "ms": "Tunjuk persamaan dan perbezaan antara item.",
+       "eg": "Pembekal A lawan B dari segi harga dan mutu."
+      },
+      {
+       "ms": "Mula dengan yang paling penting (atau paling kurang penting).",
+       "eg": "Produk paling laris dahulu."
+      },
+      {
+       "ms": "Ikut urutan langkah.",
+       "eg": "Langkah 1 hingga 6 pemprosesan pesanan."
+      },
+      {
+       "ms": "Ikut susunan fizikal ruang.",
+       "eg": "Dari pintu masuk, ke lobi, ke dapur."
+      },
+      {
+       "ms": "Ikut masa kejadian.",
+       "eg": "Januari, Februari, Mac."
+      },
+      {
+       "ms": "Ikut lokasi.",
+       "eg": "Utara, tengah, selatan, Sabah dan Sarawak."
+      },
+      {
+       "ms": "Ikut kumpulan.",
+       "eg": "Jualan, kos, untung."
+      }
      ]
     },
     {
@@ -220,7 +308,11 @@
     {
      "k": "p",
      "en": "A business plan covers **mission, structure, objectives and operations**. It is written **before the company is launched**, **when seeking funding**, or **after it is running**.",
-     "ms": "Pelan perniagaan merangkumi **misi, struktur, objektif dan operasi**. Ia ditulis **sebelum syarikat dilancarkan**, **semasa mencari pembiayaan**, atau **selepas beroperasi**."
+     "ms": "Pelan perniagaan merangkumi **misi, struktur, objektif dan operasi**. Ia ditulis **sebelum syarikat dilancarkan**, **semasa mencari pembiayaan**, atau **selepas beroperasi**.",
+     "x": {
+      "ms": "Business plan meyakinkan diri sendiri dan orang lain bahawa perniagaan itu boleh berjaya.",
+      "eg": "Bank meminta business plan sebelum memberi pinjaman RM100,000."
+     }
     },
     {
      "k": "h",
@@ -246,6 +338,36 @@
       "Pasaran dan persaingan",
       "Pengurusan",
       "Strategi pemasaran"
+     ],
+     "x": [
+      {
+       "ms": "Ringkasan 1 hingga 2 muka; sering satu-satunya bahagian yang dibaca.",
+       "eg": "\"Kafe pelajar, modal RM80,000, pulang modal 2 tahun.\""
+      },
+      {
+       "ms": "Mengapa syarikat wujud dan apa yang mahu dicapai.",
+       "eg": "\"Makanan sihat bawah RM8. Tiga cawangan dalam 5 tahun.\""
+      },
+      {
+       "ms": "Latar syarikat dan keadaan industrinya.",
+       "eg": "Industri kafe berkembang; syarikat ditubuhkan pada 2025."
+      },
+      {
+       "ms": "Apa yang dijual dan apa istimewanya.",
+       "eg": "Set nasi sihat siap dalam 3 minit."
+      },
+      {
+       "ms": "Siapa pembeli dan siapa pesaing.",
+       "eg": "8,000 pelajar kampus; dua kantin dan satu francais."
+      },
+      {
+       "ms": "Siapa yang mengurus dan kelayakan mereka.",
+       "eg": "Tukang masak 10 tahun pengalaman dan seorang akauntan."
+      },
+      {
+       "ms": "Bagaimana menarik dan mengekalkan pelanggan.",
+       "eg": "Kad setia dan promosi minggu orientasi."
+      }
      ]
     }
    ]
@@ -275,6 +397,20 @@
       "Laporan menilai peluang",
       "Laporan menyelesaikan masalah",
       "Laporan menyokong keputusan"
+     ],
+     "x": [
+      {
+       "ms": "Menilai sama ada satu peluang berbaloi dan berisiko.",
+       "eg": "Patutkah kita masuk pasaran Brunei?"
+      },
+      {
+       "ms": "Mencari punca dan jalan keluar.",
+       "eg": "Mengapa pekerja berhenti selepas 6 bulan?"
+      },
+      {
+       "ms": "Membandingkan pilihan supaya keputusan mudah dibuat.",
+       "eg": "Beli lori atau sewa lori?"
+      }
      ]
     },
     {
@@ -293,6 +429,20 @@
       "Menganalisis masalah atau peluang",
       "Membentang dengan kredibel",
       "Meyakinkan orang lain membuat keputusan"
+     ],
+     "x": [
+      {
+       "ms": "Perlu menganalisis, bukan hanya menyenaraikan data.",
+       "eg": "Bukan \"jualan jatuh 10%\", tetapi \"jatuh KERANA…\"."
+      },
+      {
+       "ms": "Pembaca mesti percaya cara anda sampai kepada jawapan.",
+       "eg": "Tunjuk sumber, kaedah dan had kajian."
+      },
+      {
+       "ms": "Akhirnya anda perlu meyakinkan orang bertindak.",
+       "eg": "\"Dengan RM5,000 kita menjimatkan RM12,000 setahun.\""
+      }
      ]
     },
     {
@@ -317,6 +467,32 @@
       "Di mana masalah?",
       "Bagaimana bermula?",
       "Bila bermula?"
+     ],
+     "x": [
+      {
+       "ms": "Apa yang perlu dijawab?",
+       "eg": "Sama ada pesanan dalam talian menguntungkan."
+      },
+      {
+       "ms": "Mengapa penting?",
+       "eg": "Kerana kosnya RM3,000 sebulan."
+      },
+      {
+       "ms": "Siapa terlibat?",
+       "eg": "Pasukan IT, dapur, penghantar."
+      },
+      {
+       "ms": "Di mana masalah berlaku?",
+       "eg": "Hanya cawangan bandar."
+      },
+      {
+       "ms": "Bagaimana ia bermula?",
+       "eg": "Selepas bertukar sistem pembayaran."
+      },
+      {
+       "ms": "Bila ia bermula?",
+       "eg": "Mac 2026."
+      }
      ]
     },
     {
@@ -333,6 +509,16 @@
      "ms": [
       "Pemfaktoran masalah: bahagi kepada siri soalan",
       "Tanya: adakah anda menyokong satu pendapat? Adakah anda meneroka semua pilihan secara objektif?"
+     ],
+     "x": [
+      {
+       "ms": "Pecahkan masalah besar kepada soalan kecil yang boleh diuji satu per satu.",
+       "eg": "Untung jatuh? → jualan jatuh? → pelanggan kurang atau belanja seorang kurang?"
+      },
+      {
+       "ms": "Jujur: adakah anda sudah memihak sebelum menyelidik?",
+       "eg": "Anda memang mahu membeli mesin baru. Kaji juga pilihan membaiki yang lama."
+      }
      ]
     },
     {
@@ -382,6 +568,20 @@
         "Fokus hujah logik",
         "Pendekatan tidak terus: pendekatan 2 + 2 = 4 dan pendekatan pembaris (yardstick)"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Terus kepada kesimpulan jika pembaca mempercayai anda.",
+       "eg": "\"Program latihan ini berjaya. Ini tiga buktinya.\""
+      },
+      {
+       "ms": "Untuk pembaca yang mahu tindakan: apa patut dibuat dan bagaimana.",
+       "eg": "\"1. Ambil dua pekerja. 2. Tambah satu kaunter.\""
+      },
+      {
+       "ms": "2 + 2 = 4: kumpul bukti sehingga jawapannya jelas. Yardstick: tetapkan kriteria, kemudian ukur setiap pilihan.",
+       "eg": "Yardstick: kriteria harga, jarak, saiz. Tapak B lulus ketiga-tiganya."
       }
      ]
     },
@@ -454,6 +654,24 @@
         "Tidak dijangka; lebih fleksibel; audiens tidak sedar masalah"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Kepada orang dalam syarikat, biasanya minta wang atau kelulusan.",
+       "eg": "Memohon mesin pencetak baru."
+      },
+      {
+       "ms": "Kepada pihak luar.",
+       "eg": "Memohon geran atau menawarkan khidmat pembersihan."
+      },
+      {
+       "ms": "Pembaca meminta dan memberi syarat. Ikut formatnya dengan tepat.",
+       "eg": "Tender kerajaan dengan spesifikasi."
+      },
+      {
+       "ms": "Pembaca tidak meminta, jadi buktikan dahulu ada masalah.",
+       "eg": "Menawarkan sistem tempahan kepada klinik yang tidak menyedari masa terbuang."
+      }
      ]
     },
     {
@@ -506,6 +724,20 @@
         "Cadangan",
         "Bina kredibiliti; yakinkan masalah wujud"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Mereka menunggu = terus terang. Mereka tidak menjangka = sediakan dahulu.",
+       "eg": "Solicited: \"Kami menawarkan RM45,000.\" Unsolicited: \"Pesakit anda menunggu 50 minit…\""
+      },
+      {
+       "ms": "Receptive = terbuka; skeptical = ragu.",
+       "eg": "Ragu: \"Siapa kamu dan kenapa saya perlukan ini?\""
+      },
+      {
+       "ms": "Solicited fokus pada penyelesaian; unsolicited fokus pada kepercayaan dan masalah.",
+       "eg": "Unsolicited: mulakan dengan data masalah dan hasil klien lain."
       }
      ]
     },

@@ -43,7 +43,11 @@
     {
      "k": "p",
      "en": "The basis period is the period whose income is taxed in a given Year of Assessment (YA). Getting it right affects three areas of tax management.",
-     "ms": "Tempoh asas ialah tempoh yang pendapatannya dicukai dalam sesuatu Tahun Taksiran (YA). Ketepatannya memberi kesan kepada tiga bidang pengurusan cukai."
+     "ms": "Tempoh asas ialah tempoh yang pendapatannya dicukai dalam sesuatu Tahun Taksiran (YA). Ketepatannya memberi kesan kepada tiga bidang pengurusan cukai.",
+     "x": {
+      "ms": "YA ialah tahun cukai. Basis period ialah tempoh perniagaan yang untungnya dikenakan cukai bagi tahun itu. Kedua-duanya tidak semestinya sama.",
+      "eg": "Syarikat tutup akaun 30 Jun. Untung 1.7.2025 hingga 30.6.2026 dicukai dalam YA2026."
+     }
     },
     {
      "k": "table",
@@ -88,6 +92,20 @@
         "Menentukan pendapatan diselaraskan, tuntutan elaun modal yang betul, pendapatan bercukai dan cukai bagi YA"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Selagi basis period belum pasti, anda tidak tahu bila borang perlu dihantar.",
+       "eg": "Tutup akaun 30.6.2026: semua tarikh akhir YA2026 dikira daripada tarikh itu."
+      },
+      {
+       "ms": "Anggaran cukai (CP204) dibuat untuk satu basis period.",
+       "eg": "Basis period Januari hingga Disember 2026: anggarkan untung bagi 12 bulan itu."
+      },
+      {
+       "ms": "Jika tempohnya salah, untung dan capital allowance masuk ke tahun yang salah.",
+       "eg": "Lori dibeli 5.1.2026 dituntut dalam YA2026, bukan YA2025, bagi syarikat yang tutup akaun 31 Disember."
+      }
      ]
     },
     {
@@ -109,7 +127,11 @@
     {
      "k": "p",
      "en": "Commencement is the date the core or integral activity of the business begins [s21A(8)].",
-     "ms": "Permulaan ialah tarikh aktiviti teras atau penting perniagaan bermula [s21A(8)]."
+     "ms": "Permulaan ialah tarikh aktiviti teras atau penting perniagaan bermula [s21A(8)].",
+     "x": {
+      "ms": "Perniagaan bermula apabila kerja TERASNYA bermula, bukan pada tarikh syarikat didaftarkan dengan SSM.",
+      "eg": "Kedai roti didaftarkan 2 Januari, dibuka 15 Mac. Tarikh mula ialah 15 Mac."
+     }
     },
     {
      "k": "table",
@@ -164,6 +186,24 @@
         "Saham dibeli, wang didepositkan untuk faedah, pinjaman diberi untuk faedah, atau hartanah pelaburan diperoleh"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Kilang dianggap bermula apabila sudah bersedia mengeluar: mesin ada DAN bahan mentah sudah sampai.",
+       "eg": "Mesin siap dipasang 1 Mei, bahan mentah tiba 20 Mei. Mula 20 Mei."
+      },
+      {
+       "ms": "Kedai bermula pada hari pintu dibuka kepada orang ramai dengan barang untuk dijual.",
+       "eg": "Ubah suai pada April, buka kepada pelanggan 1 Jun. Mula 1 Jun."
+      },
+      {
+       "ms": "Hotel bermula apabila tetamu boleh menginap dan makan.",
+       "eg": "Lobi siap pada Mac, tetapi bilik dan dapur siap 1 Julai. Mula 1 Julai."
+      },
+      {
+       "ms": "Syarikat pelaburan bermula apabila ia membuat pelaburan pertama.",
+       "eg": "Membeli saham pertama pada 10 Februari. Mula 10 Februari."
+      }
      ]
     },
     {
@@ -184,6 +224,24 @@
       "Entiti beroperasi yang menukar tempoh perakaunan",
       "Syarikat sedia ada yang memulakan operasi baharu",
       "Syarikat yang menyertai perkongsian"
+     ],
+     "x": [
+      {
+       "ms": "Syarikat baru: tempoh pertama sering lebih pendek atau lebih panjang daripada 12 bulan.",
+       "eg": "Mula 1.5.2025, akaun pertama tutup 31.12.2025 (8 bulan)."
+      },
+      {
+       "ms": "Syarikat lama menukar tarikh tutup akaun, jadi ada satu tempoh yang ganjil.",
+       "eg": "Tukar 31 Disember kepada 31 Mac supaya sama dengan syarikat induk."
+      },
+      {
+       "ms": "Syarikat lama membuka perniagaan jenis baru. Perniagaan baru mengikut tempoh yang sedia ada.",
+       "eg": "Kilang roti membuka hotel."
+      },
+      {
+       "ms": "Syarikat menjadi rakan kongsi. Bahagiannya dalam perkongsian dianggap operasi baru.",
+       "eg": "ABC Sdn Bhd bergabung dengan XYZ dalam perkongsian perundingan."
+      }
      ]
     }
    ]
@@ -200,7 +258,11 @@
     {
      "k": "p",
      "en": "Look at the calendar year in which the first accounts end (a company’s YA follows the calendar year). My reading of slide 7:",
-     "ms": "Lihat tahun kalendar akaun pertama berakhir (YA syarikat mengikut tahun kalendar). Bacaan saya bagi slaid 7:"
+     "ms": "Lihat tahun kalendar akaun pertama berakhir (YA syarikat mengikut tahun kalendar). Bacaan saya bagi slaid 7:",
+     "x": {
+      "ms": "Cara cepat: tanya satu soalan sahaja, \"Akaun pertama tutup dalam tahun kalendar yang mana?\" Itulah YA pertama yang ada basis period.",
+      "eg": "Akaun pertama tutup 31.3.2026, jadi YA2026."
+     }
     },
     {
      "k": "table",
@@ -244,6 +306,20 @@
         "Tahun ketiga (lebih 12 bulan)",
         "Tiada tempoh asas bagi YA pertama dan kedua; YA ketiga mengambil seluruh tempoh"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Mula dan tutup dalam tahun yang sama: YA itu mengambil keseluruhan tempoh.",
+       "eg": "1.4.2026 hingga 31.12.2026: YA2026, 9 bulan."
+      },
+      {
+       "ms": "Tutup pada tahun kedua: tahun pertama kosong, dan tahun kedua mengambil semuanya.",
+       "eg": "1.9.2025 hingga 31.8.2026: YA2025 tiada, YA2026 = 12 bulan."
+      },
+      {
+       "ms": "Tutup pada tahun ketiga: dua tahun pertama kosong.",
+       "eg": "1.12.2024 hingga 31.3.2026: YA2024 dan YA2025 tiada, YA2026 = 16 bulan."
       }
      ]
     },
@@ -304,6 +380,24 @@
         "Sani Gemilang PLT: 1.11.2024–30.4.2026 (18 bulan)",
         "YA2026 = 1.11.24–30.4.26 (18 bulan); YA2027 = 1.5.26–30.4.27"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Mula dan tutup dalam 2025, jadi YA2025 mengambil 8 bulan. Selepas itu kembali kepada 12 bulan biasa.",
+       "eg": "YA2026 bermula sehari selepas akaun pertama tutup, iaitu 1.10.2025."
+      },
+      {
+       "ms": "Tutup dalam 2025 (tahun kedua), jadi YA2024 tidak ada basis period.",
+       "eg": "Untung Mei hingga Disember 2024 tidak hilang; ia masuk ke YA2025."
+      },
+      {
+       "ms": "15 bulan, tetapi masih tutup pada tahun kedua. Panjang tempoh tidak mengubah jawapan.",
+       "eg": "Jangan pecahkan 15 bulan itu; YA2025 mengambil semuanya."
+      },
+      {
+       "ms": "Mula 2024, tutup 2026 (tahun ketiga). YA2024 dan YA2025 tiada basis period.",
+       "eg": "Cukai bagi 18 bulan untung dikira sekali gus dalam YA2026."
       }
      ]
     },
@@ -391,6 +485,28 @@
         "Hantar selewat-lewatnya 30 hari sebelum permulaan tempoh asas [s107C(2)]"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Syarikat baru dengan tempoh melebihi 6 bulan ada 3 bulan untuk menghantar anggaran.",
+       "eg": "Mula 1.3.2026: hantar e-CP204 sebelum akhir Mei 2026."
+      },
+      {
+       "ms": "Tempoh terlalu pendek, jadi tidak perlu anggaran untuk YA itu.",
+       "eg": "Mula 1.9.2026, tutup 31.12.2026 (4 bulan): tiada CP204 bagi YA2026."
+      },
+      {
+       "ms": "Syarikat kecil yang baru diberi rehat dua YA daripada CP204. Cukai tetap perlu dibayar, cuma tidak perlu anggaran dan ansuran.",
+       "eg": "Modal RM500,000, mula 1.2.2025 dan tutup 31.12.2025: tiada CP204 bagi YA2025 dan YA2026."
+      },
+      {
+       "ms": "Syarikat bermodal besar tidak mendapat pengecualian walaupun baru.",
+       "eg": "Modal RM3 juta: hantar CP204 dalam 3 bulan pertama."
+      },
+      {
+       "ms": "Syarikat lama mesti menganggar SEBELUM tahunnya bermula.",
+       "eg": "Basis period bermula 1.1.2027: hantar selewat-lewatnya 1.12.2026 (30 hari sebelum)."
+      }
      ]
     },
     {
@@ -412,6 +528,16 @@
      "ms": [
       "Tahun 1: entiti baru menganggar daripada unjuran keuntungan; anggaran itu menjadi asas YA berikutnya",
       "Tahun ke-2 dan seterusnya: sekurang-kurangnya 85% daripada anggaran disemak (atau anggaran asal jika tidak pernah disemak) bagi YA sebelumnya [s107C(3)]"
+     ],
+     "x": [
+      {
+       "ms": "Tahun pertama tiada rekod lama, jadi guna unjuran untung.",
+       "eg": "Jangka untung RM200,000. Kadar 15% bagi RM150,000 (22,500) + 17% bagi RM50,000 (8,500) = anggaran RM31,000."
+      },
+      {
+       "ms": "Tahun kedua dan seterusnya: tidak boleh menganggar terlalu rendah. Asasnya anggaran TERAKHIR tahun lepas.",
+       "eg": "Anggaran lepas RM100,000, dipinda ke RM120,000. Minimum sekarang 85% × 120,000 = RM102,000."
+      }
      ]
     },
     {
@@ -433,6 +559,16 @@
      "ms": [
       "Ansuran bulanan sama, setiap satu perlu dibayar pada hari ke-15 bulan kalendar [s107C(12)]",
       "Entiti yang sudah beroperasi bermula dari bulan ke-2 tempoh asas; yang baru ditubuhkan bermula dari bulan ke-6"
+     ],
+     "x": [
+      {
+       "ms": "Anggaran dibahagi sama rata dan dibayar setiap bulan sebelum atau pada 15 hari bulan.",
+       "eg": "Anggaran RM120,000 ÷ 12 = RM10,000 sebulan."
+      },
+      {
+       "ms": "Syarikat lama mula membayar pada bulan ke-2 tempohnya; syarikat baru pada bulan ke-6.",
+       "eg": "Lama, tempoh mula Januari: ansuran pertama 15 Februari. Baru, mula Januari: 15 Jun."
+      }
      ]
     },
     {
@@ -488,6 +624,20 @@
         "Ansuran ke-11"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pindaan pertama dibuat dalam bulan ke-6 tempoh, selepas nampak prestasi separuh tahun.",
+       "eg": "Tempoh mula Januari: pinda pada Jun jika jualan jauh lebih baik."
+      },
+      {
+       "ms": "Peluang kedua, dalam bulan ke-9.",
+       "eg": "Tempoh mula Januari: pinda pada September selepas kontrak besar dibatalkan."
+      },
+      {
+       "ms": "Peluang terakhir sebelum tempoh tamat.",
+       "eg": "Tempoh mula Januari: pinda pada November supaya terelak penalti 30%."
+      }
      ]
     },
     {
@@ -498,7 +648,11 @@
     {
      "k": "p",
      "en": "If actual tax payable (AT) exceeds the estimate (ET) by more than 30% of AT, a 10% increase applies to the excess.",
-     "ms": "Jika cukai sebenar (AT) melebihi anggaran (ET) lebih 30% daripada AT, kenaan 10% dikenakan ke atas lebihan itu."
+     "ms": "Jika cukai sebenar (AT) melebihi anggaran (ET) lebih 30% daripada AT, kenaan 10% dikenakan ke atas lebihan itu.",
+     "x": {
+      "ms": "Anda dibenarkan tersilap anggar sehingga 30% daripada cukai sebenar. Penalti hanya atas bahagian yang melebihi had itu.",
+      "eg": "Cukai sebenar RM100,000: anggaran RM70,000 ke atas masih selamat."
+     }
     },
     {
      "k": "flow",
@@ -511,6 +665,20 @@
       "Beza = AT − ET",
       "Had selamat = 30% × AT",
       "Penalti = (beza − had selamat) × 10%"
+     ],
+     "x": [
+      {
+       "ms": "Langkah 1: berapa kurangnya anggaran?",
+       "eg": "AT 100,000 − ET 60,000 = 40,000."
+      },
+      {
+       "ms": "Langkah 2: had selamat dikira atas AT, bukan ET. Ini kesilapan biasa.",
+       "eg": "30% × 100,000 = 30,000."
+      },
+      {
+       "ms": "Langkah 3: penalti 10% atas lebihan sahaja.",
+       "eg": "(40,000 − 30,000) × 10% = RM1,000."
+      }
      ]
     },
     {
@@ -524,6 +692,20 @@
       "Ansuran tidak dibayar: kenaan 10% atas setiap ansuran yang tidak dibayar pada tarikh akhir [s107C(9)], tanpa notis lanjut (PR 4/2025 para 7.1)",
       "Jika KPHDN mengeluarkan CP205 (cth. CP204 tidak difailkan), amaun yang diarahkan dianggap anggaran disemak bagi ujian 30% [s107C(8), (10)]",
       "ET dalam formula ialah anggaran disemak (atau dianggap disemak) terkini, atau anggaran asal jika tiada"
+     ],
+     "x": [
+      {
+       "ms": "Penalti lain: bayar ansuran lewat. Ia terus dikenakan tanpa notis.",
+       "eg": "Ansuran RM10,000 lewat: tambahan RM1,000."
+      },
+      {
+       "ms": "Jika syarikat tidak menghantar CP204, LHDN menetapkan jumlahnya sendiri, dan itulah ET.",
+       "eg": "CP205 mengarahkan RM50,000: ET = RM50,000 bagi ujian 30%."
+      },
+      {
+       "ms": "Guna angka paling akhir.",
+       "eg": "Asal 50,000, dipinda 70,000, kemudian 65,000: ET = 65,000."
+      }
      ]
     },
     {
@@ -545,7 +727,11 @@
     {
      "k": "p",
      "en": "The first year a company fails to close its accounts on the normal date is the ‘failure year’. The Director General (DG) sets the basis periods for the failure year and the year after, under two rules: (a) no YA is missing; (b) no two accounts close in the same YA.",
-     "ms": "Tahun pertama syarikat gagal menutup akaun pada tarikh biasa ialah ‘tahun kegagalan’. Ketua Pengarah (DG) menetapkan tempoh asas bagi tahun kegagalan dan tahun selepasnya, di bawah dua peraturan: (a) tiada YA tertinggal; (b) tiada dua akaun ditutup dalam YA yang sama."
+     "ms": "Tahun pertama syarikat gagal menutup akaun pada tarikh biasa ialah ‘tahun kegagalan’. Ketua Pengarah (DG) menetapkan tempoh asas bagi tahun kegagalan dan tahun selepasnya, di bawah dua peraturan: (a) tiada YA tertinggal; (b) tiada dua akaun ditutup dalam YA yang sama.",
+     "x": {
+      "ms": "Failure year = tahun apabila akaun tidak ditutup pada tarikh biasa. Dua syarat: jangan ada YA yang kosong, dan jangan ada dua akaun dalam satu YA.",
+      "eg": "Biasanya tutup 31 Disember 2025, tetapi kali ini ditutup 31 Mac 2026. Maka 2025 ialah failure year."
+     }
     },
     {
      "k": "table",
@@ -610,6 +796,24 @@
         "Koperasi Rania Emas (biasa 31 Dis → 31 Jan, 13 bulan): YA2024 = 1.1.24–31.7.24 (7 bulan); YA2025 = 1.8.24–31.1.25 (6 bulan); YA2026 = 1.2.25–31.1.26"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Dua akaun ditutup dalam tahun yang sama melanggar peraturan (b), jadi digabungkan.",
+       "eg": "Hidup Keras tutup 28.2.2025 dan 31.12.2025. Kedua-duanya 2025, jadi gabung: 12 + 10 = 22 bulan."
+      },
+      {
+       "ms": "Akaun pendek yang tutup pada tahun berikutnya terus diterima, kerana setiap YA ada satu akaun.",
+       "eg": "Ahmad Albab: 31.12.2024 (YA2024) dan 30.4.2025 (YA2025). Tiada yang bertindih."
+      },
+      {
+       "ms": "Akaun panjang yang tutup pada tahun berikutnya juga diterima terus.",
+       "eg": "Aizah Wahab: 31.7.2024 (YA2024) dan 31.10.2025 (YA2025). YA2025 = 15 bulan."
+      },
+      {
+       "ms": "Akaun panjang melangkau satu tahun, jadi ada YA yang kosong. Pecahkan kepada dua untuk mengisinya.",
+       "eg": "Koperasi Rania Emas: tutup 31.12.2023 kemudian 31.1.2025. Tiada akaun tutup dalam 2024, jadi 13 bulan dipecah 7 + 6."
+      }
      ]
     },
     {
@@ -647,6 +851,16 @@
      "ms": [
       "Syarikat mesti memaklumkan LHDN tentang perubahan menggunakan Borang CP204B",
       "Di bawah s107C(8) KPHDN boleh mengeluarkan Notis Bayaran Ansuran (CP205) jika Borang CP204 tidak dikemukakan tepat pada masanya, atau pertukaran tempoh perakaunan dimaklumkan melalui CP204B"
+     ],
+     "x": [
+      {
+       "ms": "CP204B ialah borang memberitahu LHDN tentang pertukaran tempoh akaun.",
+       "eg": "Tukar 31 Disember kepada 31 Mac: hantar CP204B."
+      },
+      {
+       "ms": "LHDN boleh menetapkan ansuran sendiri melalui CP205.",
+       "eg": "Tempoh berubah daripada 12 kepada 15 bulan: LHDN menyusun semula jadual ansuran."
+      }
      ]
     },
     {
@@ -682,6 +896,16 @@
         "30 hari sebelum akhir tempoh perakaunan asal"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Dipendekkan: kira 30 hari ke belakang daripada tarikh tutup BARU, kerana tarikh itu sampai dahulu.",
+       "eg": "Asal 31.12.2026, baru 30.9.2026: maklum sebelum kira-kira 31.8.2026."
+      },
+      {
+       "ms": "Dipanjangkan: kira 30 hari ke belakang daripada tarikh tutup ASAL.",
+       "eg": "Asal 31.12.2026, baru 31.3.2027: maklum sebelum kira-kira 1.12.2026. Ingat: guna tarikh yang lebih AWAL."
+      }
      ]
     },
     {
@@ -702,6 +926,24 @@
       "Kenaan 10% ke atas amaun cukai sebenar melebihi anggaran lebih 30% [s107C(10)]",
       "Penalti di bawah s112(3) atas taksiran anggaran di bawah s90(3) [s112(3A)]",
       "Pendakwaan di bawah s120(1)(i): denda RM200 hingga RM20,000, atau penjara sehingga 6 bulan, atau kedua-duanya"
+     ],
+     "x": [
+      {
+       "ms": "Ansuran yang tidak dibayar ditambah 10%.",
+       "eg": "Tertunggak RM20,000: tambah RM2,000."
+      },
+      {
+       "ms": "Ujian 30% yang sama seperti dalam bahagian anggaran cukai.",
+       "eg": "Lebihan selepas had 30% ialah RM15,000: tambah RM1,500."
+      },
+      {
+       "ms": "Jika LHDN terpaksa menganggar cukai anda, penalti tambahan boleh dikenakan.",
+       "eg": "Tiada borang dihantar, jadi LHDN mengeluarkan taksiran anggaran."
+      },
+      {
+       "ms": "Kes serius boleh dibawa ke mahkamah.",
+       "eg": "Syarikat berulang kali mengabaikan notis: denda RM200 hingga RM20,000, penjara, atau kedua-duanya."
+      }
      ]
     },
     {
@@ -720,6 +962,20 @@
       "Tempoh asas mengikut s21A(3) dan prinsip PR 8/2014; dari YA2014 KPHDN menetapkan tempoh asas bagi tahun kegagalan dan YA berikutnya",
       "Secara amnya tempoh perakaunan syarikat sendiri pada tahun kegagalan diterima jika: tiada YA tertinggal; dua akaun tidak ditutup dalam YA sama sebagai tempoh asas; dan akaun pertama ditutup pada tahun kegagalan ialah tempoh asas YA itu atau digabung dengan akaun seterusnya",
       "Pelikuidasi menyediakan akaun bagi 6 bulan dari tarikh pelantikan dan kemudian setiap 6 bulan"
+     ],
+     "x": [
+      {
+       "ms": "Liquidation = syarikat ditutup dan asetnya dijual. Tarikh akaunnya berubah, jadi peraturan failure year terpakai.",
+       "eg": "Pelikuidasi dilantik 1.5.2026 bagi syarikat yang biasanya tutup 31 Disember."
+      },
+      {
+       "ms": "Prinsipnya sama: tiada YA kosong dan tiada dua akaun dalam satu YA.",
+       "eg": "Jika dua akaun tutup dalam 2026, ia digabungkan."
+      },
+      {
+       "ms": "Pelikuidasi membuat akaun setiap 6 bulan dari tarikh pelantikan.",
+       "eg": "Dilantik 1.5.2026: akaun ke 31.10.2026, kemudian 30.4.2027."
+      }
      ]
     },
     {
@@ -736,6 +992,16 @@
      "ms": [
       "Syarikat sedia ada yang memulakan operasi baharu: tempoh asas operasi baharu sama dengan operasi sedia ada (PR 8/2014 Cth 10: akhir tahun 30 Sept, operasi baharu dari 1.6.2014 → tempoh asas YA2014 1.6.2014–30.9.2014)",
       "Syarikat yang menyertai perkongsian: perkongsian ialah operasi baharu, jadi tempoh asas syarikat bagi perkongsian sama dengan operasi sedia ada, tanpa mengira akhir tahun perkongsian (Cth 11: akhir tahun syarikat 30 Jun, perkongsian dari 18.2.2014 → YA2014 = 18.2.2014–30.6.2014)"
+     ],
+     "x": [
+      {
+       "ms": "Operasi baru tidak membuat tahun akaun sendiri. Ia mengikut syarikat sedia ada, jadi tempoh pertamanya pendek.",
+       "eg": "Tutup 31 Disember, hotel dibuka 1.10.2026: tempoh hotel YA2026 = 1.10 hingga 31.12.2026."
+      },
+      {
+       "ms": "Ikut tahun akaun SYARIKAT, bukan tahun akaun perkongsian.",
+       "eg": "Syarikat tutup 30 Jun, perkongsian tutup 31 Disember: guna 30 Jun."
+      }
      ]
     }
    ]

@@ -66,6 +66,36 @@
       "Promosi secara tidak langsung",
       "Telus dan jujur",
       "Fikir sebelum siar!"
+     ],
+     "x": [
+      {
+       "ms": "Media sosial ialah perbualan dua hala, bukan pembesar suara.",
+       "eg": "Balas komen dan bertanya balik, bukan hanya memuat naik poster."
+      },
+      {
+       "ms": "Santai tidak bermaksud cuai. Ejaan dan fakta tetap penting.",
+       "eg": "\"Kami buka esok jam 9, jumpa nanti!\" mesra dan betul."
+      },
+      {
+       "ms": "Tajuk mesti memberitahu faedah dengan tepat.",
+       "eg": "\"Cara menuntut waranti dalam 5 minit\" berbanding \"Berita terkini!\""
+      },
+      {
+       "ms": "Akaun yang ditinggalkan memberi gambaran tidak peduli. Teruskan melibatkan diri.",
+       "eg": "Menjawab soalan pelanggan setiap hari, bukan sebulan sekali."
+      },
+      {
+       "ms": "Beri nilai dahulu; jualan datang kemudian.",
+       "eg": "Kedai cat berkongsi petua mengecat dinding lembap."
+      },
+      {
+       "ms": "Dedahkan siapa anda dan jika anda dibayar.",
+       "eg": "\"Saya bekerja dengan ABC\" sebelum memuji produk ABC."
+      },
+      {
+       "ms": "Apa yang dimuat naik boleh kekal selama-lamanya.",
+       "eg": "Tunggu 10 minit sebelum memuat naik komen semasa marah."
+      }
      ]
     },
     {
@@ -127,6 +157,20 @@
         "Rangkaian dalaman dibina syarikat; rangkaian bersama dalaman"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Terbuka untuk semua orang dan semua topik.",
+       "eg": "Facebook untuk mencapai pelanggan umum."
+      },
+      {
+       "ms": "Terbuka, tetapi untuk kumpulan atau tujuan tertentu.",
+       "eg": "LinkedIn untuk profesional."
+      },
+      {
+       "ms": "Hanya untuk ahli yang dibenarkan, biasanya pekerja.",
+       "eg": "Yammer atau Workplace dalam syarikat."
+      }
      ]
     },
     {
@@ -164,6 +208,48 @@
       "Menyokong pelanggan",
       "Memperluas organisasi",
       "Crowdspeaking"
+     ],
+     "x": [
+      {
+       "ms": "Membantu pekerja di tempat berbeza rasa sebagai satu syarikat.",
+       "eg": "Pekerja Johor dan Kedah saling mengenali dalam ruang yang sama."
+      },
+      {
+       "ms": "Memudahkan mencari orang yang ada kemahiran.",
+       "eg": "\"Siapa pandai Power BI?\" dijawab dalam sejam."
+      },
+      {
+       "ms": "Mengumpulkan orang dengan minat yang sama.",
+       "eg": "Kumpulan pemilik motosikal jenama tertentu."
+      },
+      {
+       "ms": "Memberi jenama personaliti manusia yang boleh berbual.",
+       "eg": "Jenama biskut yang membalas komen dengan jenaka ringan."
+      },
+      {
+       "ms": "Belajar daripada perbualan pelanggan tanpa kaji selidik formal.",
+       "eg": "Menyedari ramai bertanya tentang saiz XL."
+      },
+      {
+       "ms": "Mencari pekerja dan rakan niaga melalui rangkaian.",
+       "eg": "Iklan jawatan yang dikongsi oleh pekerja sendiri."
+      },
+      {
+       "ms": "Mengenali bakal pelanggan sebelum menjual.",
+       "eg": "Berhubung di LinkedIn selepas berjumpa di pameran."
+      },
+      {
+       "ms": "Pelanggan bertanya dan dibantu di tempat yang mereka sedia ada.",
+       "eg": "Aduan di Facebook dijawab dalam 30 minit."
+      },
+      {
+       "ms": "Menjangkau pakar, pembekal dan komuniti di luar syarikat.",
+       "eg": "Bekerjasama dengan universiti melalui satu kumpulan dalam talian."
+      },
+      {
+       "ms": "Ramai orang menyebarkan mesej yang sama serentak.",
+       "eg": "Seribu penyokong memuat naik mesej kempen derma pada jam 12 tengah hari."
+      }
      ]
     },
     {
@@ -190,6 +276,36 @@
       "Mudahkan pembinaan komuniti",
       "Hadkan promosi pada masa dan tempat sesuai",
       "Kekalkan personaliti konsisten"
+     ],
+     "x": [
+      {
+       "ms": "Pilih gaya kandungan yang sesuai: soal jawab, tutorial, status dan lain-lain.",
+       "eg": "Produk rumit: tutorial video, bukan status satu baris."
+      },
+      {
+       "ms": "Beri sesuatu yang berguna supaya orang mahu mengikuti anda.",
+       "eg": "Senarai semak percuma untuk pembeli rumah pertama."
+      },
+      {
+       "ms": "Cari di mana orang sudah berbual dan sertai dengan sopan.",
+       "eg": "Menjawab soalan dalam kumpulan \"Peniaga Kecil\"."
+      },
+      {
+       "ms": "Hub = tempat utama milik anda (laman web atau blog). Semua akaun menghala ke situ.",
+       "eg": "Hantaran Instagram menghala ke laman web untuk tempahan."
+      },
+      {
+       "ms": "Bantu ahli saling berhubung, bukan hanya dengan anda.",
+       "eg": "Meminta pengguna berkongsi gambar hasil projek mereka."
+      },
+      {
+       "ms": "Jangan menjual di setiap hantaran.",
+       "eg": "Empat hantaran berguna, kemudian satu promosi."
+      },
+      {
+       "ms": "Suara jenama mesti sama di semua saluran.",
+       "eg": "Jangan sangat formal di Facebook tetapi kasar di Twitter."
+      }
      ]
     }
    ]
@@ -246,6 +362,20 @@
         "Bina jenama peribadi; tunjuk komitmen perkhidmatan pelanggan; lawan maklumat salah"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Pengguna sendiri mencipta kandungan seperti video dan ulasan. Kandungan mereka mempengaruhi pembeli lain.",
+       "eg": "Ulasan pelanggan di TripAdvisor menentukan pilihan hotel."
+      },
+      {
+       "ms": "Curation = memilih dan menyusun kandungan orang lain yang terbaik. Beri kredit dan pastikan anda benar-benar faham topiknya.",
+       "eg": "Setiap Jumaat, akauntan berkongsi 5 artikel cukai dengan ulasan ringkas."
+      },
+      {
+       "ms": "Menjawab soalan orang ramai menunjukkan kepakaran dan membetulkan maklumat salah.",
+       "eg": "Juruteknik menjawab soalan di Quora tentang penghawa dingin."
+      }
      ]
     }
    ]
@@ -277,6 +407,24 @@
       "Sampaikan maklumat baru dengan pantas",
       "Pilih topik yang sangat diminati",
       "Galakkan audiens menyertai perbualan"
+     ],
+     "x": [
+      {
+       "ms": "Tulis seperti manusia, bukan kenyataan rasmi.",
+       "eg": "\"Kami tersilap minggu lepas. Ini yang kami belajar.\""
+      },
+      {
+       "ms": "Blog boleh diterbitkan serta-merta.",
+       "eg": "Mengumumkan perubahan jadual dalam masa sejam."
+      },
+      {
+       "ms": "Pilih topik yang sedang dicari pembaca.",
+       "eg": "\"Cara mengisi borang cukai\" pada bulan Mac dan April."
+      },
+      {
+       "ms": "Akhiri dengan soalan dan balas komen.",
+       "eg": "\"Apa cabaran terbesar anda? Kongsikan di bawah.\""
+      }
      ]
     },
     {
@@ -320,6 +468,60 @@
       "Penglibatan pekerja",
       "Pendidikan pelanggan",
       "Pemasaran dari mulut ke mulut; mempengaruhi liputan media; membina komuniti"
+     ],
+     "x": [
+      {
+       "ms": "Blog menjadi pusat yang dirujuk oleh semua akaun sosial.",
+       "eg": "Twitter dan Facebook membawa orang ke artikel penuh di blog."
+      },
+      {
+       "ms": "Semua ahli melihat perkembangan di satu tempat.",
+       "eg": "Blog projek dengan kemas kini setiap Isnin."
+      },
+      {
+       "ms": "Berita dalaman tanpa menghantar e-mel kepada semua.",
+       "eg": "Pengumuman pekerja terbaik bulan ini."
+      },
+      {
+       "ms": "Menjawab masalah biasa supaya pelanggan boleh membantu diri sendiri.",
+       "eg": "\"Cara menetapkan semula penghala anda.\""
+      },
+      {
+       "ms": "Berhubung terus dengan orang awam dan wartawan.",
+       "eg": "Penjelasan rasmi tentang produk baru."
+      },
+      {
+       "ms": "Menunjukkan budaya kerja kepada calon.",
+       "eg": "Cerita pelatih tentang pengalamannya."
+      },
+      {
+       "ms": "Tempat membincangkan dasar atau isu industri.",
+       "eg": "Pandangan syarikat tentang larangan plastik."
+      },
+      {
+       "ms": "Menyampaikan fakta terkini semasa krisis.",
+       "eg": "Kemas kini setiap 2 jam semasa sistem terganggu."
+      },
+      {
+       "ms": "Komen pembaca memberi idea dan maklum balas.",
+       "eg": "\"Warna mana yang anda pilih?\" mendapat 400 jawapan."
+      },
+      {
+       "ms": "Mengumpul idea daripada ramai orang.",
+       "eg": "Meminta nama untuk perisa ais krim baru."
+      },
+      {
+       "ms": "Pekerja rasa didengar apabila boleh menyumbang.",
+       "eg": "Pengarah menulis dan menjawab komen pekerja."
+      },
+      {
+       "ms": "Mengajar pelanggan menggunakan produk dengan baik.",
+       "eg": "\"Lima cara menjimatkan bateri.\""
+      },
+      {
+       "ms": "Pembaca berkongsi artikel, media memetiknya, komuniti terbentuk.",
+       "eg": "Artikel tentang harga rumah dipetik oleh akhbar."
+      }
      ]
     },
     {
@@ -349,6 +551,12 @@
         "Nilai, semak bukti, siar"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Plan: tentukan pembaca, tujuan dan skop. Write: gaya peribadi dengan pautan. Complete: semak sebelum terbit kerana orang ramai akan membacanya.",
+       "eg": "Blog \"Cukai untuk peniaga kecil\" lebih fokus daripada blog \"Kewangan\"."
+      }
      ]
     }
    ]
@@ -376,6 +584,16 @@
      "ms": [
       "Had panjang ketat; ringkasan pendek dengan pautan",
       "Aspek sosial; promosi dan teaser"
+     ],
+     "x": [
+      {
+       "ms": "Had aksara memaksa satu idea sahaja, dengan pautan untuk butiran.",
+       "eg": "\"Waktu buka baru mulai 1 Jun. Butiran: [pautan]\""
+      },
+      {
+       "ms": "Sesuai untuk promosi ringkas dan perbualan.",
+       "eg": "\"Teka perisa baru kami. Petunjuk: tropika.\""
+      }
      ]
     },
     {
@@ -398,6 +616,28 @@
       "Penggabungan dengan media sosial lain",
       "Galakkan komunikasi spontan",
       "Bahagian penting strategi komunikasi keseluruhan"
+     ],
+     "x": [
+      {
+       "ms": "Pelanggan mendapat jawapan awam yang cepat.",
+       "eg": "\"Maaf atas gangguan. Dijangka pulih jam 4.\""
+      },
+      {
+       "ms": "Meminta idea atau bantuan daripada orang ramai (crowdsourcing).",
+       "eg": "\"Cadangkan nama maskot kami!\""
+      },
+      {
+       "ms": "Menghubungkan pembaca ke saluran lain.",
+       "eg": "Tweet dengan pautan ke video YouTube."
+      },
+      {
+       "ms": "Kemas kini spontan semasa sesuatu berlaku.",
+       "eg": "Laporan langsung dari majlis pelancaran."
+      },
+      {
+       "ms": "Ia mesti selari dengan pelan komunikasi keseluruhan, bukan berdiri sendiri.",
+       "eg": "Tema bulan \"Keselamatan\" di blog, poster dan Twitter serentak."
+      }
      ]
     },
     {
@@ -420,6 +660,28 @@
       "Guna templat dan pilihan format",
       "Guna alat suntingan dan komen sesuai",
       "Manfaatkan “sandbox”"
+     ],
+     "x": [
+      {
+       "ms": "Dalam wiki, tiada pemilik tunggal. Lepaskan ego penulis.",
+       "eg": "Artikel anda diubah oleh lima orang lain, dan itu normal."
+      },
+      {
+       "ms": "Setiap orang memperbaiki kerja orang lain.",
+       "eg": "Membetulkan langkah lama dalam manual rakan."
+      },
+      {
+       "ms": "Templat menjaga keseragaman.",
+       "eg": "Setiap halaman prosedur: Tujuan, Langkah, Orang dihubungi."
+      },
+      {
+       "ms": "Guna komen untuk berbincang dan suntingan untuk mengubah.",
+       "eg": "Tulis di ruang perbincangan sebelum memadam satu bahagian."
+      },
+      {
+       "ms": "Sandbox = ruang latihan yang tidak menjejaskan halaman sebenar.",
+       "eg": "Cuba membuat jadual di sandbox dahulu."
+      }
      ]
     },
     {
@@ -438,6 +700,20 @@
       "Rancang dengan teliti untuk wiki baru",
       "Pastikan kandungan baru sesuai dengan wiki sedia ada",
       "Nilai kandungan jika menyemak atau mengemas kini"
+     ],
+     "x": [
+      {
+       "ms": "Tentukan tujuan, pengguna dan struktur sejak awal.",
+       "eg": "Wiki SOP untuk 3 jabatan dengan 5 kategori."
+      },
+      {
+       "ms": "Kandungan baru mesti sesuai dengan susunan dan gaya sedia ada.",
+       "eg": "Semak sama ada halaman serupa sudah wujud."
+      },
+      {
+       "ms": "Sebelum mengubah, fahami mengapa ia ditulis begitu.",
+       "eg": "Semak sejarah suntingan sebelum memadam langkah."
+      }
      ]
     }
    ]

@@ -87,7 +87,7 @@ function branch(title, blocks, extra) {
   // keep the final answer visible even when the list is long
   let shown = list.length === MAX + 1 ? list : list.slice(0, MAX); const last = list[list.length - 1];
   if (list.length > shown.length && last.en.startsWith('🏁')) shown = list.slice(0, MAX - 1).concat(last);
-  return Object.assign({ title, leaves: shown, more: list.length - shown.length, blocks, open: hidden || list.length > shown.length || shown.some(l => l.cut) || !!title.cut }, extra);
+  return Object.assign({ title, leaves: shown, more: list.length - shown.length, blocks, open: hidden || list.length > shown.length || shown.some(l => l.cut) || !!title.cut || blocks.some(b => b.x) }, extra);
 }
 
 /* ---- slide numbers. "Slides 1, 3–9" (section ref), "(slide 24)" (heading) or a block's "s": "24" / ["2","3"] per list item */
@@ -121,9 +121,9 @@ function build(s) {
       const mk = (t, ex) => { const r = branch(name || t, [b], ex); r.generic = !name && Object.values(N).includes(t); r.blocks = bl; r.slides = uniq(bl.flatMap(ofBlock)); branches.push(r); };
       if (b.k === 'ul' && !name && !headed && uls <= 10) {
         b.en.forEach((_, j) => {
-          const o = at(b, j), ke = keyed(o.en), km = keyed(o.ms), one = [{ k: 'ul', en: [o.en], ms: [o.ms] }], sl = nums((Array.isArray(b.s) ? b.s[j] : b.s) || '');
-          if (ke && km) { const r = both({ en: ke[1], ms: km[1] }, x => clip(x, 170)); branches.push({ title: { en: ke[0], ms: km[0] }, leaves: r.en ? [r] : [], more: 0, blocks: one, open: r.cut, slides: sl }); }
-          else { const t = both(o, x => clip(x, 150)); branches.push({ title: t, leaves: [], more: 0, blocks: one, open: t.cut, say: true, slides: sl }); }
+          const o = at(b, j), ke = keyed(o.en), km = keyed(o.ms), one = [{ k: 'ul', en: [o.en], ms: [o.ms], ...(b.x && b.x[j] ? { x: [b.x[j]] } : {}) }], sl = nums((Array.isArray(b.s) ? b.s[j] : b.s) || '');
+          if (ke && km) { const r = both({ en: ke[1], ms: km[1] }, x => clip(x, 170)); branches.push({ title: { en: ke[0], ms: km[0] }, leaves: r.en ? [r] : [], more: 0, blocks: one, open: r.cut || !!one[0].x, slides: sl }); }
+          else { const t = both(o, x => clip(x, 150)); branches.push({ title: t, leaves: [], more: 0, blocks: one, open: t.cut || !!one[0].x, say: true, slides: sl }); }
         });
       } else if (b.k === 'ul') mk(N.pts);
       else if (b.k === 'p') mk(N.key, { icon: '💡' });

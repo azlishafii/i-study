@@ -70,6 +70,48 @@
       "Wiki",
       "Blog dan mikroblog",
       "Video dalam talian"
+     ],
+     "x": [
+      {
+       "ms": "Saluran rasmi biasa untuk mesej sederhana panjang yang perlu rekod.",
+       "eg": "Menghantar sebut harga kepada klien."
+      },
+      {
+       "ms": "Mesej segera untuk soalan pendek.",
+       "eg": "\"Bilik 2 kosong sekarang?\" melalui Teams."
+      },
+      {
+       "ms": "Maklumat yang boleh dirujuk oleh sesiapa pada bila-bila masa.",
+       "eg": "Halaman soalan lazim (FAQ) di laman syarikat."
+      },
+      {
+       "ms": "Rakaman audio yang boleh didengar sambil membuat kerja lain.",
+       "eg": "Siri 10 minit tentang petua cukai untuk peniaga."
+      },
+      {
+       "ms": "Tempat membina hubungan dan komuniti.",
+       "eg": "Halaman LinkedIn syarikat."
+      },
+      {
+       "ms": "Laman untuk berkongsi dan menyusun maklumat serta pautan.",
+       "eg": "Senarai artikel industri yang dikumpulkan untuk pelanggan."
+      },
+      {
+       "ms": "Laman untuk memuat naik kandungan sendiri seperti video dan gambar.",
+       "eg": "YouTube atau Instagram."
+      },
+      {
+       "ms": "Halaman yang boleh disunting bersama oleh ramai orang.",
+       "eg": "Manual dalaman yang dikemas kini oleh setiap jabatan."
+      },
+      {
+       "ms": "Blog untuk tulisan panjang; microblog untuk mesej sangat pendek.",
+       "eg": "Blog: \"5 cara menjimatkan stok\". Microblog: \"Kaunter dibuka semula jam 3.\""
+      },
+      {
+       "ms": "Menunjuk cara lebih berkesan daripada menerangkan.",
+       "eg": "Video 2 minit memasang rak."
+      }
      ]
     },
     {
@@ -90,6 +132,24 @@
       "Mematuhi keperluan undang-undang",
       "Menonjol daripada banjir mesej digital",
       "Membuat rekod kekal, tidak boleh diubah atau selamat"
+     ],
+     "x": [
+      {
+       "ms": "Kertas berkualiti menunjukkan kesungguhan.",
+       "eg": "Jemputan majlis makan malam tahunan."
+      },
+      {
+       "ms": "Sesetengah dokumen mesti dalam bentuk bercetak atau bertandatangan mengikut undang-undang.",
+       "eg": "Notis undang-undang atau perjanjian tertentu."
+      },
+      {
+       "ms": "Orang menerima ratusan e-mel, tetapi sedikit surat.",
+       "eg": "Kad terima kasih bertulis tangan diingati klien."
+      },
+      {
+       "ms": "Cetakan sukar diubah tanpa kesan.",
+       "eg": "Sijil dan kontrak asal disimpan dalam fail."
+      }
      ]
     },
     {
@@ -120,6 +180,44 @@
       "Teaser",
       "Kemas kini status dan pengumuman",
       "Tutorial"
+     ],
+     "x": [
+      {
+       "ms": "Compositional mode ialah \"gaya kandungan\". Conversation: berbalas-balas seperti berbual.",
+       "eg": "Menjawab soalan pelanggan melalui chat."
+      },
+      {
+       "ms": "Memberi pendapat tentang kandungan orang lain. Perlu pendek dan bernilai.",
+       "eg": "Mengulas artikel dengan pengalaman sendiri, bukan hanya \"Bagus!\"."
+      },
+      {
+       "ms": "Orientation membantu orang baru mencari jalan dalam sistem atau topik.",
+       "eg": "Halaman \"Mula di sini\" untuk pekerja baru."
+      },
+      {
+       "ms": "Summary memberi isi penting tanpa perlu membaca penuh.",
+       "eg": "Ringkasan eksekutif di awal laporan."
+      },
+      {
+       "ms": "Bahan rujukan dicari apabila perlu, bukan dibaca dari awal.",
+       "eg": "Senarai kod produk."
+      },
+      {
+       "ms": "Cerita dengan permulaan, tengah dan akhir.",
+       "eg": "Kisah pelanggan yang berjaya mengembangkan kedainya."
+      },
+      {
+       "ms": "Teaser memberi sedikit maklumat supaya orang mahu tahu lagi. Mesti jujur.",
+       "eg": "\"Satu kesilapan resit yang boleh menelan RM5,000. Baca di sini.\""
+      },
+      {
+       "ms": "Kemas kini pendek yang berguna kepada pembaca.",
+       "eg": "\"Pesanan sebelum jam 2 dihantar hari ini.\""
+      },
+      {
+       "ms": "Tutorial mengajar langkah demi langkah.",
+       "eg": "\"Cara memohon cuti dalam 4 langkah.\""
+      }
      ]
     },
     {
@@ -146,6 +244,36 @@
       "Blog mudah alih",
       "Podcast mudah alih",
       "Perkhidmatan awan"
+     ],
+     "x": [
+      {
+       "ms": "Menggunakan kedudukan pengguna untuk memberi maklumat berkaitan.",
+       "eg": "Notifikasi \"Diskaun 10%\" apabila anda berhampiran kedai."
+      },
+      {
+       "ms": "Memasukkan unsur permainan supaya orang terlibat.",
+       "eg": "Mata dan lencana selepas menamatkan modul latihan."
+      },
+      {
+       "ms": "Menambah imej digital pada pandangan sebenar.",
+       "eg": "Mencuba cermin mata melalui kamera telefon."
+      },
+      {
+       "ms": "Peranti yang dipakai seperti jam pintar memerlukan mesej sangat pendek.",
+       "eg": "Peringatan mesyuarat bergetar di pergelangan tangan."
+      },
+      {
+       "ms": "Blog ditulis atau dibaca melalui telefon.",
+       "eg": "Menulis laporan ringkas terus dari pameran."
+      },
+      {
+       "ms": "Merakam atau mendengar podcast di telefon.",
+       "eg": "Mendengar latihan produk semasa memandu."
+      },
+      {
+       "ms": "Fail disimpan dalam talian dan dicapai dari mana-mana peranti.",
+       "eg": "Membuka slaid Google di telefon apabila laptop rosak."
+      }
      ]
     },
     {
@@ -237,6 +365,32 @@
         "Phishing"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Semua orang ada e-mel, tetapi kini ada pilihan lain yang mungkin lebih sesuai.",
+       "eg": "Perbincangan pasukan lebih mudah dalam Teams daripada 30 e-mel."
+      },
+      {
+       "ms": "Lebih peribadi berbanding media sosial, tetapi orang menghantarnya sesuka hati.",
+       "eg": "\"CC\" kepada seluruh jabatan untuk perkara dua orang."
+      },
+      {
+       "ms": "Boleh memuatkan mesej panjang, tetapi ramai menghantar mesej tidak bernilai.",
+       "eg": "E-mel berantai \"Selamat pagi\" setiap hari."
+      },
+      {
+       "ms": "Tidak serta-merta memberi masa untuk berfikir. Masalahnya, spam memenuhi peti masuk.",
+       "eg": "Anda boleh menunggu sejam sebelum membalas e-mel yang menyakitkan hati."
+      },
+      {
+       "ms": "Boleh dijadualkan. Risikonya, lampiran boleh membawa virus.",
+       "eg": "Jadualkan e-mel jam 8 pagi; jangan buka lampiran daripada orang tidak dikenali."
+      },
+      {
+       "ms": "Boleh dicapai dari mana-mana. Risikonya phishing, iaitu e-mel palsu untuk mencuri maklumat.",
+       "eg": "\"Akaun bank anda digantung, klik di sini\" = phishing."
+      }
      ]
     },
     {
@@ -260,6 +414,20 @@
       "Pastikan tujuan sah dan berkaitan perniagaan",
       "Patuhi dasar dan etika majikan",
       "Analisis situasi, kumpul maklumat, susun mesej"
+     ],
+     "x": [
+      {
+       "ms": "Pastikan ada sebab kerja sebelum menghantar.",
+       "eg": "Adakah penerima perlu tahu atau bertindak? Kalau tidak, jangan hantar."
+      },
+      {
+       "ms": "E-mel kerja boleh dipantau dan menjadi bukti.",
+       "eg": "Jangan hantar jenaka menyinggung dengan akaun syarikat."
+      },
+      {
+       "ms": "Tiga tugas merancang yang sama seperti Bab 4.",
+       "eg": "Tahu pembaca, kumpul fakta, letak permintaan di atas."
+      }
      ]
     },
     {
@@ -280,6 +448,24 @@
       "Baris subjek bermaklumat dan menarik",
       "Perkataan pembuka melanjutkan baris subjek",
       "Guna emotikon dengan bijak dan jarang"
+     ],
+     "x": [
+      {
+       "ms": "E-mel perniagaan dijangka lebih bermutu daripada mesej peribadi.",
+       "eg": "Ayat penuh, ejaan betul, salam dan penutup."
+      },
+      {
+       "ms": "Subjek menentukan sama ada e-mel dibuka.",
+       "eg": "\"Sila luluskan bajet Mei sebelum Khamis\" berbanding \"Bajet\"."
+      },
+      {
+       "ms": "Banyak telefon menunjukkan baris pertama di bawah subjek. Gunakannya.",
+       "eg": "Subjek: \"Bajet Mei\". Baris pertama: \"Jumlah RM12,000, perlukan kelulusan sebelum Khamis.\""
+      },
+      {
+       "ms": "Emoji boleh melembutkan nada dalam pasukan rapat, tetapi berisiko dalam e-mel rasmi.",
+       "eg": "Satu senyuman kepada rakan boleh; kepada klien baru elakkan."
+      }
      ]
     },
     {
@@ -300,6 +486,24 @@
       "Semak semula dan semak bukti",
       "Berhati-hati dengan “Reply All”",
       "Jangan hantar keutamaan tinggi kecuali perlu"
+     ],
+     "x": [
+      {
+       "ms": "E-mel sukar ditarik balik.",
+       "eg": "Simpan e-mel marah dalam draf dan baca semula esok."
+      },
+      {
+       "ms": "Semak isi, nama penerima, lampiran dan ejaan.",
+       "eg": "\"Seperti dilampirkan\", tetapi lampiran tiada."
+      },
+      {
+       "ms": "Reply All boleh mendedahkan sesuatu kepada orang yang salah.",
+       "eg": "Komen tentang klien terhantar kepada klien itu."
+      },
+      {
+       "ms": "Tanda keutamaan tinggi yang kerap digunakan akan diabaikan.",
+       "eg": "Guna hanya apabila perlu tindakan hari ini."
+      }
      ]
     }
    ]
@@ -356,6 +560,20 @@
         "Risiko salah faham meningkat"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Terasa seperti berbual, tetapi menunggu orang menaip boleh menjengkelkan.",
+       "eg": "\"Sedang menaip…\" selama 3 minit."
+      },
+      {
+       "ms": "Boleh memilih peserta, tetapi keselamatan sistem tidak sama.",
+       "eg": "Kumpulan 4 orang dalam aplikasi syarikat lebih selamat daripada aplikasi awam."
+      },
+      {
+       "ms": "Kurang lambakan berbanding e-mel, tetapi mesej pendek mudah disalah faham.",
+       "eg": "\"Fine.\" bermaksud setuju atau marah?"
+      }
      ]
     },
     {
@@ -382,6 +600,36 @@
       "Fokus pada satu perbualan",
       "Berhati-hati hantar mesej peribadi",
       "Ikut garis panduan keselamatan"
+     ],
+     "x": [
+      {
+       "ms": "Orang mungkin sedang sibuk. Mulakan dengan sopan.",
+       "eg": "\"Maaf mengganggu, ada seminit?\""
+      },
+      {
+       "ms": "Jangan tarik orang ke mesyuarat mengejut, dan tetapkan status anda.",
+       "eg": "Status \"Sibuk hingga 3 petang\"."
+      },
+      {
+       "ms": "Kalau perlu lebih daripada beberapa ayat, guna panggilan atau e-mel.",
+       "eg": "\"Jam berapa mesyuarat?\" sesuai; menerangkan polisi cuti tidak."
+      },
+      {
+       "ms": "Anggap mesej boleh dibaca orang lain.",
+       "eg": "Jangan hantar kata laluan melalui chat."
+      },
+      {
+       "ms": "Terlalu banyak chat serentak menyebabkan salah hantar.",
+       "eg": "Menghantar komen tentang bos kepada bos."
+      },
+      {
+       "ms": "Sistem syarikat ialah milik syarikat, termasuk mesej peribadi anda di dalamnya.",
+       "eg": "Atur makan malam menggunakan telefon sendiri."
+      },
+      {
+       "ms": "Ikut arahan IT tentang aplikasi dan pautan.",
+       "eg": "Jangan tekan pautan ganjil walaupun daripada rakan."
+      }
      ]
     },
     {
@@ -433,6 +681,16 @@
         "Penyusunan sukar"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Laman web melayan banyak tujuan, jadi sukar dirancang.",
+       "eg": "Menjual, memberi sokongan dan mengiklankan jawatan kosong dalam satu laman."
+      },
+      {
+       "ms": "Pelawat berbeza mahu perkara berbeza, jadi sukar disusun.",
+       "eg": "Pelabur, pelanggan dan wartawan datang ke halaman yang sama."
+      }
      ]
     },
     {
@@ -451,6 +709,20 @@
       "Medium berbilang dimensi: tiada permulaan, tengah atau penghujung",
       "Rangka tiga dimensi: hierarki menegak, pembahagian mendatar, pautan yang mengikat semua halaman",
       "Trend terkini ke arah laman satu halaman"
+     ],
+     "x": [
+      {
+       "ms": "Pelawat boleh masuk dari mana-mana halaman melalui Google.",
+       "eg": "Orang tiba terus di halaman harga tanpa melihat halaman utama."
+      },
+      {
+       "ms": "Menegak: aras dari umum ke khusus. Mendatar: bahagian setara. Pautan menghubungkan semuanya.",
+       "eg": "Produk → Kasut → Kasut lari; di sebelah Produk ada Sokongan dan Hubungi."
+      },
+      {
+       "ms": "Satu halaman panjang yang ditatal sesuai untuk telefon.",
+       "eg": "Laman majlis perkahwinan atau acara dengan semua maklumat dalam satu halaman."
+      }
      ]
     },
     {
@@ -475,6 +747,32 @@
       "Pastikan mudah kembali ke tahap atas",
       "Beri pilihan carian: istilah utama, laluan",
       "Konsisten dengan label"
+     ],
+     "x": [
+      {
+       "ms": "Fikirkan sebab orang datang.",
+       "eg": "\"Mahu tahu waktu buka\", \"mahu buat tempahan\"."
+      },
+      {
+       "ms": "Entry point = halaman pertama yang dilihat pelawat.",
+       "eg": "Pautan iklan membawa ke halaman promosi, bukan halaman utama."
+      },
+      {
+       "ms": "Lukis peta laman sebelum membinanya.",
+       "eg": "Kotak dan garisan di atas kertas bagi setiap halaman."
+      },
+      {
+       "ms": "Pelawat yang sesat perlu jalan pulang.",
+       "eg": "Logo yang boleh ditekan untuk ke halaman utama."
+      },
+      {
+       "ms": "Ada orang suka mencari, ada yang suka menelusur menu.",
+       "eg": "Kotak carian dan menu kategori disediakan bersama."
+      },
+      {
+       "ms": "Satu perkara, satu nama.",
+       "eg": "Jangan guna \"Troli\" di satu halaman dan \"Bakul\" di halaman lain."
+      }
      ]
     },
     {
@@ -499,6 +797,32 @@
       "Bentang ringkas dan mudah diimbas",
       "Guna nama pautan terus dan ringkas",
       "Sesuaikan kandungan untuk audiens global"
+     ],
+     "x": [
+      {
+       "ms": "Tunjukkan siapa anda dan maklumat hubungan yang benar.",
+       "eg": "Alamat, nombor telefon dan tarikh kemas kini."
+      },
+      {
+       "ms": "Inverted pyramid: kesimpulan dahulu, butiran kemudian.",
+       "eg": "\"Kedai tutup 5 Mei.\" Sebab dan butirannya di bawah."
+      },
+      {
+       "ms": "Pecahkan teks kepada bahagian kecil yang lengkap.",
+       "eg": "Setiap soalan FAQ dijawab dalam 3 baris."
+      },
+      {
+       "ms": "Pelawat mengimbas, jarang membaca penuh.",
+       "eg": "Tajuk, bullet dan bold pada kata kunci."
+      },
+      {
+       "ms": "Nama pautan mesti memberitahu ke mana ia pergi.",
+       "eg": "\"Muat turun borang cuti\" berbanding \"Klik di sini\"."
+      },
+      {
+       "ms": "Sesuaikan bahasa, mata wang dan contoh untuk pelawat luar negara.",
+       "eg": "Tunjukkan harga dalam SGD untuk pelawat Singapura."
+      }
      ]
     },
     {
@@ -535,6 +859,24 @@
       "Pemasaran",
       "Jualan",
       "Pengambilan pekerja"
+     ],
+     "x": [
+      {
+       "ms": "Pekerja boleh belajar pada masa sendiri.",
+       "eg": "Siri audio tentang keselamatan kilang."
+      },
+      {
+       "ms": "Membina minat dan kepercayaan kepada jenama.",
+       "eg": "Podcast resipi oleh syarikat rempah."
+      },
+      {
+       "ms": "Menerangkan produk kepada bakal pembeli.",
+       "eg": "Temu bual pengguna tentang kelebihan sistem baru."
+      },
+      {
+       "ms": "Menunjukkan suasana kerja kepada calon.",
+       "eg": "Pekerja menceritakan sehari di syarikat."
+      }
      ]
     },
     {
@@ -579,6 +921,20 @@
         "3 Lengkapkan",
         "Semak dan sunting; rakam; edarkan"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Tentukan pendengar, tujuan dan susunan sebelum merakam.",
+       "eg": "Pendengar: pemilik kedai kecil. Topik: tiga cara mengurus stok."
+      },
+      {
+       "ms": "Pendengar tidak boleh \"melihat\" struktur, jadi beritahu dengan jelas. Skrip lebih kemas; nota lebih semula jadi.",
+       "eg": "\"Hari ini tiga perkara: pertama…\""
+      },
+      {
+       "ms": "Menyunting audio lebih susah daripada teks, jadi rancang dengan baik sebelum merakam.",
+       "eg": "Potong jeda panjang, tambah pengenalan, terbitkan di Spotify."
       }
      ]
     },

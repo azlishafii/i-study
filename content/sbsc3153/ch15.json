@@ -58,6 +58,24 @@
       "Mengekalkan etiket",
       "Menekankan yang positif",
       "Menggunakan bahasa bebas bias"
+     ],
+     "x": [
+      {
+       "ms": "Laporan pun perlu dilihat dari sudut pembaca.",
+       "eg": "\"Anda akan menjimatkan 3 hari\" berbanding \"Kaedah kami lebih pantas\"."
+      },
+      {
+       "ms": "Sopan walaupun melaporkan kelemahan.",
+       "eg": "\"Proses ini boleh diperkemas\" berbanding \"Jabatan ini gagal\"."
+      },
+      {
+       "ms": "Tonjolkan peluang tanpa menyembunyikan masalah.",
+       "eg": "\"Dengan dua perubahan, aduan boleh dikurangkan separuh.\""
+      },
+      {
+       "ms": "Elakkan andaian berdasarkan jantina, umur atau bangsa.",
+       "eg": "\"Pengurus dan pasukannya\", bukan \"pengurus lelaki dan kerani perempuannya\"."
+      }
      ]
     },
     {
@@ -78,6 +96,24 @@
       "Peralihan",
       "Bahagian pratonton",
       "Bahagian ulang kaji"
+     ],
+     "x": [
+      {
+       "ms": "Tajuk membolehkan pembaca melompat ke bahagian yang perlu.",
+       "eg": "\"Kos pemasangan\" di muka 6."
+      },
+      {
+       "ms": "Ayat penghubung menerangkan kaitan antara bahagian.",
+       "eg": "\"Selepas melihat kos, kita lihat pula faedahnya.\""
+      },
+      {
+       "ms": "Preview memberitahu apa yang akan datang.",
+       "eg": "\"Bahagian ini membandingkan tiga pembekal.\""
+      },
+      {
+       "ms": "Review merumuskan apa yang baru dibaca.",
+       "eg": "\"Ringkasnya, Pembekal B paling murah dan paling dekat.\""
+      }
      ]
     },
     {
@@ -108,6 +144,12 @@
         "Laporan kompleks dan panjang; mesej kepada pihak luar; gaya kewartawanan objektif"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Informal: guna \"saya\" dan \"anda\" apabila pembaca dikenali. Formal: tanpa \"saya\", lebih objektif.",
+       "eg": "Informal: \"Saya cadangkan…\" Formal: \"Kajian ini mendapati…\""
+      }
      ]
     },
     {
@@ -129,7 +171,11 @@
     {
      "k": "p",
      "en": "Formal reports have **three main sections**: the **introduction**, the **body** and the **close**.",
-     "ms": "Laporan formal ada **tiga bahagian utama**: **pengenalan**, **isi** dan **penutup**."
+     "ms": "Laporan formal ada **tiga bahagian utama**: **pengenalan**, **isi** dan **penutup**.",
+     "x": {
+      "ms": "Pembuka menyediakan pembaca, badan membuktikan, penutup mengikat.",
+      "eg": "Seperti kes mahkamah: pembukaan, bukti, penggulungan."
+     }
     },
     {
      "k": "table",
@@ -174,6 +220,20 @@
         "Ringkas poin utama; tekankan manfaat; himpun semua item tindakan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Beritahu konteks, sebab kajian penting dan apa yang akan dibincangkan.",
+       "eg": "\"Aduan naik 30% sejak Januari. Laporan ini mencari puncanya.\""
+      },
+      {
+       "ms": "Isi utama dengan data, analisis dan tafsiran.",
+       "eg": "Jadual aduan, carta, dan penerangan setiap punca."
+      },
+      {
+       "ms": "Kumpulkan isi penting dan semua tindakan di satu tempat. Jangan tambah maklumat baru.",
+       "eg": "\"Tindakan: 1. Raj, 5 Jun. 2. Hana, 12 Jun.\""
+      }
      ]
     },
     {
@@ -196,6 +256,28 @@
       "Seimbang",
       "Jelas dan logik",
       "Didokumenkan dengan betul"
+     ],
+     "x": [
+      {
+       "ms": "Fakta dan angka disemak.",
+       "eg": "Jumlah dalam teks sama dengan jumlah dalam jadual."
+      },
+      {
+       "ms": "Semua yang diperlukan untuk membuat keputusan ada, tidak lebih.",
+       "eg": "Kos termasuk penyelenggaraan, bukan harga beli sahaja."
+      },
+      {
+       "ms": "Bentang semua sudut secara adil.",
+       "eg": "Kelemahan cadangan anda turut disebut."
+      },
+      {
+       "ms": "Susunan yang mudah diikuti.",
+       "eg": "Masalah → bukti → kesimpulan."
+      },
+      {
+       "ms": "Sumber disebut dengan betul.",
+       "eg": "Senarai rujukan dan nota kaki."
+      }
      ]
     }
    ]
@@ -231,6 +313,32 @@
       "Buktikan cadangan boleh dilaksana",
       "Guna sikap “you”",
       "Bungkus cadangan dengan menarik"
+     ],
+     "x": [
+      {
+       "ms": "Tunjukkan anda faham masalah klien.",
+       "eg": "\"Klinik anda menerima 120 pesakit sehari dengan dua kaunter.\""
+      },
+      {
+       "ms": "Angka dan contoh, bukan janji.",
+       "eg": "\"Mengurangkan masa menunggu 40% di Klinik Mawar.\""
+      },
+      {
+       "ms": "Ketahui tawaran pesaing supaya anda boleh menonjol.",
+       "eg": "Pesaing tidak menawarkan sokongan hujung minggu."
+      },
+      {
+       "ms": "Tunjukkan ia boleh dilaksanakan dengan masa dan orang yang ada.",
+       "eg": "Jadual 6 minggu dan nama jurutera."
+      },
+      {
+       "ms": "Kaitkan setiap ciri dengan keperluan pembaca.",
+       "eg": "\"Pesakit anda boleh mendaftar dari rumah.\""
+      },
+      {
+       "ms": "Rupa kemas memberi gambaran mutu kerja anda.",
+       "eg": "Kulit, isi kandungan, tiada salah eja."
+      }
      ]
     },
     {
@@ -276,6 +384,20 @@
         "Ringkas poin utama; tekankan manfaat; ringkas kelebihan pendekatan; ulang kenapa anda patut buat kerja; minta keputusan; peluang akhir memujuk"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Sebut RFP jika ada, ringkaskan masalah dan penyelesaian.",
+       "eg": "\"Merujuk RFP 12/2026, kami menawarkan sistem giliran digital.\""
+      },
+      {
+       "ms": "Terangkan apa, bagaimana, bila dan berapa, tanpa melebih-lebih.",
+       "eg": "Skop kerja, jadual, kos, kelayakan pasukan."
+      },
+      {
+       "ms": "Peluang terakhir memujuk. Minta keputusan.",
+       "eg": "\"Kami sedia bermula 1 Julai. Mohon keputusan sebelum 15 Jun.\""
+      }
      ]
     },
     {
@@ -312,6 +434,24 @@
       "Hasilkan",
       "Semak bukti",
       "Edarkan"
+     ],
+     "x": [
+      {
+       "ms": "Perbaiki isi, susunan dan gaya.",
+       "eg": "Pindahkan cadangan ke muka pertama."
+      },
+      {
+       "ms": "Hasilkan bentuk akhir dengan reka letak dan bahagian tambahan.",
+       "eg": "Tambah kulit dan isi kandungan."
+      },
+      {
+       "ms": "Cari ralat terakhir.",
+       "eg": "Semak nombor muka dalam isi kandungan."
+      },
+      {
+       "ms": "Hantar melalui saluran yang sesuai.",
+       "eg": "PDF kepada klien, salinan cetak untuk mesyuarat."
+      }
      ]
     },
     {
@@ -337,6 +477,24 @@
       "Pastikan kandungan jelas, logik dan mengutamakan pembaca",
       "Tingkat kebolehbacaan",
       "Semak kandungan dalam talian dengan teliti"
+     ],
+     "x": [
+      {
+       "ms": "Mulakan dengan gambaran besar.",
+       "eg": "Adakah tajuk bahagian mengikut urutan logik?"
+      },
+      {
+       "ms": "Baca seolah-olah anda pembaca yang baru.",
+       "eg": "Istilah \"MTTR\" belum diterangkan: terangkan."
+      },
+      {
+       "ms": "Pecahkan ayat dan perenggan yang panjang.",
+       "eg": "Tukar perenggan padat kepada senarai."
+      },
+      {
+       "ms": "Uji pautan dan paparan di telefon.",
+       "eg": "Jadual terpotong di skrin kecil: tukar format."
+      }
      ]
     },
     {
@@ -367,6 +525,12 @@
         "Lampiran; bibliografi; indeks; resume atau CV pemain utama"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Prefatory = bahagian sebelum isi. Supplementary = bahagian selepas isi. Executive summary ialah versi mini laporan yang boleh dibaca sendirian.",
+       "eg": "Depan: kulit, isi kandungan, ringkasan. Belakang: lampiran tinjauan, bibliografi."
+      }
      ]
     },
     {
@@ -385,6 +549,20 @@
       "Fizikal: kurier profesional, penghantaran secara peribadi",
       "Digital: PDF untuk kegunaan umum, format khusus atas permintaan",
       "Dalam talian: CMS berasaskan web, ruang kerja dikongsi"
+     ],
+     "x": [
+      {
+       "ms": "Untuk dokumen penting, penghantaran fizikal memberi kesan dan bukti terima.",
+       "eg": "Tender dihantar sendiri sebelum jam 12 dan dicop terima."
+      },
+      {
+       "ms": "PDF mengekalkan rupa pada semua peranti.",
+       "eg": "Font tidak berubah apabila klien membukanya."
+      },
+      {
+       "ms": "Ruang kongsi sesuai apabila ramai perlu akses atau dokumen berubah.",
+       "eg": "Folder SharePoint untuk jawatankuasa."
+      }
      ]
     },
     {
@@ -425,6 +603,32 @@
       "Kriteria keputusan",
       "Keperluan cadangan",
       "Maklumat penghantaran dan hubungan"
+     ],
+     "x": [
+      {
+       "ms": "Beritahu pembida siapa anda.",
+       "eg": "\"Kolej dengan 3,000 pelajar di Kuantan.\""
+      },
+      {
+       "ms": "Apa projek ini dan masalah yang mahu diselesaikan.",
+       "eg": "\"Sistem pendaftaran kursus dalam talian.\""
+      },
+      {
+       "ms": "Apa yang mesti ada.",
+       "eg": "\"Menampung 500 pengguna serentak.\""
+      },
+      {
+       "ms": "Bagaimana pembida akan dinilai.",
+       "eg": "\"Harga 40%, teknikal 40%, pengalaman 20%.\""
+      },
+      {
+       "ms": "Apa yang mesti ada dalam cadangan mereka.",
+       "eg": "\"Maksimum 20 muka, termasuk jadual kos.\""
+      },
+      {
+       "ms": "Bila, ke mana dan siapa untuk dihubungi.",
+       "eg": "\"Sebelum 30 Jun, jam 12, kepada Puan Lim.\""
+      }
      ]
     },
     {
@@ -443,6 +647,20 @@
       "Kenal pasti kriteria keputusan",
       "Beri masa respons mencukupi",
       "Wujudkan sistem penjejakan dalam talian"
+     ],
+     "x": [
+      {
+       "ms": "Tetapkan ukuran sebelum membaca bida supaya adil.",
+       "eg": "Borang markah dibuat dahulu."
+      },
+      {
+       "ms": "Masa singkat menghasilkan bida yang lemah atau sedikit.",
+       "eg": "Beri 4 minggu, bukan 4 hari."
+      },
+      {
+       "ms": "Jejak soalan, penerimaan dan tarikh di satu tempat.",
+       "eg": "Hamparan kongsi dengan status setiap pembida."
+      }
      ]
     }
    ]

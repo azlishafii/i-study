@@ -41,7 +41,11 @@
     {
      "k": "p",
      "en": "A routine request has **three parts**: the **opening**, the **body** and the **close**. Use the **direct approach** (main idea first).",
-     "ms": "Permintaan rutin ada **tiga bahagian**: **pembukaan**, **isi** dan **penutup**. Guna **pendekatan terus** (idea utama dahulu)."
+     "ms": "Permintaan rutin ada **tiga bahagian**: **pembukaan**, **isi** dan **penutup**. Guna **pendekatan terus** (idea utama dahulu).",
+     "x": {
+      "ms": "Permintaan biasa tidak mengejutkan sesiapa, jadi terus terang. Minta dahulu, terangkan kemudian, tutup dengan tindakan.",
+      "eg": "\"Boleh hantar katalog terbaru? Kami sedang memilih kerusi untuk 20 staf. Sebelum Rabu jika boleh, terima kasih.\""
+     }
     },
     {
      "k": "table",
@@ -85,6 +89,20 @@
         "Penutup",
         "Permintaan khusus dan tarikh akhir; maklumat hubungan; ungkapan penghargaan"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Letak permintaan di ayat pertama dengan nada sopan dan anggap pembaca akan membantu.",
+       "eg": "\"Sila hantar sebut harga untuk 50 beg sekolah.\""
+      },
+      {
+       "ms": "Terangkan sebab dan faedah. Soalan paling penting didahulukan; permintaan rumit dipecahkan.",
+       "eg": "\"1. Harga seunit? 2. Tempoh penghantaran? 3. Boleh cetak logo?\""
+      },
+      {
+       "ms": "Tiga unsur penutup: tindakan dengan tarikh, cara menghubungi, dan terima kasih.",
+       "eg": "\"Mohon jawapan sebelum 10 Mei di 03-1234 5678. Terima kasih atas bantuan puan.\""
       }
      ]
     },
@@ -147,6 +165,20 @@
         "Terangkan masalah dengan butiran; beri maklumat sokongan; minta tindakan khusus"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Tiga soalan: apa yang diminta, mengapa, dan apa faedah kepada pembaca.",
+       "eg": "\"Boleh isi tinjauan 3 minit ini? Hasilnya akan memendekkan masa menunggu anda.\""
+      },
+      {
+       "ms": "Minta izin dahulu dan ingatkan siapa anda, supaya mereka boleh menulis dengan baik.",
+       "eg": "\"Saya pelajar Dr. dalam kelas FAR2 tahun lepas. Boleh saya namakan Dr. sebagai rujukan untuk biasiswa?\""
+      },
+      {
+       "ms": "Claim = aduan rasmi; adjustment = penyelesaian. Kekal tenang, beri bukti, minta tindakan jelas.",
+       "eg": "\"Kipas (invois 552) rosak selepas 3 hari. Resit dilampirkan. Mohon ganti baru sebelum Isnin.\""
+      }
      ]
     }
    ]
@@ -203,6 +235,20 @@
         "Tamat dengan nada berkecuali atau positif; “terima kasih” ringkas mungkin cukup; nyatakan jelas tindakan susulan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Berita baik diletakkan di hadapan kerana itulah yang pembaca mahu tahu.",
+       "eg": "\"Tahniah, permohonan anda diluluskan.\""
+      },
+      {
+       "ms": "Badan mesej menerangkan butiran sepenuhnya. Jika ada sedikit berita kurang baik, letakkannya dalam konteks positif.",
+       "eg": "\"Warna biru habis, tetapi hijau boleh dihantar esok dengan diskaun 10%.\""
+      },
+      {
+       "ms": "Tutup dengan mesra dan jelas apa yang berlaku seterusnya.",
+       "eg": "\"Barang akan tiba Jumaat. Terima kasih kerana memilih kami.\""
+      }
      ]
     }
    ]
@@ -232,6 +278,20 @@
       "Balas pertanyaan dan jawab semua soalan",
       "Tinggalkan kesan baik kepada pembaca",
       "Galakkan jualan akan datang"
+     ],
+     "x": [
+      {
+       "ms": "Jawab SEMUA soalan supaya pelanggan tidak perlu bertanya lagi.",
+       "eg": "Pelanggan bertanya harga, warna dan saiz: jawab ketiga-tiganya."
+      },
+      {
+       "ms": "Nada mesra dan jawapan pantas membina imej baik.",
+       "eg": "\"Terima kasih kerana bertanya tentang rak kami.\""
+      },
+      {
+       "ms": "Buka ruang untuk jualan seterusnya tanpa mendesak.",
+       "eg": "\"Rak ini juga ada set meja yang sepadan.\""
+      }
      ]
     },
     {
@@ -256,6 +316,32 @@
       "Terangkan bagaimana masalah diselesaikan",
       "Ambil langkah memulihkan hubungan",
       "Susulan"
+     ],
+     "x": [
+      {
+       "ms": "Beritahu bahawa aduan telah diterima supaya pelanggan tenang.",
+       "eg": "\"Kami telah menerima e-mel puan tentang blender yang rosak.\""
+      },
+      {
+       "ms": "Tunjukkan anda faham kekecewaannya.",
+       "eg": "\"Tentu mengecewakan apabila ia rosak sebelum kenduri.\""
+      },
+      {
+       "ms": "Jangan salahkan jabatan lain.",
+       "eg": "\"Saya sendiri akan memastikan perkara ini selesai\", bukan \"Itu salah gudang\"."
+      },
+      {
+       "ms": "Beritahu dengan jelas apa yang sudah dibuat.",
+       "eg": "\"Blender baru telah dihantar hari ini, nombor penghantaran 8821.\""
+      },
+      {
+       "ms": "Buat sesuatu lebih untuk memulihkan kepercayaan.",
+       "eg": "Baucar RM20 untuk pembelian seterusnya."
+      },
+      {
+       "ms": "Hubungi semula untuk memastikan semuanya selesai.",
+       "eg": "Telefon seminggu kemudian: \"Blender berfungsi dengan baik, puan?\""
+      }
      ]
     },
     {
@@ -280,6 +366,32 @@
       "Fakta relevan kepada calon dan peluang",
       "Perbandingan calon dengan rakan sebaya",
       "Penilaian keseluruhan calon"
+     ],
+     "x": [
+      {
+       "ms": "Pastikan tiada kekeliruan tentang siapa yang dimaksudkan.",
+       "eg": "\"Nur Aisyah binti Rahman\", bukan \"Aisyah\"."
+      },
+      {
+       "ms": "Sebut jawatan atau tujuan yang dipohon supaya isi relevan.",
+       "eg": "\"Untuk jawatan eksekutif akaun\"."
+      },
+      {
+       "ms": "Pembaca perlu tahu dari mana anda mengenalinya.",
+       "eg": "\"Saya penyelianya selama 2 tahun.\""
+      },
+      {
+       "ms": "Beri fakta dan contoh yang berkaitan dengan jawatan.",
+       "eg": "\"Dia memendekkan proses tutup akaun dari 10 hari ke 6 hari.\""
+      },
+      {
+       "ms": "Perbandingan memberi ukuran.",
+       "eg": "\"Antara tiga pelatih terbaik daripada 25 yang pernah saya selia.\""
+      },
+      {
+       "ms": "Akhiri dengan pandangan keseluruhan yang jelas.",
+       "eg": "\"Saya menyokongnya tanpa ragu.\""
+      }
      ]
     },
     {
@@ -298,6 +410,20 @@
       "Nyatakan tujuan",
       "Beri butiran perlu",
       "Tamat dengan penutup sopan"
+     ],
+     "x": [
+      {
+       "ms": "Beritahu tujuan di awal.",
+       "eg": "\"Memo ini menerangkan waktu pejabat semasa Ramadan.\""
+      },
+      {
+       "ms": "Beri semua butiran yang diperlukan untuk bertindak.",
+       "eg": "Tarikh mula, waktu masuk, waktu balik, siapa terlibat."
+      },
+      {
+       "ms": "Tutup dengan sopan dan saluran pertanyaan.",
+       "eg": "\"Sebarang soalan, hubungi HR di sambungan 120.\""
+      }
      ]
     },
     {
@@ -312,6 +438,12 @@
      ],
      "ms": [
       "Mesej luaran: siaran berita, siaran terus kepada pengguna, siaran media sosial"
+     ],
+     "x": [
+      {
+       "ms": "News release ditujukan kepada wartawan; direct-to-consumer terus kepada pelanggan; social media release sesuai untuk dikongsi.",
+       "eg": "Pembukaan cawangan baru: kenyataan kepada akhbar, e-mel kepada pelanggan, kad digital untuk Facebook."
+      }
      ]
     },
     {
@@ -330,6 +462,20 @@
       "Menghantar tahniah",
       "Menghantar mesej penghargaan",
       "Menyampaikan takziah"
+     ],
+     "x": [
+      {
+       "ms": "Ucapan tahniah menguatkan hubungan kerja jika ikhlas dan khusus.",
+       "eg": "\"Tahniah atas anugerah eksport minggu lepas.\""
+      },
+      {
+       "ms": "Beritahu apa yang dihargai dan kesannya.",
+       "eg": "\"Terima kasih kerana datang hujung minggu; sistem dapat hidup semula sebelum Isnin.\""
+      },
+      {
+       "ms": "Ucapan takziah: pendek, tulus, sebut kenangan baik, tawarkan bantuan.",
+       "eg": "\"Takziah atas pemergian ayahanda. Beliau sentiasa menyambut kami dengan senyuman. Ambillah masa yang diperlukan.\""
+      }
      ]
     },
     {

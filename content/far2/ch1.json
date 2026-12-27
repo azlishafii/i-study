@@ -47,7 +47,11 @@
     {
      "k": "p",
      "en": "**Property, Plant and Equipment (PPE)** is an important non-monetary asset. It lets an entity run its business efficiently, add value, improve future cash flows and reduce business risk.",
-     "ms": "**Property, Plant and Equipment (PPE)** ialah aset bukan kewangan yang penting. Ia membolehkan entiti menjalankan perniagaan dengan cekap, menambah nilai, memperbaiki aliran tunai masa depan dan mengurangkan risiko."
+     "ms": "**Property, Plant and Equipment (PPE)** ialah aset bukan kewangan yang penting. Ia membolehkan entiti menjalankan perniagaan dengan cekap, menambah nilai, memperbaiki aliran tunai masa depan dan mengurangkan risiko.",
+     "x": {
+      "ms": "\"Non-monetary\" bermaksud nilainya bukan jumlah tunai yang tetap; ia aset yang digunakan, bukan duit. PPE penting kerana tanpanya syarikat tidak boleh beroperasi, jadi ia membantu menjana tunai pada masa depan.",
+      "eg": "Kedai roti membeli oven RM30,000. Oven itu bukan duit, tetapi setiap hari ia menghasilkan roti yang dijual, jadi ia mendatangkan tunai bertahun-tahun."
+     }
     },
     {
      "k": "ul",
@@ -60,6 +64,20 @@
       "PPE ialah aset **ketara** (ada fizikal).",
       "**Dipegang untuk digunakan** dalam pengeluaran atau bekalan barang/perkhidmatan, untuk **disewakan**, atau untuk tujuan **pentadbiran**.",
       "Dijangka digunakan untuk **lebih daripada satu tempoh**."
+     ],
+     "x": [
+      {
+       "ms": "\"Tangible\" bermaksud boleh dilihat dan disentuh. Kalau tiada bentuk fizikal, ia mungkin intangible asset (MFRS 138), bukan PPE.",
+       "eg": "Lori dan mesin = tangible, PPE. Lesen perisian dan paten = tiada bentuk fizikal, bukan PPE."
+      },
+      {
+       "ms": "Yang menentukan ialah TUJUAN memegang aset. PPE dipegang untuk digunakan dalam perniagaan, bukan untuk dijual. Tiga kegunaan: menghasilkan barang atau perkhidmatan, disewakan kepada orang lain, atau urusan pejabat.",
+       "eg": "Kereta yang digunakan oleh jurujual = PPE. Kereta yang sama di bilik pameran pengedar kereta untuk dijual = inventory."
+      },
+      {
+       "ms": "Manfaatnya mesti melebihi satu tempoh perakaunan (biasanya setahun). Kalau habis digunakan dalam masa singkat, ia belanja atau inventory.",
+       "eg": "Mesin pencetak guna 5 tahun = PPE. Kertas dan dakwat habis dalam sebulan = belanja."
+      }
      ]
     },
     {
@@ -85,7 +103,11 @@
     {
      "k": "p",
      "en": "MFRS 116 does **not** cover assets dealt with in other specific standards:",
-     "ms": "MFRS 116 **tidak** meliputi aset yang diuruskan oleh piawaian khusus lain:"
+     "ms": "MFRS 116 **tidak** meliputi aset yang diuruskan oleh piawaian khusus lain:",
+     "x": {
+      "ms": "\"Scope\" menjawab soalan: standard mana yang perlu digunakan? Walaupun sesuatu aset nampak seperti PPE, kalau ada standard khas untuknya, ikut standard khas itu.",
+      "eg": "Lembu tenusu ialah aset fizikal yang digunakan lama, tetapi ia hidup, jadi guna MFRS 141 dan bukan MFRS 116."
+     }
     },
     {
      "k": "table",
@@ -140,6 +162,24 @@
         "Piawaian khusus mineral (bukan MFRS 116)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Apabila syarikat sudah memutuskan untuk menjual PPE (bukan lagi menggunakannya), nilainya akan didapati melalui jualan. Jadi ia dipindahkan ke MFRS 5 dan susut nilai dihentikan.",
+       "eg": "Kilang ditutup dan bangunannya sedang giat dipasarkan, dijangka terjual dalam setahun. Bangunan itu pindah daripada PPE ke \"held for sale\"."
+      },
+      {
+       "ms": "Haiwan dan tumbuhan hidup membesar dan berubah nilainya secara semula jadi, jadi kos tolak susut nilai kurang sesuai. MFRS 141 menggunakan fair value.",
+       "eg": "Kambing yang diternak untuk dijual: nilainya naik apabila membesar. Ia diukur di bawah MFRS 141."
+      },
+      {
+       "ms": "Ini kos semasa mencari sumber mineral, sebelum syarikat pasti sumber itu berbaloi untuk dikomersialkan. Hasilnya tidak pasti, jadi ada standard sendiri (MFRS 6).",
+       "eg": "Syarikat minyak menggerudi telaga percubaan untuk mencari minyak. Kos itu ditimbang di bawah MFRS 6."
+      },
+      {
+       "ms": "Minyak, gas dan mineral dalam tanah akan habis apabila dikeluarkan dan tidak boleh diganti. Sifatnya berbeza daripada mesin atau bangunan, jadi MFRS 116 tidak meliputinya.",
+       "eg": "Rizab gas di dasar laut tidak termasuk dalam MFRS 116, tetapi pelantar dan mesin yang digunakan untuk mengeluarkannya masih PPE."
+      }
      ]
     },
     {
@@ -161,7 +201,11 @@
     {
      "k": "p",
      "en": "Besides meeting the PPE definition (para 6), the general recognition criteria must be satisfied:",
-     "ms": "Selain memenuhi definisi PPE (para 6), kriteria pengiktirafan am mesti dipenuhi:"
+     "ms": "Selain memenuhi definisi PPE (para 6), kriteria pengiktirafan am mesti dipenuhi:",
+     "x": {
+      "ms": "Ada DUA ujian: (1) adakah ia memenuhi definisi PPE, dan (2) adakah ia boleh direkod dalam akaun. Kedua-dua mesti lulus. \"Recognise\" bermaksud masukkan ke dalam penyata kewangan sebagai aset.",
+      "eg": "Mesin lama yang diterima percuma tetapi sudah rosak sepenuhnya ialah benda fizikal, tetapi tiada manfaat, jadi tidak direkod sebagai aset."
+     }
     },
     {
      "k": "ul",
@@ -172,12 +216,26 @@
      "ms": [
       "Entiti **menjangka mendapat manfaat ekonomi** daripada penggunaan aset; DAN",
       "**Kos boleh diukur dengan pasti**."
+     ],
+     "x": [
+      {
+       "ms": "Syarikat mesti menjangka aset itu akan membawa manfaat: jualan bertambah, kos berkurang atau tunai masuk. Perkataan \"AND\" bermaksud syarat ini sahaja tidak mencukupi.",
+       "eg": "Mesin pembungkus menjimatkan gaji dua pekerja. Walaupun ia tidak menjual apa-apa, penjimatan itu ialah manfaat ekonomi."
+      },
+      {
+       "ms": "Mesti ada jumlah kos yang boleh dipercayai, contohnya daripada invois atau kontrak. Kalau kos hanya tekaan, ia belum boleh direkod.",
+       "eg": "Van dibeli RM80,000 dengan invois = boleh diukur. Kos bangunan pula disokong oleh tuntutan kontraktor."
+      }
      ]
     },
     {
      "k": "p",
      "en": "**Unit of measure:** follows the entity's specific circumstances; **judgement is needed** (e.g. recognise small items such as tools as one aggregate).",
-     "ms": "**Unit pengukuran:** ikut keadaan khusus entiti; **pertimbangan (judgement) diperlukan** (cth iktiraf item kecil seperti alatan sebagai satu agregat)."
+     "ms": "**Unit pengukuran:** ikut keadaan khusus entiti; **pertimbangan (judgement) diperlukan** (cth iktiraf item kecil seperti alatan sebagai satu agregat).",
+     "x": {
+      "ms": "Standard tidak menetapkan apa itu \"satu unit\" PPE. Pengurusan menentukan sama ada barang kecil direkod satu per satu atau sekali gus sebagai satu kumpulan.",
+      "eg": "Bengkel membeli 200 pemutar skru RM20 setiap satu. Lebih munasabah merekod satu kumpulan \"alatan RM4,000\" daripada 200 aset berasingan."
+     }
     }
    ]
   },
@@ -193,7 +251,11 @@
     {
      "k": "p",
      "en": "PPE is initially measured at **cost**. For a purchased asset, cost = purchase price + all costs directly attributable to bringing it to the location and condition for its intended use.",
-     "ms": "PPE diukur pada **kos** semasa pengiktirafan awal. Untuk aset yang dibeli, kos = harga belian + semua kos yang boleh dikaitkan terus untuk membawa aset ke lokasi dan keadaan yang diperlukan."
+     "ms": "PPE diukur pada **kos** semasa pengiktirafan awal. Untuk aset yang dibeli, kos = harga belian + semua kos yang boleh dikaitkan terus untuk membawa aset ke lokasi dan keadaan yang diperlukan.",
+     "x": {
+      "ms": "Kos PPE bukan harga beli sahaja. Tambah semua kos yang PERLU untuk membawa aset ke tempatnya dan menjadikannya sedia digunakan. Tanya: \"Tanpa kos ini, bolehkah aset berfungsi seperti yang dirancang?\"",
+      "eg": "Mesin RM100,000 + penghantaran RM3,000 + pemasangan RM5,000 = kos PPE RM108,000."
+     }
     },
     {
      "k": "ul",
@@ -206,6 +268,20 @@
       "Masuk: harga belian, duti import dan cukai tidak boleh dituntut balik, penghantaran, pemasangan, penyediaan tapak, yuran profesional.",
       "Tolak: diskaun perdagangan dan rebat.",
       "Kecualikan: overhed pentadbiran am, kos permulaan/latihan, pembaziran luar biasa."
+     ],
+     "x": [
+      {
+       "ms": "Semua ini kos yang tidak dapat dielakkan untuk mendapatkan aset dan menyediakannya. Cukai yang boleh dituntut balik tidak dikira kerana syarikat akan mendapat semula wangnya.",
+       "eg": "Membeli mesin dari Jepun: harga, duti import, kos penghantaran, tapak konkrit dan yuran jurutera semuanya masuk kos mesin."
+      },
+      {
+       "ms": "Trade discount dan rebat mengurangkan jumlah sebenar yang dibayar, jadi kos aset turut berkurang.",
+       "eg": "Harga senarai RM50,000, trade discount 10%. Kos = RM45,000, bukan RM50,000."
+      },
+      {
+       "ms": "Kos ini tidak diperlukan untuk menyediakan aset. Overhed pentadbiran tetap berlaku walaupun aset tidak dibeli; latihan memberi manfaat kepada pekerja; pembaziran luar biasa bukan kos yang sepatutnya berlaku. Semuanya jadi belanja.",
+       "eg": "Mesin baru RM100,000 dan latihan operator RM4,000. Kos mesin kekal RM100,000; RM4,000 ialah belanja latihan."
+      }
      ]
     },
     {
@@ -229,6 +305,20 @@
       "Kos = bahan, buruh, kos kontraktor dan overhed teknikal berkaitan.",
       "**Kecualikan keuntungan/penjimatan dalaman** (cth hanya RM48,000 daripada bahan RM50,000 digunakan).",
       "**Tolak ketidakcekapan** (cth pembaziran luar biasa atau buruh hilang kerana mogok/penyakit)."
+     ],
+     "x": [
+      {
+       "ms": "Apabila syarikat membina sendiri asetnya, tiada harga beli. Jadi kosnya dijumlahkan daripada semua kos yang terlibat secara langsung dalam pembinaan.",
+       "eg": "Kilang bina gudang sendiri: simen RM60,000 + upah RM40,000 + subkontraktor RM20,000 + overhed teknikal RM5,000 = RM125,000."
+      },
+      {
+       "ms": "Aset direkod pada kos SEBENAR. Syarikat tidak boleh untung dengan \"menjual\" kepada diri sendiri, dan bahan yang tidak digunakan bukan kos aset itu.",
+       "eg": "Beli bahan RM50,000 tetapi hanya RM48,000 digunakan. Masukkan RM48,000; baki RM2,000 kekal sebagai inventory bahan."
+      },
+      {
+       "ms": "Pembaziran luar biasa tidak menambah nilai aset. Kalau dimasukkan, kos aset jadi terlebih nyata. Ia dibelanjakan terus dalam profit or loss.",
+       "eg": "Pekerja mogok seminggu tetapi gaji RM8,000 tetap dibayar. RM8,000 itu belanja, bukan kos bangunan."
+      }
      ]
     }
    ]
@@ -536,6 +626,20 @@
       "Kos pinjaman yang **boleh dikaitkan terus** dengan perolehan, pembinaan atau pengeluaran **aset layak** **dikapitalkan** sebagai sebahagian kos aset.",
       "Kadar pengkapitalan (untuk pinjaman am: kadar purata wajaran) **tidak boleh menyebabkan faedah dikapitalkan melebihi faedah sebenar**.",
       "Tujuan: jangan lebihkan aset atau kurangkan liabiliti (berhemat)."
+     ],
+     "x": [
+      {
+       "ms": "\"Qualifying asset\" ialah aset yang mengambil masa lama untuk siap, seperti bangunan atau kilang. Faedah pinjaman semasa pembinaan dianggap sebahagian daripada kos menyiapkannya. \"Capitalise\" = masukkan ke dalam kos aset, bukan belanja.",
+       "eg": "Pinjam RM1 juta pada 6% untuk membina kilang selama setahun. Faedah RM60,000 masuk kos kilang. Selepas kilang siap, faedah menjadi belanja."
+      },
+      {
+       "ms": "Pinjaman umum digunakan untuk pelbagai tujuan, jadi guna kadar purata berwajaran. Hadnya jelas: tidak boleh memasukkan faedah lebih daripada yang benar-benar ditanggung.",
+       "eg": "Kiraan mengikut kadar memberi RM90,000, tetapi faedah sebenar tahun itu RM80,000. Yang boleh dimasukkan ke dalam aset hanya RM80,000."
+      },
+      {
+       "ms": "Had tadi menghalang syarikat daripada membesarkan nilai aset secara tidak wajar. Prudence bermaksud berhati-hati: jangan tunjukkan aset lebih tinggi atau liabiliti lebih rendah daripada yang sebenar.",
+       "eg": "Kalau RM10,000 faedah yang tidak pernah ditanggung dimasukkan ke dalam aset, aset dan untung nampak lebih tinggi daripada yang benar."
+      }
      ]
     },
     {
@@ -820,6 +924,24 @@
         "650,000\n(150,000 + 400,000 + 100,000)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Wang dibelanjakan pada awal tahun, jadi ia \"bekerja\" selama 12 bulan penuh dan dikira 100%.",
+       "eg": "RM150,000 × 12/12 = RM150,000. Macam pinjam pada 2 Januari: anda menanggung faedah setahun penuh."
+      },
+      {
+       "ms": "Dibelanjakan pada hujung April, jadi hanya 8 bulan tinggal (Mei hingga Disember). Faedah hanya terkumpul untuk 8 bulan.",
+       "eg": "RM600,000 × 8/12 = RM400,000. Maksudnya sama seperti menggunakan RM400,000 selama setahun penuh."
+      },
+      {
+       "ms": "Dibelanjakan pada 1 September, jadi tempohnya 4 bulan (September hingga Disember).",
+       "eg": "RM300,000 × 4/12 = RM100,000."
+      },
+      {
+       "ms": "Jumlah ini ialah purata wang yang terikat dalam projek sepanjang tahun, dengan mengambil kira masa. Inilah asas untuk mengira faedah, bukan jumlah belanja RM1,050,000.",
+       "eg": "Belanja sebenar RM1,050,000, tetapi kerana sebahagiannya dibelanjakan lewat, purata setahun hanya RM650,000."
+      }
      ]
     },
     {
@@ -858,6 +980,16 @@
         "Faedah 10% (pinjaman khusus)\n(650,000 × 10%)",
         "65,000"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Angka ini dibawa daripada jadual sebelumnya. Ia menunjukkan asas pengiraan faedah bagi tahun 2018.",
+       "eg": "Kalau projek bermula lewat, purata menjadi lebih kecil dan faedah yang masuk ke dalam aset juga lebih kecil."
+      },
+      {
+       "ms": "Specific loan ialah pinjaman yang diambil khas untuk projek itu. Oleh sebab purata belanja masih di bawah jumlah pinjaman khas, guna kadar pinjaman khas sahaja.",
+       "eg": "650,000 × 10% = RM65,000 masuk ke dalam kos bangunan. Kalau purata melebihi pinjaman khas, lebihannya dikira pada kadar pinjaman umum."
       }
      ]
     },
@@ -902,6 +1034,16 @@
      "ms": [
       "Kos aset yang diperoleh melalui pertukaran = **nilai saksama aset yang diserahkan**, kecuali nilai saksama aset yang diterima lebih jelas.",
       "**Pertimbangan** diperlukan (cth sama ada pertukaran mempunyai substansi komersial)."
+     ],
+     "x": [
+      {
+       "ms": "Apabila aset ditukar dengan aset, tiada harga tunai. Jadi kos aset baru = nilai pasaran benda yang anda serahkan, kerana itulah \"bayaran\" anda. Kalau nilai aset yang diterima lebih jelas, guna nilai itu.",
+       "eg": "Lori lama (fair value RM40,000) ditukar dengan mesin. Kos mesin = RM40,000. Kalau carrying amount lori RM35,000, ada untung RM5,000."
+      },
+      {
+       "ms": "\"Commercial substance\" bermaksud pertukaran itu benar-benar mengubah aliran tunai syarikat. Kalau tiada perubahan sebenar, tiada untung direkod dan kos ikut carrying amount aset yang diserahkan.",
+       "eg": "Tukar van putih dengan van biru yang sama model dan umur: tiada kesan ekonomi. Tukar van dengan mesin pengeluaran: ada kesan ekonomi."
+      }
      ]
     },
     {
@@ -1225,6 +1367,24 @@
       "Susut nilai **setiap komponen penting** secara berasingan.",
       "**Tanah** biasanya tidak disusutnilai (hayat tidak terhad).",
       "Semak **nilai sisa, hayat berguna dan kaedah** sekurang-kurangnya pada setiap hujung tahun kewangan; perubahan ialah **perubahan anggaran** (dilaksana secara prospektif, MFRS 108)."
+     ],
+     "x": [
+      {
+       "ms": "Susut nilai membahagikan kos aset kepada tahun-tahun aset itu digunakan, supaya kos dipadankan dengan hasil. \"Available for use\" bermaksud sudah sedia digunakan, walaupun belum digunakan lagi.",
+       "eg": "Mesin siap dipasang 1 April tetapi mula dipakai 1 Jun. Susut nilai bermula 1 April."
+      },
+      {
+       "ms": "Satu aset mungkin ada bahagian penting yang hayatnya berbeza. Setiap bahagian disusutnilaikan mengikut hayatnya sendiri supaya belanja lebih tepat.",
+       "eg": "Kapal terbang: badan 25 tahun, enjin 10 tahun, tempat duduk 5 tahun. Setiap satu disusutnilaikan berasingan."
+      },
+      {
+       "ms": "Tanah biasanya tidak haus atau tamat, jadi tiada kos yang perlu dibahagikan mengikut masa. Bangunan di atasnya tetap disusutnilaikan.",
+       "eg": "Beli kilang RM2 juta (tanah RM800,000, bangunan RM1.2 juta). Hanya RM1.2 juta disusutnilaikan."
+      },
+      {
+       "ms": "Hayat dan nilai sisa ialah anggaran, jadi mesti disemak setiap tahun. \"Prospectively\" bermaksud perubahan mempengaruhi tahun ini dan akan datang sahaja; tahun lepas tidak diubah.",
+       "eg": "Baki RM60,000 dengan hayat tinggal 6 tahun = RM10,000 setahun. Jika hayat disemak menjadi 3 tahun, mulai sekarang RM20,000 setahun."
+      }
      ]
     },
     {
@@ -1256,6 +1416,24 @@
       "Aset **rosot nilai** apabila **amaun dibawanya melebihi amaun boleh pulih**.",
       "**Amaun boleh pulih** = **yang lebih tinggi** antara nilai saksama tolak kos pelupusan dan nilai guna (MFRS 136).",
       "**Kerugian rosot nilai** (amaun dibawa − amaun boleh pulih) diiktiraf **serta-merta dalam untung atau rugi**, dan amaun dibawa PPE dikurangkan dalam penyata kedudukan kewangan."
+     ],
+     "x": [
+      {
+       "ms": "Cost model mengekalkan aset pada kos asal, kemudian menolak susut nilai dan impairment yang terkumpul. Kenaikan harga pasaran tidak direkod.",
+       "eg": "Kos RM100,000 − susut nilai terkumpul RM40,000 − impairment RM10,000 = RM50,000."
+      },
+      {
+       "ms": "Kalau nilai dalam buku lebih tinggi daripada jumlah yang boleh didapatkan semula, akaun menunjukkan nilai yang terlalu tinggi. Aset itu \"impaired\" dan perlu diturunkan.",
+       "eg": "Buku menunjukkan RM50,000, tetapi mesin hanya boleh memberi RM42,000. Aset impaired."
+      },
+      {
+       "ms": "Syarikat yang bijak memilih pilihan yang lebih menguntungkan: jual atau terus guna. Sebab itu kita ambil yang LEBIH TINGGI.",
+       "eg": "Jual bersih = RM38,000. Terus guna (value in use) = RM42,000. Recoverable amount = RM42,000."
+      },
+      {
+       "ms": "Kerugian direkod serta-merta, bukan disebar ke tahun hadapan. Kesannya dua: untung turun dan nilai aset turun.",
+       "eg": "CA RM50,000 − RA RM42,000 = RM8,000. Dr Impairment loss 8,000, Cr Accumulated impairment 8,000."
+      }
      ]
     },
     {
@@ -1542,6 +1720,28 @@
       "Jika satu item dinilai semula, **keseluruhan kelas** PPE mesti dinilai semula.",
       "Penilaian semula **ke atas** → untung dalam **pendapatan komprehensif lain (OCI)** dan **lebihan penilaian semula** dalam ekuiti.",
       "Penilaian semula **ke bawah** → rugi dalam OCI, mengurangkan lebihan penilaian semula."
+     ],
+     "x": [
+      {
+       "ms": "Revaluation model menukar asas daripada kos kepada fair value. Selepas penilaian semula, susut nilai dikira atas jumlah baru itu.",
+       "eg": "Bangunan dinilai semula RM1,000,000 dengan baki hayat 20 tahun. Susut nilai tahun berikut = RM50,000; carrying amount RM950,000."
+      },
+      {
+       "ms": "Tidak semestinya setiap tahun. Kekerapan bergantung pada betapa cepat nilainya berubah, supaya angka dalam buku tidak jauh daripada nilai sebenar.",
+       "eg": "Tanah di kawasan harga melonjak mungkin dinilai setiap tahun. Tanah di kawasan harga stabil mungkin setiap 3 hingga 5 tahun."
+      },
+      {
+       "ms": "Ini menghalang syarikat daripada memilih aset yang naik nilai sahaja dan menyembunyikan yang turun. \"Class\" ialah kumpulan aset yang serupa.",
+       "eg": "Ada 3 bangunan. Kalau satu dinilai semula, ketiga-tiganya mesti dinilai semula. Kumpulan kenderaan boleh kekal cost model."
+      },
+      {
+       "ms": "Kenaikan itu belum direalisasikan kerana aset belum dijual. Jadi ia tidak masuk untung biasa, tetapi ke OCI dan terkumpul dalam ekuiti sebagai revaluation surplus.",
+       "eg": "Tanah RM500,000 naik ke RM650,000. Dr Land 150,000, Cr Revaluation surplus (OCI) 150,000."
+      },
+      {
+       "ms": "Penurunan menggunakan dahulu surplus aset yang SAMA yang dikumpul sebelum ini. Lebihan penurunan yang tiada surplus lagi masuk profit or loss.",
+       "eg": "Surplus tanah RM150,000 dan nilai turun RM200,000. RM150,000 ke OCI, RM50,000 lagi ke P/L."
+      }
      ]
     },
     {
@@ -1770,6 +1970,24 @@
       "Contoh pelupusan: **jualan**, **jual dan pajak balik**, membuat **pajakan kewangan sebagai pemberi pajak**, atau **derma**.",
       "**Lebihan penilaian semula** aset yang dilupuskan **dipindahkan ke pendapatan tertahan**.",
       "Aset yang sudah habis disusutnilai tetapi masih digunakan kekal dalam rekod pada amaun dibawa (dan didedahkan)."
+     ],
+     "x": [
+      {
+       "ms": "\"Derecognise\" bermaksud keluarkan aset daripada akaun. Ada dua sebab: aset sudah tiada pada syarikat, atau masih ada tetapi tidak berguna lagi.",
+       "eg": "Lori dijual = keluarkan. Mesin yang rosak dan akan dibuang tanpa nilai = juga dikeluarkan."
+      },
+      {
+       "ms": "Disposal bukan hanya jualan. Apa sahaja cara kawalan ke atas aset berpindah kepada pihak lain dikira pelupusan.",
+       "eg": "Syarikat menderma van lama kepada rumah kebajikan. Tiada wang diterima, tetapi van tetap dikeluarkan daripada akaun."
+      },
+      {
+       "ms": "Selepas aset dijual, surplus itu sudah menjadi nyata. Ia dipindahkan terus dalam ekuiti ke retained earnings dan TIDAK melalui profit or loss.",
+       "eg": "Tanah dengan surplus RM150,000 dijual. Dr Revaluation surplus 150,000, Cr Retained earnings 150,000."
+      },
+      {
+       "ms": "Selagi aset masih digunakan, ia belum dilupuskan. Kos dan susut nilai terkumpul kekal dalam rekod walaupun nilai bersihnya sifar atau hanya nilai sisa.",
+       "eg": "Mesin kos RM20,000 disusutnilaikan penuh, masih digunakan. Rekod: kos 20,000, susut nilai terkumpul 20,000, carrying amount 0."
+      }
      ]
     },
     {
@@ -1806,6 +2024,24 @@
       "**Susut nilai terkumpul** termasuk kerugian rosot nilai pada awal dan akhir tempoh.",
       "**Kerugian rosot nilai** dan pembalikannya.",
       "Butiran **perbelanjaan pembinaan** (aset bina sendiri), amaun dan **komitmen kontrak**."
+     ],
+     "x": [
+      {
+       "ms": "Gross carrying amount ialah kos atau jumlah penilaian SEBELUM ditolak susut nilai. Pembaca dapat melihat jumlah pelaburan asal syarikat.",
+       "eg": "Mesin: gross RM500,000, bersih RM100,000. Pembaca tahu mesin sudah 80% disusutnilaikan dan mungkin perlu diganti."
+      },
+      {
+       "ms": "Angka awal dan akhir tahun menunjukkan pergerakan, iaitu berapa yang bertambah pada tahun ini.",
+       "eg": "Awal RM300,000, akhir RM400,000: tahun ini susut nilai dan impairment menambah RM100,000 (jika tiada pelupusan)."
+      },
+      {
+       "ms": "Impairment ialah tanda aset hilang nilai, jadi pengguna perlu tahu jumlahnya dan sama ada ada kerugian lama yang dibalikkan.",
+       "eg": "Nota menunjukkan impairment RM2 juta ke atas satu kilang. Pelabur boleh bertanya sama ada kilang itu masih berdaya maju."
+      },
+      {
+       "ms": "Pengguna perlu tahu wang yang sudah dibelanjakan untuk aset yang belum siap dan komitmen yang perlu dibayar kemudian.",
+       "eg": "Bangunan dalam pembinaan RM4 juta, kontrak baki RM6 juta. Pembaca tahu RM6 juta tunai akan keluar."
+      }
      ]
     },
     {
@@ -1828,6 +2064,28 @@
       "**Cara nilai saksama ditentukan** dan andaian.",
       "**Amaun dinilai semula** bagi setiap kelas.",
       "Maklumat **lebihan penilaian semula**."
+     ],
+     "x": [
+      {
+       "ms": "Tarikh memberitahu sama ada nilai itu masih terkini.",
+       "eg": "Penilaian 2 bulan lalu lebih boleh dipercayai daripada penilaian 5 tahun lalu."
+      },
+      {
+       "ms": "Penilai bebas tiada kepentingan dalam angka itu, jadi nilainya lebih dipercayai berbanding anggaran pengurusan sendiri.",
+       "eg": "\"Dinilai oleh firma penilai berdaftar\" lebih meyakinkan bank berbanding \"dinilai oleh pengarah\"."
+      },
+      {
+       "ms": "Fair value bergantung pada kaedah dan andaian. Dengan pendedahan ini, pembaca boleh menilai sama ada angka itu munasabah.",
+       "eg": "Andaian sewa RM5 sekaki persegi. Jika pasaran hanya RM3, pembaca tahu nilai bangunan mungkin terlalu tinggi."
+      },
+      {
+       "ms": "Jumlah ditunjukkan ikut kelas supaya jelas kumpulan aset mana yang menggunakan penilaian semula.",
+       "eg": "Tanah RM3 juta (dinilai semula), bangunan RM5 juta (dinilai semula), mesin RM1 juta (kos)."
+      },
+      {
+       "ms": "Surplus ialah untung atas kertas yang belum direalisasikan, jadi pembaca perlu tahu pergerakannya dan sebarang sekatan untuk mengagihkannya kepada pemegang saham.",
+       "eg": "Surplus RM800,000 dalam ekuiti bukan bermakna ada RM800,000 tunai untuk dividen."
+      }
      ]
     }
    ]
@@ -1854,6 +2112,24 @@
       "**Kos tidak langsung** aset bina sendiri: apakah asas adil untuk mengagihkannya?",
       "Di Malaysia, pasaran untuk sesetengah aset masih membangun dan **tidak jelas boleh diperhatikan**, jadi mengukur nilai saksama ialah cabaran.",
       "Sentiasa rujuk semula **ciri kualitatif** dalam Kerangka Konseptual semasa membuat pertimbangan profesional supaya maklumat kekal berguna kepada pengguna."
+     ],
+     "x": [
+      {
+       "ms": "Dulu fokus utama ialah untung; kini nilai aset dan liabiliti lebih diberi perhatian. Jadi soalan \"berapa nilai aset ini sekarang?\" jadi penting, dan jawapannya sering memerlukan anggaran.",
+       "eg": "Dua syarikat untung sama RM1 juta. Satu melaporkan tanah pada kos 1980, satu pada nilai semasa. Nilai syarikat nampak jauh berbeza."
+      },
+      {
+       "ms": "Kos tidak langsung seperti elektrik dan gaji penyelia dikongsi antara pengeluaran biasa dan pembinaan. Tiada satu cara yang mutlak betul untuk membahagikannya.",
+       "eg": "Bil elektrik RM10,000 untuk kilang dan projek bina gudang. Bahagi ikut jam buruh atau ikut keluasan? Setiap asas memberi kos aset berbeza."
+      },
+      {
+       "ms": "Fair value paling mudah jika ada banyak jual beli yang serupa. Untuk aset khusus, urus niaga jarang berlaku, jadi nilainya lebih banyak anggaran.",
+       "eg": "Kereta terpakai mudah dicari harganya. Mesin khas memproses getah mungkin tiada pembeli lain di Malaysia."
+      },
+      {
+       "ms": "Apabila standard memberi ruang pertimbangan, rujuk ciri kualitatif: relevance, faithful representation, comparability dan lain-lain. Ia panduan untuk memilih rawatan yang paling berguna kepada pembaca.",
+       "eg": "Memilih antara dua kaedah penilaian: pilih yang menggambarkan nilai sebenar, bukan yang menunjukkan untung paling tinggi."
+      }
      ]
     },
     {

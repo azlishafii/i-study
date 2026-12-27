@@ -46,7 +46,11 @@
      "k": "p",
      "en": "An **indirect tax** falls on the person who **consumes** goods or services, but reaches the government **through someone else** (the business). It is administered by the **Royal Malaysian Customs Department (RMCD)**, not LHDN.",
      "ms": "**Cukai tidak langsung** ditanggung oleh orang yang **menggunakan** barang atau perkhidmatan, tetapi sampai kepada kerajaan **melalui orang lain** (perniagaan). Ia ditadbir oleh **Jabatan Kastam Diraja Malaysia (JKDM)**, bukan LHDN.",
-     "s": "2"
+     "s": "2",
+     "x": {
+      "ms": "\"Indirect\" bermaksud orang yang menanggung bukan orang yang membayar kepada kerajaan.",
+      "eg": "Anda makan di restoran: anda menanggung 6%, restoran yang menghantarnya kepada Kastam."
+     }
     },
     {
      "k": "info",
@@ -178,6 +182,24 @@
         "SST, duti eksais, duti import"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Siapa yang wangnya berkurang?",
+       "eg": "Pekerja membayar cukai pendapatan sendiri; pembeli menanggung SST dalam harga."
+      },
+      {
+       "ms": "Siapa yang menghantar wang kepada kerajaan?",
+       "eg": "Hotel mengutip daripada tetamu dan membayar RMCD."
+      },
+      {
+       "ms": "Dua agensi berbeza. Jangan tertukar dalam jawapan.",
+       "eg": "Lewat borang SST-02: Kastam. Lewat Form C: LHDN."
+      },
+      {
+       "ms": "Contoh untuk dihafal bagi setiap jenis.",
+       "eg": "Direct: RPGT. Indirect: excise duty atas rokok."
+      }
      ]
     },
     {
@@ -274,7 +296,33 @@
        ]
       }
      ],
-     "s": "25"
+     "s": "25",
+     "x": [
+      {
+       "ms": "Sumber terbesar ialah cukai pendapatan.",
+       "eg": "Daripada setiap RM1, kira-kira 44 sen."
+      },
+      {
+       "ms": "Kira-kira satu perlima datang daripada pinjaman, iaitu wang yang perlu dibayar semula.",
+       "eg": "Sebab itu kerajaan mahu menambah hasil cukai."
+      },
+      {
+       "ms": "Hasil bukan cukai: dividen, lesen, denda.",
+       "eg": "Dividen Petronas."
+      },
+      {
+       "ms": "Cukai tidak langsung hanya kira-kira 15%.",
+       "eg": "SST, duti eksais, duti import bersama-sama."
+      },
+      {
+       "ms": "Cukai langsung selain cukai pendapatan.",
+       "eg": "RPGT dan duti setem termasuk dalam kumpulan ini secara umum."
+      },
+      {
+       "ms": "Semak jumlah.",
+       "eg": "44.4 + 21.9 + 16.2 + 14.9 + 2.6 = 100."
+      }
+     ]
     },
     {
      "k": "table",
@@ -364,7 +412,33 @@
        ]
       }
      ],
-     "s": "25"
+     "s": "25",
+     "x": [
+      {
+       "ms": "Cukai syarikat ialah hasil tunggal terbesar.",
+       "eg": "Lebih satu pertiga daripada hasil."
+      },
+      {
+       "ms": "Cukai yang dibayar individu.",
+       "eg": "Potongan PCB daripada gaji."
+      },
+      {
+       "ms": "SST ialah cukai tidak langsung terbesar.",
+       "eg": "11.6%, kira-kira tiga kali duti eksais."
+      },
+      {
+       "ms": "Bukan cukai, tetapi pulangan pemilikan kerajaan dalam Petronas.",
+       "eg": "Seperti pemegang saham menerima dividen."
+      },
+      {
+       "ms": "Cukai atas syarikat minyak.",
+       "eg": "Hasil jatuh apabila harga minyak jatuh."
+      },
+      {
+       "ms": "Duti atas kereta, arak, rokok dan minuman manis.",
+       "eg": "Dibincangkan dalam bahagian Excise Duty."
+      }
+     ]
     },
     {
      "k": "note",
@@ -386,7 +460,11 @@
     {
      "k": "p",
      "en": "Several slides are out of date. This table shows what the slide says and what is right **as at December 2026**.",
-     "ms": "Beberapa slaid sudah lama. Jadual ini tunjuk apa kata slaid dan apa yang betul **setakat Disember 2026**."
+     "ms": "Beberapa slaid sudah lama. Jadual ini tunjuk apa kata slaid dan apa yang betul **setakat Disember 2026**.",
+     "x": {
+      "ms": "Kadar cukai berubah lebih cepat daripada slaid. Gunakan lajur \"Correct now\".",
+      "eg": "Slaid kata 50 sen; sekarang 90 sen."
+     }
     },
     {
      "k": "table",
@@ -523,6 +601,48 @@
         "**Ditangguhkan** sejak April 2026; tiada kadar atau tarikh mula"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Dua fakta lama: kedudukan pengeksport dan kadar duti.",
+       "eg": "Tulis \"3% hingga 10%, pengeksport kedua terbesar\"."
+      },
+      {
+       "ms": "SST ialah dua cukai di bawah dua Akta.",
+       "eg": "Kilang: Sales Tax Act. Hotel: Service Tax Act."
+      },
+      {
+       "ms": "Senarai barang yang dikecualikan telah diganti.",
+       "eg": "Sebut Perintah 2025, bukan 2022."
+      },
+      {
+       "ms": "Senarai 6% bertambah panjang.",
+       "eg": "Pembinaan mula 6% pada 1.7.2025."
+      },
+      {
+       "ms": "Perintah lama dibatalkan.",
+       "eg": "Sebut 2017, bukan 2013."
+      },
+      {
+       "ms": "Kereta tidak satu kadar; ia bergantung pada jenis dan enjin.",
+       "eg": "Enjin besar dikenakan kadar lebih tinggi."
+      },
+      {
+       "ms": "Duti minuman manis naik.",
+       "eg": "Botol 1.5 liter: 1.5 × 90 sen = RM1.35."
+      },
+      {
+       "ms": "Pemastautin tetap memegang pasport asing tetapi dikecualikan.",
+       "eg": "Warga Indonesia dengan MyPR: tidak bayar."
+      },
+      {
+       "ms": "Cukai ini tidak pernah dilaksanakan.",
+       "eg": "Jam mewah kini dicukai melalui sales tax."
+      },
+      {
+       "ms": "Cukai karbon ditangguhkan.",
+       "eg": "Tulis \"dirancang, ditangguhkan sejak April 2026\"."
+      }
      ]
     },
     {
@@ -566,7 +686,25 @@
       "**Spesifik**: jumlah tetap bagi setiap unit",
       "Pengecualian: Customs Duties (Exemption) Order 2017"
      ],
-     "s": "4"
+     "s": "4",
+     "x": [
+      {
+       "ms": "Cukai atas barang yang masuk ke Malaysia.",
+       "eg": "Membawa masuk mesin dari Jerman."
+      },
+      {
+       "ms": "Ad valorem = peratus daripada nilai. Barang lebih mahal, duti lebih tinggi.",
+       "eg": "Nilai RM10,000 × 20% = RM2,000."
+      },
+      {
+       "ms": "Specific = jumlah tetap bagi setiap unit, tidak kira harga.",
+       "eg": "RM5 sekilogram × 100 kg = RM500."
+      },
+      {
+       "ms": "Barang tertentu tidak dikenakan duti.",
+       "eg": "Semak Perintah 2017 sebelum mengira."
+      }
+     ]
     },
     {
      "k": "info",
@@ -609,7 +747,21 @@
       "Tujuan: kurangkan eksport bahan **mentah**, supaya penapisan dan pemprosesan tempatan berkembang",
       "Minyak sawit mentah sekarang: **3%** (harga rujukan RM2,250–2,400 setan) naik hingga **10%** (melebihi RM4,050)"
      ],
-     "s": "5"
+     "s": "5",
+     "x": [
+      {
+       "ms": "Dikenakan ke atas bahan mentah yang dieksport.",
+       "eg": "Minyak sawit mentah, getah, kayu."
+      },
+      {
+       "ms": "Duti menjadikan eksport mentah kurang menarik, jadi pemprosesan dibuat di dalam negara.",
+       "eg": "Lebih untung menapis minyak sawit di Johor dahulu, dan pekerjaan pun bertambah."
+      },
+      {
+       "ms": "Harga sawit tinggi, kadar duti tinggi.",
+       "eg": "Harga rujukan melebihi RM4,050 satu tan: 10%."
+      }
+     ]
     },
     {
      "k": "note",
@@ -637,7 +789,11 @@
      "k": "p",
      "en": "**SST** is a **consumption tax**: the consumer bears it in the price, and the business collects it and remits it to RMCD. It is **single-stage**: charged once only, by the manufacturer or importer (sales tax) or by the service provider (service tax).",
      "ms": "**SST** ialah **cukai penggunaan**: pengguna menanggungnya dalam harga, dan perniagaan memungut serta membayarnya kepada JKDM. Ia **satu peringkat**: dikenakan sekali sahaja, oleh pengilang atau pengimport (cukai jualan) atau pemberi perkhidmatan (cukai perkhidmatan).",
-     "s": "6"
+     "s": "6",
+     "x": {
+      "ms": "Single-stage = dikenakan sekali sahaja dalam rantaian, bukan pada setiap peringkat.",
+      "eg": "Kilang mengenakan 10%; pemborong dan kedai tidak mengenakannya lagi."
+     }
     },
     {
      "k": "h",
@@ -697,7 +853,21 @@
        ]
       }
      ],
-     "s": "7"
+     "s": "7",
+     "x": [
+      {
+       "ms": "LVG ialah barang murah dari luar negara yang dibeli dalam talian.",
+       "eg": "Sarung telefon RM30 dari China = LVG. Baju buatan Malaysia = taxable goods."
+      },
+      {
+       "ms": "LVG hanya satu kadar.",
+       "eg": "RM30 × 10% = RM3."
+      },
+      {
+       "ms": "LVG bermula lebih lewat.",
+       "eg": "Belian luar negara pada 2023: tiada cukai LVG."
+      }
+     ]
     },
     {
      "k": "h",
@@ -749,7 +919,21 @@
        ]
       }
      ],
-     "s": "9"
+     "s": "9",
+     "x": [
+      {
+       "ms": "Barang asas dikecualikan supaya kos hidup terkawal.",
+       "eg": "Beras dan sayur."
+      },
+      {
+       "ms": "Kadar rendah untuk kumpulan barang tertentu.",
+       "eg": "Bahan binaan RM1,000: cukai RM50."
+      },
+      {
+       "ms": "Kadar biasa. Jika tiada dalam senarai lain, guna 10%.",
+       "eg": "Barang bercukai RM1,000: cukai RM100."
+      }
+     ]
     },
     {
      "k": "note",
@@ -772,7 +956,11 @@
      "k": "p",
      "en": "Service tax is charged on **specific (prescribed) services** provided by businesses in Malaysia. A service not on the list is not taxed.",
      "ms": "Cukai perkhidmatan dikenakan atas **perkhidmatan tertentu (yang ditetapkan)** oleh perniagaan di Malaysia. Perkhidmatan yang tiada dalam senarai tidak dicukai.",
-     "s": "8"
+     "s": "8",
+     "x": {
+      "ms": "Hanya khidmat dalam senarai dikenakan cukai. Tidak ada dalam senarai, tiada cukai.",
+      "eg": "Bil peguam: ada. Jika sesuatu khidmat tiada dalam senarai: tidak kena."
+     }
     },
     {
      "k": "h",
@@ -892,7 +1080,41 @@
        ]
       }
      ],
-     "s": "9"
+     "s": "9",
+     "x": [
+      {
+       "ms": "Makanan dan minuman 6%, tetapi hanya kedai dengan jualan melebihi RM1.5 juta.",
+       "eg": "Bil RM100 di restoran besar: RM106. Gerai kecil: RM100."
+      },
+      {
+       "ms": "Khidmat harian yang dikekalkan pada 6%.",
+       "eg": "Bil telefon RM80: cukai RM4.80."
+      },
+      {
+       "ms": "Kerja pembinaan bukan kediaman.",
+       "eg": "Membina pejabat: kena. Membina rumah kediaman: tidak."
+      },
+      {
+       "ms": "Rawatan swasta untuk bukan warganegara sahaja.",
+       "eg": "Pelancong dirawat di hospital swasta: 6%. Warganegara: tiada."
+      },
+      {
+       "ms": "Pendidikan swasta yang mahal, atau pengajian tinggi untuk bukan warganegara.",
+       "eg": "Yuran sekolah antarabangsa RM70,000 setahun: kena. RM40,000: tidak."
+      },
+      {
+       "ms": "Sewa dan pajakan. Perhatikan tarikh: 8% pada hujung 2025, kini 6%.",
+       "eg": "Sewa pejabat RM10,000 pada Mac 2026: cukai RM600."
+      },
+      {
+       "ms": "Khidmat kewangan yang mengenakan yuran.",
+       "eg": "Yuran pengurusan RM500: cukai RM40."
+      },
+      {
+       "ms": "Semua yang lain 8%.",
+       "eg": "Bilik hotel RM300: cukai RM24."
+      }
+     ]
     },
     {
      "k": "tip",
@@ -957,7 +1179,17 @@
        ]
       }
      ],
-     "s": "10"
+     "s": "10",
+     "x": [
+      {
+       "ms": "Pengilang untuk barang, pembekal untuk khidmat.",
+       "eg": "Kilang sabun: sales tax. Firma audit: service tax."
+      },
+      {
+       "ms": "Hadnya dikira atas 12 bulan.",
+       "eg": "Jualan kilang mencecah RM520,000 dalam 12 bulan: wajib daftar."
+      }
+     ]
     },
     {
      "k": "h",
@@ -981,7 +1213,29 @@
       "Tempoh bercukai: **dua bulan**",
       "Hantar SST-02 dan bayar selewatnya **hari terakhir bulan selepas** tempoh tamat"
      ],
-     "s": "11"
+     "s": "11",
+     "x": [
+      {
+       "ms": "M = bulan jualan melebihi had.",
+       "eg": "Melebihi had pada Mei 2026: M = Mei."
+      },
+      {
+       "ms": "Ada sehingga akhir bulan berikutnya untuk memohon.",
+       "eg": "Akhir Jun 2026."
+      },
+      {
+       "ms": "Berdaftar mulai 1 hari bulan selepas itu.",
+       "eg": "1 Julai 2026."
+      },
+      {
+       "ms": "Setiap dua bulan ialah satu tempoh cukai.",
+       "eg": "Julai dan Ogos 2026."
+      },
+      {
+       "ms": "Hantar borang dan bayar dalam bulan berikutnya.",
+       "eg": "Sebelum atau pada 30 September 2026."
+      }
+     ]
     },
     {
      "k": "table",
@@ -1047,7 +1301,29 @@
        ]
       }
      ],
-     "s": "11"
+     "s": "11",
+     "x": [
+      {
+       "ms": "Bulan M = Januari. Hari ke-18 tidak penting, bulannya yang penting.",
+       "eg": "Mencapai had pada 3 atau 30 Januari memberi jawapan yang sama."
+      },
+      {
+       "ms": "Akhir bulan M + 1 = akhir Februari.",
+       "eg": "2024 tahun lompat, jadi 29 hari bulan."
+      },
+      {
+       "ms": "Hari pertama M + 2 = 1 Mac.",
+       "eg": "Mula mengenakan cukai kepada pelanggan pada 1 Mac."
+      },
+      {
+       "ms": "Dua bulan pertama.",
+       "eg": "Mac dan April."
+      },
+      {
+       "ms": "Akhir bulan selepas tempoh tamat.",
+       "eg": "April + 1 = 31 Mei."
+      }
+     ]
     },
     {
      "k": "tip",
@@ -1076,7 +1352,11 @@
      "k": "p",
      "en": "Excise duty (**Excise Act 1976**) is paid by the **manufacturer or importer** on selected goods made in Malaysia for domestic use, or imported into Malaysia. The rates vary by goods. Exemptions are in the Excise Duties (Exemption) Order **2017** (it revoked the 2013 Order on the slide).",
      "ms": "Duti eksais (**Akta Eksais 1976**) dibayar oleh **pengilang atau pengimport** atas barang terpilih yang dibuat di Malaysia untuk kegunaan tempatan, atau diimport. Kadar berbeza mengikut barang. Pengecualian terdapat dalam Excise Duties (Exemption) Order **2017** (ia membatalkan Perintah 2013 dalam slaid).",
-     "s": "12"
+     "s": "12",
+     "x": {
+      "ms": "Excise duty dikenakan pada barang tertentu yang kerajaan mahu kawal atau yang mewah.",
+      "eg": "Rokok lebih mahal supaya orang kurang merokok."
+     }
     },
     {
      "k": "h",
@@ -1184,7 +1464,37 @@
        ]
       }
      ],
-     "s": "13"
+     "s": "13",
+     "x": [
+      {
+       "ms": "Sebab utama kereta mahal di Malaysia.",
+       "eg": "Kereta lebih besar enjinnya, lebih tinggi peratusnya."
+      },
+      {
+       "ms": "Dikira mengikut kandungan alkohol, bukan harga.",
+       "eg": "Minuman 40% alkohol membayar lebih daripada 5% bagi setiap liter."
+      },
+      {
+       "ms": "Dikira setiap batang.",
+       "eg": "Sekotak 20 batang × 40 sen = RM8."
+      },
+      {
+       "ms": "Barang berkaitan perjudian.",
+       "eg": "Set RM200 × 10% = RM20."
+      },
+      {
+       "ms": "Sama seperti jubin mahjong.",
+       "eg": "Daun terup RM10: duti RM1."
+      },
+      {
+       "ms": "Minuman manis melebihi had gula.",
+       "eg": "Tin 320 ml: 0.32 × 90 sen = kira-kira 29 sen."
+      },
+      {
+       "ms": "Serbuk campuran segera.",
+       "eg": "Pek 500 g: 5 × 47 sen = RM2.35."
+      }
+     ]
     },
     {
      "k": "tip",
@@ -1247,12 +1557,30 @@
        ]
       }
      ],
-     "s": "14"
+     "s": "14",
+     "x": [
+      {
+       "ms": "Kadar asal apabila cukai diperkenalkan.",
+       "eg": "1 liter = 40 sen."
+      },
+      {
+       "ms": "Kenaikan pertama. Slaid berhenti di sini.",
+       "eg": "1 liter = 50 sen."
+      },
+      {
+       "ms": "Kadar semasa.",
+       "eg": "1 liter = 90 sen, lebih dua kali ganda 2019."
+      }
+     ]
     },
     {
      "k": "p",
      "en": "Purpose: to reduce sugar consumption for health reasons, and to push manufacturers to use less sugar.",
-     "ms": "Tujuan: mengurangkan pengambilan gula atas sebab kesihatan, dan mendorong pengilang mengurangkan gula."
+     "ms": "Tujuan: mengurangkan pengambilan gula atas sebab kesihatan, dan mendorong pengilang mengurangkan gula.",
+     "x": {
+      "ms": "Cukai ini mahu mengubah tabiat, bukan hanya mengutip wang.",
+      "eg": "Pengeluar mengurangkan gula supaya minumannya tidak dikenakan duti."
+     }
     }
    ]
   },
@@ -1329,7 +1657,29 @@
        ]
       }
      ],
-     "s": "15"
+     "s": "15",
+     "x": [
+      {
+       "ms": "Hanya pelancong asing yang menginap.",
+       "eg": "Pelancong Jepun di hotel Melaka: kena."
+      },
+      {
+       "ms": "Warganegara dan pemegang MyPR dikecualikan.",
+       "eg": "Keluarga dari Ipoh menginap di Melaka: tidak kena."
+      },
+      {
+       "ms": "Kira BILIK × MALAM, jangan darab dengan bilangan orang.",
+       "eg": "2 bilik, 3 malam, 5 orang: 2 × 3 × RM10 = RM60."
+      },
+      {
+       "ms": "Tempah melalui platform: platform yang mengutip.",
+       "eg": "Tempah di Agoda tetapi bayar di hotel: Agoda tetap bertanggungjawab."
+      },
+      {
+       "ms": "Tempah terus dengan hotel: hotel yang mengutip.",
+       "eg": "Pelancong datang ke kaunter tanpa tempahan."
+      }
+     ]
     },
     {
      "k": "ex",
@@ -1357,7 +1707,11 @@
      "k": "p",
      "en": "The slide shows the **proposal** in Budget 2024: rates of 5% to 10%, from 1 May 2024, to widen the tax base and raise revenue.",
      "ms": "Slaid menunjukkan **cadangan** dalam Belanjawan 2024: kadar 5% hingga 10%, mulai 1 Mei 2024, untuk meluaskan asas cukai dan menambah hasil.",
-     "s": "16"
+     "s": "16",
+     "x": {
+      "ms": "Ini cadangan sahaja. Ketahui tujuannya kerana mungkin ditanya, tetapi nyatakan ia dibatalkan.",
+      "eg": "\"Dicadangkan dalam Belanjawan 2024, dibatalkan pada Julai 2025.\""
+     }
     },
     {
      "k": "table",
@@ -1413,7 +1767,25 @@
        ]
       }
      ],
-     "s": "16"
+     "s": "16",
+     "x": [
+      {
+       "ms": "Had yang dicadangkan, bukan undang-undang.",
+       "eg": "Kereta RM250,000 akan dikenakan jika cukai ini berjalan."
+      },
+      {
+       "ms": "Had cadangan bagi jam.",
+       "eg": "Jam RM15,000: di bawah had."
+      },
+      {
+       "ms": "Had cadangan bagi barang kemas.",
+       "eg": "Rantai RM12,000: melebihi had."
+      },
+      {
+       "ms": "Tiada had dinyatakan pada slaid.",
+       "eg": "Jangan reka angka dalam peperiksaan."
+      }
+     ]
     }
    ]
   },
@@ -1444,7 +1816,21 @@
       "Daftar apabila jualan tahunan bekalan bercukai melebihi RM500,000",
       "Dikenakan atas harga jualan"
      ],
-     "s": "17"
+     "s": "17",
+     "x": [
+      {
+       "ms": "GST dikenakan pada setiap peringkat, tetapi setiap perniagaan menuntut balik apa yang sudah dibayar.",
+       "eg": "Kilang → pemborong → kedai: semuanya mengenakan 6%."
+      },
+      {
+       "ms": "Had daftar GST.",
+       "eg": "Jualan RM600,000 setahun: wajib daftar pada masa itu."
+      },
+      {
+       "ms": "Dikira atas harga jualan, bukan atas untung.",
+       "eg": "Jual RM200: GST RM12."
+      }
+     ]
     },
     {
      "k": "table",
@@ -1480,7 +1866,17 @@
        ]
       }
      ],
-     "s": "17"
+     "s": "17",
+     "x": [
+      {
+       "ms": "Output = GST yang anda kutip. Input = GST yang anda bayar. Bayar bezanya.",
+       "eg": "Kutip RM12, sudah bayar RM6: hantar RM6."
+      },
+      {
+       "ms": "Jika lebih banyak dibayar daripada dikutip, dapat balik.",
+       "eg": "Kutip RM5, bayar RM8: dipulangkan RM3."
+      }
+     ]
     },
     {
      "k": "h",
@@ -1546,6 +1942,20 @@
         "**Tidak**: cukai input menjadi kosnya",
         "Tiada GST"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Biasa: pelanggan dikenakan 6%, perniagaan menuntut input tax.",
+       "eg": "Baju RM100: pelanggan membayar RM106."
+      },
+      {
+       "ms": "Pelanggan 0%, tetapi perniagaan MASIH boleh menuntut input tax.",
+       "eg": "Penjual beras membayar GST RM60 atas sewa kedai: dapat balik RM60."
+      },
+      {
+       "ms": "Pelanggan tiada GST, tetapi perniagaan TIDAK boleh menuntut, jadi menjadi kos.",
+       "eg": "Hospital membayar GST RM60 atas peralatan: tanggung sendiri."
       }
      ]
     },
@@ -1635,6 +2045,28 @@
         "Berkuat kuasa sejak 1.9.2018"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Berapa kali cukai dikutip?",
+       "eg": "GST: setiap peringkat. SST: sekali."
+      },
+      {
+       "ms": "SST tiada tuntutan balik, jadi cukai menjadi sebahagian kos.",
+       "eg": "Kedai membeli barang termasuk sales tax: tidak dapat balik."
+      },
+      {
+       "ms": "GST satu kadar; SST beberapa kadar.",
+       "eg": "Barang 10%, makan di restoran 6%, hotel 8%."
+      },
+      {
+       "ms": "GST meliputi hampir semua; SST hanya yang disenaraikan.",
+       "eg": "Lebih banyak barang harian kena GST berbanding SST."
+      },
+      {
+       "ms": "Yang terpakai sekarang ialah SST.",
+       "eg": "Jangan kira GST bagi urus niaga 2026."
+      }
      ]
     }
    ]
@@ -1652,7 +2084,11 @@
      "k": "p",
      "en": "A **carbon tax** is an environmental tax that encourages lower carbon emissions. It gives producers and consumers a reason to use less energy and move to lower-carbon fuels or renewable energy, through investment or behaviour.",
      "ms": "**Cukai karbon** ialah cukai alam sekitar yang menggalakkan pengurangan pelepasan karbon. Ia memberi sebab kepada pengeluar dan pengguna untuk kurangkan tenaga dan beralih kepada bahan api rendah karbon atau tenaga boleh diperbaharui, melalui pelaburan atau tingkah laku.",
-     "s": "21"
+     "s": "21",
+     "x": {
+      "ms": "Idea asas: siapa mencemar, dia membayar. Jadi orang ada sebab untuk mengurangkan pelepasan.",
+      "eg": "Kilang menukar arang batu kepada solar supaya bil cukainya turun."
+     }
     },
     {
      "k": "info",
@@ -1755,7 +2191,21 @@
        ]
       }
      ],
-     "s": "23"
+     "s": "23",
+     "x": [
+      {
+       "ms": "ETS mengehadkan jumlah pelepasan; carbon tax menetapkan harga pelepasan.",
+       "eg": "ETS: had 1,000 tan. Carbon tax: contohnya RM15 bagi setiap tan."
+      },
+      {
+       "ms": "Soalan mudah untuk membezakan: apa yang tetap?",
+       "eg": "ETS: kuantiti tetap, harga berubah. Carbon tax: harga tetap, kuantiti berubah."
+      },
+      {
+       "ms": "Kedua-duanya memberi ganjaran kepada yang bersih.",
+       "eg": "Kilang ada elaun 100 tan dan melepaskan 70: menjual 30 tan."
+      }
+     ]
     },
     {
      "k": "h",
@@ -1773,7 +2223,17 @@
       "Cukai karbon pertama dirancang pada 2026: **besi, keluli dan tenaga**",
       "Tujuan: kurangkan gas rumah hijau, galakkan teknologi rendah karbon, ikut trend kelestarian global"
      ],
-     "s": "24"
+     "s": "24",
+     "x": [
+      {
+       "ms": "Rancangan asal: mula dengan industri paling banyak melepaskan karbon.",
+       "eg": "Kilang keluli dan loji tenaga."
+      },
+      {
+       "ms": "Tujuannya alam sekitar dan daya saing eksport.",
+       "eg": "Pembeli luar negara semakin meminta keluli rendah karbon."
+      }
+     ]
     },
     {
      "k": "note",

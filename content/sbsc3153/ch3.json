@@ -58,6 +58,24 @@
       "Hasil meningkat",
       "Bahagian pasaran meningkat",
       "Pekerja lebih dihargai"
+     ],
+     "x": [
+      {
+       "ms": "Kemahiran komunikasi antarabangsa mengurangkan salah faham yang mahal dan membuka lebih banyak urusan.",
+       "eg": "Rundingan lancar dengan pembekal Vietnam menurunkan kos bahan."
+      },
+      {
+       "ms": "Syarikat boleh menjual kepada lebih ramai orang di lebih banyak negara.",
+       "eg": "Laman web dalam bahasa Arab menambah jualan ke Timur Tengah."
+      },
+      {
+       "ms": "Pesaing yang tidak faham budaya setempat akan ketinggalan.",
+       "eg": "Restoran menawarkan menu halal dan mendahului pesaing di Malaysia."
+      },
+      {
+       "ms": "Pekerja yang boleh berurusan merentas budaya lebih bernilai kepada majikan.",
+       "eg": "Eksekutif yang fasih Mandarin dipilih mengurus akaun China."
+      }
      ]
     },
     {
@@ -76,6 +94,20 @@
       "Julat pandangan dan idea lebih luas",
       "Pemahaman lebih baik tentang pasaran pelbagai dan berpecah",
       "Kumpulan bakat lebih luas untuk diambil"
+     ],
+     "x": [
+      {
+       "ms": "Latar belakang berbeza membawa cara berfikir berbeza.",
+       "eg": "Pekerja kurang upaya mengesan masalah pintu masuk yang tidak disedari orang lain."
+      },
+      {
+       "ms": "Pasaran terdiri daripada banyak kumpulan kecil. Pekerja daripada kumpulan itu memahaminya.",
+       "eg": "Pekerja muda membantu mereka kempen untuk pelajar."
+      },
+      {
+       "ms": "Syarikat yang terbuka boleh memilih daripada lebih ramai calon berbakat.",
+       "eg": "Kerja jarak jauh membolehkan mengambil ibu yang tinggal di Sabah."
+      }
      ]
     },
     {
@@ -94,6 +126,20 @@
       "Berhubung dan memotivasi pekerja pelbagai",
       "Memupuk keharmonian dalam pasukan pelbagai",
       "Memastikan mesej dihantar, diterima dan dikod dengan betul"
+     ],
+     "x": [
+      {
+       "ms": "Setiap orang didorong oleh perkara berbeza, jadi satu cara tidak sesuai untuk semua.",
+       "eg": "Seorang mahu pujian di hadapan umum; seorang lagi malu dan lebih suka ucapan peribadi."
+      },
+      {
+       "ms": "Perbezaan boleh mencetuskan geseran jika tidak diurus.",
+       "eg": "Menjadualkan makan malam pasukan yang mengambil kira bulan puasa dan pantang makanan."
+      },
+      {
+       "ms": "Mesej mesti difahami sama seperti yang dimaksudkan, walaupun merentas bahasa.",
+       "eg": "Gambar rajah keselamatan digunakan bersama teks untuk pekerja pelbagai bahasa."
+      }
      ]
     },
     {
@@ -116,6 +162,28 @@
       "Makna perkataan",
       "Isu masa dan ruang",
       "Peraturan hubungan manusia"
+     ],
+     "x": [
+      {
+       "ms": "Bahasa mengandungi budaya. Terjemahan perkataan sahaja sering tidak cukup.",
+       "eg": "\"Jemput makan\" di Malaysia selalunya sekadar sopan, bukan benar-benar jemputan."
+      },
+      {
+       "ms": "Gerak badan yang sama membawa maksud berbeza.",
+       "eg": "Menggeleng boleh bermaksud \"ya\" di sesetengah tempat."
+      },
+      {
+       "ms": "Satu perkataan boleh berbeza makna antara negara yang menggunakan bahasa sama.",
+       "eg": "\"Budak\" di Malaysia ialah kanak-kanak; di Indonesia bermaksud hamba."
+      },
+      {
+       "ms": "Ada budaya yang sangat menepati masa, ada yang lebih santai. Jarak berdiri juga berbeza.",
+       "eg": "Mesyuarat jam 9 di Jerman bermula jam 9 tepat."
+      },
+      {
+       "ms": "Setiap budaya ada peraturan tentang hormat, pangkat dan hubungan.",
+       "eg": "Di sesetengah tempat, orang paling senior mesti disapa dahulu."
+      }
      ]
     }
    ]
@@ -132,7 +200,11 @@
     {
      "k": "p",
      "en": "We each belong to **several cultures** (ethnic, religious, professional groups), each with its own special language or customs. Culture is **automatic, coherent and complete** (slide 10).",
-     "ms": "Kita masing-masing tergolong dalam **beberapa budaya** (kumpulan etnik, agama, profesional), dengan bahasa atau adat tersendiri. Budaya bersifat **automatik, koheren dan lengkap** (slaid 10)."
+     "ms": "Kita masing-masing tergolong dalam **beberapa budaya** (kumpulan etnik, agama, profesional), dengan bahasa atau adat tersendiri. Budaya bersifat **automatik, koheren dan lengkap** (slaid 10).",
+     "x": {
+      "ms": "Anda berada dalam beberapa budaya serentak. \"Automatic\" = berlaku tanpa sedar; \"coherent\" = nampak masuk akal kepada ahlinya; \"complete\" = rasa tiada yang kurang.",
+      "eg": "Anda mungkin Melayu, pelajar perakaunan dan peminat bola: setiap kumpulan ada bahasa dan kebiasaan sendiri."
+     }
     },
     {
      "k": "table",
@@ -187,6 +259,24 @@
         "Menerima pelbagai budaya mengikut terma mereka"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Menganggap cara sendiri ialah ukuran yang betul.",
+       "eg": "\"Makan dengan tangan itu tidak sopan\" kata orang yang biasa menggunakan garpu."
+      },
+      {
+       "ms": "Takut atau tidak suka kepada orang asing.",
+       "eg": "Enggan duduk semeja dengan rakan sekerja baru dari luar negara."
+      },
+      {
+       "ms": "Menyamaratakan semua orang daripada satu budaya.",
+       "eg": "\"Dia orang Jepun, mesti pandai matematik.\""
+      },
+      {
+       "ms": "Menerima budaya lain mengikut kerangka mereka sendiri. Inilah sikap yang dikehendaki.",
+       "eg": "Menghormati rakan yang tidak bersalam, tanpa meminta penjelasan."
+      }
      ]
     },
     {
@@ -205,6 +295,20 @@
       "Elak membuat andaian",
       "Tangguh penghakiman",
       "Akui perbezaan"
+     ],
+     "x": [
+      {
+       "ms": "Jangan menganggap orang lain berfikir atau bertindak seperti anda.",
+       "eg": "Tanya \"Ada pantang makanan?\" sebelum menempah."
+      },
+      {
+       "ms": "Jangan terus menghukum; mungkin ada sebab budaya.",
+       "eg": "Rakan tidak bertentang mata: mungkin tanda hormat, bukan menipu."
+      },
+      {
+       "ms": "Akui perbezaan itu wujud dan jangan berpura-pura semua orang sama.",
+       "eg": "Membenarkan cuti ganti untuk perayaan yang tidak menjadi cuti umum."
+      }
      ]
     },
     {
@@ -316,6 +420,40 @@
         "Hormat individu; peka perbezaan; teknologi bantuan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "High-context: maksud banyak tersirat, perlu membaca keadaan. Low-context: maksud dinyatakan terus dalam perkataan.",
+       "eg": "High: \"Agak sukar ya\" bermaksud tidak. Low: \"Tidak, kami tidak setuju.\""
+      },
+      {
+       "ms": "Undang-undang dan etika berbeza antara negara. Cari titik persamaan dan jujur.",
+       "eg": "Hadiah kepada pegawai mungkin adat di satu tempat dan rasuah di tempat lain."
+      },
+      {
+       "ms": "Cara masyarakat melihat kerja, pangkat, adab dan masa.",
+       "eg": "Ada budaya memanggil bos dengan nama pertama; ada yang wajib menggunakan gelaran."
+      },
+      {
+       "ms": "Salam, jarak, sentuhan dan riak muka dibaca secara berbeza.",
+       "eg": "Tunduk di Jepun, jabat tangan kuat di Amerika."
+      },
+      {
+       "ms": "Ada budaya memuja kemudaan, ada yang menghormati usia dan pengalaman.",
+       "eg": "Menghantar wakil muda sahaja ke mesyuarat dengan pengurusan senior Korea boleh menyinggung."
+      },
+      {
+       "ms": "Pandangan tentang peranan lelaki dan wanita berbeza dan sedang berubah.",
+       "eg": "Jangan andaikan wanita dalam bilik mesyuarat ialah setiausaha."
+      },
+      {
+       "ms": "Kepercayaan agama mempengaruhi waktu kerja, makanan dan pakaian. Majikan perlu mengimbangi.",
+       "eg": "Menyediakan surau dan mengelakkan mesyuarat waktu solat Jumaat."
+      },
+      {
+       "ms": "Orang kurang upaya perlu dihormati dan disokong dengan teknologi.",
+       "eg": "Menyediakan sari kata video dan dokumen yang boleh dibaca oleh screen reader."
+      }
      ]
     },
     {
@@ -352,6 +490,24 @@
       "Berhati-hati menggunakan “Golden Rule”",
       "Amalkan toleransi, fleksibiliti dan hormat",
       "Bersabar dan kekalkan rasa humor"
+     ],
+     "x": [
+      {
+       "ms": "Kita semua ada prasangka. Menyedarinya ialah langkah pertama mengawalnya.",
+       "eg": "Menyedari anda lebih cepat percaya kepada orang sekampung."
+      },
+      {
+       "ms": "Golden Rule: layan orang seperti anda mahu dilayan. Masalahnya, mereka mungkin mahu dilayan secara berbeza.",
+       "eg": "Anda suka teguran terus terang; rakan dari budaya lain berasa dimalukan."
+      },
+      {
+       "ms": "Bersedia menerima cara lain dan mengubah rancangan.",
+       "eg": "Mesyuarat bermula dengan minum teh 20 minit: ikut sahaja, itu cara membina hubungan."
+      },
+      {
+       "ms": "Salah faham pasti berlaku. Sabar dan jangan cepat tersinggung.",
+       "eg": "Tersalah sebut nama, minta maaf sambil tersenyum dan cuba lagi."
+      }
      ]
     },
     {
@@ -376,6 +532,32 @@
       "Masa dan jadual",
       "Agama",
       "Gaya komunikasi"
+     ],
+     "x": [
+      {
+       "ms": "Orang Amerika menghargai pencapaian dan keputusan sendiri.",
+       "eg": "\"Saya mencapai sasaran\" dianggap yakin, bukan sombong."
+      },
+      {
+       "ms": "Semua orang sepatutnya dilayan setara, tanpa mengira pangkat.",
+       "eg": "Pekerja memanggil CEO dengan nama pertamanya."
+      },
+      {
+       "ms": "Mereka menjaga jarak fizikal dan tidak suka soalan peribadi.",
+       "eg": "Jangan tanya \"Berapa gaji awak?\" atau \"Bila mahu kahwin?\""
+      },
+      {
+       "ms": "Masa ialah wang; jadual dipatuhi.",
+       "eg": "Lewat 10 minit tanpa memberitahu dianggap tidak hormat."
+      },
+      {
+       "ms": "Banyak agama wujud; agama biasanya dianggap hal peribadi di tempat kerja.",
+       "eg": "Elakkan membahaskan agama dalam mesyuarat."
+      },
+      {
+       "ms": "Biasanya terus terang dan fokus pada hasil.",
+       "eg": "E-mel terus kepada permintaan tanpa mukadimah yang panjang."
+      }
      ]
     }
    ]
@@ -408,6 +590,36 @@
       "Bercakap dan mendengar dengan jelas",
       "Guna jurubahasa, penterjemah dan perisian terjemahan",
       "Bantu orang lain menyesuaikan diri dengan budaya anda"
+     ],
+     "x": [
+      {
+       "ms": "Tiga perkara diperlukan: tahu, boleh dan mahu.",
+       "eg": "Membaca tentang adat Arab, berlatih memberi salam, dan benar-benar berminat."
+      },
+      {
+       "ms": "Beberapa ayat mudah pun menunjukkan hormat.",
+       "eg": "Menyapa \"Xin chào\" kepada rakan dari Vietnam."
+      },
+      {
+       "ms": "Sesuaikan tahap terus terang, formaliti dan medium dengan kesukaan mereka.",
+       "eg": "Klien Jepun: e-mel formal dahulu, bukan terus WhatsApp."
+      },
+      {
+       "ms": "Pembaca bukan penutur asli memerlukan ayat mudah dan jelas.",
+       "eg": "\"Please send the form by Friday, 5 May.\""
+      },
+      {
+       "ms": "Sebutan jelas dan sabar membantu kedua-dua pihak.",
+       "eg": "Berhenti seketika selepas setiap isi."
+      },
+      {
+       "ms": "Gunakan pakar apabila kesilapan terlalu mahal.",
+       "eg": "Kontrak undang-undang diterjemah oleh penterjemah bertauliah."
+      },
+      {
+       "ms": "Penyesuaian ialah dua hala. Bantu mereka memahami cara anda juga.",
+       "eg": "Terangkan kepada rakan baru bahawa \"lepak\" ialah acara santai."
+      }
      ]
     },
     {
@@ -430,6 +642,28 @@
       "Petik nombor dan tarikh dengan teliti",
       "Elak slanga, simpulan bahasa dan jargon perniagaan",
       "Elak jenaka dan rujukan budaya pop"
+     ],
+     "x": [
+      {
+       "ms": "Perkataan tepat, ayat pendek, dan kata penghubung supaya aliran jelas.",
+       "eg": "\"First… Then… As a result…\""
+      },
+      {
+       "ms": "Format alamat dan gelaran berbeza setiap negara.",
+       "eg": "Di Jepun, nama keluarga ditulis dahulu."
+      },
+      {
+       "ms": "Tarikh dan nombor boleh dibaca secara berbeza. Tulis nama bulan.",
+       "eg": "05/06/2026 ialah 5 Jun di Malaysia, tetapi 6 Mei di Amerika."
+      },
+      {
+       "ms": "Simpulan bahasa tidak boleh diterjemah terus.",
+       "eg": "\"Ballpark figure\" → tulis \"approximate amount\"."
+      },
+      {
+       "ms": "Jenaka dan rujukan filem sering tidak difahami atau menyinggung.",
+       "eg": "Rujukan kepada watak kartun tempatan tidak difahami pelanggan di Brazil."
+      }
      ]
     },
     {
@@ -452,6 +686,28 @@
       "Bercakap perlahan dan jelas tanpa merendahkan",
       "Minta maklum balas dan ungkap semula",
       "Sahkan persetujuan"
+     ],
+     "x": [
+      {
+       "ms": "Ubah isi dan cara mengikut pendengar dan keadaan.",
+       "eg": "Telefon dengan talian kurang jelas: ayat lebih pendek dan ulang nombor."
+      },
+      {
+       "ms": "Perhatikan bahasa badan dan kebiasaan budaya.",
+       "eg": "Senyap mungkin bermaksud sedang berfikir, bukan tidak setuju."
+      },
+      {
+       "ms": "Perlahan bukan bermaksud bercakap seperti kepada kanak-kanak.",
+       "eg": "Kelajuan sederhana, nada biasa, tanpa meninggikan suara."
+      },
+      {
+       "ms": "Jika tidak faham, tukar ayat dan bukan mengulang ayat sama dengan lebih kuat.",
+       "eg": "\"Tarikh tutup\" → \"hari terakhir untuk menghantar\"."
+      },
+      {
+       "ms": "Pastikan \"ya\" bermaksud setuju, bukan sekadar \"saya dengar\".",
+       "eg": "\"Jadi kita setuju harga RM20 seunit, betul?\""
+      }
      ]
     },
     {
@@ -470,6 +726,20 @@
       "Jurubahasa: untuk komunikasi lisan",
       "Penterjemah: untuk lisan dan bertulis",
       "Alat terjemahan berkomputer"
+     ],
+     "x": [
+      {
+       "ms": "Interpreter menukar bahasa secara lisan, serta-merta.",
+       "eg": "Interpreter duduk bersama semasa rundingan."
+      },
+      {
+       "ms": "Ikut slaid: translator untuk lisan dan bertulis. (Kebanyakan buku mengaitkan translator dengan bertulis.)",
+       "eg": "Menterjemah manual mesin ke bahasa Thai."
+      },
+      {
+       "ms": "Cepat dan murah untuk gambaran kasar, tetapi berisiko untuk dokumen penting.",
+       "eg": "Guna untuk memahami e-mel; jangan guna untuk kontrak tanpa semakan manusia."
+      }
      ]
     },
     {
@@ -490,6 +760,24 @@
       "Beri nasihat pemilihan perkataan",
       "Cadang gaya dan media sesuai",
       "Bantu permudah proses komunikasi"
+     ],
+     "x": [
+      {
+       "ms": "Perhatikan jika rakan kelihatan keliru dan tawarkan bantuan.",
+       "eg": "\"Mahu saya terangkan maksud singkatan tadi?\""
+      },
+      {
+       "ms": "Bantu mereka memilih perkataan yang sesuai.",
+       "eg": "Mencadangkan \"could you\" menggantikan \"you must\"."
+      },
+      {
+       "ms": "Beritahu saluran dan gaya yang biasa digunakan di tempat anda.",
+       "eg": "\"Untuk cuti, isi portal, bukan e-mel kepada bos.\""
+      },
+      {
+       "ms": "Permudah cara berkomunikasi untuk semua.",
+       "eg": "Hantar ringkasan bertulis selepas mesyuarat lisan."
+      }
      ]
     },
     {

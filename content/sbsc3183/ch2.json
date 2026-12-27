@@ -51,12 +51,30 @@
       "Elaun bagi bangunan dan struktur industri diberi merujuk tempoh asas",
       "Tiada elaun bagi kos tanah atau kos sampingan berkaitan tanah",
       "Elaun ditolak daripada pendapatan diselaraskan"
+     ],
+     "x": [
+      {
+       "ms": "IBA dituntut bagi satu YA berdasarkan perbelanjaan dalam basis period tahun itu.",
+       "eg": "Tutup akaun 31 Disember; kilang siap dan digunakan Ogos 2026: tuntut dalam YA2026."
+      },
+      {
+       "ms": "Tanah tidak haus, jadi tiada elaun atas tanah dan kos berkaitannya.",
+       "eg": "Tanah + kilang RM3 juta, tanah RM1 juta: hanya RM2 juta dipertimbangkan."
+      },
+      {
+       "ms": "IBA mengurangkan pendapatan yang dicukai, sama seperti capital allowance.",
+       "eg": "Adjusted income RM500,000 − IBA RM80,000 = statutory income RM420,000."
+      }
      ]
     },
     {
      "k": "p",
      "en": "Paragraphs 63–66 of Schedule 3 ITA define an industrial building; the building must be used for a specified purpose.",
-     "ms": "Perenggan 63–66 Jadual 3 ITA mentakrifkan bangunan industri; bangunan mesti digunakan untuk tujuan yang ditetapkan."
+     "ms": "Perenggan 63–66 Jadual 3 ITA mentakrifkan bangunan industri; bangunan mesti digunakan untuk tujuan yang ditetapkan.",
+     "x": {
+      "ms": "Tidak cukup sekadar dipanggil \"bangunan\". Ia mesti digunakan untuk tujuan yang disenaraikan oleh undang-undang.",
+      "eg": "Bangunan yang sama: sebagai kilang layak, sebagai pejabat jualan tidak layak."
+     }
     },
     {
      "k": "h",
@@ -76,6 +94,24 @@
       "Bangunan lain yang menempatkan jentera atau loji untuk pembuatan, atau menjana kuasa untuk pembuatan",
       "Bengkel untuk membaiki atau menservis barangan, jika tidak dilakukan bersama atau sampingan kepada penjualan barangan itu",
       "Bangunan dalam kawasan yang sama (curtilage sama) untuk menyimpan bahan mentah, bahan api atau stor untuk pembuatan, atau menyimpan barangan siap diproses sebelum dijual"
+     ],
+     "x": [
+      {
+       "ms": "Kilang ialah contoh paling jelas: ada mesin dan ada pembuatan.",
+       "eg": "Bangunan membuat biskut dengan ketuhar dan mesin pembungkus."
+      },
+      {
+       "ms": "Bangunan sokongan yang menempatkan mesin atau menjana kuasa untuk kilang.",
+       "eg": "Rumah generator di sebelah kilang."
+      },
+      {
+       "ms": "Bengkel layak jika ia perniagaan membaiki, bukan khidmat sampingan untuk menjual barang.",
+       "eg": "Bengkel membaiki lori: layak. Bengkel di belakang bilik pameran kereta yang menjual kereta: tidak."
+      },
+      {
+       "ms": "Stor dalam kawasan kilang yang sama ikut layak.",
+       "eg": "Stor tepung di sebelah kilang roti."
+      }
      ]
     },
     {
@@ -141,6 +177,24 @@
         "Digunakan untuk mengusahakan ladang / lombong, dengan syarat tiada tuntutan perbelanjaan pertanian / perlombongan layak"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Bangunan berkaitan kapal: tempat membaiki, memunggah atau berlabuh.",
+       "eg": "Wharf di pelabuhan untuk memunggah kontena."
+      },
+      {
+       "ms": "Gudang layak jika perniagaannya MENYEWAKAN ruang simpanan kepada orang ramai.",
+       "eg": "Syarikat self-storage: layak. Gudang simpanan kedai sendiri: tidak di bawah perkara ini."
+      },
+      {
+       "ms": "Bangunan utiliti yang berkhidmat kepada orang awam.",
+       "eg": "Loji rawatan air dan bangunan ibu sawat telefon."
+      },
+      {
+       "ms": "Bangunan ladang atau lombong layak asalkan tidak dituntut dua kali.",
+       "eg": "Jika sudah dituntut sebagai agriculture allowance, IBA tidak boleh lagi."
+      }
      ]
     },
     {
@@ -159,6 +213,20 @@
       "Jika bangunan ialah IB, kantin, bilik rehat, bilik rekreasi, tandas, rumah mandi atau bilik air untuk pekerja juga dianggap IB",
       "Bangunan untuk kebajikan pekerja ladang, yang bernilai kecil kecuali untuk ladang, dianggap IB",
       "Tempat tinggal pekerja yang bukan pengarah, individu yang mengawal perniagaan, atau kakitangan pengurusan/pentadbiran/perkeranian (teks slaid 10 terpotong selepas ini)"
+     ],
+     "x": [
+      {
+       "ms": "Kemudahan pekerja menumpang status bangunan utama.",
+       "eg": "Kantin dan tandas pekerja dalam kawasan kilang."
+      },
+      {
+       "ms": "Bangunan kebajikan pekerja ladang yang tiada guna lain selain untuk ladang itu.",
+       "eg": "Bilik rehat kecil di tengah ladang sawit."
+      },
+      {
+       "ms": "Tempat tinggal untuk pekerja biasa sahaja, bukan pengarah atau staf pengurusan.",
+       "eg": "Asrama operator mesin: layak. Rumah pengarah: tidak."
+      }
      ]
     }
    ]
@@ -305,6 +373,56 @@
         "Para 67B"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Undang-undang memberi layanan khas kepada bangunan kesihatan.",
+       "eg": "Hospital swasta berlesen. Klinik tanpa lesen hospital tidak termasuk di sini."
+      },
+      {
+       "ms": "Bangunan untuk penyelidikan yang diluluskan.",
+       "eg": "Makmal syarikat contract R&D."
+      },
+      {
+       "ms": "Gudang khusus untuk barang eksport atau barang import yang akan diproses atau dieksport semula.",
+       "eg": "Gudang yang hanya menyimpan sarung tangan untuk dieksport."
+      },
+      {
+       "ms": "Projek perkhidmatan yang mendapat kelulusan khas.",
+       "eg": "Contohnya projek utiliti atau pengangkutan yang diluluskan Menteri."
+      },
+      {
+       "ms": "Hotel layak walaupun bukan kilang.",
+       "eg": "Pemilik mengendalikan hotelnya sendiri: layak."
+      },
+      {
+       "ms": "Bangunan lapangan terbang.",
+       "eg": "Terminal penumpang."
+      },
+      {
+       "ms": "Litar lumba motor.",
+       "eg": "Litar perlumbaan antarabangsa."
+      },
+      {
+       "ms": "Pusat jagaan kanak-kanak yang disediakan majikan.",
+       "eg": "Taska untuk anak pekerja kilang."
+      },
+      {
+       "ms": "Sekolah dan institusi pendidikan.",
+       "eg": "Kolej swasta yang memiliki dan mengendalikan bangunannya."
+      },
+      {
+       "ms": "Bangunan untuk latihan industri, teknikal atau vokasional.",
+       "eg": "Pusat latihan kimpalan."
+      },
+      {
+       "ms": "Jalan awam yang dibina oleh syarikat penswastaan.",
+       "eg": "Lebuh raya bertol."
+      },
+      {
+       "ms": "Syarikat membina, memajakkan kepada kerajaan, kemudian menyerahkannya.",
+       "eg": "Kompleks yang dibina swasta dan dipajakkan selama 20 tahun."
+      }
      ]
     },
     {
@@ -320,12 +438,20 @@
     {
      "k": "p",
      "en": "From YA2016, for paras 37A–37H (hospital, research, warehouse, approved service project, hotel, airport, motor racing circuit), 42A (employee living accommodation, child care centre), 42B (school/educational institution) and 42C (training building), the person claiming IBA must be both the owner and the business operator. A landlord who rents the building to the operator cannot claim, although the tenant can claim IBA on its own alterations or renovations (but not for 37A and 37B). Example 8: Lestari bought a college and rented it to Smart Sdn Bhd; Lestari is not eligible.",
-     "ms": "Dari YA2016, bagi para 37A–37H (hospital, penyelidikan, gudang, projek perkhidmatan diluluskan, hotel, lapangan terbang, litar lumba motor), 42A (penginapan pekerja, pusat jagaan kanak-kanak), 42B (sekolah/institusi pendidikan) dan 42C (bangunan latihan), pihak yang menuntut IBA mesti pemilik dan juga pengendali perniagaan. Tuan tanah yang menyewakan bangunan kepada pengendali tidak boleh menuntut, walaupun penyewa boleh menuntut IBA atas ubah atau pengubahsuaian sendiri (kecuali untuk 37A dan 37B). Contoh 8: Lestari membeli kolej dan menyewakannya kepada Smart Sdn Bhd; Lestari tidak layak."
+     "ms": "Dari YA2016, bagi para 37A–37H (hospital, penyelidikan, gudang, projek perkhidmatan diluluskan, hotel, lapangan terbang, litar lumba motor), 42A (penginapan pekerja, pusat jagaan kanak-kanak), 42B (sekolah/institusi pendidikan) dan 42C (bangunan latihan), pihak yang menuntut IBA mesti pemilik dan juga pengendali perniagaan. Tuan tanah yang menyewakan bangunan kepada pengendali tidak boleh menuntut, walaupun penyewa boleh menuntut IBA atas ubah atau pengubahsuaian sendiri (kecuali untuk 37A dan 37B). Contoh 8: Lestari membeli kolej dan menyewakannya kepada Smart Sdn Bhd; Lestari tidak layak.",
+     "x": {
+      "ms": "Dua syarat serentak bagi bangunan ini: anda PEMILIK dan anda juga PENGENDALI. Tuan rumah yang hanya menyewakan tidak layak.",
+      "eg": "A memiliki dan mengurus hotel: layak. A memiliki dan menyewakan kepada B yang mengurus: A tidak layak, B pun tidak (bukan pemilik)."
+     }
     },
     {
      "k": "p",
      "en": "If such an owner-operator rents out part of the building (e.g. canteen, pharmacy, cafeteria, laundry): rented floor area of 10% or less keeps the whole building qualifying; above 10% the rented part does not qualify, with its cost apportioned by floor area (PR 3/2018 para 8.3; Example 10: rented space 19.5% of 180,000 sq ft, so RM1,500,000 × 19.5% = RM292,500 is excluded and QBE is RM1,207,500).",
-     "ms": "Jika pemilik-pengendali sedemikian menyewakan sebahagian bangunan (cth. kantin, farmasi, kafeteria, dobi): keluasan lantai disewakan 10% atau kurang mengekalkan kelayakan seluruh bangunan; melebihi 10% bahagian disewakan tidak layak, dengan kosnya diagihkan mengikut keluasan lantai (PR 3/2018 para 8.3; Contoh 10: ruang disewa 19.5% daripada 180,000 kaki persegi, jadi RM1,500,000 × 19.5% = RM292,500 dikecualikan dan QBE ialah RM1,207,500)."
+     "ms": "Jika pemilik-pengendali sedemikian menyewakan sebahagian bangunan (cth. kantin, farmasi, kafeteria, dobi): keluasan lantai disewakan 10% atau kurang mengekalkan kelayakan seluruh bangunan; melebihi 10% bahagian disewakan tidak layak, dengan kosnya diagihkan mengikut keluasan lantai (PR 3/2018 para 8.3; Contoh 10: ruang disewa 19.5% daripada 180,000 kaki persegi, jadi RM1,500,000 × 19.5% = RM292,500 dikecualikan dan QBE ialah RM1,207,500).",
+     "x": {
+      "ms": "Menyewakan sedikit ruang tidak menjejaskan kelayakan. Hadnya 10% keluasan lantai.",
+      "eg": "Hospital 100,000 kaki persegi, kafe disewa 8,000 (8%): semua layak. Jika 15,000 (15%): hanya 85% kos layak."
+     }
     },
     {
      "k": "tip",
@@ -346,7 +472,11 @@
     {
      "k": "p",
      "en": "Dwelling houses, retail shops, showrooms and offices are not IBs. But under para 66 Schedule 3 (Rule 10%), if the part not used as an IB (office, rented out) does not exceed 10% of the construction cost of the building or extension, allowance is given on the entire building. PR 3/2018 para 9 says the cost of the non-IB part is measured by total construction cost, floor area, or another fair method approved by the DGIR.",
-     "ms": "Rumah kediaman, kedai runcit, bilik pameran dan pejabat bukan IB. Namun di bawah para 66 Jadual 3 (Peraturan 10%), jika bahagian bukan IB (pejabat, disewakan) tidak melebihi 10% daripada kos pembinaan bangunan atau tambahan, elaun diberi ke atas keseluruhan bangunan. PR 3/2018 para 9 menyatakan kos bahagian bukan IB diukur mengikut jumlah kos pembinaan, keluasan lantai, atau kaedah adil lain yang diluluskan KPHDN."
+     "ms": "Rumah kediaman, kedai runcit, bilik pameran dan pejabat bukan IB. Namun di bawah para 66 Jadual 3 (Peraturan 10%), jika bahagian bukan IB (pejabat, disewakan) tidak melebihi 10% daripada kos pembinaan bangunan atau tambahan, elaun diberi ke atas keseluruhan bangunan. PR 3/2018 para 9 menyatakan kos bahagian bukan IB diukur mengikut jumlah kos pembinaan, keluasan lantai, atau kaedah adil lain yang diluluskan KPHDN.",
+     "x": {
+      "ms": "Rule 10%: jika bahagian bukan industri kecil, abaikan sahaja. Jika melebihi 10%, keluarkan bahagian itu.",
+      "eg": "Kos RM2 juta, pejabat RM150,000 (7.5%): tuntut atas RM2 juta penuh."
+     }
     },
     {
      "k": "table",
@@ -381,6 +511,16 @@
         "Elaun hanya atas bahagian IB (contoh: 80% IB apabila 20% pejabat/bilik pameran)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "10% atau kurang: seluruh bangunan layak.",
+       "eg": "Pejabat 1/11 = 9.1%: layak penuh."
+      },
+      {
+       "ms": "Melebihi 10%: keluarkan SEMUA bahagian itu, bukan lebihan daripada 10% sahaja.",
+       "eg": "Bilik pameran 20%, kos RM1 juta: QBE = 80% = RM800,000, bukan 90%."
+      }
      ]
     },
     {
@@ -391,7 +531,11 @@
     {
      "k": "p",
      "en": "If expenditure on preparing, cutting, tunnelling or levelling land to install plant and machinery exceeds 75% of the aggregate of the plant and machinery cost and its installation cost, the total (plant, machinery and installation) is treated as expenditure on a building. If that building is an IB it qualifies for IBA, and the plant and machinery then do not qualify for capital allowance.",
-     "ms": "Jika perbelanjaan menyediakan, memotong, menerowong atau meratakan tanah untuk memasang loji dan jentera melebihi 75% daripada jumlah kos loji dan jentera serta kos pemasangannya, keseluruhan (loji, jentera dan pemasangan) dianggap perbelanjaan bangunan. Jika bangunan itu IB, ia layak IBA, dan loji serta jentera tidak layak elaun modal."
+     "ms": "Jika perbelanjaan menyediakan, memotong, menerowong atau meratakan tanah untuk memasang loji dan jentera melebihi 75% daripada jumlah kos loji dan jentera serta kos pemasangannya, keseluruhan (loji, jentera dan pemasangan) dianggap perbelanjaan bangunan. Jika bangunan itu IB, ia layak IBA, dan loji serta jentera tidak layak elaun modal.",
+     "x": {
+      "ms": "Rule 75%: kos menyediakan tapak mesin yang sangat besar menjadikan mesin itu dianggap sebahagian bangunan. Bandingkan kos tapak dengan jumlah keseluruhan.",
+      "eg": "Mesin + pemasangan 20,000, menyediakan tanah 80,000. 80,000 ÷ 100,000 = 80%, melebihi 75%: semua dianggap bangunan."
+     }
     },
     {
      "k": "tip",
@@ -452,6 +596,20 @@
         "Dikecualikan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Kos membina bangunan industri itu sendiri.",
+       "eg": "Bayaran kontraktor membina kilang RM900,000."
+      },
+      {
+       "ms": "Jika membeli bangunan siap, harga belian bangunan (tanpa tanah).",
+       "eg": "Beli RM1.5 juta, tanah RM500,000: QBE RM1 juta."
+      },
+      {
+       "ms": "Tanah dan semua kos berkaitannya dikeluarkan.",
+       "eg": "Yuran guaman bagi pindah milik tanah: tidak."
+      }
      ]
     },
     {
@@ -480,6 +638,40 @@
       "Kerja sampingan seperti saliran, pemasangan air dan elektrik; lekapan yang menjadi sebahagian bangunan",
       "Fi guaman dan duti setem berkaitan bangunan atau struktur",
       "Perbelanjaan modal ke atas tambahan, pengubahsuaian (termasuk perubahan struktur dan penambahbaikan) dan ubahan (perubahan menyeluruh struktur asal)"
+     ],
+     "x": [
+      {
+       "ms": "Yuran arkitek diperlukan untuk membina, jadi ia sebahagian kos bangunan.",
+       "eg": "Arkitek kilang RM30,000: masuk QBE."
+      },
+      {
+       "ms": "Kerja asas dan menanam paip atau kabel.",
+       "eg": "Menggali longkang dan asas kilang."
+      },
+      {
+       "ms": "Kos pelan untuk kelulusan majlis perbandaran.",
+       "eg": "Pelan bangunan yang dihantar kepada PBT."
+      },
+      {
+       "ms": "Meruntuhkan bangunan lama hanya layak jika bangunan lama itu BUKAN bangunan industri.",
+       "eg": "Runtuh rumah lama: layak. Runtuh kilang lama: tidak."
+      },
+      {
+       "ms": "Semua kos membina: buruh, bahan, angkut, penyeliaan.",
+       "eg": "Upah penyelia tapak semasa pembinaan."
+      },
+      {
+       "ms": "Kerja sampingan dan kelengkapan yang menjadi sebahagian bangunan.",
+       "eg": "Pendawaian elektrik dan paip air."
+      },
+      {
+       "ms": "Kos guaman dan duti setem untuk BANGUNAN, bukan tanah.",
+       "eg": "Jika bil guaman meliputi kedua-duanya, bahagikan mengikut nilai."
+      },
+      {
+       "ms": "Tambahan dan ubah suai besar ialah modal, jadi masuk QBE. Pembaikan biasa pula ditolak terus sebagai belanja.",
+       "eg": "Menambah sayap baru: QBE. Mengecat semula: belanja biasa."
+      }
      ]
     }
    ]
@@ -496,7 +688,11 @@
     {
      "k": "p",
      "en": "The slides do not state the rates. The lecturer’s worked answers use an Initial Allowance (IA) of 10% and an Annual Allowance (AA) of 3% of QBE, with residual expenditure (RE) = QBE − allowances given.",
-     "ms": "Slaid tidak menyatakan kadar. Jawapan kerja pensyarah menggunakan Elaun Permulaan (IA) 10% dan Elaun Tahunan (AA) 3% daripada QBE, dengan perbelanjaan baki (RE) = QBE − elaun diberi."
+     "ms": "Slaid tidak menyatakan kadar. Jawapan kerja pensyarah menggunakan Elaun Permulaan (IA) 10% dan Elaun Tahunan (AA) 3% daripada QBE, dengan perbelanjaan baki (RE) = QBE − elaun diberi.",
+     "x": {
+      "ms": "IA 10% diberi sekali sahaja pada tahun pertama. AA 3% diberi setiap tahun. RE ialah baki yang belum dituntut.",
+      "eg": "QBE RM1 juta. Tahun 1: 100,000 + 30,000 = 130,000. RE = 870,000. Tahun 2: 30,000."
+     }
     },
     {
      "k": "table",
@@ -585,6 +781,32 @@
         "(63,734) → RE 860,415"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Langkah 1: kumpulkan kos yang layak, buang tanah, kos tanah dan peruntuhan kilang lama.",
+       "eg": "10,800 + 18,600 + 480,000 + 288,000 + 105,600 + 64,800 + 360,000 = 1,327,800."
+      },
+      {
+       "ms": "Langkah 2: uji 10%. Pejabat dan bilik pameran 20%, jadi hanya 80% layak.",
+       "eg": "1,327,800 × 80% = 1,062,240."
+      },
+      {
+       "ms": "Langkah 3: IA sekali sahaja dalam tahun pertama.",
+       "eg": "10% × 1,062,240 = 106,224. Jangan ulang pada YA2026."
+      },
+      {
+       "ms": "Langkah 4: AA dikira atas QBE asal, bukan atas baki.",
+       "eg": "3% × 1,062,240 = 31,867 setiap tahun, angka yang sama."
+      },
+      {
+       "ms": "Langkah 5: baki selepas tolak elaun tahun pertama.",
+       "eg": "Baki ini penting apabila bangunan dijual nanti."
+      },
+      {
+       "ms": "Tahun seterusnya hanya AA.",
+       "eg": "924,149 − 31,867 − 31,867 = 860,415."
+      }
      ]
     },
     {
@@ -600,7 +822,11 @@
     {
      "k": "p",
      "en": "PR 3/2018 (paras 4.2.2–4.2.4, 7): for a purchase from YA2005, QBE is the purchase price of the building, including the buyer’s legal fees, stamp duty and incidental costs but excluding the land (para 70 Schedule 3). If land and building are not priced separately, get a valuation (VPSD or professional valuer) and apportion the legal fees. In general IA is 10% and AA 3% of QBE ‘unless stated specifically at a different rate’ (para 7), and the claimant must own the building and use it (or be about to use it) for the business at the end of the basis period.",
-     "ms": "PR 3/2018 (para 4.2.2–4.2.4, 7): bagi pembelian dari YA2005, QBE ialah harga belian bangunan, termasuk fi guaman, duti setem dan kos sampingan pembeli tetapi tidak termasuk tanah (para 70 Jadual 3). Jika tanah dan bangunan tidak diharga berasingan, dapatkan penilaian (JPPH atau penilai profesional) dan agihkan fi guaman. Secara amnya IA ialah 10% dan AA 3% daripada QBE ‘kecuali dinyatakan secara khusus pada kadar lain’ (para 7), dan pemohon mesti memiliki bangunan dan menggunakannya (atau akan menggunakannya) untuk perniagaan pada akhir tempoh asas."
+     "ms": "PR 3/2018 (para 4.2.2–4.2.4, 7): bagi pembelian dari YA2005, QBE ialah harga belian bangunan, termasuk fi guaman, duti setem dan kos sampingan pembeli tetapi tidak termasuk tanah (para 70 Jadual 3). Jika tanah dan bangunan tidak diharga berasingan, dapatkan penilaian (JPPH atau penilai profesional) dan agihkan fi guaman. Secara amnya IA ialah 10% dan AA 3% daripada QBE ‘kecuali dinyatakan secara khusus pada kadar lain’ (para 7), dan pemohon mesti memiliki bangunan dan menggunakannya (atau akan menggunakannya) untuk perniagaan pada akhir tempoh asas.",
+     "x": {
+      "ms": "Pembeli bangunan terpakai mengira daripada harga yang DIA bayar untuk bangunan, bukan kos asal penjual. Syarat: memiliki dan menggunakannya pada akhir tempoh.",
+      "eg": "Harga RM2 juta (bangunan RM1.2 juta, tanah RM0.8 juta), guaman RM20,000: bahagian bangunan 60% = 12,000. QBE = RM1,212,000."
+     }
     },
     {
      "k": "tip",
@@ -641,12 +867,34 @@
       "Dalam konsesi, konsesi tamat",
       "Bangunan dirobohkan atau musnah",
       "Bangunan tidak lagi digunakan sebagai IB"
+     ],
+     "x": [
+      {
+       "ms": "Dijual atau dipindah milik = pelupusan.",
+       "eg": "Kilang dijual kepada syarikat lain."
+      },
+      {
+       "ms": "Tempoh konsesi tamat, jadi hak syarikat berakhir.",
+       "eg": "Lebuh raya diserahkan semula kepada kerajaan."
+      },
+      {
+       "ms": "Bangunan musnah atau diruntuhkan.",
+       "eg": "Kilang terbakar habis."
+      },
+      {
+       "ms": "Bangunan masih ada, tetapi tidak lagi digunakan untuk industri.",
+       "eg": "Kilang ditukar menjadi pasar raya."
+      }
      ]
     },
     {
      "k": "p",
      "en": "Disposal value is the market value on the date of sale, transfer or assignment, or the proceeds of sale.",
-     "ms": "Nilai pelupusan ialah nilai pasaran pada tarikh jualan, pindah milik atau serah hak, atau hasil jualan."
+     "ms": "Nilai pelupusan ialah nilai pasaran pada tarikh jualan, pindah milik atau serah hak, atau hasil jualan.",
+     "x": {
+      "ms": "Angka pelupusan ialah nilai pasaran atau hasil jualan. Buang bahagian tanah.",
+      "eg": "Dijual RM3 juta, tanah RM1.2 juta: nilai pelupusan bangunan RM1.8 juta."
+     }
     },
     {
      "k": "table",
@@ -681,6 +929,16 @@
         "Caj imbangan, tetapi tidak boleh melebihi jumlah elaun yang sebenarnya diberi"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Jual RUGI berbanding baki: anda belum menuntut cukup, jadi diberi elaun tambahan.",
+       "eg": "RE 500,000, jual 420,000: balancing allowance 80,000."
+      },
+      {
+       "ms": "Jual LEBIH daripada baki: anda terlebih menuntut, jadi dikenakan semula, tetapi tidak melebihi elaun yang pernah diterima.",
+       "eg": "RE 500,000, jual 900,000 = 400,000. Elaun pernah diterima 250,000: charge 250,000 sahaja."
+      }
      ]
     },
     {
@@ -696,7 +954,11 @@
     {
      "k": "p",
      "en": "An IB temporarily not used for the qualifying trade is deemed to be in use, and annual allowances continue, if it was used for the business immediately before, is kept properly maintained ready for use, and the disuse is only temporary.",
-     "ms": "IB yang sementara tidak digunakan untuk perdagangan layak dianggap digunakan, dan elaun tahunan diteruskan, jika ia digunakan untuk perniagaan sejurus sebelumnya, diselenggara sedia untuk digunakan, dan tidak digunakan hanya sementara."
+     "ms": "IB yang sementara tidak digunakan untuk perdagangan layak dianggap digunakan, dan elaun tahunan diteruskan, jika ia digunakan untuk perniagaan sejurus sebelumnya, diselenggara sedia untuk digunakan, dan tidak digunakan hanya sementara.",
+     "x": {
+      "ms": "Berhenti sekejap tidak menghentikan elaun, asalkan bangunan dijaga dan akan digunakan semula.",
+      "eg": "Kilang ditutup 4 bulan kerana kurang pesanan, mesin tetap diselenggara: AA diteruskan."
+     }
     },
     {
      "k": "h",
@@ -706,7 +968,11 @@
     {
      "k": "p",
      "en": "If a qualifying IB is disposed of within two years of its construction or purchase, allowances given earlier are withdrawn.",
-     "ms": "Jika IB layak dilupuskan dalam dua tahun selepas pembinaan atau pembelian, elaun yang diberi sebelumnya ditarik balik."
+     "ms": "Jika IB layak dilupuskan dalam dua tahun selepas pembinaan atau pembelian, elaun yang diberi sebelumnya ditarik balik.",
+     "x": {
+      "ms": "Menjual dalam tempoh dua tahun menyebabkan elaun yang sudah diberi ditarik balik.",
+      "eg": "Beli Mac 2025, jual Disember 2026: elaun YA2025 dikembalikan."
+     }
     },
     {
      "k": "note",

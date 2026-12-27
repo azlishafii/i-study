@@ -142,6 +142,16 @@
      "ms": [
       "**Slaid 3**: menggoda untuk terus guna enjin carian, tetapi enjin mungkin tidak sampai ke laman diperlukan, maklumat mungkin tidak dalam talian, tidak di bawah kata carian anda, atau tidak wujud.",
       "**Slaid 4**: langkah perancangan ialah kenali subjek supaya boleh bertanya soalan bernas, kenal pasti jurang maklumat penting, kemudian utamakan keperluan. Sebelum bermula, pertimbangkan **etika dan etiket**."
+     ],
+     "x": [
+      {
+       "ms": "Internet bukan semua ilmu di dunia. Menaip kata kunci terus boleh membuang masa atau memberi gambaran tidak lengkap.",
+       "eg": "Data gaji industri mungkin hanya ada dalam laporan berbayar."
+      },
+      {
+       "ms": "Belajar topik dahulu, cari apa yang belum diketahui, kemudian utamakan. Fikirkan etika sebelum bermula.",
+       "eg": "Kajian kafe: baca tentang industri, sedar tiada data waktu puncak, utamakan data itu."
+      }
      ]
     },
     {
@@ -207,6 +217,28 @@
         "Sediakan hasil penyelidikan kepada orang lain melalui sistem pengurusan pengetahuan syarikat"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Merancang: apa soalannya, apa yang sudah ada, apa yang masih kurang.",
+       "eg": "\"Mengapa jualan petang jatuh?\" Kita ada data jualan, tetapi tiada pendapat pelanggan."
+      },
+      {
+       "ms": "Cari data sedia ada dahulu, kemudian kumpul sendiri jika perlu.",
+       "eg": "Baca laporan industri, kemudian buat tinjauan 100 pelanggan."
+      },
+      {
+       "ms": "Data mentah perlu diolah supaya bermakna.",
+       "eg": "100 borang menjadi \"68% mahu Wi-Fi yang lebih laju\"."
+      },
+      {
+       "ms": "Ringkaskan, buat kesimpulan, cadangkan tindakan.",
+       "eg": "Ringkasan: 68% aduan Wi-Fi. Kesimpulan: Wi-Fi punca utama. Cadangan: naik taraf."
+      },
+      {
+       "ms": "Simpan supaya orang lain tidak perlu mengulang.",
+       "eg": "Muat naik laporan ke pangkalan pengetahuan syarikat."
+      }
      ]
     },
     {
@@ -217,7 +249,11 @@
     {
      "k": "p",
      "en": "Figure 13.1 (slides 4–5) is the five-step research process. The slide notes say that following a methodical process **saves time and money while uncovering better information**.",
-     "ms": "Rajah 13.1 (slaid 4–5) ialah proses penyelidikan lima langkah. Nota slaid: proses teratur **menjimatkan masa dan wang serta menghasilkan maklumat lebih baik**."
+     "ms": "Rajah 13.1 (slaid 4–5) ialah proses penyelidikan lima langkah. Nota slaid: proses teratur **menjimatkan masa dan wang serta menghasilkan maklumat lebih baik**.",
+     "x": {
+      "ms": "Proses teratur menjimatkan masa kerana setiap langkah menyokong langkah berikutnya.",
+      "eg": "Tanpa langkah 1, anda mungkin menghantar tinjauan yang soalannya salah."
+     }
     },
     {
      "k": "note",
@@ -246,6 +282,32 @@
       "Hormati hak harta intelek — Proses perniagaan mungkin dilindungi paten.",
       "Jangan salah petik sumber — Jika pakar kata kenaikan jualan *mungkin*, jangan petik “*berkemungkinan besar*”.",
       "Jangan membuat salah nyata — **Sugging** = *menjual berselindung di sebalik penyelidikan* (tinjauan untuk cari bakal pelanggan, atau panggilan jualan selepas tinjauan sebenar)."
+     ],
+     "x": [
+      {
+       "ms": "Jangan mulakan dengan jawapan yang sudah ditetapkan.",
+       "eg": "Bos mahu bukti produk disukai; anda tetap melaporkan bahawa 60% tidak suka."
+      },
+      {
+       "ms": "Lindungi maklumat peserta.",
+       "eg": "Laporkan \"seorang pengurus berumur 40-an\", bukan namanya."
+      },
+      {
+       "ms": "Beri kredit dan membolehkan pembaca menyemak.",
+       "eg": "\"(Jabatan Perangkaan, 2025)\" selepas angka."
+      },
+      {
+       "ms": "Idea atau proses mungkin dilindungi.",
+       "eg": "Kaedah pembungkusan yang bagus itu sudah dipaten."
+      },
+      {
+       "ms": "Satu perkataan boleh mengubah maksud.",
+       "eg": "\"Possible\" = boleh berlaku; \"probable\" = besar kemungkinan. Jangan tukar."
+      },
+      {
+       "ms": "Jangan menyamar. Sugging = menjual dengan topeng kajian.",
+       "eg": "\"Tinjauan 2 minit\" yang berakhir dengan \"Jadi, mahu beli?\""
+      }
      ]
     },
     {
@@ -262,6 +324,16 @@
      "ms": [
       "Teroka bidang subjek: penerbitan industri, laman web dan media sosial, temu bual — Beri masa tidak berstruktur untuk meneroka: penerbitan industri, blog, topik trending Twitter, laman pesaing, temu bual pakar dalaman, kandungan dan indeks buku.",
       "Bangunkan pernyataan masalah: tentukan tujuan, kenal pasti kesimpulan, bingkai masalah sebagai soalan — Menentukan masalah atau tujuan: keputusan atau kesimpulan yang perlu dicapai. Lebih mudah sebagai soalan."
+     ],
+     "x": [
+      {
+       "ms": "Meneroka dahulu membantu anda tahu istilah dan isu penting.",
+       "eg": "Baca tiga blog industri dan berbual dengan juruteknik sebelum menulis soalan."
+      },
+      {
+       "ms": "Problem statement = satu soalan yang akan dijawab oleh kajian. Bentuk soalan lebih fokus.",
+       "eg": "\"Bagaimana mengurangkan masa menunggu kepada bawah 5 minit?\""
+      }
      ]
     },
     {
@@ -280,6 +352,20 @@
       "Cari jurang maklumat khusus — Penyataan masalah tidak menyatakan maklumat khusus. Mungkin sebahagian sudah ada. Pecahkan topik kabur kepada isu khusus; jika data sudah dijejak, tidak perlu dikaji; yang belum diukur ialah jurang.",
       "Gali tujuan lebih mendalam",
       "Fokus kepada isu khusus"
+     ],
+     "x": [
+      {
+       "ms": "Gap = apa yang perlu tetapi belum diketahui. Pecahkan masalah besar, buang yang sudah ada datanya.",
+       "eg": "Kepuasan pelanggan: data kerosakan ada (tidak perlu kaji), kemahiran servis tiada (kaji ini)."
+      },
+      {
+       "ms": "Tanya \"mengapa\" beberapa kali untuk mencari tujuan sebenar.",
+       "eg": "Mahu data umur pelanggan. Mengapa? Untuk memilih saluran iklan."
+      },
+      {
+       "ms": "Fokus pada isu tertentu yang boleh dijawab.",
+       "eg": "\"Masa menunggu di kaunter petang\" berbanding \"servis\"."
+      }
      ]
     },
     {
@@ -296,6 +382,16 @@
      "ms": [
       "Kekangan: masa terhad, wang terhad, ketiadaan subjek berkelayakan — Masa dan wang terhad; tinjauan dan temu bual mesti dihadkan. Bahagikan kepada **“need to know”** dan **“nice to know”** dan buang “nice to know”.",
       "Maklumat: hadkan skop tinjauan dan temu bual; soalan “need to know” sebelum “nice to know”"
+     ],
+     "x": [
+      {
+       "ms": "Masa dan wang terhad. Asingkan \"mesti tahu\" dan \"bagus jika tahu\".",
+       "eg": "Mesti: sebab pelanggan berhenti. Bagus: warna kegemaran mereka. Buang yang kedua."
+      },
+      {
+       "ms": "Peserta cepat letih, jadi soalan penting didahulukan.",
+       "eg": "Soalan 1 tentang sebab berhenti; soalan umur di hujung."
+      }
      ]
     },
     {
@@ -306,7 +402,11 @@
     {
      "k": "p",
      "en": "Your research tactics affect the people you gather data from and the people who read and apply your results.",
-     "ms": "Taktik penyelidikan anda memberi kesan kepada orang yang memberi data dan orang yang menggunakan hasilnya."
+     "ms": "Taktik penyelidikan anda memberi kesan kepada orang yang memberi data dan orang yang menggunakan hasilnya.",
+     "x": {
+      "ms": "Dua kumpulan terkesan: orang yang memberi data dan orang yang menggunakan hasil.",
+      "eg": "Data palsu boleh menyebabkan pengurus menutup cawangan yang salah."
+     }
     }
    ]
   },
@@ -453,7 +553,11 @@
     {
      "k": "p",
      "en": "**Secondary research** = consulting research done previously for another purpose (periodicals, online databases, books, research reports; some firms specialise in reports on industries, companies, technologies or regions). Start here because it can **save considerable time and money**, although you may have to pay. **Primary research** is new research done specifically for the current project.",
-     "ms": "**Penyelidikan sekunder** = merujuk kajian terdahulu untuk tujuan lain. Mulakan di sini kerana **menjimatkan masa dan wang**, walaupun mungkin berbayar. **Penyelidikan primer** ialah kajian baharu khusus untuk projek semasa."
+     "ms": "**Penyelidikan sekunder** = merujuk kajian terdahulu untuk tujuan lain. Mulakan di sini kerana **menjimatkan masa dan wang**, walaupun mungkin berbayar. **Penyelidikan primer** ialah kajian baharu khusus untuk projek semasa.",
+     "x": {
+      "ms": "Secondary = guna kajian orang lain. Primary = kumpul sendiri. Mulakan dengan secondary kerana lebih cepat dan murah.",
+      "eg": "Secondary: laporan DOSM. Primary: tinjauan anda sendiri."
+     }
     },
     {
      "k": "h",
@@ -485,6 +589,48 @@
       "Adakah lengkap?",
       "Adakah semua dakwaan disokong bukti? — Adakah pendapat dibentangkan sebagai fakta?",
       "Adakah dakwaan tahan ujian logik? — Jika terasa mencurigakan, dengar. Fokus pada maklumat paling penting atau mencurigakan."
+     ],
+     "x": [
+      {
+       "ms": "Sumber yang jujur pun boleh silap. Semak dengan sumber lain.",
+       "eg": "Dua akhbar dan laporan rasmi memberi angka yang sama."
+      },
+      {
+       "ms": "Bias tidak semestinya salah, asalkan anda menyedarinya.",
+       "eg": "Kajian \"kopi baik untuk jantung\" dibiayai syarikat kopi."
+      },
+      {
+       "ms": "Tujuan bahan mempengaruhi isinya: menjual, memperjuangkan atau memaklumkan.",
+       "eg": "Brosur vendor bukan ulasan bebas."
+      },
+      {
+       "ms": "Pengarang patut ada pengalaman atau kelayakan.",
+       "eg": "Artikel cukai oleh ejen cukai berlesen berbanding blog tanpa nama."
+      },
+      {
+       "ms": "Semakin jauh dari sumber asal, semakin mudah maklumat berubah.",
+       "eg": "Blog memetik blog lain yang memetik laporan. Cari laporan asal."
+      },
+      {
+       "ms": "Kalau tidak boleh disahkan, beritahu pembaca.",
+       "eg": "\"Anggaran ini tidak dapat disahkan secara bebas.\""
+      },
+      {
+       "ms": "Maklumat lama mungkin tidak lagi betul.",
+       "eg": "Kadar cukai 2015 tidak sesuai untuk 2026."
+      },
+      {
+       "ms": "Petikan sebahagian boleh mengelirukan.",
+       "eg": "Baca laporan penuh, bukan siaran akhbar sahaja."
+      },
+      {
+       "ms": "Bezakan fakta dan pendapat.",
+       "eg": "\"Kebanyakan orang percaya…\" Siapa yang ditinjau?"
+      },
+      {
+       "ms": "Percaya naluri apabila sesuatu nampak pelik.",
+       "eg": "\"Pendapatan naik 900% dalam sebulan\": semak."
+      }
      ]
     },
     {
@@ -501,6 +647,16 @@
      "ms": [
       "Dalam: dokumen, sistem pengurusan pengetahuan, repositori penyelidikan — Walaupun merancang kajian primer, **mulakan dengan sekunder**. Dalam syarikat: dokumen projek lain dan **sistem pengurusan pengetahuan**.",
       "Luar: sumber cetak dan dalam talian, pustakawan rujukan, laporan awam — Sumber cetak dan dalam talian (Jadual 13.1, slaid 15 imej jadual) dan **pustakawan rujukan**."
+     ],
+     "x": [
+      {
+       "ms": "Mula dari dalam syarikat; orang lain mungkin sudah membuatnya.",
+       "eg": "Laporan pasaran 2024 ada dalam folder jabatan pemasaran."
+      },
+      {
+       "ms": "Pustakawan ialah pakar mencari dan sering dilupakan.",
+       "eg": "Pustakawan menunjukkan pangkalan data yang anda tidak tahu wujud."
+      }
      ]
     },
     {
@@ -525,6 +681,32 @@
       "Almanak dan sumber statistik",
       "Penerbitan kerajaan",
       "Pangkalan data"
+     ],
+     "x": [
+      {
+       "ms": "Tiga jenis: umum, perdagangan (untuk satu industri), dan akademik (berasaskan kajian).",
+       "eg": "The Edge (umum), majalah pembinaan (trade), jurnal perakaunan (akademik)."
+      },
+      {
+       "ms": "Buku lambat dikemas kini tetapi lebih mendalam.",
+       "eg": "Buku strategi harga untuk memahami teori asas."
+      },
+      {
+       "ms": "Directory menyenaraikan syarikat, persatuan atau orang.",
+       "eg": "Mencari semua ahli persatuan pengilang."
+      },
+      {
+       "ms": "Almanac dan sumber statistik memberi angka.",
+       "eg": "Bilangan isi rumah mengikut negeri."
+      },
+      {
+       "ms": "Penerbitan kerajaan memberi undang-undang, cukai dan peraturan.",
+       "eg": "Akta dan garis panduan di laman LHDN."
+      },
+      {
+       "ms": "Koleksi besar yang boleh dicari, kadang-kadang perlu langganan universiti.",
+       "eg": "Mencari jurnal melalui akaun perpustakaan universiti anda."
+      }
      ]
     },
     {
@@ -539,6 +721,12 @@
      ],
      "ms": [
       "Pendekatan: alat carian aktif dan memantau sumber terpilih — **mencari secara aktif** dan **memantau** sumber terpilih."
+     ],
+     "x": [
+      {
+       "ms": "Dua cara: cari sekarang (search), atau tunggu maklumat datang (monitor).",
+       "eg": "Search: Google hari ini. Monitor: alert setiap kali nama pesaing disebut."
+      }
      ]
     },
     {
@@ -564,6 +752,12 @@
         "Tiada penyunting manusia; teknik carian tidak seragam; tidak boleh capai deep web"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Enjin umum luas dan laju, tetapi tiada manusia menilai mutu dan tidak sampai ke deep web.",
+       "eg": "Hasil pertama mungkin iklan atau laman yang lemah."
+      }
      ]
     },
     {
@@ -575,6 +769,16 @@
      "ms": [
       "Alat lebih baik: direktori web (penyunting manusia), enjin metacarian (banyak enjin, bandingkan), pangkalan data dalam talian (akses awam percuma), enjin carian khusus (satu jenis media) — **direktori web** guna editor manusia; **enjin metasearch** hantar carian ke banyak enjin; **pangkalan data dalam talian** capai akhbar, jurnal, buku digital serta enjin carian khusus.",
       "Pemantauan: langgan suapan berita, ikut orang di Twitter, cipta amaran, guna pemantau khusus — Langgan newsfeed, ikut orang di Twitter, tetapkan alert, guna **TweetDeck** dan **HootSuite**. Berhati-hati dengan banjir maklumat."
+     ],
+     "x": [
+      {
+       "ms": "Alat lain mengisi kekurangan: direktori disusun manusia, metasearch menggabungkan beberapa enjin.",
+       "eg": "Untuk artikel akademik, guna Google Scholar."
+      },
+      {
+       "ms": "Biarkan maklumat baru sampai kepada anda, tetapi hadkan supaya tidak lemas.",
+       "eg": "Tiga alert penting, bukan tiga puluh."
+      }
      ]
     },
     {
@@ -601,6 +805,36 @@
       "Cuba kepelbagaian istilah — Singkatan, sinonim, istilah berkaitan, ejaan berbeza, tunggal/jamak, kata nama/adjektif, bentuk terbuka/majmuk.",
       "Laraskan skop — Terlalu sedikit → kurangkan istilah; terlalu banyak → tambah istilah.",
       "Lihat melepasi beberapa halaman pertama — ; pertimbangkan enjin carian enterprise, LiveBinders, Zotero."
+     ],
+     "x": [
+      {
+       "ms": "Hasil yang kemas memberi ilusi bahawa semuanya ada di situ. Fikir dahulu apa yang dicari.",
+       "eg": "Tulis soalan dan kata kunci di kertas sebelum menaip."
+      },
+      {
+       "ms": "Setiap enjin ada cara membaca tanda dan perkataan.",
+       "eg": "\"cash flow\" dalam tanda petikan mencari frasa tepat."
+      },
+      {
+       "ms": "Jangan bergantung pada satu enjin.",
+       "eg": "Cuba Bing atau pangkalan data perpustakaan."
+      },
+      {
+       "ms": "Tapisan menjimatkan masa.",
+       "eg": "Tapis: 2024 ke atas, teks penuh sahaja."
+      },
+      {
+       "ms": "Orang menulis perkara sama dengan perkataan berbeza.",
+       "eg": "\"Impairment\", \"write-down\", \"rosot nilai\"."
+      },
+      {
+       "ms": "Terlalu sedikit hasil: kurangkan kata. Terlalu banyak: tambah kata.",
+       "eg": "\"kafe\" (berjuta) → \"kafe pelajar Kuantan 2025\" (sedikit)."
+      },
+      {
+       "ms": "Halaman pertama bukan semestinya yang terbaik. Simpan hasil dengan alat pengurusan rujukan.",
+       "eg": "Zotero menyimpan artikel dan membuat senarai rujukan."
+      }
      ]
     },
     {
@@ -619,6 +853,20 @@
       "Memberi kredit sewajarnya kepada pencipta asal",
       "Menunjukkan sokongan mencukupi untuk mesej",
       "Membantu pembaca meneroka topik lebih lanjut"
+     ],
+     "x": [
+      {
+       "ms": "Memberi kredit kepada pencipta asal.",
+       "eg": "Nama pengarang selepas petikan."
+      },
+      {
+       "ms": "Menunjukkan hujah anda ada sokongan.",
+       "eg": "Tiga kajian bebas lebih meyakinkan daripada \"saya rasa\"."
+      },
+      {
+       "ms": "Membolehkan pembaca mendalami topik.",
+       "eg": "Pembaca membuka laporan asal melalui pautan."
+      }
      ]
     },
     {
@@ -629,7 +877,11 @@
     {
      "k": "p",
      "en": "You cannot assume information is accurate, objective and current. Evaluate to avoid embarrassing and damaging mistakes.",
-     "ms": "Jangan andaikan maklumat tepat, objektif dan terkini."
+     "ms": "Jangan andaikan maklumat tepat, objektif dan terkini.",
+     "x": {
+      "ms": "Satu maklumat salah boleh menjatuhkan keseluruhan laporan.",
+      "eg": "Memetik angka palsu dalam pembentangan kepada bank."
+     }
     },
     {
      "k": "h",
@@ -643,6 +895,12 @@
      ],
      "ms": [
       "Syarikat **awam** perlu hantar laporan kewangan terperinci, jadi biasanya lebih banyak maklumat berbanding syarikat **swasta**."
+     ],
+     "x": [
+      {
+       "ms": "Syarikat awam wajib mendedahkan laporan, jadi maklumatnya mudah dicari.",
+       "eg": "Laporan tahunan syarikat tersenarai di laman Bursa Malaysia; kedai jiran tidak ada."
+      }
      ]
     },
     {
@@ -657,6 +915,12 @@
      ],
      "ms": [
       "Enjin am mengimbas berjuta laman dan meranking. **Tiga kelemahan**: (1) tiada editor manusia; (2) teknik berbeza; (3) tidak sampai semua kandungan (**hidden Internet / deep web**)."
+     ],
+     "x": [
+      {
+       "ms": "Tiga kelemahan: tiada penilaian manusia, hasil berbeza antara enjin, dan tidak sampai ke kandungan tersembunyi.",
+       "eg": "Artikel di sebalik log masuk perpustakaan tidak muncul di Google."
+      }
      ]
     },
     {
@@ -677,6 +941,24 @@
       "Dokumenkan semua yang diambil, termasuk idea yang **diolah semula atau diringkas**. **Tidak perlu** untuk pengetahuan umum.",
       "**Hak cipta** melindungi *ungkapan* idea sebaik ia dalam bentuk tetap. **Tidak** melindungi tajuk, nama, frasa pendek, slogan, simbol, senarai ramuan; atau idea, tatacara, kaedah, sistem, proses. Perlindungan lain: **tanda dagangan**, **paten**.",
       "**Penggunaan saksama (fair use)**: memberi kredit tidak selalu cukup; jangan halang pemilik daripada mendapat manfaat."
+     ],
+     "x": [
+      {
+       "ms": "Alat mengurangkan kesilapan rujukan.",
+       "eg": "Fungsi References dalam Word menjana nombor nota kaki."
+      },
+      {
+       "ms": "Apa sahaja yang diambil perlu disebut, termasuk idea yang ditulis semula. Pengetahuan umum tidak perlu.",
+       "eg": "\"Kuala Lumpur ibu negara Malaysia\" tidak perlu sumber; \"38% pelancong…\" perlu."
+      },
+      {
+       "ms": "Copyright melindungi cara idea DITULIS, bukan idea itu sendiri.",
+       "eg": "Anda boleh memasak resipi itu, tetapi tidak boleh menyalin penerangan panjang dalam buku."
+      },
+      {
+       "ms": "Memberi kredit tidak semestinya memberi hak menggunakan semuanya.",
+       "eg": "Memetik dua ayat dengan sumber = biasanya boleh. Memuat naik seluruh buku dengan sumber = tidak."
+      }
      ]
     },
     {
@@ -769,6 +1051,16 @@
      "ms": [
       "**Penyelidikan primer** = mengumpul data **buat kali pertama**. Pilih apabila sekunder tidak mencukupi. Paling biasa: **tinjauan dan temu bual**. Lain: **pemerhatian** dan **eksperimen**.",
       "**Tinjauan dalam talian**: pantas, murah, boleh disesuaikan, tetapi terdedah kepada bias persampelan."
+     ],
+     "x": [
+      {
+       "ms": "Primary research dibuat apabila jawapan belum wujud. Survey untuk ramai; interview untuk mendalam; observation untuk melihat; experiment untuk menguji.",
+       "eg": "Mahu tahu pendapat pelanggan KEDAI ANDA: hanya anda boleh mengumpulnya."
+      },
+      {
+       "ms": "Murah dan laju, tetapi hanya orang yang mahu menjawab akan menjawab.",
+       "eg": "Tinjauan di Instagram tidak mewakili pelanggan yang tiada Instagram."
+      }
      ]
     },
     {
@@ -789,6 +1081,24 @@
       "Mesti **sah (valid)**: mengukur apa yang sepatutnya diukur",
       "Pilih peserta dengan teliti: sampel mewakili populasi — Ialah tugas paling penting. Tinjauan di pusat beli-belah tidak cukup. Sampel tidak mewakili menyebabkan **bias persampelan**.",
       "Guna buku panduan penyelidikan atau upah pakar"
+     ],
+     "x": [
+      {
+       "ms": "Reliable = konsisten apabila diulang.",
+       "eg": "Ditanya minggu ini dan minggu depan, hasilnya hampir sama."
+      },
+      {
+       "ms": "Valid = benar-benar mengukur apa yang dimaksudkan.",
+       "eg": "\"Berapa kali anda datang?\" mengukur kekerapan, bukan kepuasan."
+      },
+      {
+       "ms": "Sampel mesti menyerupai kumpulan sebenar, kalau tidak hasilnya berat sebelah.",
+       "eg": "Hanya meninjau pelanggan pagi, sedangkan masalah pada waktu petang."
+      },
+      {
+       "ms": "Untuk keputusan besar, guna pakar.",
+       "eg": "Sebelum melabur RM5 juta, upah firma penyelidikan."
+      }
      ]
     },
     {
@@ -812,6 +1122,40 @@
       "Elak penerang kabur — (selalu, kerap) bermakna berbeza. **Soalan majmuk** mengelirukan.",
       "Elak soalan majmuk",
       "Jadikan tinjauan boleh berubah ikut jawapan — Boleh bercabang ikut jawapan. **Uji dahulu pada kumpulan sampel**."
+     ],
+     "x": [
+      {
+       "ms": "Arahan jelas mengurangkan jawapan rosak.",
+       "eg": "\"Tandakan SATU jawapan sahaja.\""
+      },
+      {
+       "ms": "Jangan uji ingatan yang mustahil.",
+       "eg": "\"Minggu lepas, berapa kali anda membeli kopi?\" berbanding \"tahun lepas\"."
+      },
+      {
+       "ms": "Tinjauan panjang ditinggalkan separuh jalan.",
+       "eg": "10 soalan, 5 minit."
+      },
+      {
+       "ms": "Jawapan angka atau pilihan mudah dikira.",
+       "eg": "Skala 1 hingga 5 berbanding \"Terangkan perasaan anda\"."
+      },
+      {
+       "ms": "Leading question mendorong kepada satu jawapan.",
+       "eg": "Salah: \"Anda suka servis kami yang pantas, bukan?\" Betul: \"Bagaimana kelajuan servis kami?\""
+      },
+      {
+       "ms": "\"Kerap\" bagi seorang ialah sehari sekali, bagi seorang lagi sebulan sekali.",
+       "eg": "Ganti dengan \"0, 1 hingga 2, 3 kali atau lebih seminggu\"."
+      },
+      {
+       "ms": "Compound = dua soalan dalam satu.",
+       "eg": "\"Adakah makanan sedap dan murah?\" Pecahkan kepada dua soalan."
+      },
+      {
+       "ms": "Soalan berubah mengikut jawapan supaya tidak membuang masa peserta.",
+       "eg": "Jawab \"Tidak pernah guna aplikasi\" → langkau semua soalan aplikasi."
+      }
      ]
     },
     {
@@ -828,6 +1172,16 @@
      "ms": [
       "Jenis soalan: terbuka, tertutup; rancang urutan soalan — Menggalak pendapat dan pandangan. **Soalan tertutup** meminta jawapan khusus; terlalu banyak menjadikan ia seperti tinjauan — Rancang **urutan soalan**; pertimbangkan beri soalan sehari dua awal.",
       "Jenis temu bual: dirakam, bersemuka, kumpulan — Minta izin dahulu. Selepas: catat, cari tema, fakta, petikan; **salinan teks** — Membolehkan nilai reaksi dan isyarat bukan lisan. **Temu bual e-mel** memberi masa berfikir."
+     ],
+     "x": [
+      {
+       "ms": "Open-ended memberi penerangan; closed memberi jawapan tetap. Susun daripada umum kepada khusus.",
+       "eg": "\"Mengapa anda beralih kepada pesaing?\" (open). \"Adakah harga sebabnya?\" (closed)."
+      },
+      {
+       "ms": "Minta izin merakam, ikuti topik menarik, dan catat segera selepas itu.",
+       "eg": "Bersemuka: nampak keraguan di muka. E-mel: pakar sibuk boleh menjawab kemudian."
+      }
      ]
     },
     {
@@ -842,6 +1196,12 @@
      ],
      "ms": [
       "Mulakan dengan jurang maklumat dan pecahkan kepada soalan khusus (Rajah 13.2)."
+     ],
+     "x": [
+      {
+       "ms": "Setiap soalan mesti menjawab satu gap. Kalau tidak, buang.",
+       "eg": "Gap: sebab lewat → \"Bahagian mana yang paling lama?\" (pilihan jawapan)."
+      }
      ]
     },
     {
@@ -858,6 +1218,16 @@
      "ms": [
       "Jawapan dipengaruhi jenis soalan, cara bertanya dan latar budaya serta bahasa subjek.",
       "**Kumpulan fokus**: moderator memandu kumpulan sementara pasukan memerhati melalui **cermin sehala**; kelebihan utama ialah **dinamik kumpulan**."
+     ],
+     "x": [
+      {
+       "ms": "Siapa yang ditanya dan cara bertanya mempengaruhi jawapan.",
+       "eg": "Pekerja mungkin tidak jujur jika bos sendiri yang menemu bual."
+      },
+      {
+       "ms": "Focus group: 6 hingga 10 orang berbincang, dan idea seorang mencetuskan idea orang lain.",
+       "eg": "Seorang menyebut bungkusan sukar dibuka, lalu semua bercerita masalah yang sama."
+      }
      ]
     }
    ]
@@ -963,7 +1333,11 @@
     {
      "k": "p",
      "en": "After collecting secondary and primary information, **transform** it into the content you need. Simple projects may insert material directly; with significant raw data you must process it: quoting, paraphrasing or summarising text; analysing numeric data; drawing conclusions; making recommendations.",
-     "ms": "Selepas mengumpul maklumat, **ubah** kepada kandungan diperlukan. Data banyak perlu diproses: petik, olah semula, ringkas teks; analisis data berangka; kesimpulan; cadangan."
+     "ms": "Selepas mengumpul maklumat, **ubah** kepada kandungan diperlukan. Data banyak perlu diproses: petik, olah semula, ringkas teks; analisis data berangka; kesimpulan; cadangan.",
+     "x": {
+      "ms": "Data mentah bukan jawapan. Ia perlu dipetik, diolah, dikira dan ditafsir.",
+      "eg": "50 muka transkrip menjadi tiga tema utama."
+     }
     },
     {
      "k": "table",
@@ -1008,6 +1382,20 @@
         "Serupa olah semula; bentang intipati dengan lebih sedikit perkataan"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Quoting = salin tepat dengan tanda petikan dan sumber.",
+       "eg": "Menurut CEO, \"Kami tidak akan menaikkan harga tahun ini.\""
+      },
+      {
+       "ms": "Paraphrasing = tulis semula dengan ayat sendiri, panjang hampir sama, maksud sama.",
+       "eg": "Asal: \"Harga dikekalkan.\" Olahan: \"Syarikat tidak bercadang menaikkan harga.\""
+      },
+      {
+       "ms": "Summarising = ambil inti sahaja, jauh lebih pendek.",
+       "eg": "Laporan 20 muka menjadi 5 ayat."
+      }
      ]
     },
     {
@@ -1028,6 +1416,24 @@
       "Sebab-akibat",
       "Hubung kait",
       "Jadual silang — Meneroka hubungan antara subset, cth jualan mengikut umur, jantina, lokasi, produk."
+     ],
+     "x": [
+      {
+       "ms": "Trend = corak sepanjang masa: naik, turun atau berulang.",
+       "eg": "Jualan aiskrim naik setiap musim panas (cyclical)."
+      },
+      {
+       "ms": "Causation = A menyebabkan B.",
+       "eg": "Mesin rosak menyebabkan pengeluaran terhenti."
+      },
+      {
+       "ms": "Correlation = A dan B berubah bersama, tetapi tidak semestinya sebab dan akibat.",
+       "eg": "Jualan payung dan kesesakan jalan naik bersama: puncanya hujan."
+      },
+      {
+       "ms": "Memecahkan data ikut dua atau lebih kategori serentak.",
+       "eg": "Lelaki muda memilih X (70%), wanita dewasa memilih Y (65%)."
+      }
      ]
     },
     {
@@ -1050,6 +1456,28 @@
       "Elak perbandingan cacat",
       "Jangan tolak hasil melebihi had",
       "Elak pembentangan mengelirukan"
+     ],
+     "x": [
+      {
+       "ms": "Semak formula dan tanya sama ada angka itu munasabah.",
+       "eg": "Jumlah purata umur pelanggan 240 tahun: jelas formula salah."
+      },
+      {
+       "ms": "Jangan ubah maksud data semasa melaporkannya.",
+       "eg": "\"Hampir semua\" untuk 55% ialah berlebihan."
+      },
+      {
+       "ms": "Banding perkara yang setara.",
+       "eg": "Jualan Disember dengan Disember tahun lepas, bukan dengan Januari."
+      },
+      {
+       "ms": "Data hanya menjawab apa yang dikaji.",
+       "eg": "Tinjauan di satu kampus tidak mewakili semua pelajar Malaysia."
+      },
+      {
+       "ms": "Carta yang diputarbelitkan ialah satu bentuk penipuan.",
+       "eg": "Paksi bermula pada 90 supaya kenaikan kecil nampak besar."
+      }
      ]
     },
     {
@@ -1072,6 +1500,28 @@
       "**Lima tip olah semula**: baca berulang; nyatakan semula idea utama; semak makna tidak berubah; guna tanda petikan untuk istilah unik; rekod sumber.",
       "**Meringkas** = intisari dalam kurang perkataan; perlu dokumentasi lengkap.",
       "Kekalkan mesej asal; pastikan tidak **memesongkan** mesej untuk keperluan sendiri."
+     ],
+     "x": [
+      {
+       "ms": "Guna petikan apabila kata-kata asal sangat penting.",
+       "eg": "Takrif rasmi daripada akta."
+      },
+      {
+       "ms": "Olahan menjadikan tulisan anda lancar dan sesuai dengan pembaca. Sumber tetap disebut.",
+       "eg": "Istilah perubatan ditulis semula untuk orang awam, dengan nama jurnal."
+      },
+      {
+       "ms": "Tip penting: baca, tutup sumber, tulis dengan ayat sendiri, kemudian banding maksud.",
+       "eg": "Kalau hanya menukar dua perkataan, itu masih plagiarism."
+      },
+      {
+       "ms": "Simpan isi utama dan sokongan besar; buang contoh kecil.",
+       "eg": "\"Jualan jatuh 12% terutama di utara\" tanpa menyenaraikan setiap kedai."
+      },
+      {
+       "ms": "Pastikan anda tidak tanpa sedar memilih isi yang menyokong anda sahaja.",
+       "eg": "Sertakan juga penemuan yang bertentangan dengan harapan anda."
+      }
      ]
     },
     {
@@ -1092,6 +1542,24 @@
       "**Min** = jumlah ÷ bilangan (purata). **Median** = titik tengah siri. **Mod** = nombor paling kerap; jawapan terbaik untuk “jumlah biasa”.",
       "Ukuran dan trend menunjukkan *apa*; **sebab-akibat** dan **hubung kait** membantu menerangkan *kenapa*. Sebab-akibat mudah diandaikan tetapi sukar dibuktikan.",
       "**Langkah berjaga-jaga**: elak perbandingan salah; jangan lampaui had keputusan; elak persembahan mengelirukan seperti graf diputarbelit."
+     ],
+     "x": [
+      {
+       "ms": "Kiraan mudah pun boleh menunjukkan sesuatu yang penting.",
+       "eg": "Jualan ÷ pelanggan = RM18 seorang; bulan lepas RM22."
+      },
+      {
+       "ms": "Mean = purata; median = nilai tengah; mode = paling kerap. Nilai ekstrem menarik mean.",
+       "eg": "2, 3, 3, 4, 28: mean 8, median 3, mode 3. Median lebih menggambarkan keadaan biasa."
+      },
+      {
+       "ms": "Angka menunjukkan APA; causation dan correlation cuba menerangkan MENGAPA. Membuktikan sebab memerlukan pengasingan faktor lain.",
+       "eg": "Tukar iklan di satu bandar sahaja, bandar lain tidak, kemudian banding."
+      },
+      {
+       "ms": "Tiga langkah berjaga-jaga sebelum membentangkan angka.",
+       "eg": "Minta rakan menyemak: \"Adakah data ini benar-benar menyokong ayat ini?\""
+      }
      ]
     }
    ]
@@ -1195,6 +1663,28 @@
       "**Kesimpulan** ialah tafsiran logik fakta. Dua kriteria: (1) **berdasarkan maklumat dalam laporan sahaja**: tiada maklumat baharu; (2) **logik**: ikut penaakulan dari khusus ke umum atau dari umum ke khusus.",
       "Nilai peribadi atau organisasi boleh mempengaruhi; **jelaskan bias** kepada audiens. Keputusan perniagaan memerlukan andaian, pertimbangan dan pemikiran kreatif.",
       "Kesimpulan **mentafsir**; **cadangan menyatakan apa yang perlu dibuat**. Mesti berasaskan analisis logik, **mudah dilaksanakan dan boleh diterima**, dan menerangkan **langkah seterusnya**."
+     ],
+     "x": [
+      {
+       "ms": "Tiga perkara berbeza: summary = apa ditemui; conclusion = apa maksudnya; recommendation = apa patut dibuat.",
+       "eg": "Suhu 39 °C (summary) → demam (conclusion) → jumpa doktor (recommendation)."
+      },
+      {
+       "ms": "Ringkasan mesti neutral, walaupun hasilnya mengecewakan.",
+       "eg": "\"72% responden tidak akan membeli produk ini.\""
+      },
+      {
+       "ms": "Kesimpulan hanya daripada maklumat dalam laporan, dan mesti logik.",
+       "eg": "Jangan tiba-tiba menyebut \"pekerja malas\" jika laporan tidak mengkajinya."
+      },
+      {
+       "ms": "Nilai peribadi mempengaruhi tafsiran. Libatkan orang lain dan nyatakan bias.",
+       "eg": "Pengurus yang mencipta produk itu mungkin mentafsir data dengan terlalu optimis."
+      },
+      {
+       "ms": "Kesimpulan mentafsir; cadangan menyuruh bertindak dan mesti praktikal.",
+       "eg": "Kesimpulan: servis petang kurang pekerja. Cadangan: tambah dua pekerja sambilan jam 4 hingga 8."
+      }
      ]
     },
     {
@@ -1215,6 +1705,24 @@
       "Asingkan mengikut tahap kepentingan",
       "Kenal pasti idea utama dan poin sokongan",
       "Fokus kepada keperluan audiens"
+     ],
+     "x": [
+      {
+       "ms": "Pendapat disimpan untuk bahagian lain.",
+       "eg": "Buang \"Malangnya…\" daripada ringkasan."
+      },
+      {
+       "ms": "Susun daripada paling penting ke kurang penting.",
+       "eg": "Isi utama, isi sokongan, butiran."
+      },
+      {
+       "ms": "Kenal pasti satu idea utama dan sokongannya.",
+       "eg": "Utama: masa menunggu. Sokongan: 3 daripada 5 aduan."
+      },
+      {
+       "ms": "Ringkasan untuk pengurus berbeza dengan ringkasan untuk juruteknik.",
+       "eg": "Pengurus: kos dan kesan. Juruteknik: punca kerosakan."
+      }
      ]
     },
     {
@@ -1231,6 +1739,16 @@
      "ms": [
       "Berdasarkan sepenuhnya maklumat dalam laporan (tiada maklumat baru)",
       "Logik: ikut corak penaakulan dari khusus ke umum atau dari umum ke khusus; guna andaian, pertimbangan dan pemikiran kreatif sesuai"
+     ],
+     "x": [
+      {
+       "ms": "Tiada fakta baru muncul dalam kesimpulan, dan jangan abaikan yang bertentangan.",
+       "eg": "Jika kos tidak pernah dibincang, jangan simpulkan \"terlalu mahal\"."
+      },
+      {
+       "ms": "Induktif: daripada contoh kepada umum. Deduktif: daripada umum kepada kes.",
+       "eg": "Induktif: 5 cawangan lambat pada Isnin, jadi Isnin bermasalah."
+      }
      ]
     },
     {
@@ -1251,6 +1769,24 @@
       "Berdasarkan analisis logik dan kesimpulan kukuh",
       "Mudah dilaksanakan dan boleh diterima",
       "Huraikan langkah dengan secukupnya"
+     ],
+     "x": [
+      {
+       "ms": "Beritahu tindakan dengan kata kerja.",
+       "eg": "\"Tukar pembekal susu mulai Julai.\""
+      },
+      {
+       "ms": "Setiap cadangan boleh dijejak kembali kepada bukti.",
+       "eg": "Cadangan tambah pekerja ← kesimpulan kurang pekerja ← data menunggu 18 minit."
+      },
+      {
+       "ms": "Boleh dibuat dengan wang dan orang yang ada.",
+       "eg": "Dua pekerja sambilan, bukan membina cawangan baru."
+      },
+      {
+       "ms": "Terangkan langkah seterusnya.",
+       "eg": "1. Iklan minggu ini. 2. Latihan 3 hari. 3. Mula 1 Julai."
+      }
      ]
     },
     {
@@ -1271,6 +1807,24 @@
       "Sistem pengurusan pengetahuan — = teknologi, dasar dan tatacara untuk menangkap dan berkongsi maklumat. Penyelidikan anda menyumbang kepada pangkalan pengetahuan; media sosial menjadikan KM lebih fleksibel.",
       "Alat media sosial",
       "Sumbangan kumpulan"
+     ],
+     "x": [
+      {
+       "ms": "Kajian anda menambah ilmu syarikat.",
+       "eg": "Muat naik data dan soal selidik supaya boleh digunakan semula."
+      },
+      {
+       "ms": "Knowledge management = sistem mengumpul dan berkongsi ilmu supaya tidak hilang apabila orang berhenti.",
+       "eg": "Pangkalan \"Cara kami menyelesaikan aduan X\"."
+      },
+      {
+       "ms": "Alat sosial menjadikan ilmu hidup dan boleh dikomen.",
+       "eg": "Wiki dalaman dengan ruang perbincangan."
+      },
+      {
+       "ms": "Lebih ramai menyumbang, lebih kaya ilmunya.",
+       "eg": "Setiap jabatan menulis satu pengajaran selepas projek."
+      }
      ]
     }
    ]
