@@ -46,8 +46,12 @@
      "en": "A person who incurs qualifying agriculture expenditure for an agriculture business is given agriculture allowance, set off against adjusted income from that agriculture business to arrive at statutory income.",
      "ms": "Orang yang menanggung perbelanjaan pertanian layak untuk perniagaan pertanian diberi elaun pertanian, ditolak daripada pendapatan diselaraskan perniagaan pertanian itu untuk mendapat pendapatan berkanun.",
      "x": {
+      "en": "Farmers get an allowance for capital expenditure on developing a farm, and it is deducted from that farm's income.",
       "ms": "Peladang mendapat elaun untuk belanja modal membangunkan ladang, dan ia ditolak daripada pendapatan ladang itu.",
-      "eg": "Adjusted income ladang RM200,000 − elaun RM35,000 = statutory income RM165,000."
+      "eg": {
+       "en": "Farm adjusted income RM200,000 − allowance RM35,000 = statutory income RM165,000.",
+       "ms": "Adjusted income ladang RM200,000 − elaun RM35,000 = statutory income RM165,000."
+      }
      }
     },
     {
@@ -55,8 +59,12 @@
      "en": "Agriculture means any form of cultivation of crops, animal farming, aquaculture, inland fishing and any other agricultural or pastoral pursuit, including reafforestation of timber.",
      "ms": "Pertanian bermaksud sebarang bentuk penanaman tanaman, penternakan haiwan, akuakultur, perikanan darat dan sebarang kegiatan pertanian atau pastoral lain, termasuk penghutanan semula balak.",
      "x": {
+      "en": "\"Agriculture\" has a wide meaning: not only crops but also livestock and fish.",
       "ms": "Maksud \"agriculture\" luas: bukan tanaman sahaja, malah ternakan dan ikan.",
-      "eg": "Ladang sawit, ladang ayam, kolam udang, dan penanaman semula hutan balak."
+      "eg": {
+       "en": "An oil palm estate, a chicken farm, a prawn pond and forest replanting.",
+       "ms": "Ladang sawit, ladang ayam, kolam udang, dan penanaman semula hutan balak."
+      }
      }
     },
     {
@@ -121,16 +129,28 @@
      ],
      "x": [
       {
+       "en": "Land does not wear out, so it does not qualify.",
        "ms": "Tanah tidak haus, jadi tidak layak.",
-       "eg": "Beli 50 ekar tanah RM2 juta: elaun nil."
+       "eg": {
+        "en": "Buying 50 acres of land for RM2 million: allowance nil.",
+        "ms": "Beli 50 ekar tanah RM2 juta: elaun nil."
+       }
       },
       {
+       "en": "Farm machinery has its own allowance, which is the ordinary capital allowance.",
        "ms": "Mesin ladang ada elaunnya sendiri, iaitu capital allowance biasa.",
-       "eg": "Traktor RM90,000: tuntut capital allowance, bukan agriculture allowance."
+       "eg": {
+        "en": "A tractor for RM90,000: claim capital allowance, not agriculture allowance.",
+        "ms": "Traktor RM90,000: tuntut capital allowance, bukan agriculture allowance."
+       }
       },
       {
+       "en": "The activity must be real farming. A nursery (selling plants) is not treated as a farm here.",
        "ms": "Aktiviti mesti benar-benar ladang. Nurseri (menjual anak pokok) tidak dianggap ladang di sini.",
-       "eg": "Kedai bunga dengan nurseri: tidak layak."
+       "eg": {
+        "en": "A flower shop with a nursery: does not qualify.",
+        "ms": "Kedai bunga dengan nurseri: tidak layak."
+       }
       }
      ]
     },
@@ -144,8 +164,12 @@
      "en": "Capital expenditure on: (a) clearing and preparing land (including terracing against erosion); (b) planting, but not replanting, of crops on cleared land; (c) construction of a road or bridge on the farm (drains also qualify); (d) construction on the farm of a building used for working the farm, such as an estate office, mill or godown; (e) construction on the farm of a building for the welfare or living accommodation of persons employed on the farm, such as labour quarters, a place of worship or a community hall.",
      "ms": "Perbelanjaan modal ke atas: (a) membersih dan menyediakan tanah (termasuk teres untuk mencegah hakisan); (b) penanaman, tetapi bukan penanaman semula, tanaman di tanah yang telah dibersihkan; (c) pembinaan jalan atau jambatan di ladang (longkang juga layak); (d) pembinaan di ladang bangunan yang digunakan untuk mengusahakan ladang, seperti pejabat estet, kilang (mill) atau gudang; (e) pembinaan di ladang bangunan untuk kebajikan atau tempat tinggal orang yang bekerja di ladang, seperti kuarters buruh, tempat ibadat atau dewan komuniti.",
      "x": {
+      "en": "There are five types of qualifying expenditure. Remember: clear, plant, road, work building, workers' building.",
       "ms": "Lima jenis belanja yang layak. Ingat: bersih, tanam, jalan, bangunan kerja, bangunan pekerja.",
-      "eg": "Bersihkan hutan (a), tanam sawit kali pertama (b), jambatan kecil (c), stor baja (d), rumah pekerja (e)."
+      "eg": {
+       "en": "Clearing jungle (a), planting oil palm for the first time (b), a small bridge (c), a fertiliser store (d), workers' houses (e).",
+       "ms": "Bersihkan hutan (a), tanam sawit kali pertama (b), jambatan kecil (c), stor baja (d), rumah pekerja (e)."
+      }
      }
     },
     {
@@ -163,8 +187,12 @@
      "en": "At the end of the basis period the person must be the owner of the asset, and the asset must be in use for the business.",
      "ms": "Pada akhir tempoh asas, orang itu mesti pemilik aset, dan aset mesti digunakan untuk perniagaan.",
      "x": {
+      "en": "Two conditions on the last day of the period: still owned and in use.",
       "ms": "Dua syarat pada hari terakhir tempoh: masih memiliki dan sedang digunakan.",
-      "eg": "Mill siap pada Disember 2026 tetapi belum digunakan pada 31.12.2026: tunggu YA2027."
+      "eg": {
+       "en": "A mill is completed in December 2026 but not yet used on 31.12.2026: wait for YA2027.",
+       "ms": "Mill siap pada Disember 2026 tetapi belum digunakan pada 31.12.2026: tunggu YA2027."
+      }
      }
     }
    ]
@@ -292,36 +320,68 @@
      ],
      "x": [
       {
+       "en": "50% a year, so it is fully claimed in 2 years.",
        "ms": "50% setahun, jadi habis dituntut dalam 2 tahun.",
-       "eg": "Bersihkan tanah RM40,000: RM20,000 pada YA2026 dan RM20,000 pada YA2027."
+       "eg": {
+        "en": "Clearing land RM40,000: RM20,000 in YA2026 and RM20,000 in YA2027.",
+        "ms": "Bersihkan tanah RM40,000: RM20,000 pada YA2026 dan RM20,000 pada YA2027."
+       }
       },
       {
+       "en": "FIRST planting only, 50%.",
        "ms": "Tanam kali PERTAMA sahaja, 50%.",
-       "eg": "Anak benih sawit pertama RM12,000: RM6,000 setahun."
+       "eg": {
+        "en": "First oil palm seedlings RM12,000: RM6,000 a year.",
+        "ms": "Anak benih sawit pertama RM12,000: RM6,000 setahun."
+       }
       },
       {
+       "en": "Roads and bridges on the farm, 50%.",
        "ms": "Jalan dan jambatan dalam ladang, 50%.",
-       "eg": "Jambatan RM60,000: RM30,000 setahun."
+       "eg": {
+        "en": "A bridge for RM60,000: RM30,000 a year.",
+        "ms": "Jambatan RM60,000: RM30,000 setahun."
+       }
       },
       {
+       "en": "Farm work buildings, 10% a year for 10 years.",
        "ms": "Bangunan kerja ladang, 10% setahun selama 10 tahun.",
-       "eg": "Stor alat RM50,000: RM5,000 setahun."
+       "eg": {
+        "en": "A tool store for RM50,000: RM5,000 a year.",
+        "ms": "Stor alat RM50,000: RM5,000 setahun."
+       }
       },
       {
+       "en": "Buildings for workers, 20% a year for 5 years.",
        "ms": "Bangunan untuk pekerja, 20% setahun selama 5 tahun.",
-       "eg": "Rumah pekerja RM100,000: RM20,000 setahun."
+       "eg": {
+        "en": "Workers' houses RM100,000: RM20,000 a year.",
+        "ms": "Rumah pekerja RM100,000: RM20,000 setahun."
+       }
       },
       {
+       "en": "Land: no allowance.",
        "ms": "Tanah: tiada elaun.",
-       "eg": "Tulis \"Nil\" dalam jawapan supaya pemeriksa nampak anda mempertimbangkannya."
+       "eg": {
+        "en": "Write \"Nil\" in your answer so that the examiner sees you considered it.",
+        "ms": "Tulis \"Nil\" dalam jawapan supaya pemeriksa nampak anda mempertimbangkannya."
+       }
       },
       {
+       "en": "The building must be ON THE FARM. A house in town fails this condition.",
        "ms": "Bangunan mesti berada DI LADANG. Rumah di bandar gagal syarat ini.",
-       "eg": "Rumah pengurus 10 km jauhnya: Nil."
+       "eg": {
+        "en": "The manager's house is 10 km away: Nil.",
+        "ms": "Rumah pengurus 10 km jauhnya: Nil."
+       }
       },
       {
+       "en": "Replanting only replaces the same crop, so it is a revenue expense, not capital.",
        "ms": "Menanam semula hanya menggantikan tanaman yang sama, jadi ia belanja hasil, bukan modal.",
-       "eg": "Ganti sawit tua dengan sawit baru RM30,000: tolak terus daripada untung."
+       "eg": {
+        "en": "Replacing old oil palms with new ones for RM30,000: deduct it directly from profit.",
+        "ms": "Ganti sawit tua dengan sawit baru RM30,000: tolak terus daripada untung."
+       }
       }
      ]
     },
@@ -382,12 +442,20 @@
      ],
      "x": [
       {
+       "en": "The seller claims by the number of days owned in the year of sale, provided the asset was still used within one month before the sale.",
        "ms": "Penjual menuntut mengikut hari memiliki dalam tahun jualan, dengan syarat aset masih digunakan dalam tempoh sebulan sebelum dijual.",
-       "eg": "Elaun setahun RM7,300, dijual 31 Mac (90 hari): 90/365 × 7,300 = RM1,800."
+       "eg": {
+        "en": "Annual allowance RM7,300, sold on 31 March (90 days): 90/365 × 7,300 = RM1,800.",
+        "ms": "Elaun setahun RM7,300, dijual 31 Mac (90 hari): 90/365 × 7,300 = RM1,800."
+       }
       },
       {
+       "en": "The buyer gets the rest of that year's allowance if the sale falls in the same YA for both parties. The purchase price is ignored.",
        "ms": "Pembeli mendapat baki elaun tahun itu jika jualan jatuh dalam YA yang sama bagi kedua-dua pihak. Harga belian diabaikan.",
-       "eg": "Sambungan: 7,300 − 1,800 = RM5,500 untuk pembeli."
+       "eg": {
+        "en": "Continuing: 7,300 − 1,800 = RM5,500 for the buyer.",
+        "ms": "Sambungan: 7,300 − 1,800 = RM5,500 untuk pembeli."
+       }
       }
      ]
     },
@@ -417,8 +485,12 @@
      "en": "An agriculture charge arises when an asset on which agriculture allowance has been claimed is disposed of within 5 years from the date the expenditure was incurred (PR 1/2016 Examples 16–17), equal to the total allowances made. If an asset is disposed of after the business has ceased permanently, the disposal is deemed to occur in the basis period in which the business ceased (para 8.3). A government grant or subsidy no longer creates a charge (para 26 deleted from 2013).",
      "ms": "Caj pertanian timbul apabila aset yang telah dituntut elaun pertanian dilupuskan dalam 5 tahun dari tarikh perbelanjaan ditanggung (PR 1/2016 Contoh 16–17), sama dengan jumlah elaun yang telah diberi. Jika aset dilupuskan selepas perniagaan berhenti secara tetap, pelupusan dianggap berlaku dalam tempoh asas perniagaan berhenti (para 8.3). Geran atau subsidi kerajaan tidak lagi mewujudkan caj (para 26 dipadam dari 2013).",
      "x": {
+      "en": "If the asset is sold within 5 years from the date of expenditure, ALL allowances claimed are taken back as a charge. The selling price does not matter.",
       "ms": "Jika aset dijual dalam 5 tahun dari tarikh belanja, SEMUA elaun yang pernah dituntut dikembalikan sebagai charge. Harga jualan tidak penting.",
-      "eg": "Belanja 2023, elaun terkumpul RM60,000, jual 2026: charge RM60,000."
+      "eg": {
+       "en": "Spent in 2023, total allowances RM60,000, sold in 2026: charge RM60,000.",
+       "ms": "Belanja 2023, elaun terkumpul RM60,000, jual 2026: charge RM60,000."
+      }
      }
     },
     {
@@ -426,8 +498,12 @@
      "en": "Under para 27 Schedule 3 ITA a person may elect to have the charge spread evenly over the years in which the allowances were claimed.",
      "ms": "Di bawah para 27 Jadual 3 ITA seseorang boleh memilih supaya caj disebar sama rata ke atas tahun-tahun elaun dituntut.",
      "x": {
+      "en": "An election allows the charge to be spread equally over the years in which allowances were claimed, so that it does not fall in one year.",
       "ms": "Election membolehkan charge dibahagi rata kepada tahun-tahun elaun pernah dituntut, supaya tidak terkumpul dalam satu tahun.",
-      "eg": "Charge RM60,000 atas 4 YA: RM15,000 setiap YA."
+      "eg": {
+       "en": "A charge of RM60,000 over 4 YAs: RM15,000 for each YA.",
+       "ms": "Charge RM60,000 atas 4 YA: RM15,000 setiap YA."
+      }
      }
     },
     {
@@ -444,16 +520,28 @@
      ],
      "x": [
       {
+       "en": "Add up all allowances, including the part-year allowance in the year of sale.",
        "ms": "Jumlahkan semua elaun, termasuk elaun separuh jalan dalam tahun jualan.",
-       "eg": "10,000 + 10,000 + 2,500 = 22,500."
+       "eg": {
+        "en": "10,000 + 10,000 + 2,500 = 22,500.",
+        "ms": "10,000 + 10,000 + 2,500 = 22,500."
+       }
       },
       {
+       "en": "Without an election: everything falls in the year of sale.",
        "ms": "Tanpa election: semuanya masuk dalam tahun jualan.",
-       "eg": "RM22,500 pada YA2026."
+       "eg": {
+        "en": "RM22,500 in YA2026.",
+        "ms": "RM22,500 pada YA2026."
+       }
       },
       {
+       "en": "With an election: divide by the number of YAs in which allowances were claimed.",
        "ms": "Dengan election: bahagi dengan bilangan YA yang menuntut elaun.",
-       "eg": "22,500 ÷ 3 = RM7,500 setiap YA."
+       "eg": {
+        "en": "22,500 ÷ 3 = RM7,500 for each YA.",
+        "ms": "22,500 ÷ 3 = RM7,500 setiap YA."
+       }
       }
      ]
     },
@@ -523,20 +611,36 @@
      ],
      "x": [
       {
+       "en": "A mill at 10% a year = 30,000. Three full years and 10 days in 2026.",
        "ms": "Mill 10% setahun = 30,000. Tiga tahun penuh, dan 10 hari pada 2026.",
-       "eg": "90,000 + 822 = 90,822. Hari jualan turut dikira (1 hingga 10 Januari = 10 hari)."
+       "eg": {
+        "en": "90,000 + 822 = 90,822. The day of sale is counted (1 to 10 January = 10 days).",
+        "ms": "90,000 + 822 = 90,822. Hari jualan turut dikira (1 hingga 10 Januari = 10 hari)."
+       }
       },
       {
+       "en": "After 5 years there is no charge.",
        "ms": "Selepas 5 tahun, tiada charge.",
-       "eg": "Belanja 2023, jual 2030: lebih 5 tahun."
+       "eg": {
+        "en": "Spent in 2023, sold in 2030: more than 5 years.",
+        "ms": "Belanja 2023, jual 2030: lebih 5 tahun."
+       }
       },
       {
+       "en": "20% × 80,000 = 16,000 a year. 30 September is day 273.",
        "ms": "20% × 80,000 = 16,000 setahun. 30 September ialah hari ke-273.",
-       "eg": "48,000 + 11,967.12 = 59,967.12."
+       "eg": {
+        "en": "48,000 + 11,967.12 = 59,967.12.",
+        "ms": "48,000 + 11,967.12 = 59,967.12."
+       }
       },
       {
+       "en": "Spread over 4 YAs: three full years and the year of sale.",
        "ms": "Dibahagi kepada 4 YA: tiga tahun penuh dan tahun jualan.",
-       "eg": "59,967.12 ÷ 4 = 14,991.78."
+       "eg": {
+        "en": "59,967.12 ÷ 4 = 14,991.78.",
+        "ms": "59,967.12 ÷ 4 = 14,991.78."
+       }
       }
      ]
     },
@@ -8785,20 +8889,36 @@
      ],
      "x": [
       {
+       "en": "The normal allowance is 12,000, less the part of the charge spread to this year.",
        "ms": "Elaun biasa 12,000, ditolak bahagian charge yang disebarkan ke tahun ini.",
-       "eg": "Baki 3,013.70 masih elaun, kerana 12,000 lebih besar daripada 8,986.30."
+       "eg": {
+        "en": "The balance of 3,013.70 is still an allowance, because 12,000 is more than 8,986.30.",
+        "ms": "Baki 3,013.70 masih elaun, kerana 12,000 lebih besar daripada 8,986.30."
+       }
       },
       {
+       "en": "The same as 2024, because the charge is spread equally.",
        "ms": "Sama seperti 2024, kerana charge dibahagi rata.",
-       "eg": "Tiga YA menuntut elaun, jadi bahagi 3."
+       "eg": {
+        "en": "Allowances were claimed in three YAs, so divide by 3.",
+        "ms": "Tiga YA menuntut elaun, jadi bahagi 3."
+       }
       },
       {
+       "en": "Year of sale: the allowance is for only 90 days and is less than the charge, so the result is a net charge.",
        "ms": "Tahun jualan: elaun hanya 90 hari, lebih kecil daripada charge, jadi hasilnya charge bersih.",
-       "eg": "1 Januari hingga 31 Mac = 31 + 28 + 31 = 90 hari."
+       "eg": {
+        "en": "1 January to 31 March = 31 + 28 + 31 = 90 days.",
+        "ms": "1 Januari hingga 31 Mac = 31 + 28 + 31 = 90 hari."
+       }
       },
       {
+       "en": "The asset has been sold and the charge has been fully spread.",
        "ms": "Aset sudah dijual dan charge habis disebarkan.",
-       "eg": "Tiada apa-apa lagi untuk Choco Farm."
+       "eg": {
+        "en": "Nothing more for Choco Farm.",
+        "ms": "Tiada apa-apa lagi untuk Choco Farm."
+       }
       }
      ]
     },
@@ -8963,20 +9083,36 @@
      ],
      "x": [
       {
+       "en": "Without an election, earlier years do not change.",
        "ms": "Tanpa election, tahun lama tidak berubah.",
-       "eg": "120,000 × 10% = 12,000."
+       "eg": {
+        "en": "120,000 × 10% = 12,000.",
+        "ms": "120,000 × 10% = 12,000."
+       }
       },
       {
+       "en": "The same as the previous year.",
        "ms": "Sama seperti tahun sebelumnya.",
-       "eg": "Tiada charge kerana aset belum dijual."
+       "eg": {
+        "en": "There is no charge because the asset has not been sold.",
+        "ms": "Tiada charge kerana aset belum dijual."
+       }
       },
       {
+       "en": "The whole charge falls in the year of sale.",
        "ms": "Semua charge jatuh dalam tahun jualan.",
-       "eg": "Banding: dengan election charge bersih 2026 hanya 6,027.40; tanpa election 24,000."
+       "eg": {
+        "en": "Compare: with an election the net charge for 2026 is only 6,027.40; without one it is 24,000.",
+        "ms": "Banding: dengan election charge bersih 2026 hanya 6,027.40; tanpa election 24,000."
+       }
       },
       {
+       "en": "The asset is gone.",
        "ms": "Aset sudah tiada.",
-       "eg": "Jumlah bersih selama tiga tahun ialah sifar dalam kedua-dua cara."
+       "eg": {
+        "en": "The net total over the three years is zero under both methods.",
+        "ms": "Jumlah bersih selama tiga tahun ialah sifar dalam kedua-dua cara."
+       }
       }
      ]
     },
@@ -9121,20 +9257,36 @@
      ],
      "x": [
       {
+       "en": "Sweet Farm does not own the building yet.",
        "ms": "Sweet Farm belum memiliki bangunan.",
-       "eg": "Tiada pemilikan, tiada elaun."
+       "eg": {
+        "en": "No ownership, no allowance.",
+        "ms": "Tiada pemilikan, tiada elaun."
+       }
       },
       {
+       "en": "It still does not own it.",
        "ms": "Masih belum memiliki.",
-       "eg": "Belian berlaku pada 2026."
+       "eg": {
+        "en": "The purchase takes place in 2026.",
+        "ms": "Belian berlaku pada 2026."
+       }
       },
       {
+       "en": "The buyer takes the rest of that year's allowance.",
        "ms": "Pembeli mengambil baki elaun tahun itu.",
-       "eg": "12,000 − 2,958.90 = 9,041.10."
+       "eg": {
+        "en": "12,000 − 2,958.90 = 9,041.10.",
+        "ms": "12,000 − 2,958.90 = 9,041.10."
+       }
       },
       {
+       "en": "A full year, based on the seller's original cost, not the purchase price.",
        "ms": "Setahun penuh, dikira atas kos asal penjual, bukan harga belian.",
-       "eg": "120,000 × 10%, walaupun Sweet Farm membayar harga lain."
+       "eg": {
+        "en": "120,000 × 10%, even if Sweet Farm paid a different price.",
+        "ms": "120,000 × 10%, walaupun Sweet Farm membayar harga lain."
+       }
       }
      ]
     },

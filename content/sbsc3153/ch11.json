@@ -67,24 +67,44 @@
      ],
      "x": [
       {
+       "en": "Bad news must be clear. If it is too softened, readers may not realise that the answer is \"no\".",
        "ms": "Berita buruk mesti jelas. Kalau terlalu berlapik, pembaca mungkin tidak sedar jawapannya \"tidak\".",
-       "eg": "\"Permohonan pinjaman ini tidak dapat diluluskan\" berbanding \"Kami sedang mempertimbangkan pelbagai faktor…\""
+       "eg": {
+        "en": "\"This loan application cannot be approved\" compared with \"We are considering various factors…\"",
+        "ms": "\"Permohonan pinjaman ini tidak dapat diluluskan\" berbanding \"Kami sedang mempertimbangkan pelbagai faktor…\""
+       }
       },
       {
+       "en": "Readers accept bad news more easily when they understand the reason.",
        "ms": "Pembaca lebih menerima jika mereka faham sebabnya.",
-       "eg": "\"Kuota 20 pelajar sudah penuh sejak 1 Mei.\""
+       "eg": {
+        "en": "\"The quota of 20 students has been full since 1 May.\"",
+        "ms": "\"Kuota 20 pelajar sudah penuh sejak 1 Mei.\""
+       }
       },
       {
+       "en": "They may be disappointed with the decision, but they do not resent you.",
        "ms": "Mereka mungkin kecewa dengan keputusan, tetapi tidak membenci anda.",
-       "eg": "Calon yang ditolak dengan hormat memohon semula tahun depan."
+       "eg": {
+        "en": "A candidate who was rejected respectfully applies again next year.",
+        "ms": "Calon yang ditolak dengan hormat memohon semula tahun depan."
+       }
       },
       {
+       "en": "The way bad news is delivered reflects the company's values.",
        "ms": "Cara menyampaikan berita buruk mencerminkan nilai syarikat.",
-       "eg": "Surat penolakan yang kasar dikongsi di media sosial dan menjejaskan jenama."
+       "eg": {
+        "en": "A rude rejection letter is shared on social media and damages the brand.",
+        "ms": "Surat penolakan yang kasar dikongsi di media sosial dan menjejaskan jenama."
+       }
       },
       {
+       "en": "A complete message prevents follow-up calls and emails.",
        "ms": "Mesej lengkap mengelakkan panggilan dan e-mel susulan.",
-       "eg": "Jawab terus \"Bolehkah saya merayu?\" dalam surat yang sama."
+       "eg": {
+        "en": "Answer \"Can I appeal?\" in the same letter.",
+        "ms": "Jawab terus \"Bolehkah saya merayu?\" dalam surat yang sama."
+       }
       }
      ]
     },
@@ -134,16 +154,28 @@
      ],
      "x": [
       {
+       "en": "Plan: think who the receiver is and how that person will feel before choosing the channel and order.",
        "ms": "Fikir siapa penerima dan bagaimana mereka akan rasa sebelum memilih saluran dan susunan.",
-       "eg": "Memberhentikan pekerja: bersemuka, bukan e-mel."
+       "eg": {
+        "en": "Dismissing an employee: face to face, not by email.",
+        "ms": "Memberhentikan pekerja: bersemuka, bukan e-mel."
+       }
       },
       {
+       "en": "Write: be clear but gentle. Show why you are qualified to decide, and use positive words.",
        "ms": "Jelas tetapi lembut. Nyatakan mengapa anda layak membuat keputusan itu, dan guna perkataan positif.",
-       "eg": "\"Selepas menilai 60 permohonan, jawatankuasa memilih calon lain.\""
+       "eg": {
+        "en": "\"After reviewing 60 applications, the committee chose another candidate.\"",
+        "ms": "\"Selepas menilai 60 permohonan, jawatankuasa memilih calon lain.\""
+       }
       },
       {
+       "en": "Complete: errors in bad news add to the hurt. Send it promptly so that people can plan.",
        "ms": "Ralat dalam berita buruk menambah luka. Hantar segera supaya mereka boleh merancang.",
-       "eg": "Tersalah eja nama calon dalam surat penolakan nampak tidak menghormati."
+       "eg": {
+        "en": "A misspelt name in a rejection letter looks disrespectful.",
+        "ms": "Tersalah eja nama calon dalam surat penolakan nampak tidak menghormati."
+       }
       }
      ]
     },
@@ -168,20 +200,36 @@
      ],
      "x": [
       {
+       "en": "If readers might ignore it, be direct in the first line.",
        "ms": "Kalau pembaca mungkin mengabaikannya, terus terang di baris pertama.",
-       "eg": "\"Lesen anda tamat dalam 3 hari.\""
+       "eg": {
+        "en": "\"Your licence expires in 3 days.\"",
+        "ms": "\"Lesen anda tamat dalam 3 hari.\""
+       }
       },
       {
+       "en": "Minor news can be direct; major news needs preparation.",
        "ms": "Berita kecil boleh terus terang; berita besar memerlukan penyediaan.",
-       "eg": "\"Warna biru habis\" (terus) berbanding \"Kontrak anda tidak disambung\" (berhati-hati)."
+       "eg": {
+        "en": "\"Blue is sold out\" (direct) compared with \"Your contract will not be renewed\" (careful).",
+        "ms": "\"Warna biru habis\" (terus) berbanding \"Kontrak anda tidak disambung\" (berhati-hati)."
+       }
       },
       {
+       "en": "Some people prefer to get straight to the point.",
        "ms": "Ada orang mahu terus kepada maksud.",
-       "eg": "Bos yang selalu berkata \"Beritahu sahaja intinya\"."
+       "eg": {
+        "en": "A boss who always says \"Just tell me the bottom line\".",
+        "ms": "Bos yang selalu berkata \"Beritahu sahaja intinya\"."
+       }
       },
       {
+       "en": "If the news is a surprise, a buffer gives readers time to prepare.",
        "ms": "Kalau mengejutkan, buffer memberi masa untuk bersedia.",
-       "eg": "Pelanggan lama yang tidak menyangka permohonannya ditolak."
+       "eg": {
+        "en": "A long-time customer who does not expect a rejection.",
+        "ms": "Pelanggan lama yang tidak menyangka permohonannya ditolak."
+       }
       }
      ]
     },
@@ -222,20 +270,36 @@
      ],
      "x": [
       {
+       "en": "Readers know the news at once without searching for it.",
        "ms": "Pembaca terus tahu isi mesej tanpa mencari.",
-       "eg": "\"Penghantaran pesanan 220 akan lewat 5 hari.\""
+       "eg": {
+        "en": "\"Delivery of order 220 will be 5 days late.\"",
+        "ms": "\"Penghantaran pesanan 220 akan lewat 5 hari.\""
+       }
       },
       {
+       "en": "Stay calm and polite; emotion makes matters worse.",
        "ms": "Tenang dan sopan; emosi memburukkan keadaan.",
-       "eg": "Tiada tanda seru, tiada huruf besar semua."
+       "eg": {
+        "en": "No exclamation marks and no words in all capitals.",
+        "ms": "Tiada tanda seru, tiada huruf besar semua."
+       }
       },
       {
+       "en": "Describe the problem; do not point at a person.",
        "ms": "Ceritakan masalah, jangan tuding orang.",
-       "eg": "\"Fail tidak lengkap\" berbanding \"Awak tidak lengkapkan fail\"."
+       "eg": {
+        "en": "\"The file is incomplete\" compared with \"You did not complete the file\".",
+        "ms": "\"Fail tidak lengkap\" berbanding \"Awak tidak lengkapkan fail\"."
+       }
       },
       {
+       "en": "Give brief context so that readers know what it is about.",
        "ms": "Beri konteks ringkas supaya pembaca tahu ini tentang apa.",
-       "eg": "\"Merujuk pesanan anda pada 3 Mei…\""
+       "eg": {
+        "en": "\"With reference to your order of 3 May…\"",
+        "ms": "\"Merujuk pesanan anda pada 3 Mei…\""
+       }
       }
      ]
     },
@@ -260,20 +324,36 @@
      ],
      "x": [
       {
+       "en": "A clear reason helps people to accept the news.",
        "ms": "Sebab yang jelas membantu orang menerima.",
-       "eg": "\"Kapal tertahan di pelabuhan akibat ribut.\""
+       "eg": {
+        "en": "\"The ship is held at the port because of a storm.\"",
+        "ms": "\"Kapal tertahan di pelabuhan akibat ribut.\""
+       }
       },
       {
+       "en": "The amount of detail depends on the impact of the news.",
        "ms": "Banyaknya butiran bergantung pada kesan berita itu.",
-       "eg": "Kelewatan sehari: satu ayat. Penarikan balik produk: penjelasan penuh."
+       "eg": {
+        "en": "A one-day delay: one sentence. A product recall: a full explanation.",
+        "ms": "Kelewatan sehari: satu ayat. Penarikan balik produk: penjelasan penuh."
+       }
       },
       {
+       "en": "A close relationship needs a more personal explanation.",
        "ms": "Hubungan rapat memerlukan penerangan lebih peribadi.",
-       "eg": "Pelanggan 10 tahun ditelefon; pelanggan sekali beli menerima e-mel."
+       "eg": {
+        "en": "A customer of 10 years gets a call; a one-time buyer gets an email.",
+        "ms": "Pelanggan 10 tahun ditelefon; pelanggan sekali beli menerima e-mel."
+       }
       },
       {
+       "en": "Apologise if the company is at fault. If liability is involved, check with a lawyer.",
        "ms": "Minta maaf jika syarikat bersalah. Jika melibatkan liabiliti, semak dengan peguam.",
-       "eg": "Barang pecah semasa penghantaran: minta maaf. Kemalangan serius: dapatkan nasihat dahulu."
+       "eg": {
+        "en": "Goods broken in delivery: apologise. A serious accident: get advice first.",
+        "ms": "Barang pecah semasa penghantaran: minta maaf. Kemalangan serius: dapatkan nasihat dahulu."
+       }
       }
      ]
     },
@@ -296,16 +376,28 @@
      ],
      "x": [
       {
+       "en": "The rank of the person who apologises shows how serious the company is.",
        "ms": "Pangkat orang yang meminta maaf menunjukkan keseriusan.",
-       "eg": "Kebocoran data pelanggan: CEO, bukan kerani."
+       "eg": {
+        "en": "A customer data leak: the CEO, not a clerk.",
+        "ms": "Kebocoran data pelanggan: CEO, bukan kerani."
+       }
       },
       {
+       "en": "A half-hearted apology is worse than none.",
        "ms": "Maaf separuh hati lebih buruk daripada tiada.",
-       "eg": "\"Maaf jika anda tersinggung\" menyalahkan pembaca. \"Kami silap\" tidak."
+       "eg": {
+        "en": "\"Sorry if you were offended\" blames the reader. \"We were wrong\" does not.",
+        "ms": "\"Maaf jika anda tersinggung\" menyalahkan pembaca. \"Kami silap\" tidak."
+       }
       },
       {
+       "en": "The longer it is delayed, the less an apology is worth.",
        "ms": "Lagi lama ditangguh, lagi kurang nilainya.",
-       "eg": "Minta maaf pada hari yang sama, bukan sebulan kemudian."
+       "eg": {
+        "en": "Apologise on the same day, not a month later.",
+        "ms": "Minta maaf pada hari yang sama, bukan sebulan kemudian."
+       }
       }
      ]
     },
@@ -328,16 +420,28 @@
      ],
      "x": [
       {
+       "en": "Offer an alternative if there is one.",
        "ms": "Tawarkan jalan lain jika ada.",
-       "eg": "\"Model X habis, tetapi model Y ada dan lebih murah.\""
+       "eg": {
+        "en": "\"Model X is sold out, but Model Y is available and cheaper.\"",
+        "ms": "\"Model X habis, tetapi model Y ada dan lebih murah.\""
+       }
       },
       {
+       "en": "Give something truly positive, not an empty promise.",
        "ms": "Beri sesuatu yang benar-benar positif, bukan janji kosong.",
-       "eg": "\"Akaun anda kekal aktif seperti biasa.\""
+       "eg": {
+        "en": "\"Your account remains active as usual.\"",
+        "ms": "\"Akaun anda kekal aktif seperti biasa.\""
+       }
       },
       {
+       "en": "Show that the company learns from its mistakes.",
        "ms": "Tunjukkan syarikat belajar daripada kesilapan.",
-       "eg": "\"Mulai hari ini setiap pesanan disemak dua kali.\""
+       "eg": {
+        "en": "\"From today, every order is checked twice.\"",
+        "ms": "\"Mulai hari ini setiap pesanan disemak dua kali.\""
+       }
       }
      ]
     }
@@ -368,20 +472,36 @@
      ],
      "x": [
       {
+       "en": "Open with a neutral, relevant statement (buffer) so that readers are prepared.",
        "ms": "Mula dengan ayat neutral yang berkaitan supaya pembaca bersedia.",
-       "eg": "\"Terima kasih atas minat anda menyertai program ini.\""
+       "eg": {
+        "en": "\"Thank you for your interest in joining this programme.\"",
+        "ms": "\"Terima kasih atas minat anda menyertai program ini.\""
+       }
       },
       {
+       "en": "Give the reasons first so that the decision looks reasonable.",
        "ms": "Sebab dahulu, supaya keputusan nanti nampak munasabah.",
-       "eg": "\"Tahun ini kami menerima 300 permohonan untuk 10 tempat.\""
+       "eg": {
+        "en": "\"This year we received 300 applications for 10 places.\"",
+        "ms": "\"Tahun ini kami menerima 300 permohonan untuk 10 tempat.\""
+       }
       },
       {
+       "en": "The bad news must be clear even when it is softened.",
        "ms": "Berita buruk mesti jelas walaupun dilembutkan.",
-       "eg": "\"Oleh itu, kami tidak dapat menawarkan tempat kepada anda kali ini.\""
+       "eg": {
+        "en": "\"Therefore, we are unable to offer you a place this time.\"",
+        "ms": "\"Oleh itu, kami tidak dapat menawarkan tempat kepada anda kali ini.\""
+       }
       },
       {
+       "en": "Close respectfully without giving false hope.",
        "ms": "Tutup dengan hormat tanpa memberi harapan palsu.",
-       "eg": "\"Kami doakan kejayaan anda dalam pengajian.\""
+       "eg": {
+        "en": "\"We wish you success in your studies.\"",
+        "ms": "\"Kami doakan kejayaan anda dalam pengajian.\""
+       }
       }
      ]
     },
@@ -413,24 +533,44 @@
      ],
      "x": [
       {
+       "en": "Neutral: it does not suggest \"yes\" and does not reveal \"no\".",
        "ms": "Neutral: tidak memberi harapan \"ya\" dan tidak membocorkan \"tidak\".",
-       "eg": "\"Cadangan anda tentang waktu kerja telah dibincangkan pada Isnin.\""
+       "eg": {
+        "en": "\"Your proposal on working hours was discussed on Monday.\"",
+        "ms": "\"Cadangan anda tentang waktu kerja telah dibincangkan pada Isnin.\""
+       }
       },
       {
+       "en": "Agreement: start with something both sides agree on.",
        "ms": "Mula dengan perkara yang dipersetujui bersama.",
-       "eg": "\"Kita sama-sama mahu tempat kerja yang selamat.\""
+       "eg": {
+        "en": "\"We both want a safe workplace.\"",
+        "ms": "\"Kita sama-sama mahu tempat kerja yang selamat.\""
+       }
       },
       {
+       "en": "Appreciation: recognise the person's effort.",
        "ms": "Hargai usaha mereka.",
-       "eg": "\"Terima kasih kerana meluangkan masa menyediakan cadangan yang teliti.\""
+       "eg": {
+        "en": "\"Thank you for taking the time to prepare such a careful proposal.\"",
+        "ms": "\"Terima kasih kerana meluangkan masa menyediakan cadangan yang teliti.\""
+       }
       },
       {
+       "en": "Understanding: show that you know what the person needs.",
        "ms": "Tunjukkan anda faham keperluannya.",
-       "eg": "\"Kami faham pentingnya tempat letak kereta kepada penyewa.\""
+       "eg": {
+        "en": "\"We understand how important parking is to tenants.\"",
+        "ms": "\"Kami faham pentingnya tempat letak kereta kepada penyewa.\""
+       }
       },
       {
+       "en": "An irrelevant buffer looks like avoiding the issue.",
        "ms": "Buffer yang tidak berkaitan nampak seperti mengelak.",
-       "eg": "Bercakap tentang cuaca sebelum menolak pinjaman = tidak sesuai."
+       "eg": {
+        "en": "Talking about the weather before rejecting a loan = not suitable.",
+        "ms": "Bercakap tentang cuaca sebelum menolak pinjaman = tidak sesuai."
+       }
       }
      ]
     },
@@ -453,16 +593,28 @@
      ],
      "x": [
       {
+       "en": "Place the bad news in the middle of a sentence or paragraph and keep it short.",
        "ms": "Letak berita buruk di tengah ayat atau perenggan, dan ringkaskan.",
-       "eg": "\"Walaupun bajet tahun ini sudah habis, kami akan mempertimbangkannya pada Januari.\""
+       "eg": {
+        "en": "\"Although this year's budget is used up, we will consider it in January.\"",
+        "ms": "\"Walaupun bajet tahun ini sudah habis, kami akan mempertimbangkannya pada Januari.\""
+       }
       },
       {
+       "en": "A conditional \"if… then\" statement gives readers a way forward.",
        "ms": "\"Jika… maka\" memberi pembaca jalan ke depan.",
-       "eg": "\"Jika resit asal dihantar, kami boleh memproses pemulangan.\""
+       "eg": {
+        "en": "\"If you send the original receipt, we can process the refund.\"",
+        "ms": "\"Jika resit asal dihantar, kami boleh memproses pemulangan.\""
+       }
       },
       {
+       "en": "A positive statement explains what happened, not what failed.",
        "ms": "Ayat positif menerangkan apa yang berlaku, bukan apa yang gagal.",
-       "eg": "\"Kami memilih calon dengan 5 tahun pengalaman\" berbanding \"Anda tidak layak\"."
+       "eg": {
+        "en": "\"We chose a candidate with 5 years of experience\" compared with \"You are not qualified\".",
+        "ms": "\"Kami memilih calon dengan 5 tahun pengalaman\" berbanding \"Anda tidak layak\"."
+       }
       }
      ]
     },
@@ -489,24 +641,44 @@
      ],
      "x": [
       {
+       "en": "Find one good point that is true.",
        "ms": "Cari satu perkara baik yang benar.",
-       "eg": "\"Kemahiran analisis anda sangat baik.\""
+       "eg": {
+        "en": "\"Your analytical skills are very good.\"",
+        "ms": "\"Kemahiran analisis anda sangat baik.\""
+       }
       },
       {
+       "en": "Do not close with doubt.",
        "ms": "Jangan tutup dengan keraguan.",
-       "eg": "Buang \"Harap penjelasan ini memuaskan hati anda\"."
+       "eg": {
+        "en": "Remove \"I hope this explanation satisfies you\".",
+        "ms": "Buang \"Harap penjelasan ini memuaskan hati anda\"."
+       }
       },
       {
+       "en": "Do not invite further correspondence if the decision is final.",
        "ms": "Jangan jemput surat-menyurat jika keputusan muktamad.",
-       "eg": "Jangan tulis \"Hubungi kami untuk berbincang lagi\" jika tiada apa yang akan berubah."
+       "eg": {
+        "en": "Do not write \"Contact us to discuss further\" if nothing will change.",
+        "ms": "Jangan tulis \"Hubungi kami untuk berbincang lagi\" jika tiada apa yang akan berubah."
+       }
       },
       {
+       "en": "Look to the future with confidence.",
        "ms": "Pandang ke hadapan dengan yakin.",
-       "eg": "\"Kami berharap dapat melayan anda di cawangan baru.\""
+       "eg": {
+        "en": "\"We look forward to serving you at our new branch.\"",
+        "ms": "\"Kami berharap dapat melayan anda di cawangan baru.\""
+       }
       },
       {
+       "en": "Positive words must be sincere.",
        "ms": "Kata-kata positif mesti jujur.",
-       "eg": "Jangan tulis \"Jumpa lagi!\" kepada calon yang tidak akan dipanggil semula."
+       "eg": {
+        "en": "Do not write \"See you again!\" to a candidate who will not be called back.",
+        "ms": "Jangan tulis \"Jumpa lagi!\" kepada calon yang tidak akan dipanggil semula."
+       }
       }
      ]
     }
@@ -542,20 +714,36 @@
      ],
      "x": [
       {
+       "en": "Bad news can have legal consequences.",
        "ms": "Berita buruk boleh membawa kesan undang-undang.",
-       "eg": "Alasan pemecatan yang silap boleh dibawa ke Mahkamah Perusahaan."
+       "eg": {
+        "en": "A wrong reason for dismissal may be taken to the Industrial Court.",
+        "ms": "Alasan pemecatan yang silap boleh dibawa ke Mahkamah Perusahaan."
+       }
       },
       {
+       "en": "Consider the real effect on the receiver's life.",
        "ms": "Fikirkan kesan sebenar pada hidup penerima.",
-       "eg": "Pemberhentian sebelum perayaan amat berat kepada keluarga."
+       "eg": {
+        "en": "A dismissal just before a festival is very hard on the family.",
+        "ms": "Pemberhentian sebelum perayaan amat berat kepada keluarga."
+       }
       },
       {
+       "en": "Both sides have emotions. Calm down before writing.",
        "ms": "Kedua-dua pihak ada emosi. Tenangkan diri sebelum menulis.",
-       "eg": "Tulis draf, berjalan 10 minit, baca semula."
+       "eg": {
+        "en": "Write a draft, walk for 10 minutes, then reread it.",
+        "ms": "Tulis draf, berjalan 10 minit, baca semula."
+       }
       },
       {
+       "en": "Do not be too late and do not choose the wrong moment.",
        "ms": "Jangan terlalu lewat dan jangan pada saat yang salah.",
-       "eg": "Beritahu pembatalan acara sebelum tetamu membeli tiket."
+       "eg": {
+        "en": "Announce that an event is cancelled before guests buy tickets.",
+        "ms": "Beritahu pembatalan acara sebelum tetamu membeli tiket."
+       }
       }
      ]
     },
@@ -584,28 +772,52 @@
      ],
      "x": [
       {
+       "en": "Employees and managers must be able to pass on bad news. A whistleblower is a person who reports wrongdoing.",
        "ms": "Pekerja dan pengurus mesti boleh menyampaikan berita buruk. Whistleblower ialah orang yang melaporkan salah laku.",
-       "eg": "Kerani melaporkan invois palsu."
+       "eg": {
+        "en": "A clerk reports false invoices.",
+        "ms": "Kerani melaporkan invois palsu."
+       }
       },
       {
+       "en": "An open culture allows problems to be known early.",
        "ms": "Budaya terbuka membolehkan masalah diketahui awal.",
-       "eg": "Mesyuarat mingguan dengan ruang \"Apa yang tidak menjadi?\""
+       "eg": {
+        "en": "A weekly meeting with a slot for \"What is not working?\"",
+        "ms": "Mesyuarat mingguan dengan ruang \"Apa yang tidak menjadi?\""
+       }
       },
       {
+       "en": "There must be official channels inside the company and outside parties as well.",
        "ms": "Perlu saluran rasmi dalam syarikat dan juga pihak luar.",
-       "eg": "Talian aduan dalaman, dan agensi seperti SPRM."
+       "eg": {
+        "en": "An internal hotline, and an agency such as the MACC (SPRM).",
+        "ms": "Talian aduan dalaman, dan agensi seperti SPRM."
+       }
       },
       {
+       "en": "Bad news that comes late becomes a crisis.",
        "ms": "Berita buruk yang lewat menjadi krisis.",
-       "eg": "Memberitahu projek lewat pada minggu ke-2, bukan sehari sebelum tarikh akhir."
+       "eg": {
+        "en": "Report that a project is late in week 2, not the day before the deadline.",
+        "ms": "Memberitahu projek lewat pada minggu ke-2, bukan sehari sebelum tarikh akhir."
+       }
       },
       {
+       "en": "Listen without defending yourself at once.",
        "ms": "Dengar tanpa terus membela diri.",
-       "eg": "\"Ceritakan lagi apa yang kamu nampak.\""
+       "eg": {
+        "en": "\"Tell me more about what you saw.\"",
+        "ms": "\"Ceritakan lagi apa yang kamu nampak.\""
+       }
       },
       {
+       "en": "People who report must be protected from retaliation.",
        "ms": "Pelapor mesti dilindungi daripada balasan.",
-       "eg": "Nama pelapor dirahsiakan dan dia tidak boleh dipecat kerana melapor."
+       "eg": {
+        "en": "The reporter's name is kept secret and the person cannot be dismissed for reporting.",
+        "ms": "Nama pelapor dirahsiakan dan dia tidak boleh dipecat kerana melapor."
+       }
       }
      ]
     }
@@ -686,24 +898,44 @@
      ],
      "x": [
       {
+       "en": "Internal notice: for changes that affect many people only slightly.",
        "ms": "Untuk perubahan yang menjejaskan ramai orang sedikit sahaja.",
-       "eg": "Tempat letak kereta mula dikenakan bayaran: hargai pekerja, jelaskan kos, umum, tawarkan pas bulanan."
+       "eg": {
+        "en": "Parking is no longer free: appreciate staff, explain the cost, announce the change, offer a monthly pass.",
+        "ms": "Tempat letak kereta mula dikenakan bayaran: hargai pekerja, jelaskan kos, umum, tawarkan pas bulanan."
+       }
       },
       {
+       "en": "A SOLICITED proposal deserves a fuller answer than an unsolicited one.",
        "ms": "Cadangan yang DIMINTA perlu jawapan lebih lengkap daripada yang tidak diminta.",
-       "eg": "Anda meminta cadangan daripada pasukan: terangkan sebab ditolak."
+       "eg": {
+        "en": "You asked your team for proposals: explain why one was rejected.",
+        "ms": "Anda meminta cadangan daripada pasukan: terangkan sebab ditolak."
+       }
       },
       {
+       "en": "You cannot say yes to everyone. Refuse clearly and offer an alternative if one really exists.",
        "ms": "Tidak boleh berkata ya kepada semua. Tolak dengan jelas dan beri pilihan jika benar-benar ada.",
-       "eg": "\"Saya tidak dapat berceramah pada 5 Mei. Puan Lina mungkin boleh.\""
+       "eg": {
+        "en": "\"I cannot speak on 5 May. Puan Lina may be able to.\"",
+        "ms": "\"Saya tidak dapat berceramah pada 5 Mei. Puan Lina mungkin boleh.\""
+       }
       },
       {
+       "en": "Order problems: manage expectations, explain the solution and repair the relationship.",
        "ms": "Uruskan jangkaan, terangkan penyelesaian, pulihkan hubungan.",
-       "eg": "\"Pesanan lewat 3 hari. Kami hantar melalui ekspres percuma dan beri diskaun 10%.\""
+       "eg": {
+        "en": "\"Your order is 3 days late. We are sending it by free express and giving a 10% discount.\"",
+        "ms": "\"Pesanan lewat 3 hari. Kami hantar melalui ekspres percuma dan beri diskaun 10%.\""
+       }
       },
       {
+       "en": "Refusing a claim can easily cause anger. Stay with the facts and avoid accusations.",
        "ms": "Menolak tuntutan mudah mencetuskan kemarahan. Kekal pada fakta dan elakkan tuduhan.",
-       "eg": "\"Waranti tidak meliputi kerosakan air\" berbanding \"Anda merosakkannya sendiri\"."
+       "eg": {
+        "en": "\"The warranty does not cover water damage\" compared with \"You damaged it yourself\".",
+        "ms": "\"Waranti tidak meliputi kerosakan air\" berbanding \"Anda merosakkannya sendiri\"."
+       }
       }
      ]
     }
@@ -743,28 +975,52 @@
      ],
      "x": [
       {
+       "en": "Different situations need different approaches.",
        "ms": "Situasi berbeza memerlukan cara berbeza.",
-       "eg": "Kenaikan harga 5%: e-mel. Penutupan kilang: perjumpaan."
+       "eg": {
+        "en": "A 5% price rise: an email. A factory closure: a meeting.",
+        "ms": "Kenaikan harga 5%: e-mel. Penutupan kilang: perjumpaan."
+       }
       },
       {
+       "en": "Each group has its own concerns.",
        "ms": "Setiap kumpulan ada kebimbangan sendiri.",
-       "eg": "Pekerja: gaji. Pelanggan: bekalan. Pelabur: untung."
+       "eg": {
+        "en": "Employees: wages. Customers: supply. Investors: profit.",
+        "ms": "Pekerja: gaji. Pelanggan: bekalan. Pelabur: untung."
+       }
       },
       {
+       "en": "Give people time to prepare.",
        "ms": "Beri masa untuk bersedia.",
-       "eg": "Umum penutupan 3 bulan lebih awal."
+       "eg": {
+        "en": "Announce a closure 3 months in advance.",
+        "ms": "Umum penutupan 3 bulan lebih awal."
+       }
       },
       {
+       "en": "Prepare answers before the questions come.",
        "ms": "Sediakan jawapan sebelum soalan datang.",
-       "eg": "Senarai soal jawab untuk pengurus sebelum pengumuman."
+       "eg": {
+        "en": "A question-and-answer list for managers before the announcement.",
+        "ms": "Senarai soal jawab untuk pengurus sebelum pengumuman."
+       }
       },
       {
+       "en": "Look for honest positive points, not a twisted story.",
        "ms": "Cari sudut positif yang jujur, bukan putar belit.",
-       "eg": "Cawangan ditutup, tetapi semua pekerja ditawarkan pertukaran."
+       "eg": {
+        "en": "A branch closes, but all employees are offered transfers.",
+        "ms": "Cawangan ditutup, tetapi semua pekerja ditawarkan pertukaran."
+       }
       },
       {
+       "en": "Seek advice from a lawyer or communication expert on major matters.",
        "ms": "Dapatkan nasihat peguam atau pakar komunikasi untuk perkara besar.",
-       "eg": "Penarikan balik makanan yang tercemar."
+       "eg": {
+        "en": "A recall of contaminated food.",
+        "ms": "Penarikan balik makanan yang tercemar."
+       }
       }
      ]
     },
@@ -789,20 +1045,36 @@
      ],
      "x": [
       {
+       "en": "Build relationships before problems arise so that people listen when rumours appear.",
        "ms": "Bina hubungan sebelum ada masalah supaya orang mendengar apabila khabar angin timbul.",
-       "eg": "Jenama yang selalu berbual dengan pengikut lebih dipercayai."
+       "eg": {
+        "en": "A brand that often talks with its followers is trusted more.",
+        "ms": "Jenama yang selalu berbual dengan pengikut lebih dipercayai."
+       }
       },
       {
+       "en": "Monitor what is said about the company.",
        "ms": "Pantau apa yang disebut tentang syarikat.",
-       "eg": "Google Alerts untuk nama syarikat."
+       "eg": {
+        "en": "Google Alerts for the company's name.",
+        "ms": "Google Alerts untuk nama syarikat."
+       }
       },
       {
+       "en": "Not every criticism needs a reply. Judge who said it, whether it is true and how far it has spread.",
        "ms": "Tidak semua kritikan perlu dijawab. Nilai siapa, betul atau salah, dan sejauh mana ia tersebar.",
-       "eg": "Aduan sebenar: jawab. Troll tanpa pengikut: biarkan."
+       "eg": {
+        "en": "A real complaint: reply. A troll without followers: leave it.",
+        "ms": "Aduan sebenar: jawab. Troll tanpa pengikut: biarkan."
+       }
       },
       {
+       "en": "Reply politely with facts; correct the matter if you are wrong.",
        "ms": "Jawab dengan sopan dan fakta; betulkan jika salah sendiri.",
-       "eg": "\"Maklumat itu tidak tepat. Laporan makmal di sini: [pautan].\""
+       "eg": {
+        "en": "\"That information is inaccurate. The laboratory report is here: [link].\"",
+        "ms": "\"Maklumat itu tidak tepat. Laporan makmal di sini: [pautan].\""
+       }
       }
      ]
     },
@@ -827,20 +1099,36 @@
      ],
      "x": [
       {
+       "en": "Plan before a crisis, because there is no time to think during one.",
        "ms": "Rancang sebelum krisis, kerana semasa krisis tiada masa berfikir.",
-       "eg": "Pelan kebakaran, penggodaman dan kemalangan disimpan dan dilatih setiap tahun."
+       "eg": {
+        "en": "Plans for fire, hacking and accidents are kept and practised every year.",
+        "ms": "Pelan kebakaran, penggodaman dan kemalangan disimpan dan dilatih setiap tahun."
+       }
       },
       {
+       "en": "Who does what, and in what order.",
        "ms": "Siapa buat apa, dan mengikut urutan apa.",
-       "eg": "1. Selamatkan orang 2. Hubungi 999 3. Maklum pengurusan."
+       "eg": {
+        "en": "1. Get people to safety. 2. Call 999. 3. Inform management.",
+        "ms": "1. Selamatkan orang 2. Hubungi 999 3. Maklum pengurusan."
+       }
       },
       {
+       "en": "Appoint a spokesperson so that messages do not conflict.",
        "ms": "Tetapkan jurucakap supaya mesej tidak bercanggah.",
-       "eg": "Hanya Puan Rina bercakap dengan media."
+       "eg": {
+        "en": "Only Puan Rina speaks to the media.",
+        "ms": "Hanya Puan Rina bercakap dengan media."
+       }
       },
       {
+       "en": "Keep a list of channels ready to spread information quickly.",
        "ms": "Senarai saluran sedia untuk menyebarkan maklumat pantas.",
-       "eg": "Nombor wartawan, akaun Facebook rasmi, sistem SMS pekerja."
+       "eg": {
+        "en": "Journalists' numbers, the official Facebook account, the employee SMS system.",
+        "ms": "Nombor wartawan, akaun Facebook rasmi, sistem SMS pekerja."
+       }
       }
      ]
     }
@@ -921,24 +1209,44 @@
      ],
      "x": [
       {
+       "en": "Refusing to give a reference: be brief and polite, because negative comments can carry legal risk.",
        "ms": "Menolak memberi rujukan: ringkas dan sopan, kerana komen negatif boleh membawa risiko undang-undang.",
-       "eg": "\"Polisi kami hanya mengesahkan tarikh dan jawatan.\""
+       "eg": {
+        "en": "\"Our policy is only to confirm dates and job title.\"",
+        "ms": "\"Polisi kami hanya mengesahkan tarikh dan jawatan.\""
+       }
       },
       {
+       "en": "You do not have to say \"yes\" to a LinkedIn request.",
        "ms": "Permintaan di LinkedIn tidak wajib dijawab dengan \"ya\".",
-       "eg": "\"Saya tidak menulis cadangan untuk orang yang belum pernah bekerja dengan saya.\""
+       "eg": {
+        "en": "\"I do not write recommendations for people who have not worked with me.\"",
+        "ms": "\"Saya tidak menulis cadangan untuk orang yang belum pernah bekerja dengan saya.\""
+       }
       },
       {
+       "en": "Rejecting an applicant: be personal, polite and short, and do not give false hope.",
        "ms": "Peribadi, sopan, pendek, dan jangan beri harapan palsu.",
-       "eg": "\"Encik Tan, terima kasih kerana memohon. Kami telah memilih calon lain. Semoga berjaya.\""
+       "eg": {
+        "en": "\"Mr Tan, thank you for applying. We have chosen another candidate. We wish you well.\"",
+        "ms": "\"Encik Tan, terima kasih kerana memohon. Kami telah memilih calon lain. Semoga berjaya.\""
+       }
       },
       {
+       "en": "Negative performance review: use records and focus on improvement, not on personality.",
        "ms": "Berdasarkan rekod dan fokus pada pembaikan, bukan sikap peribadi.",
-       "eg": "\"Lewat 8 kali pada suku ini (tarikh dilampirkan). Sasaran: tidak lebih 1 kali.\""
+       "eg": {
+        "en": "\"Late 8 times this quarter (dates attached). Target: no more than 1.\"",
+        "ms": "\"Lewat 8 kali pada suku ini (tarikh dilampirkan). Sasaran: tidak lebih 1 kali.\""
+       }
       },
       {
+       "en": "Termination: be careful, neutral and legally correct, and deliver it in person.",
        "ms": "Berhati-hati, neutral, ikut undang-undang, dan sampaikan bersemuka.",
-       "eg": "Rakan HR menyemak surat dan turut hadir."
+       "eg": {
+        "en": "An HR colleague checks the letter and is present too.",
+        "ms": "Rakan HR menyemak surat dan turut hadir."
+       }
       }
      ]
     },

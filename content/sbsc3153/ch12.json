@@ -59,20 +59,36 @@
      ],
      "x": [
       {
+       "en": "Understand the audience. Demographics = age, gender, income. Psychographics = values, interests, lifestyle.",
        "ms": "Fahami siapa mereka. Demographics = umur, jantina, pendapatan. Psychographics = nilai, minat, gaya hidup.",
-       "eg": "Demografi: ibu 30-an. Psikografi: mementingkan makanan sihat."
+       "eg": {
+        "en": "Demographic: mothers in their 30s. Psychographic: they care about healthy food.",
+        "ms": "Demografi: ibu 30-an. Psikografi: mementingkan makanan sihat."
+       }
       },
       {
+       "en": "Gather facts that will convince that audience.",
        "ms": "Kumpul fakta yang akan meyakinkan pembaca itu.",
-       "eg": "Data penjimatan masa daripada cawangan percubaan."
+       "eg": {
+        "en": "Data on time saved at a trial branch.",
+        "ms": "Data penjimatan masa daripada cawangan percubaan."
+       }
       },
       {
+       "en": "Combine several worthwhile channels.",
        "ms": "Gabungkan beberapa saluran yang berbaloi.",
-       "eg": "Poster di kafe, e-mel, dan taklimat ringkas."
+       "eg": {
+        "en": "A poster in the cafeteria, an email and a short briefing.",
+        "ms": "Poster di kafe, e-mel, dan taklimat ringkas."
+       }
       },
       {
+       "en": "One request, from the reader's point of view, with clear reasons and action.",
        "ms": "Satu permintaan, dari sudut pembaca, dengan sebab dan tindakan yang jelas.",
-       "eg": "\"Dengan sistem ini, anda balik setengah jam lebih awal. Boleh kita cuba pada Jun?\""
+       "eg": {
+        "en": "\"With this system you go home half an hour earlier. Can we try it in June?\"",
+        "ms": "\"Dengan sistem ini, anda balik setengah jam lebih awal. Boleh kita cuba pada Jun?\""
+       }
       }
      ]
     },
@@ -97,20 +113,36 @@
      ],
      "x": [
       {
+       "en": "A positive tone opens minds; a forceful tone closes them.",
        "ms": "Nada positif membuka fikiran; nada memaksa menutupnya.",
-       "eg": "\"Jom jimatkan RM500\" berbanding \"Berhenti membazir!\""
+       "eg": {
+        "en": "\"Let's save RM500\" compared with \"Stop wasting!\"",
+        "ms": "\"Jom jimatkan RM500\" berbanding \"Berhenti membazir!\""
+       }
       },
       {
+       "en": "What persuades one culture may offend another.",
        "ms": "Apa yang meyakinkan satu budaya boleh menyinggung budaya lain.",
-       "eg": "Jualan agresif kurang sesuai di Jepun."
+       "eg": {
+        "en": "Aggressive selling is less suitable in Japan.",
+        "ms": "Jualan agresif kurang sesuai di Jepun."
+       }
       },
       {
+       "en": "Every company has its own way of making decisions.",
        "ms": "Setiap syarikat ada cara membuat keputusan sendiri.",
-       "eg": "Ada syarikat perlukan kertas kerja formal; ada yang cukup dengan perbualan."
+       "eg": {
+        "en": "Some companies need a formal paper; in others a conversation is enough.",
+        "ms": "Ada syarikat perlukan kertas kerja formal; ada yang cukup dengan perbualan."
+       }
       },
       {
+       "en": "People will not agree with someone they do not trust.",
        "ms": "Orang tidak akan bersetuju dengan orang yang tidak dipercayai.",
-       "eg": "Sebut pengalaman dan hasil terdahulu di awal."
+       "eg": {
+        "en": "State your experience and past results early.",
+        "ms": "Sebut pengalaman dan hasil terdahulu di awal."
+       }
       }
      ]
     },
@@ -135,20 +167,36 @@
      ],
      "x": [
       {
+       "en": "Use simple language and evidence that can be checked.",
        "ms": "Bahasa mudah dan bukti yang boleh disemak.",
-       "eg": "\"Menurut ujian SIRIM 2025, tahan 10,000 kitaran.\""
+       "eg": {
+        "en": "\"According to a 2025 SIRIM test, it lasts 10,000 cycles.\"",
+        "ms": "\"Menurut ujian SIRIM 2025, tahan 10,000 kitaran.\""
+       }
       },
       {
+       "en": "Start with common ground so that readers feel you are on the same side.",
        "ms": "Mulakan dengan persamaan supaya pembaca rasa di pihak yang sama.",
-       "eg": "\"Seperti anda, kami juga ibu bapa yang bekerja.\""
+       "eg": {
+        "en": "\"Like you, we are working parents.\"",
+        "ms": "\"Seperti anda, kami juga ibu bapa yang bekerja.\""
+       }
       },
       {
+       "en": "Admit weaknesses and put the reader's interests first.",
        "ms": "Akui kelemahan dan utamakan kebaikan pembaca.",
-       "eg": "\"Kos awalnya tinggi, tetapi pulang modal dalam 14 bulan.\""
+       "eg": {
+        "en": "\"The initial cost is high, but it pays for itself in 14 months.\"",
+        "ms": "\"Kos awalnya tinggi, tetapi pulang modal dalam 14 bulan.\""
+       }
       },
       {
+       "en": "Build trust first and only then make your proposal.",
        "ms": "Bina kepercayaan dahulu, kemudian barulah cadangkan.",
-       "eg": "Tunjuk hasil kajian sebelum menyebut harga."
+       "eg": {
+        "en": "Show the study results before mentioning the price.",
+        "ms": "Tunjuk hasil kajian sebelum menyebut harga."
+       }
       }
      ]
     }
@@ -179,20 +227,36 @@
      ],
      "x": [
       {
+       "en": "Framing = arranging the argument so that readers move step by step towards action.",
        "ms": "Framing = menyusun hujah supaya pembaca bergerak langkah demi langkah ke arah tindakan.",
-       "eg": "Iklan: tajuk menarik → fakta → faedah → butang \"Daftar\"."
+       "eg": {
+        "en": "Advertisement: catchy headline → facts → benefits → \"Register\" button.",
+        "ms": "Iklan: tajuk menarik → fakta → faedah → butang \"Daftar\"."
+       }
       },
       {
+       "en": "Emotion moves people and logic justifies the choice. Use both.",
        "ms": "Perasaan menggerakkan, logik membenarkan. Guna kedua-duanya.",
-       "eg": "\"Lindungi anak anda (emosi). Mengurangkan kecederaan 40% (logik).\""
+       "eg": {
+        "en": "\"Protect your child (emotion). Reduces injuries by 40% (logic).\"",
+        "ms": "\"Lindungi anak anda (emosi). Mengurangkan kecederaan 40% (logik).\""
+       }
       },
       {
+       "en": "Reinforce your position with evidence and better language.",
        "ms": "Kuatkan hujah dengan bukti dan bahasa yang lebih baik.",
-       "eg": "Tambah testimoni dan angka selepas kenyataan utama."
+       "eg": {
+        "en": "Add testimonials and figures after the main statement.",
+        "ms": "Tambah testimoni dan angka selepas kenyataan utama."
+       }
       },
       {
+       "en": "Answer objections before readers raise them.",
        "ms": "Jawab bantahan sebelum pembaca menyebutnya.",
-       "eg": "\"Mungkin anda bimbang tentang kos latihan. Ia ditanggung pembekal.\""
+       "eg": {
+        "en": "\"You may be worried about training costs. The supplier pays for them.\"",
+        "ms": "\"Mungkin anda bimbang tentang kos latihan. Ia ditanggung pembekal.\""
+       }
       }
      ]
     },
@@ -212,20 +276,36 @@
      ],
      "x": [
       {
+       "en": "Attention: catch it with something relevant to the reader.",
        "ms": "Tarik perhatian dengan sesuatu yang relevan kepada pembaca.",
-       "eg": "\"Berapa jam seminggu anda habiskan mencari fail?\""
+       "eg": {
+        "en": "\"How many hours a week do you spend looking for files?\"",
+        "ms": "\"Berapa jam seminggu anda habiskan mencari fail?\""
+       }
       },
       {
+       "en": "Interest: explain how the message relates to their life or work.",
        "ms": "Terangkan bagaimana mesej berkaitan dengan hidup atau kerja mereka.",
-       "eg": "\"Staf kita menghabiskan 4 jam seminggu.\""
+       "eg": {
+        "en": "\"Our staff spend 4 hours a week.\"",
+        "ms": "\"Staf kita menghabiskan 4 jam seminggu.\""
+       }
       },
       {
+       "en": "Desire: show benefits and answer objections so that they want it.",
        "ms": "Tunjuk faedah dan jawab bantahan supaya mereka mahu.",
-       "eg": "\"Sistem ini memendekkannya kepada 30 minit.\""
+       "eg": {
+        "en": "\"This system cuts it to 30 minutes.\"",
+        "ms": "\"Sistem ini memendekkannya kepada 30 minit.\""
+       }
       },
       {
+       "en": "Action: give one easy step with a date.",
        "ms": "Beri satu langkah mudah dengan tarikh.",
-       "eg": "\"Luluskan percubaan sebulan sebelum Jumaat.\""
+       "eg": {
+        "en": "\"Please approve a one-month trial by Friday.\"",
+        "ms": "\"Luluskan percubaan sebulan sebelum Jumaat.\""
+       }
       }
      ]
     },
@@ -250,20 +330,36 @@
      ],
      "x": [
       {
+       "en": "A small action needs less persuasion.",
        "ms": "Tindakan kecil perlukan kurang pujukan.",
-       "eg": "Derma RM5 (emosi cukup) berbanding beli mesin RM50,000 (perlu logik)."
+       "eg": {
+        "en": "Donate RM5 (emotion is enough) compared with buying a machine for RM50,000 (logic is needed).",
+        "ms": "Derma RM5 (emosi cukup) berbanding beli mesin RM50,000 (perlu logik)."
+       }
       },
       {
+       "en": "What kind of argument does the reader expect?",
        "ms": "Apa jenis hujah yang pembaca jangka?",
-       "eg": "Pengurus kewangan menjangka angka."
+       "eg": {
+        "en": "A finance manager expects figures.",
+        "ms": "Pengurus kewangan menjangka angka."
+       }
       },
       {
+       "en": "The stronger the resistance, the more evidence and patience you need.",
        "ms": "Semakin kuat penentangan, semakin banyak bukti dan kesabaran diperlukan.",
-       "eg": "Mula dengan percubaan kecil jika ramai membantah."
+       "eg": {
+        "en": "Start with a small trial if many people object.",
+        "ms": "Mula dengan percubaan kecil jika ramai membantah."
+       }
       },
       {
+       "en": "Your position in relation to the reader affects your tone.",
        "ms": "Kedudukan anda berbanding pembaca mempengaruhi nada.",
-       "eg": "Kepada bos: cadangkan. Kepada pasukan sendiri: jemput bersama."
+       "eg": {
+        "en": "To your boss: suggest. To your own team: invite them to join.",
+        "ms": "Kepada bos: cadangkan. Kepada pasukan sendiri: jemput bersama."
+       }
       }
      ]
     },
@@ -293,8 +389,12 @@
      ],
      "x": [
       {
+       "en": "Analogy = compare with something similar; induction = from examples to a conclusion; deduction = from a general principle to this case.",
        "ms": "Analogy = banding dengan perkara serupa; induction = daripada contoh kepada kesimpulan; deduction = daripada prinsip umum kepada kes ini.",
-       "eg": "Induction: 3 cawangan berjaya, jadi mungkin berjaya di sini. Deduction: semua lesen mesti diperbaharui, ini lesen, jadi mesti diperbaharui."
+       "eg": {
+        "en": "Induction: 3 branches succeeded, so it may succeed here. Deduction: all licences must be renewed, this is a licence, so it must be renewed.",
+        "ms": "Induction: 3 cawangan berjaya, jadi mungkin berjaya di sini. Deduction: semua lesen mesti diperbaharui, ini lesen, jadi mesti diperbaharui."
+       }
       }
      ]
     },
@@ -325,32 +425,60 @@
      ],
      "x": [
       {
+       "en": "Hasty generalisation: drawing a conclusion from too little evidence.",
        "ms": "Membuat kesimpulan daripada bukti terlalu sedikit.",
-       "eg": "\"Dua pelanggan tidak suka, jadi semua orang tidak suka.\""
+       "eg": {
+        "en": "\"Two customers dislike it, so everybody dislikes it.\"",
+        "ms": "\"Dua pelanggan tidak suka, jadi semua orang tidak suka.\""
+       }
       },
       {
+       "en": "Circular reasoning: repeating the claim as its own proof.",
        "ms": "Mengulang dakwaan sebagai buktinya.",
-       "eg": "\"Produk ini terbaik kerana tiada yang lebih baik.\""
+       "eg": {
+        "en": "\"This product is the best because nothing is better.\"",
+        "ms": "\"Produk ini terbaik kerana tiada yang lebih baik.\""
+       }
       },
       {
+       "en": "Attacking the opponent: attacking the person, not the argument.",
        "ms": "Menyerang orang, bukan hujah.",
-       "eg": "\"Dia baru setahun bekerja, abaikan cadangannya.\""
+       "eg": {
+        "en": "\"He has only worked here for a year, so ignore his proposal.\"",
+        "ms": "\"Dia baru setahun bekerja, abaikan cadangannya.\""
+       }
       },
       {
+       "en": "Oversimplifying: making a complex problem look too simple.",
        "ms": "Menjadikan masalah rumit terlalu mudah.",
-       "eg": "\"Turunkan harga, semua masalah selesai.\""
+       "eg": {
+        "en": "\"Lower the price and all our problems are solved.\"",
+        "ms": "\"Turunkan harga, semua masalah selesai.\""
+       }
       },
       {
+       "en": "Mistaken cause and effect: assuming A caused B only because B came after A.",
        "ms": "Menganggap A menyebabkan B hanya kerana B berlaku selepas A.",
-       "eg": "\"Jualan naik selepas tukar logo, jadi logo itu puncanya.\""
+       "eg": {
+        "en": "\"Sales rose after we changed the logo, so the logo was the cause.\"",
+        "ms": "\"Jualan naik selepas tukar logo, jadi logo itu puncanya.\""
+       }
       },
       {
+       "en": "Faulty analogy: comparing two things that are not really alike.",
        "ms": "Membandingkan dua perkara yang sebenarnya tidak serupa.",
-       "eg": "\"Mengurus syarikat sama seperti mengurus rumah.\""
+       "eg": {
+        "en": "\"Managing a company is the same as managing a house.\"",
+        "ms": "\"Mengurus syarikat sama seperti mengurus rumah.\""
+       }
       },
       {
+       "en": "Illogical support: the reason given does not support the conclusion.",
        "ms": "Sebab yang diberi tidak menyokong kesimpulan.",
-       "eg": "\"Dia rajin bersukan, jadi dia akauntan yang baik.\""
+       "eg": {
+        "en": "\"She exercises regularly, so she is a good accountant.\"",
+        "ms": "\"Dia rajin bersukan, jadi dia akauntan yang baik.\""
+       }
       }
      ]
     },
@@ -375,20 +503,36 @@
      ],
      "x": [
       {
+       "en": "Believable evidence: statistics, experts and examples.",
        "ms": "Bukti yang boleh dipercayai: statistik, pakar, contoh.",
-       "eg": "Data 6 bulan dari dua cawangan."
+       "eg": {
+        "en": "6 months of data from two branches.",
+        "ms": "Data 6 bulan dari dua cawangan."
+       }
       },
       {
+       "en": "Choose words that are strong but honest.",
        "ms": "Pilih perkataan yang kuat tetapi jujur.",
-       "eg": "\"Menjimatkan\" lebih kuat daripada \"mungkin boleh membantu mengurangkan\"."
+       "eg": {
+        "en": "\"Saves\" is stronger than \"might possibly help to reduce\".",
+        "ms": "\"Menjimatkan\" lebih kuat daripada \"mungkin boleh membantu mengurangkan\"."
+       }
       },
       {
+       "en": "Figures of speech help people to picture a new idea.",
        "ms": "Kiasan membantu orang membayangkan idea baru.",
-       "eg": "\"Backup data seperti tali pinggang keledar.\""
+       "eg": {
+        "en": "\"A data backup is like a seat belt.\"",
+        "ms": "\"Backup data seperti tali pinggang keledar.\""
+       }
       },
       {
+       "en": "Link every feature to a benefit for the reader.",
        "ms": "Kaitkan setiap ciri dengan faedah kepada pembaca.",
-       "eg": "Ciri: bateri 10,000 mAh. Faedah: dua hari tanpa mengecas."
+       "eg": {
+        "en": "Feature: a 10,000 mAh battery. Benefit: two days without charging.",
+        "ms": "Ciri: bateri 10,000 mAh. Faedah: dua hari tanpa mengecas."
+       }
       }
      ]
     },
@@ -413,20 +557,36 @@
      ],
      "x": [
       {
+       "en": "List the reasons why people may refuse.",
        "ms": "Senaraikan sebab orang mungkin menolak.",
-       "eg": "Kos, masa latihan, takut perubahan."
+       "eg": {
+        "en": "Cost, training time, fear of change.",
+        "ms": "Kos, masa latihan, takut perubahan."
+       }
       },
       {
+       "en": "Prepare an answer to each one.",
        "ms": "Sediakan jawapan bagi setiap satu.",
-       "eg": "Kos: bayar ansuran 12 bulan."
+       "eg": {
+        "en": "Cost: pay by instalments over 12 months.",
+        "ms": "Kos: bayar ansuran 12 bulan."
+       }
       },
       {
+       "en": "Readers trust you more when you show all sides.",
        "ms": "Pembaca lebih percaya apabila anda menunjukkan semua pihak.",
-       "eg": "\"Sistem lama lebih murah, tetapi kerap rosak.\""
+       "eg": {
+        "en": "\"The old system is cheaper, but it often breaks down.\"",
+        "ms": "\"Sistem lama lebih murah, tetapi kerap rosak.\""
+       }
       },
       {
+       "en": "Present the pros and cons fairly.",
        "ms": "Bentang kebaikan dan keburukan secara adil.",
-       "eg": "Jadual dua lajur sebelum cadangan anda."
+       "eg": {
+        "en": "A two-column table before your recommendation.",
+        "ms": "Jadual dua lajur sebelum cadangan anda."
+       }
       }
      ]
     },
@@ -451,20 +611,36 @@
      ],
      "x": [
       {
+       "en": "A hard sell = pressure. It makes people defensive.",
        "ms": "Hard sell = menekan. Ia membuat orang defensif.",
-       "eg": "\"Tandatangan sekarang atau rugi seumur hidup!\""
+       "eg": {
+        "en": "\"Sign now or regret it for life!\"",
+        "ms": "\"Tandatangan sekarang atau rugi seumur hidup!\""
+       }
       },
       {
+       "en": "Good persuasion leaves room for compromise.",
        "ms": "Pujukan yang baik memberi ruang tolak ansur.",
-       "eg": "Bersetuju memulakan dengan satu jabatan dahulu."
+       "eg": {
+        "en": "Agree to start with one department first.",
+        "ms": "Bersetuju memulakan dengan satu jabatan dahulu."
+       }
       },
       {
+       "en": "A great argument fails without a relationship and trust.",
        "ms": "Hujah hebat gagal tanpa hubungan dan kepercayaan.",
-       "eg": "Data lengkap, tetapi pengurus belum pernah mengenali anda."
+       "eg": {
+        "en": "The data is complete, but the manager has never met you.",
+        "ms": "Data lengkap, tetapi pengurus belum pernah mengenali anda."
+       }
       },
       {
+       "en": "Persuasion is a process, not a single message.",
        "ms": "Pujukan ialah proses, bukan satu mesej sahaja.",
-       "eg": "E-mel, perbincangan, demo, kemudian permintaan rasmi."
+       "eg": {
+        "en": "An email, a discussion, a demonstration, then a formal request.",
+        "ms": "E-mel, perbincangan, demo, kemudian permintaan rasmi."
+       }
       }
      ]
     }
@@ -525,16 +701,28 @@
      ],
      "x": [
       {
+       "en": "If the reader expects the request, be direct. If not, use AIDA.",
        "ms": "Kalau pembaca sudah menjangka, terus terang. Kalau tidak, guna AIDA.",
-       "eg": "Dijangka: \"Tolong hantar laporan bulanan.\" Tidak dijangka: minta derma untuk pasukan bola."
+       "eg": {
+        "en": "Expected: \"Please send the monthly report.\" Not expected: asking for a donation to a football team.",
+        "ms": "Dijangka: \"Tolong hantar laporan bulanan.\" Tidak dijangka: minta derma untuk pasukan bola."
+       }
       },
       {
+       "en": "Presenting ideas: the aim is to change the way people think, not yet to ask for action.",
        "ms": "Tujuannya mengubah cara berfikir, belum meminta tindakan.",
-       "eg": "Memo tentang kebaikan bekerja dari rumah sebelum sebarang cadangan rasmi."
+       "eg": {
+        "en": "A memo on the benefits of working from home before any formal proposal.",
+        "ms": "Memo tentang kebaikan bekerja dari rumah sebelum sebarang cadangan rasmi."
+       }
       },
       {
+       "en": "A complex or doubtful claim needs persuasion: facts, a calm tone and a specific request.",
        "ms": "Tuntutan yang rumit atau diragui memerlukan pujukan: fakta, nada tenang, permintaan khusus.",
-       "eg": "\"Mesin rosak 3 kali dalam sebulan. Mohon ganti baru, bukan dibaiki lagi.\""
+       "eg": {
+        "en": "\"The machine has broken down 3 times in a month. Please replace it instead of repairing it again.\"",
+        "ms": "\"Mesin rosak 3 kali dalam sebulan. Mohon ganti baru, bukan dibaiki lagi.\""
+       }
       }
      ]
     }
@@ -585,12 +773,20 @@
      ],
      "x": [
       {
+       "en": "Marketing introduces the product and builds interest. Sales asks for a decision now.",
        "ms": "Marketing memperkenalkan dan memanaskan minat. Sales meminta keputusan sekarang.",
-       "eg": "Marketing: \"Kenali koleksi raya.\" Sales: \"Beli hari ini, jimat 20%.\""
+       "eg": {
+        "en": "Marketing: \"Discover our festive collection.\" Sales: \"Buy today and save 20%.\"",
+        "ms": "Marketing: \"Kenali koleksi raya.\" Sales: \"Beli hari ini, jimat 20%.\""
+       }
       },
       {
+       "en": "Marketing is more general; sales is specific to one product or service.",
        "ms": "Marketing lebih umum; sales khusus kepada satu barang atau perkhidmatan.",
-       "eg": "\"Inovasi dapur terkini\" berbanding \"Pesan blender X di sini\"."
+       "eg": {
+        "en": "\"The latest kitchen innovations\" compared with \"Order blender X here\".",
+        "ms": "\"Inovasi dapur terkini\" berbanding \"Pesan blender X di sini\"."
+       }
       }
      ]
     },
@@ -615,20 +811,36 @@
      ],
      "x": [
       {
+       "en": "What are the buyer's problems and wishes?",
        "ms": "Apa masalah dan keinginan pembeli?",
-       "eg": "Pelajar mahu laptop ringan dan murah."
+       "eg": {
+        "en": "Students want a light and cheap laptop.",
+        "ms": "Pelajar mahu laptop ringan dan murah."
+       }
       },
       {
+       "en": "What do competitors offer, and what is your advantage?",
        "ms": "Apa yang ditawarkan pesaing, dan apa kelebihan anda?",
-       "eg": "Pesaing lebih murah, tetapi jaminannya setahun sahaja."
+       "eg": {
+        "en": "The competitor is cheaper, but its warranty is only one year.",
+        "ms": "Pesaing lebih murah, tetapi jaminannya setahun sahaja."
+       }
       },
       {
+       "en": "Selling point = an attractive feature of the product; benefit = what the buyer gains.",
        "ms": "Selling point = ciri menarik produk; benefit = apa yang pembeli dapat.",
-       "eg": "Kalis air (selling point) → tidak risau hujan (benefit)."
+       "eg": {
+        "en": "Waterproof (selling point) → no worry about rain (benefit).",
+        "ms": "Kalis air (selling point) → tidak risau hujan (benefit)."
+       }
       },
       {
+       "en": "Think of objections to buying: price, quality, compatibility, risk.",
        "ms": "Fikirkan bantahan membeli: harga, mutu, serasi, risiko.",
-       "eg": "\"Tidak puas hati? Pulangkan dalam 14 hari.\""
+       "eg": {
+        "en": "\"Not satisfied? Return it within 14 days.\"",
+        "ms": "\"Tidak puas hati? Pulangkan dalam 14 hari.\""
+       }
       }
      ]
     },
@@ -653,20 +865,36 @@
      ],
      "x": [
       {
+       "en": "Attention: open with a question, a benefit, news or an offer.",
        "ms": "Buka dengan soalan, faedah, berita atau tawaran.",
-       "eg": "\"Tidur lena walaupun jiran bising.\""
+       "eg": {
+        "en": "\"Sleep well even when your neighbours are noisy.\"",
+        "ms": "\"Tidur lena walaupun jiran bising.\""
+       }
       },
       {
+       "en": "Interest: develop the promise made in the opening.",
        "ms": "Kembangkan janji pembukaan tadi.",
-       "eg": "\"Tingkap dua lapis menyekat bunyi hingga 35 desibel.\""
+       "eg": {
+        "en": "\"Double-glazed windows block up to 35 decibels of noise.\"",
+        "ms": "\"Tingkap dua lapis menyekat bunyi hingga 35 desibel.\""
+       }
       },
       {
+       "en": "Desire: add evidence and description so that readers want it.",
        "ms": "Tambah bukti dan gambaran supaya mereka mahu.",
-       "eg": "Testimoni dan gambar bilik tidur yang tenang."
+       "eg": {
+        "en": "Testimonials and a picture of a quiet bedroom.",
+        "ms": "Testimoni dan gambar bilik tidur yang tenang."
+       }
       },
       {
+       "en": "Action: tell readers the next step and why to act now.",
        "ms": "Beritahu langkah seterusnya dan sebab bertindak sekarang.",
-       "eg": "\"WhatsApp untuk ukuran percuma sebelum 31 Mei.\""
+       "eg": {
+        "en": "\"WhatsApp us for a free measurement by 31 May.\"",
+        "ms": "\"WhatsApp untuk ukuran percuma sebelum 31 Mei.\""
+       }
       }
      ]
     },
@@ -697,32 +925,60 @@
      ],
      "x": [
       {
+       "en": "Build a place where users connect with one another.",
        "ms": "Bina tempat pengguna berhubung sesama mereka.",
-       "eg": "Kumpulan Facebook pemilik kopi mesin X."
+       "eg": {
+        "en": "A Facebook group for owners of coffee machine X.",
+        "ms": "Kumpulan Facebook pemilik kopi mesin X."
+       }
       },
       {
+       "en": "Listening gives ideas and shows respect.",
        "ms": "Mendengar memberi idea dan menunjukkan hormat.",
-       "eg": "Membaca komen sebelum mereka produk seterusnya."
+       "eg": {
+        "en": "Reading comments before designing the next product.",
+        "ms": "Membaca komen sebelum mereka produk seterusnya."
+       }
       },
       {
+       "en": "Start conversations and reply to them.",
        "ms": "Mula dan balas perbualan.",
-       "eg": "\"Resipi kegemaran anda?\" dan balas setiap jawapan."
+       "eg": {
+        "en": "\"What is your favourite recipe?\" and reply to every answer.",
+        "ms": "\"Resipi kegemaran anda?\" dan balas setiap jawapan."
+       }
       },
       {
+       "en": "Give useful information, not only advertisements.",
        "ms": "Beri maklumat yang berguna, bukan hanya iklan.",
-       "eg": "Cara membersihkan mesin kopi."
+       "eg": {
+        "en": "How to clean a coffee machine.",
+        "ms": "Cara membersihkan mesin kopi."
+       }
       },
       {
+       "en": "Champions = loyal customers who promote you willingly.",
        "ms": "Champions = pelanggan setia yang mempromosikan anda secara rela.",
-       "eg": "Beri akses awal produk baru kepada mereka."
+       "eg": {
+        "en": "Give them early access to a new product.",
+        "ms": "Beri akses awal produk baru kepada mereka."
+       }
       },
       {
+       "en": "Be an honest human who admits mistakes.",
        "ms": "Jadilah manusia yang jujur dan mengaku silap.",
-       "eg": "\"Kami salah letak harga semalam. Maaf!\""
+       "eg": {
+        "en": "\"We posted the wrong price yesterday. Sorry!\"",
+        "ms": "\"Kami salah letak harga semalam. Maaf!\""
+       }
       },
       {
+       "en": "Social media adds to conventional methods; it does not replace them.",
        "ms": "Media sosial melengkapkan cara biasa.",
-       "eg": "Iklan radio menyebut akaun Instagram."
+       "eg": {
+        "en": "A radio advertisement mentions the Instagram account.",
+        "ms": "Iklan radio menyebut akaun Instagram."
+       }
       }
      ]
     },
@@ -743,12 +999,20 @@
      ],
      "x": [
       {
+       "en": "Mobile users are impatient. Be short, light and direct.",
        "ms": "Pengguna telefon tidak sabar. Pendek, ringan, terus.",
-       "eg": "\"Diskaun 20% hari ini. Tunjuk SMS ini.\""
+       "eg": {
+        "en": "\"20% off today. Show this SMS.\"",
+        "ms": "\"Diskaun 20% hari ini. Tunjuk SMS ini.\""
+       }
       },
       {
+       "en": "People look for reviews and coupons and buy by phone, even while in a shop.",
        "ms": "Orang mencari ulasan, kupon dan membeli melalui telefon, malah semasa berada dalam kedai.",
-       "eg": "Membandingkan harga di Shopee sambil berdiri di kedai."
+       "eg": {
+        "en": "Comparing prices on Shopee while standing in a shop.",
+        "ms": "Membandingkan harga di Shopee sambil berdiri di kedai."
+       }
       }
      ]
     }
@@ -768,8 +1032,12 @@
      "en": "Promotional messages are subject to **federal, state and international** laws and regulations.",
      "ms": "Mesej promosi tertakluk kepada undang-undang dan peraturan **persekutuan, negeri dan antarabangsa**.",
      "x": {
+      "en": "Promotion is controlled by law. (The slides refer to US law; a Malaysian example is the Consumer Protection Act 1999.)",
       "ms": "Promosi dikawal undang-undang. (Slaid merujuk undang-undang Amerika; di Malaysia contohnya Akta Pelindungan Pengguna 1999.)",
-      "eg": "Dakwaan \"menyembuhkan kencing manis\" pada makanan tambahan boleh didenda."
+      "eg": {
+       "en": "A claim that a supplement \"cures diabetes\" can be fined.",
+       "ms": "Dakwaan \"menyembuhkan kencing manis\" pada makanan tambahan boleh didenda."
+      }
      }
     },
     {
@@ -792,28 +1060,52 @@
      ],
      "x": [
       {
+       "en": "Messages must be truthful and not deceptive.",
        "ms": "Mesej mesti benar dan tidak mengelirukan.",
-       "eg": "\"Percuma\" tetapi perlu membayar RM30 pengurusan = mengelirukan."
+       "eg": {
+        "en": "\"Free\", but you must pay RM30 for handling = deceptive.",
+        "ms": "\"Percuma\" tetapi perlu membayar RM30 pengurusan = mengelirukan."
+       }
       },
       {
+       "en": "Every claim needs evidence before it is published.",
        "ms": "Setiap dakwaan perlu bukti sebelum diterbitkan.",
-       "eg": "\"Tahan 48 jam\" mesti disokong ujian."
+       "eg": {
+        "en": "\"Lasts 48 hours\" must be supported by a test.",
+        "ms": "\"Tahan 48 jam\" mesti disokong ujian."
+       }
       },
       {
+       "en": "Bait-and-switch: advertising a cheap item the seller does not really want to sell, then pushing buyers to an expensive one.",
        "ms": "Bait-and-switch: iklan barang murah yang sebenarnya tidak mahu dijual, kemudian menolak pembeli kepada barang mahal.",
-       "eg": "Iklan TV RM299; di kedai \"sudah habis, ambil yang RM1,500\"."
+       "eg": {
+        "en": "A TV is advertised at RM299; in the shop \"it is sold out, take the RM1,500 one\".",
+        "ms": "Iklan TV RM299; di kedai \"sudah habis, ambil yang RM1,500\"."
+       }
       },
       {
+       "en": "Children are easily influenced, so the rules are stricter.",
        "ms": "Kanak-kanak mudah terpengaruh, jadi peraturannya lebih ketat.",
-       "eg": "Mengumpul data kanak-kanak memerlukan izin ibu bapa."
+       "eg": {
+        "en": "Collecting children's data requires parental consent.",
+        "ms": "Mengumpul data kanak-kanak memerlukan izin ibu bapa."
+       }
       },
       {
+       "en": "A promise in an advertisement may become a binding contract.",
        "ms": "Janji dalam iklan boleh menjadi kontrak yang mengikat.",
-       "eg": "\"Pulang wang 100%\" mesti ditunaikan."
+       "eg": {
+        "en": "\"100% money back\" must be honoured.",
+        "ms": "\"Pulang wang 100%\" mesti ditunaikan."
+       }
       },
       {
+       "en": "You need permission to use a person's name, picture or voice.",
        "ms": "Perlu izin untuk menggunakan nama, gambar atau suara orang.",
-       "eg": "Gambar pelanggan dalam poster tanpa kebenaran."
+       "eg": {
+        "en": "A customer's photo on a poster without consent.",
+        "ms": "Gambar pelanggan dalam poster tanpa kebenaran."
+       }
       }
      ]
     },
@@ -836,16 +1128,28 @@
      ],
      "x": [
       {
+       "en": "Put the reader's needs before the wish to sell.",
        "ms": "Utamakan keperluan pembaca, bukan keinginan menjual.",
-       "eg": "Tidak menawarkan pinjaman kepada orang yang jelas tidak mampu."
+       "eg": {
+        "en": "Do not offer a loan to someone who clearly cannot afford it.",
+        "ms": "Tidak menawarkan pinjaman kepada orang yang jelas tidak mampu."
+       }
       },
       {
+       "en": "Use data to help people, not to disturb them.",
        "ms": "Guna data untuk membantu, bukan mengganggu.",
-       "eg": "Peringatan hanya bagi kategori yang pelanggan pilih."
+       "eg": {
+        "en": "Reminders only for categories the customer has chosen.",
+        "ms": "Peringatan hanya bagi kategori yang pelanggan pilih."
+       }
       },
       {
+       "en": "Opt-in = customers choose for themselves to receive messages.",
        "ms": "Opt-in = pelanggan sendiri memilih untuk menerima.",
-       "eg": "Kotak \"Ya, hantar promosi\" dibiarkan kosong untuk ditanda pelanggan."
+       "eg": {
+        "en": "The box \"Yes, send me promotions\" is left empty for the customer to tick.",
+        "ms": "Kotak \"Ya, hantar promosi\" dibiarkan kosong untuk ditanda pelanggan."
+       }
       }
      ]
     }

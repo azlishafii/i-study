@@ -84,16 +84,28 @@
      ],
      "x": [
       {
+       "en": "Informational report: gives information only, without recommendations.",
        "ms": "Memberi maklumat sahaja, tanpa cadangan.",
-       "eg": "Laporan jualan bulanan."
+       "eg": {
+        "en": "A monthly sales report.",
+        "ms": "Laporan jualan bulanan."
+       }
       },
       {
+       "en": "Analytical report: information + analysis + recommendations to solve a problem or use an opportunity.",
        "ms": "Maklumat + analisis + cadangan untuk menyelesaikan masalah atau merebut peluang.",
-       "eg": "\"Mengapa jualan utara jatuh dan apa patut dibuat.\""
+       "eg": {
+        "en": "\"Why northern sales fell and what should be done.\"",
+        "ms": "\"Mengapa jualan utara jatuh dan apa patut dibuat.\""
+       }
       },
       {
+       "en": "Proposal: persuades readers to approve, buy or fund something.",
        "ms": "Memujuk pembaca meluluskan, membeli atau membiayai.",
-       "eg": "Cadangan membekalkan 200 komputer kepada sekolah."
+       "eg": {
+        "en": "A proposal to supply 200 computers to schools.",
+        "ms": "Cadangan membekalkan 200 komputer kepada sekolah."
+       }
       }
      ]
     },
@@ -119,12 +131,20 @@
      ],
      "x": [
       {
+       "en": "A work plan is a map of the job. Two parts are compulsory: the problem, and what will (and will not) be studied.",
        "ms": "Work plan ialah peta kerja. Dua yang wajib: apa masalahnya, dan apa yang akan (dan tidak akan) dikaji.",
-       "eg": "Masalah: aduan naik. Skop: cawangan Selangor, Januari hingga Jun sahaja."
+       "eg": {
+        "en": "Problem: complaints are rising. Scope: Selangor branches, January to June only.",
+        "ms": "Masalah: aduan naik. Skop: cawangan Selangor, Januari hingga Jun sahaja."
+       }
       },
       {
+       "en": "Extra details make group work easier.",
        "ms": "Butiran tambahan memudahkan kerja berkumpulan.",
-       "eg": "Hana: tinjauan (5 Mac). Raj: data (8 Mac). Rangka bab dilampirkan."
+       "eg": {
+        "en": "Hana: survey (5 March). Raj: data (8 March). A chapter outline is attached.",
+        "ms": "Hana: tinjauan (5 Mac). Raj: data (8 Mac). Rangka bab dilampirkan."
+       }
       }
      ]
     },
@@ -145,12 +165,20 @@
      ],
      "x": [
       {
+       "en": "Answer the most important questions first and reuse information you already have.",
        "ms": "Jawab soalan paling penting dahulu dan guna semula maklumat yang ada.",
-       "eg": "Ambil data tinjauan tahun lepas sebelum membuat yang baru."
+       "eg": {
+        "en": "Use last year's survey data before making a new survey.",
+        "ms": "Ambil data tinjauan tahun lepas sebelum membuat yang baru."
+       }
       },
       {
+       "en": "Choose the medium by asking how readers will use the report.",
        "ms": "Pilih media dengan bertanya bagaimana pembaca akan menggunakannya.",
-       "eg": "Perlu diulas: Word. Perlu rasmi: PDF. Perlu dicari semula: laman dalaman."
+       "eg": {
+        "en": "For comments: Word. For a formal copy: PDF. For searching later: an internal site.",
+        "ms": "Perlu diulas: Word. Perlu rasmi: PDF. Perlu dicari semula: laman dalaman."
+       }
       }
      ]
     },
@@ -180,8 +208,12 @@
      ],
      "x": [
       {
+       "en": "Direct: main findings first, which most business readers prefer. Indirect: evidence first when readers are doubtful.",
        "ms": "Direct: penemuan utama dahulu, kebanyakan pembaca perniagaan suka. Indirect: bukti dahulu apabila pembaca ragu.",
-       "eg": "Direct: \"Tutup cawangan X.\" Indirect: bukti kerugian 3 tahun, kemudian \"maka, tutup cawangan X.\""
+       "eg": {
+        "en": "Direct: \"Close branch X.\" Indirect: evidence of 3 years of losses, then \"therefore, close branch X.\"",
+        "ms": "Direct: \"Tutup cawangan X.\" Indirect: bukti kerugian 3 tahun, kemudian \"maka, tutup cawangan X.\""
+       }
       }
      ]
     },
@@ -222,20 +254,36 @@
      ],
      "x": [
       {
+       "en": "To monitor and control operations: plans, sales, spending.",
        "ms": "Untuk memantau dan mengawal kerja: rancangan, jualan, belanja.",
-       "eg": "Laporan belanja mingguan berbanding bajet."
+       "eg": {
+        "en": "A weekly spending report compared with the budget.",
+        "ms": "Laporan belanja mingguan berbanding bajet."
+       }
       },
       {
+       "en": "To explain how something must be done.",
        "ms": "Menerangkan cara sesuatu mesti dilakukan.",
-       "eg": "Manual prosedur tuntutan perjalanan."
+       "eg": {
+        "en": "A procedure manual for travel claims.",
+        "ms": "Manual prosedur tuntutan perjalanan."
+       }
       },
       {
+       "en": "To prove that the company complies with the law.",
        "ms": "Membuktikan syarikat mematuhi undang-undang.",
-       "eg": "Laporan pelepasan air sisa kepada Jabatan Alam Sekitar."
+       "eg": {
+        "en": "A wastewater report to the Department of Environment.",
+        "ms": "Laporan pelepasan air sisa kepada Jabatan Alam Sekitar."
+       }
       },
       {
+       "en": "To report the progress of a project.",
        "ms": "Memberitahu perkembangan projek.",
-       "eg": "\"Siap 60%, dua hari di belakang jadual.\""
+       "eg": {
+        "en": "\"60% complete, two days behind schedule.\"",
+        "ms": "\"Siap 60%, dua hari di belakang jadual.\""
+       }
       }
      ]
     },
@@ -266,32 +314,60 @@
      ],
      "x": [
       {
+       "en": "Comparison: show similarities and differences between items.",
        "ms": "Tunjuk persamaan dan perbezaan antara item.",
-       "eg": "Pembekal A lawan B dari segi harga dan mutu."
+       "eg": {
+        "en": "Supplier A against B on price and quality.",
+        "ms": "Pembekal A lawan B dari segi harga dan mutu."
+       }
       },
       {
+       "en": "Importance: start with the most important (or the least important).",
        "ms": "Mula dengan yang paling penting (atau paling kurang penting).",
-       "eg": "Produk paling laris dahulu."
+       "eg": {
+        "en": "The best-selling product first.",
+        "ms": "Produk paling laris dahulu."
+       }
       },
       {
+       "en": "Sequence: follow the order of the steps.",
        "ms": "Ikut urutan langkah.",
-       "eg": "Langkah 1 hingga 6 pemprosesan pesanan."
+       "eg": {
+        "en": "Steps 1 to 6 of order processing.",
+        "ms": "Langkah 1 hingga 6 pemprosesan pesanan."
+       }
       },
       {
+       "en": "Spatial: follow the physical layout.",
        "ms": "Ikut susunan fizikal ruang.",
-       "eg": "Dari pintu masuk, ke lobi, ke dapur."
+       "eg": {
+        "en": "From the entrance to the lobby to the kitchen.",
+        "ms": "Dari pintu masuk, ke lobi, ke dapur."
+       }
       },
       {
+       "en": "Chronology: follow the time of events.",
        "ms": "Ikut masa kejadian.",
-       "eg": "Januari, Februari, Mac."
+       "eg": {
+        "en": "January, February, March.",
+        "ms": "Januari, Februari, Mac."
+       }
       },
       {
+       "en": "Geography: arrange by location.",
        "ms": "Ikut lokasi.",
-       "eg": "Utara, tengah, selatan, Sabah dan Sarawak."
+       "eg": {
+        "en": "North, central, south, Sabah and Sarawak.",
+        "ms": "Utara, tengah, selatan, Sabah dan Sarawak."
+       }
       },
       {
+       "en": "Category: arrange by group.",
        "ms": "Ikut kumpulan.",
-       "eg": "Jualan, kos, untung."
+       "eg": {
+        "en": "Sales, costs, profit.",
+        "ms": "Jualan, kos, untung."
+       }
       }
      ]
     },
@@ -310,8 +386,12 @@
      "en": "A business plan covers **mission, structure, objectives and operations**. It is written **before the company is launched**, **when seeking funding**, or **after it is running**.",
      "ms": "Pelan perniagaan merangkumi **misi, struktur, objektif dan operasi**. Ia ditulis **sebelum syarikat dilancarkan**, **semasa mencari pembiayaan**, atau **selepas beroperasi**.",
      "x": {
+      "en": "A business plan convinces you and others that the business can succeed.",
       "ms": "Business plan meyakinkan diri sendiri dan orang lain bahawa perniagaan itu boleh berjaya.",
-      "eg": "Bank meminta business plan sebelum memberi pinjaman RM100,000."
+      "eg": {
+       "en": "A bank asks for a business plan before lending RM100,000.",
+       "ms": "Bank meminta business plan sebelum memberi pinjaman RM100,000."
+      }
      }
     },
     {
@@ -341,32 +421,60 @@
      ],
      "x": [
       {
+       "en": "A summary of 1 to 2 pages; often the only part that is read.",
        "ms": "Ringkasan 1 hingga 2 muka; sering satu-satunya bahagian yang dibaca.",
-       "eg": "\"Kafe pelajar, modal RM80,000, pulang modal 2 tahun.\""
+       "eg": {
+        "en": "\"A student cafe, capital RM80,000, payback in 2 years.\"",
+        "ms": "\"Kafe pelajar, modal RM80,000, pulang modal 2 tahun.\""
+       }
       },
       {
+       "en": "Why the company exists and what it wants to achieve.",
        "ms": "Mengapa syarikat wujud dan apa yang mahu dicapai.",
-       "eg": "\"Makanan sihat bawah RM8. Tiga cawangan dalam 5 tahun.\""
+       "eg": {
+        "en": "\"Healthy food below RM8. Three branches in 5 years.\"",
+        "ms": "\"Makanan sihat bawah RM8. Tiga cawangan dalam 5 tahun.\""
+       }
       },
       {
+       "en": "The company's background and the state of its industry.",
        "ms": "Latar syarikat dan keadaan industrinya.",
-       "eg": "Industri kafe berkembang; syarikat ditubuhkan pada 2025."
+       "eg": {
+        "en": "The cafe industry is growing; the company was formed in 2025.",
+        "ms": "Industri kafe berkembang; syarikat ditubuhkan pada 2025."
+       }
       },
       {
+       "en": "What is sold and what makes it special.",
        "ms": "Apa yang dijual dan apa istimewanya.",
-       "eg": "Set nasi sihat siap dalam 3 minit."
+       "eg": {
+        "en": "A healthy rice set ready in 3 minutes.",
+        "ms": "Set nasi sihat siap dalam 3 minit."
+       }
       },
       {
+       "en": "Who the buyers are and who the competitors are.",
        "ms": "Siapa pembeli dan siapa pesaing.",
-       "eg": "8,000 pelajar kampus; dua kantin dan satu francais."
+       "eg": {
+        "en": "8,000 campus students; two canteens and one franchise.",
+        "ms": "8,000 pelajar kampus; dua kantin dan satu francais."
+       }
       },
       {
+       "en": "Who manages the business and their qualifications.",
        "ms": "Siapa yang mengurus dan kelayakan mereka.",
-       "eg": "Tukang masak 10 tahun pengalaman dan seorang akauntan."
+       "eg": {
+        "en": "A cook with 10 years of experience and an accountant.",
+        "ms": "Tukang masak 10 tahun pengalaman dan seorang akauntan."
+       }
       },
       {
+       "en": "How to attract and keep customers.",
        "ms": "Bagaimana menarik dan mengekalkan pelanggan.",
-       "eg": "Kad setia dan promosi minggu orientasi."
+       "eg": {
+        "en": "A loyalty card and an orientation week promotion.",
+        "ms": "Kad setia dan promosi minggu orientasi."
+       }
       }
      ]
     }
@@ -400,16 +508,28 @@
      ],
      "x": [
       {
+       "en": "Assess whether an opportunity is worthwhile and how risky it is.",
        "ms": "Menilai sama ada satu peluang berbaloi dan berisiko.",
-       "eg": "Patutkah kita masuk pasaran Brunei?"
+       "eg": {
+        "en": "Should we enter the Brunei market?",
+        "ms": "Patutkah kita masuk pasaran Brunei?"
+       }
       },
       {
+       "en": "Find the cause and a solution.",
        "ms": "Mencari punca dan jalan keluar.",
-       "eg": "Mengapa pekerja berhenti selepas 6 bulan?"
+       "eg": {
+        "en": "Why do employees leave after 6 months?",
+        "ms": "Mengapa pekerja berhenti selepas 6 bulan?"
+       }
       },
       {
+       "en": "Compare options so that a decision is easy to make.",
        "ms": "Membandingkan pilihan supaya keputusan mudah dibuat.",
-       "eg": "Beli lori atau sewa lori?"
+       "eg": {
+        "en": "Buy a lorry or rent one?",
+        "ms": "Beli lori atau sewa lori?"
+       }
       }
      ]
     },
@@ -432,16 +552,28 @@
      ],
      "x": [
       {
+       "en": "You must analyse, not only list data.",
        "ms": "Perlu menganalisis, bukan hanya menyenaraikan data.",
-       "eg": "Bukan \"jualan jatuh 10%\", tetapi \"jatuh KERANA…\"."
+       "eg": {
+        "en": "Not \"sales fell 10%\" but \"they fell BECAUSE…\".",
+        "ms": "Bukan \"jualan jatuh 10%\", tetapi \"jatuh KERANA…\"."
+       }
       },
       {
+       "en": "Readers must trust the way you reached the answer.",
        "ms": "Pembaca mesti percaya cara anda sampai kepada jawapan.",
-       "eg": "Tunjuk sumber, kaedah dan had kajian."
+       "eg": {
+        "en": "Show the sources, methods and limits of the study.",
+        "ms": "Tunjuk sumber, kaedah dan had kajian."
+       }
       },
       {
+       "en": "In the end you must persuade people to act.",
        "ms": "Akhirnya anda perlu meyakinkan orang bertindak.",
-       "eg": "\"Dengan RM5,000 kita menjimatkan RM12,000 setahun.\""
+       "eg": {
+        "en": "\"With RM5,000 we save RM12,000 a year.\"",
+        "ms": "\"Dengan RM5,000 kita menjimatkan RM12,000 setahun.\""
+       }
       }
      ]
     },
@@ -470,28 +602,52 @@
      ],
      "x": [
       {
+       "en": "What needs to be determined?",
        "ms": "Apa yang perlu dijawab?",
-       "eg": "Sama ada pesanan dalam talian menguntungkan."
+       "eg": {
+        "en": "Whether online orders are profitable.",
+        "ms": "Sama ada pesanan dalam talian menguntungkan."
+       }
       },
       {
+       "en": "Why is it important?",
        "ms": "Mengapa penting?",
-       "eg": "Kerana kosnya RM3,000 sebulan."
+       "eg": {
+        "en": "Because it costs RM3,000 a month.",
+        "ms": "Kerana kosnya RM3,000 sebulan."
+       }
       },
       {
+       "en": "Who is involved?",
        "ms": "Siapa terlibat?",
-       "eg": "Pasukan IT, dapur, penghantar."
+       "eg": {
+        "en": "The IT team, the kitchen, the delivery staff.",
+        "ms": "Pasukan IT, dapur, penghantar."
+       }
       },
       {
+       "en": "Where is the trouble located?",
        "ms": "Di mana masalah berlaku?",
-       "eg": "Hanya cawangan bandar."
+       "eg": {
+        "en": "Only in the city branch.",
+        "ms": "Hanya cawangan bandar."
+       }
       },
       {
+       "en": "How did it originate?",
        "ms": "Bagaimana ia bermula?",
-       "eg": "Selepas bertukar sistem pembayaran."
+       "eg": {
+        "en": "After changing the payment system.",
+        "ms": "Selepas bertukar sistem pembayaran."
+       }
       },
       {
+       "en": "When did it start?",
        "ms": "Bila ia bermula?",
-       "eg": "Mac 2026."
+       "eg": {
+        "en": "March 2026.",
+        "ms": "Mac 2026."
+       }
       }
      ]
     },
@@ -512,12 +668,20 @@
      ],
      "x": [
       {
+       "en": "Break a big problem into small questions that can be tested one by one.",
        "ms": "Pecahkan masalah besar kepada soalan kecil yang boleh diuji satu per satu.",
-       "eg": "Untung jatuh? → jualan jatuh? → pelanggan kurang atau belanja seorang kurang?"
+       "eg": {
+        "en": "Profit fell? → did sales fall? → fewer customers or less spending per person?",
+        "ms": "Untung jatuh? → jualan jatuh? → pelanggan kurang atau belanja seorang kurang?"
+       }
       },
       {
+       "en": "Be honest: have you taken a side before investigating?",
        "ms": "Jujur: adakah anda sudah memihak sebelum menyelidik?",
-       "eg": "Anda memang mahu membeli mesin baru. Kaji juga pilihan membaiki yang lama."
+       "eg": {
+        "en": "You already want to buy a new machine. Also study the option of repairing the old one.",
+        "ms": "Anda memang mahu membeli mesin baru. Kaji juga pilihan membaiki yang lama."
+       }
       }
      ]
     },
@@ -572,16 +736,28 @@
      ],
      "x": [
       {
+       "en": "Go straight to the conclusions if readers trust you.",
        "ms": "Terus kepada kesimpulan jika pembaca mempercayai anda.",
-       "eg": "\"Program latihan ini berjaya. Ini tiga buktinya.\""
+       "eg": {
+        "en": "\"The training programme worked. Here are three pieces of evidence.\"",
+        "ms": "\"Program latihan ini berjaya. Ini tiga buktinya.\""
+       }
       },
       {
+       "en": "For readers who want action: what should be done and how.",
        "ms": "Untuk pembaca yang mahu tindakan: apa patut dibuat dan bagaimana.",
-       "eg": "\"1. Ambil dua pekerja. 2. Tambah satu kaunter.\""
+       "eg": {
+        "en": "\"1. Hire two workers. 2. Add one counter.\"",
+        "ms": "\"1. Ambil dua pekerja. 2. Tambah satu kaunter.\""
+       }
       },
       {
+       "en": "2 + 2 = 4: gather evidence until the answer is clear. Yardstick: set criteria, then measure each option.",
        "ms": "2 + 2 = 4: kumpul bukti sehingga jawapannya jelas. Yardstick: tetapkan kriteria, kemudian ukur setiap pilihan.",
-       "eg": "Yardstick: kriteria harga, jarak, saiz. Tapak B lulus ketiga-tiganya."
+       "eg": {
+        "en": "Yardstick: price, distance and size. Site B passes all three.",
+        "ms": "Yardstick: kriteria harga, jarak, saiz. Tapak B lulus ketiga-tiganya."
+       }
       }
      ]
     },
@@ -657,20 +833,36 @@
      ],
      "x": [
       {
+       "en": "Internal proposal: to people inside the company, usually asking for money or approval.",
        "ms": "Kepada orang dalam syarikat, biasanya minta wang atau kelulusan.",
-       "eg": "Memohon mesin pencetak baru."
+       "eg": {
+        "en": "Requesting a new printer.",
+        "ms": "Memohon mesin pencetak baru."
+       }
       },
       {
+       "en": "External proposal: to outside parties.",
        "ms": "Kepada pihak luar.",
-       "eg": "Memohon geran atau menawarkan khidmat pembersihan."
+       "eg": {
+        "en": "Applying for a grant or offering cleaning services.",
+        "ms": "Memohon geran atau menawarkan khidmat pembersihan."
+       }
       },
       {
+       "en": "Solicited: the reader asks for it and sets the conditions. Follow the format exactly.",
        "ms": "Pembaca meminta dan memberi syarat. Ikut formatnya dengan tepat.",
-       "eg": "Tender kerajaan dengan spesifikasi."
+       "eg": {
+        "en": "A government tender with specifications.",
+        "ms": "Tender kerajaan dengan spesifikasi."
+       }
       },
       {
+       "en": "Unsolicited: the reader did not ask, so first prove that there is a problem.",
        "ms": "Pembaca tidak meminta, jadi buktikan dahulu ada masalah.",
-       "eg": "Menawarkan sistem tempahan kepada klinik yang tidak menyedari masa terbuang."
+       "eg": {
+        "en": "Offering a booking system to a clinic that does not realise it wastes time.",
+        "ms": "Menawarkan sistem tempahan kepada klinik yang tidak menyedari masa terbuang."
+       }
       }
      ]
     },
@@ -728,16 +920,28 @@
      ],
      "x": [
       {
+       "en": "They are waiting for it = be direct. They do not expect it = prepare them first.",
        "ms": "Mereka menunggu = terus terang. Mereka tidak menjangka = sediakan dahulu.",
-       "eg": "Solicited: \"Kami menawarkan RM45,000.\" Unsolicited: \"Pesakit anda menunggu 50 minit…\""
+       "eg": {
+        "en": "Solicited: \"We offer RM45,000.\" Unsolicited: \"Your patients wait 50 minutes…\"",
+        "ms": "Solicited: \"Kami menawarkan RM45,000.\" Unsolicited: \"Pesakit anda menunggu 50 minit…\""
+       }
       },
       {
+       "en": "Receptive = open; sceptical = doubtful.",
        "ms": "Receptive = terbuka; skeptical = ragu.",
-       "eg": "Ragu: \"Siapa kamu dan kenapa saya perlukan ini?\""
+       "eg": {
+        "en": "Doubtful: \"Who are you and why do I need this?\"",
+        "ms": "Ragu: \"Siapa kamu dan kenapa saya perlukan ini?\""
+       }
       },
       {
+       "en": "Solicited proposals focus on the solution; unsolicited ones focus on credibility and the problem.",
        "ms": "Solicited fokus pada penyelesaian; unsolicited fokus pada kepercayaan dan masalah.",
-       "eg": "Unsolicited: mulakan dengan data masalah dan hasil klien lain."
+       "eg": {
+        "en": "Unsolicited: start with data on the problem and other clients' results.",
+        "ms": "Unsolicited: mulakan dengan data masalah dan hasil klien lain."
+       }
       }
      ]
     },

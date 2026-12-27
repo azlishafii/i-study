@@ -49,8 +49,12 @@
      "en": "**Property, Plant and Equipment (PPE)** is an important non-monetary asset. It lets an entity run its business efficiently, add value, improve future cash flows and reduce business risk.",
      "ms": "**Property, Plant and Equipment (PPE)** ialah aset bukan kewangan yang penting. Ia membolehkan entiti menjalankan perniagaan dengan cekap, menambah nilai, memperbaiki aliran tunai masa depan dan mengurangkan risiko.",
      "x": {
+      "en": "\"Non-monetary\" means the value is not a fixed amount of cash: PPE is an asset that is used, not money. PPE is important because a business cannot operate without it, so it helps to generate future cash flows.",
       "ms": "\"Non-monetary\" bermaksud nilainya bukan jumlah tunai yang tetap; ia aset yang digunakan, bukan duit. PPE penting kerana tanpanya syarikat tidak boleh beroperasi, jadi ia membantu menjana tunai pada masa depan.",
-      "eg": "Kedai roti membeli oven RM30,000. Oven itu bukan duit, tetapi setiap hari ia menghasilkan roti yang dijual, jadi ia mendatangkan tunai bertahun-tahun."
+      "eg": {
+       "en": "A bakery buys an oven for RM30,000. The oven is not cash, but it bakes bread for sale every day, so it brings in cash for many years.",
+       "ms": "Kedai roti membeli oven RM30,000. Oven itu bukan duit, tetapi setiap hari ia menghasilkan roti yang dijual, jadi ia mendatangkan tunai bertahun-tahun."
+      }
      }
     },
     {
@@ -67,16 +71,28 @@
      ],
      "x": [
       {
+       "en": "\"Tangible\" means it has physical substance: it can be seen and touched. An item without physical substance may be an intangible asset (MFRS 138), not PPE.",
        "ms": "\"Tangible\" bermaksud boleh dilihat dan disentuh. Kalau tiada bentuk fizikal, ia mungkin intangible asset (MFRS 138), bukan PPE.",
-       "eg": "Lori dan mesin = tangible, PPE. Lesen perisian dan paten = tiada bentuk fizikal, bukan PPE."
+       "eg": {
+        "en": "Lorries and machines are tangible, so they are PPE. A software licence or a patent has no physical substance, so it is not PPE.",
+        "ms": "Lori dan mesin = tangible, PPE. Lesen perisian dan paten = tiada bentuk fizikal, bukan PPE."
+       }
       },
       {
+       "en": "The deciding factor is the PURPOSE of holding the asset. PPE is held for use in the business, not for sale: to produce goods or services, to rent to others, or for administration.",
        "ms": "Yang menentukan ialah TUJUAN memegang aset. PPE dipegang untuk digunakan dalam perniagaan, bukan untuk dijual. Tiga kegunaan: menghasilkan barang atau perkhidmatan, disewakan kepada orang lain, atau urusan pejabat.",
-       "eg": "Kereta yang digunakan oleh jurujual = PPE. Kereta yang sama di bilik pameran pengedar kereta untuk dijual = inventory."
+       "eg": {
+        "en": "A car used by a salesperson is PPE. The same car in a dealer's showroom for sale is inventory.",
+        "ms": "Kereta yang digunakan oleh jurujual = PPE. Kereta yang sama di bilik pameran pengedar kereta untuk dijual = inventory."
+       }
       },
       {
+       "en": "The benefits must last for more than one accounting period (usually one year). An item used up in a short time is an expense or inventory.",
        "ms": "Manfaatnya mesti melebihi satu tempoh perakaunan (biasanya setahun). Kalau habis digunakan dalam masa singkat, ia belanja atau inventory.",
-       "eg": "Mesin pencetak guna 5 tahun = PPE. Kertas dan dakwat habis dalam sebulan = belanja."
+       "eg": {
+        "en": "A printer used for 5 years is PPE. Paper and ink used up within a month are expenses.",
+        "ms": "Mesin pencetak guna 5 tahun = PPE. Kertas dan dakwat habis dalam sebulan = belanja."
+       }
       }
      ]
     },
@@ -105,8 +121,12 @@
      "en": "MFRS 116 does **not** cover assets dealt with in other specific standards:",
      "ms": "MFRS 116 **tidak** meliputi aset yang diuruskan oleh piawaian khusus lain:",
      "x": {
+      "en": "\"Scope\" answers the question: which standard applies? Even if an asset looks like PPE, a more specific standard takes priority.",
       "ms": "\"Scope\" menjawab soalan: standard mana yang perlu digunakan? Walaupun sesuatu aset nampak seperti PPE, kalau ada standard khas untuknya, ikut standard khas itu.",
-      "eg": "Lembu tenusu ialah aset fizikal yang digunakan lama, tetapi ia hidup, jadi guna MFRS 141 dan bukan MFRS 116."
+      "eg": {
+       "en": "A dairy cow is a physical asset used for years, but it is a living animal, so MFRS 141 applies instead of MFRS 116.",
+       "ms": "Lembu tenusu ialah aset fizikal yang digunakan lama, tetapi ia hidup, jadi guna MFRS 141 dan bukan MFRS 116."
+      }
      }
     },
     {
@@ -165,20 +185,36 @@
      ],
      "x": [
       {
+       "en": "Once a company decides to sell the PPE, its value will be recovered through sale rather than use. It is reclassified under MFRS 5 and depreciation stops.",
        "ms": "Apabila syarikat sudah memutuskan untuk menjual PPE (bukan lagi menggunakannya), nilainya akan didapati melalui jualan. Jadi ia dipindahkan ke MFRS 5 dan susut nilai dihentikan.",
-       "eg": "Kilang ditutup dan bangunannya sedang giat dipasarkan, dijangka terjual dalam setahun. Bangunan itu pindah daripada PPE ke \"held for sale\"."
+       "eg": {
+        "en": "A factory has closed and its building is being actively marketed, with a sale expected within one year. The building moves from PPE to \"held for sale\".",
+        "ms": "Kilang ditutup dan bangunannya sedang giat dipasarkan, dijangka terjual dalam setahun. Bangunan itu pindah daripada PPE ke \"held for sale\"."
+       }
       },
       {
+       "en": "Living animals and plants grow and change in value naturally, so cost less depreciation is not suitable. MFRS 141 uses fair value.",
        "ms": "Haiwan dan tumbuhan hidup membesar dan berubah nilainya secara semula jadi, jadi kos tolak susut nilai kurang sesuai. MFRS 141 menggunakan fair value.",
-       "eg": "Kambing yang diternak untuk dijual: nilainya naik apabila membesar. Ia diukur di bawah MFRS 141."
+       "eg": {
+        "en": "Goats reared for sale rise in value as they grow. They are measured under MFRS 141.",
+        "ms": "Kambing yang diternak untuk dijual: nilainya naik apabila membesar. Ia diukur di bawah MFRS 141."
+       }
       },
       {
+       "en": "These are costs of searching for mineral resources before the company knows whether extraction is commercially viable. The outcome is uncertain, so MFRS 6 applies.",
        "ms": "Ini kos semasa mencari sumber mineral, sebelum syarikat pasti sumber itu berbaloi untuk dikomersialkan. Hasilnya tidak pasti, jadi ada standard sendiri (MFRS 6).",
-       "eg": "Syarikat minyak menggerudi telaga percubaan untuk mencari minyak. Kos itu ditimbang di bawah MFRS 6."
+       "eg": {
+        "en": "An oil company drills a test well to look for oil. The cost is considered under MFRS 6.",
+        "ms": "Syarikat minyak menggerudi telaga percubaan untuk mencari minyak. Kos itu ditimbang di bawah MFRS 6."
+       }
       },
       {
+       "en": "Oil, gas and minerals in the ground are used up when extracted and cannot be replaced. They differ from machines and buildings, so MFRS 116 does not cover them.",
        "ms": "Minyak, gas dan mineral dalam tanah akan habis apabila dikeluarkan dan tidak boleh diganti. Sifatnya berbeza daripada mesin atau bangunan, jadi MFRS 116 tidak meliputinya.",
-       "eg": "Rizab gas di dasar laut tidak termasuk dalam MFRS 116, tetapi pelantar dan mesin yang digunakan untuk mengeluarkannya masih PPE."
+       "eg": {
+        "en": "A gas reserve under the seabed is outside MFRS 116, but the platform and machines used to extract it are still PPE.",
+        "ms": "Rizab gas di dasar laut tidak termasuk dalam MFRS 116, tetapi pelantar dan mesin yang digunakan untuk mengeluarkannya masih PPE."
+       }
       }
      ]
     },
@@ -203,8 +239,12 @@
      "en": "Besides meeting the PPE definition (para 6), the general recognition criteria must be satisfied:",
      "ms": "Selain memenuhi definisi PPE (para 6), kriteria pengiktirafan am mesti dipenuhi:",
      "x": {
+      "en": "There are TWO tests: (1) does the item meet the definition of PPE, and (2) does it meet the recognition criteria? Both must be satisfied. \"Recognise\" means to include the item in the financial statements.",
       "ms": "Ada DUA ujian: (1) adakah ia memenuhi definisi PPE, dan (2) adakah ia boleh direkod dalam akaun. Kedua-dua mesti lulus. \"Recognise\" bermaksud masukkan ke dalam penyata kewangan sebagai aset.",
-      "eg": "Mesin lama yang diterima percuma tetapi sudah rosak sepenuhnya ialah benda fizikal, tetapi tiada manfaat, jadi tidak direkod sebagai aset."
+      "eg": {
+       "en": "A donated old machine that is completely broken is a physical item, but it brings no benefit, so it is not recognised as an asset.",
+       "ms": "Mesin lama yang diterima percuma tetapi sudah rosak sepenuhnya ialah benda fizikal, tetapi tiada manfaat, jadi tidak direkod sebagai aset."
+      }
      }
     },
     {
@@ -219,12 +259,20 @@
      ],
      "x": [
       {
+       "en": "The company must expect the asset to bring benefits: higher sales, lower costs or cash inflows. The word \"AND\" means this condition alone is not enough.",
        "ms": "Syarikat mesti menjangka aset itu akan membawa manfaat: jualan bertambah, kos berkurang atau tunai masuk. Perkataan \"AND\" bermaksud syarat ini sahaja tidak mencukupi.",
-       "eg": "Mesin pembungkus menjimatkan gaji dua pekerja. Walaupun ia tidak menjual apa-apa, penjimatan itu ialah manfaat ekonomi."
+       "eg": {
+        "en": "A packing machine saves the wages of two workers. It sells nothing itself, but the saving is an economic benefit.",
+        "ms": "Mesin pembungkus menjimatkan gaji dua pekerja. Walaupun ia tidak menjual apa-apa, penjimatan itu ialah manfaat ekonomi."
+       }
       },
       {
+       "en": "There must be a reliable amount for the cost, such as an invoice or a contract. If the cost is only a guess, the item cannot be recognised yet.",
        "ms": "Mesti ada jumlah kos yang boleh dipercayai, contohnya daripada invois atau kontrak. Kalau kos hanya tekaan, ia belum boleh direkod.",
-       "eg": "Van dibeli RM80,000 dengan invois = boleh diukur. Kos bangunan pula disokong oleh tuntutan kontraktor."
+       "eg": {
+        "en": "A van bought for RM80,000 with an invoice can be measured reliably. The cost of a building is supported by the contractor's claims.",
+        "ms": "Van dibeli RM80,000 dengan invois = boleh diukur. Kos bangunan pula disokong oleh tuntutan kontraktor."
+       }
       }
      ]
     },
@@ -233,8 +281,12 @@
      "en": "**Unit of measure:** follows the entity's specific circumstances; **judgement is needed** (e.g. recognise small items such as tools as one aggregate).",
      "ms": "**Unit pengukuran:** ikut keadaan khusus entiti; **pertimbangan (judgement) diperlukan** (cth iktiraf item kecil seperti alatan sebagai satu agregat).",
      "x": {
+      "en": "The standard does not say what makes up \"one unit\" of PPE. Management uses judgement to decide whether small items are recorded one by one or as a group.",
       "ms": "Standard tidak menetapkan apa itu \"satu unit\" PPE. Pengurusan menentukan sama ada barang kecil direkod satu per satu atau sekali gus sebagai satu kumpulan.",
-      "eg": "Bengkel membeli 200 pemutar skru RM20 setiap satu. Lebih munasabah merekod satu kumpulan \"alatan RM4,000\" daripada 200 aset berasingan."
+      "eg": {
+       "en": "A workshop buys 200 screwdrivers at RM20 each. It is more sensible to record one group, \"tools RM4,000\", than 200 separate assets.",
+       "ms": "Bengkel membeli 200 pemutar skru RM20 setiap satu. Lebih munasabah merekod satu kumpulan \"alatan RM4,000\" daripada 200 aset berasingan."
+      }
      }
     }
    ]
@@ -253,8 +305,12 @@
      "en": "PPE is initially measured at **cost**. For a purchased asset, cost = purchase price + all costs directly attributable to bringing it to the location and condition for its intended use.",
      "ms": "PPE diukur pada **kos** semasa pengiktirafan awal. Untuk aset yang dibeli, kos = harga belian + semua kos yang boleh dikaitkan terus untuk membawa aset ke lokasi dan keadaan yang diperlukan.",
      "x": {
+      "en": "The cost of PPE is more than the purchase price. It includes all costs NECESSARY to bring the asset to its location and make it ready for its intended use. Ask: \"Without this cost, could the asset work as planned?\"",
       "ms": "Kos PPE bukan harga beli sahaja. Tambah semua kos yang PERLU untuk membawa aset ke tempatnya dan menjadikannya sedia digunakan. Tanya: \"Tanpa kos ini, bolehkah aset berfungsi seperti yang dirancang?\"",
-      "eg": "Mesin RM100,000 + penghantaran RM3,000 + pemasangan RM5,000 = kos PPE RM108,000."
+      "eg": {
+       "en": "Machine RM100,000 + delivery RM3,000 + installation RM5,000 = PPE cost of RM108,000.",
+       "ms": "Mesin RM100,000 + penghantaran RM3,000 + pemasangan RM5,000 = kos PPE RM108,000."
+      }
      }
     },
     {
@@ -271,16 +327,28 @@
      ],
      "x": [
       {
+       "en": "These costs are unavoidable in acquiring and preparing the asset. Refundable taxes are excluded because the company will get the money back.",
        "ms": "Semua ini kos yang tidak dapat dielakkan untuk mendapatkan aset dan menyediakannya. Cukai yang boleh dituntut balik tidak dikira kerana syarikat akan mendapat semula wangnya.",
-       "eg": "Membeli mesin dari Jepun: harga, duti import, kos penghantaran, tapak konkrit dan yuran jurutera semuanya masuk kos mesin."
+       "eg": {
+        "en": "Buying a machine from Japan: the price, import duty, delivery, the concrete base and the engineer's fee are all part of its cost.",
+        "ms": "Membeli mesin dari Jepun: harga, duti import, kos penghantaran, tapak konkrit dan yuran jurutera semuanya masuk kos mesin."
+       }
       },
       {
+       "en": "Trade discounts and rebates reduce the amount actually paid, so they reduce the cost of the asset.",
        "ms": "Trade discount dan rebat mengurangkan jumlah sebenar yang dibayar, jadi kos aset turut berkurang.",
-       "eg": "Harga senarai RM50,000, trade discount 10%. Kos = RM45,000, bukan RM50,000."
+       "eg": {
+        "en": "List price RM50,000 with a 10% trade discount: the cost is RM45,000, not RM50,000.",
+        "ms": "Harga senarai RM50,000, trade discount 10%. Kos = RM45,000, bukan RM50,000."
+       }
       },
       {
+       "en": "These costs are not needed to prepare the asset. General overheads arise anyway, training benefits the employees, and abnormal waste should not have happened. All are expensed.",
        "ms": "Kos ini tidak diperlukan untuk menyediakan aset. Overhed pentadbiran tetap berlaku walaupun aset tidak dibeli; latihan memberi manfaat kepada pekerja; pembaziran luar biasa bukan kos yang sepatutnya berlaku. Semuanya jadi belanja.",
-       "eg": "Mesin baru RM100,000 dan latihan operator RM4,000. Kos mesin kekal RM100,000; RM4,000 ialah belanja latihan."
+       "eg": {
+        "en": "New machine RM100,000 and operator training RM4,000: the machine stays at RM100,000 and the RM4,000 is a training expense.",
+        "ms": "Mesin baru RM100,000 dan latihan operator RM4,000. Kos mesin kekal RM100,000; RM4,000 ialah belanja latihan."
+       }
       }
      ]
     },
@@ -308,16 +376,28 @@
      ],
      "x": [
       {
+       "en": "When a company builds its own asset, there is no purchase price. The cost is the total of all costs directly related to the construction.",
        "ms": "Apabila syarikat membina sendiri asetnya, tiada harga beli. Jadi kosnya dijumlahkan daripada semua kos yang terlibat secara langsung dalam pembinaan.",
-       "eg": "Kilang bina gudang sendiri: simen RM60,000 + upah RM40,000 + subkontraktor RM20,000 + overhed teknikal RM5,000 = RM125,000."
+       "eg": {
+        "en": "A factory builds its own store: cement RM60,000 + labour RM40,000 + subcontractor RM20,000 + technical overheads RM5,000 = RM125,000.",
+        "ms": "Kilang bina gudang sendiri: simen RM60,000 + upah RM40,000 + subkontraktor RM20,000 + overhed teknikal RM5,000 = RM125,000."
+       }
       },
       {
+       "en": "The asset is recorded at ACTUAL cost. A company cannot make a profit by \"selling\" to itself, and unused materials are not part of the asset's cost.",
        "ms": "Aset direkod pada kos SEBENAR. Syarikat tidak boleh untung dengan \"menjual\" kepada diri sendiri, dan bahan yang tidak digunakan bukan kos aset itu.",
-       "eg": "Beli bahan RM50,000 tetapi hanya RM48,000 digunakan. Masukkan RM48,000; baki RM2,000 kekal sebagai inventory bahan."
+       "eg": {
+        "en": "Materials of RM50,000 are bought but only RM48,000 is used. Capitalise RM48,000; the other RM2,000 stays in inventory.",
+        "ms": "Beli bahan RM50,000 tetapi hanya RM48,000 digunakan. Masukkan RM48,000; baki RM2,000 kekal sebagai inventory bahan."
+       }
       },
       {
+       "en": "Abnormal waste adds no value to the asset. Including it would overstate the asset, so it is expensed in profit or loss immediately.",
        "ms": "Pembaziran luar biasa tidak menambah nilai aset. Kalau dimasukkan, kos aset jadi terlebih nyata. Ia dibelanjakan terus dalam profit or loss.",
-       "eg": "Pekerja mogok seminggu tetapi gaji RM8,000 tetap dibayar. RM8,000 itu belanja, bukan kos bangunan."
+       "eg": {
+        "en": "Workers strike for a week but wages of RM8,000 are still paid. The RM8,000 is an expense, not a building cost.",
+        "ms": "Pekerja mogok seminggu tetapi gaji RM8,000 tetap dibayar. RM8,000 itu belanja, bukan kos bangunan."
+       }
       }
      ]
     }
@@ -629,16 +709,28 @@
      ],
      "x": [
       {
+       "en": "A qualifying asset takes a substantial time to get ready, such as a building or factory. Interest during construction is treated as part of the cost of completing it. \"Capitalise\" means add to the cost of the asset instead of expensing.",
        "ms": "\"Qualifying asset\" ialah aset yang mengambil masa lama untuk siap, seperti bangunan atau kilang. Faedah pinjaman semasa pembinaan dianggap sebahagian daripada kos menyiapkannya. \"Capitalise\" = masukkan ke dalam kos aset, bukan belanja.",
-       "eg": "Pinjam RM1 juta pada 6% untuk membina kilang selama setahun. Faedah RM60,000 masuk kos kilang. Selepas kilang siap, faedah menjadi belanja."
+       "eg": {
+        "en": "RM1 million is borrowed at 6% to build a factory for one year. Interest of RM60,000 is added to the factory's cost. After completion, interest is an expense.",
+        "ms": "Pinjam RM1 juta pada 6% untuk membina kilang selama setahun. Faedah RM60,000 masuk kos kilang. Selepas kilang siap, faedah menjadi belanja."
+       }
       },
       {
+       "en": "General borrowings are used for many purposes, so a weighted average rate is applied. The limit is clear: the amount capitalised cannot exceed the interest actually incurred.",
        "ms": "Pinjaman umum digunakan untuk pelbagai tujuan, jadi guna kadar purata berwajaran. Hadnya jelas: tidak boleh memasukkan faedah lebih daripada yang benar-benar ditanggung.",
-       "eg": "Kiraan mengikut kadar memberi RM90,000, tetapi faedah sebenar tahun itu RM80,000. Yang boleh dimasukkan ke dalam aset hanya RM80,000."
+       "eg": {
+        "en": "The calculation gives RM90,000 but actual interest for the year is RM80,000. Only RM80,000 can be capitalised.",
+        "ms": "Kiraan mengikut kadar memberi RM90,000, tetapi faedah sebenar tahun itu RM80,000. Yang boleh dimasukkan ke dalam aset hanya RM80,000."
+       }
       },
       {
+       "en": "The limit stops a company from inflating its assets. Prudence means being cautious: assets should not be overstated and liabilities should not be understated.",
        "ms": "Had tadi menghalang syarikat daripada membesarkan nilai aset secara tidak wajar. Prudence bermaksud berhati-hati: jangan tunjukkan aset lebih tinggi atau liabiliti lebih rendah daripada yang sebenar.",
-       "eg": "Kalau RM10,000 faedah yang tidak pernah ditanggung dimasukkan ke dalam aset, aset dan untung nampak lebih tinggi daripada yang benar."
+       "eg": {
+        "en": "If RM10,000 of interest that was never incurred is added to an asset, both assets and profit are overstated.",
+        "ms": "Kalau RM10,000 faedah yang tidak pernah ditanggung dimasukkan ke dalam aset, aset dan untung nampak lebih tinggi daripada yang benar."
+       }
       }
      ]
     },
@@ -927,20 +1019,36 @@
      ],
      "x": [
       {
+       "en": "The money was spent at the beginning of the year, so it was in use for the full 12 months and counts at 100%.",
        "ms": "Wang dibelanjakan pada awal tahun, jadi ia \"bekerja\" selama 12 bulan penuh dan dikira 100%.",
-       "eg": "RM150,000 × 12/12 = RM150,000. Macam pinjam pada 2 Januari: anda menanggung faedah setahun penuh."
+       "eg": {
+        "en": "RM150,000 × 12/12 = RM150,000. It is like borrowing on 2 January: a full year of interest is paid.",
+        "ms": "RM150,000 × 12/12 = RM150,000. Macam pinjam pada 2 Januari: anda menanggung faedah setahun penuh."
+       }
       },
       {
+       "en": "The money was spent at the end of April, so only 8 months remain (May to December). Interest builds up for 8 months only.",
        "ms": "Dibelanjakan pada hujung April, jadi hanya 8 bulan tinggal (Mei hingga Disember). Faedah hanya terkumpul untuk 8 bulan.",
-       "eg": "RM600,000 × 8/12 = RM400,000. Maksudnya sama seperti menggunakan RM400,000 selama setahun penuh."
+       "eg": {
+        "en": "RM600,000 × 8/12 = RM400,000. This has the same effect as using RM400,000 for a full year.",
+        "ms": "RM600,000 × 8/12 = RM400,000. Maksudnya sama seperti menggunakan RM400,000 selama setahun penuh."
+       }
       },
       {
+       "en": "The money was spent on 1 September, so the period is 4 months (September to December).",
        "ms": "Dibelanjakan pada 1 September, jadi tempohnya 4 bulan (September hingga Disember).",
-       "eg": "RM300,000 × 4/12 = RM100,000."
+       "eg": {
+        "en": "RM300,000 × 4/12 = RM100,000.",
+        "ms": "RM300,000 × 4/12 = RM100,000."
+       }
       },
       {
+       "en": "This total is the weighted average amount tied up in the project during the year. It is the base for calculating interest, not the total spending of RM1,050,000.",
        "ms": "Jumlah ini ialah purata wang yang terikat dalam projek sepanjang tahun, dengan mengambil kira masa. Inilah asas untuk mengira faedah, bukan jumlah belanja RM1,050,000.",
-       "eg": "Belanja sebenar RM1,050,000, tetapi kerana sebahagiannya dibelanjakan lewat, purata setahun hanya RM650,000."
+       "eg": {
+        "en": "Actual spending is RM1,050,000, but because some was spent late, the average for the year is only RM650,000.",
+        "ms": "Belanja sebenar RM1,050,000, tetapi kerana sebahagiannya dibelanjakan lewat, purata setahun hanya RM650,000."
+       }
       }
      ]
     },
@@ -984,12 +1092,20 @@
      ],
      "x": [
       {
+       "en": "This figure comes from the previous table. It is the base for calculating the 2018 interest.",
        "ms": "Angka ini dibawa daripada jadual sebelumnya. Ia menunjukkan asas pengiraan faedah bagi tahun 2018.",
-       "eg": "Kalau projek bermula lewat, purata menjadi lebih kecil dan faedah yang masuk ke dalam aset juga lebih kecil."
+       "eg": {
+        "en": "If the project started later, the average would be smaller and less interest would be capitalised.",
+        "ms": "Kalau projek bermula lewat, purata menjadi lebih kecil dan faedah yang masuk ke dalam aset juga lebih kecil."
+       }
       },
       {
+       "en": "A specific loan is taken only for that project. Because the average spending is below the specific loan, only the specific loan rate is used.",
        "ms": "Specific loan ialah pinjaman yang diambil khas untuk projek itu. Oleh sebab purata belanja masih di bawah jumlah pinjaman khas, guna kadar pinjaman khas sahaja.",
-       "eg": "650,000 × 10% = RM65,000 masuk ke dalam kos bangunan. Kalau purata melebihi pinjaman khas, lebihannya dikira pada kadar pinjaman umum."
+       "eg": {
+        "en": "650,000 × 10% = RM65,000 is added to the building's cost. If the average were above the specific loan, the excess would use the general borrowing rate.",
+        "ms": "650,000 × 10% = RM65,000 masuk ke dalam kos bangunan. Kalau purata melebihi pinjaman khas, lebihannya dikira pada kadar pinjaman umum."
+       }
       }
      ]
     },
@@ -1037,12 +1153,20 @@
      ],
      "x": [
       {
+       "en": "When assets are exchanged, there is no cash price. The cost of the new asset is the fair value of what is given up, because that is the \"payment\". If the fair value of the asset received is clearer, use that instead.",
        "ms": "Apabila aset ditukar dengan aset, tiada harga tunai. Jadi kos aset baru = nilai pasaran benda yang anda serahkan, kerana itulah \"bayaran\" anda. Kalau nilai aset yang diterima lebih jelas, guna nilai itu.",
-       "eg": "Lori lama (fair value RM40,000) ditukar dengan mesin. Kos mesin = RM40,000. Kalau carrying amount lori RM35,000, ada untung RM5,000."
+       "eg": {
+        "en": "An old lorry (fair value RM40,000) is exchanged for a machine, so the machine costs RM40,000. If the lorry's carrying amount is RM35,000, there is a gain of RM5,000.",
+        "ms": "Lori lama (fair value RM40,000) ditukar dengan mesin. Kos mesin = RM40,000. Kalau carrying amount lori RM35,000, ada untung RM5,000."
+       }
       },
       {
+       "en": "Commercial substance means the exchange really changes the company's cash flows. Without it, no gain is recognised and the cost equals the carrying amount of the asset given up.",
        "ms": "\"Commercial substance\" bermaksud pertukaran itu benar-benar mengubah aliran tunai syarikat. Kalau tiada perubahan sebenar, tiada untung direkod dan kos ikut carrying amount aset yang diserahkan.",
-       "eg": "Tukar van putih dengan van biru yang sama model dan umur: tiada kesan ekonomi. Tukar van dengan mesin pengeluaran: ada kesan ekonomi."
+       "eg": {
+        "en": "Swapping a white van for a blue van of the same model and age has no economic effect. Swapping a van for a production machine does.",
+        "ms": "Tukar van putih dengan van biru yang sama model dan umur: tiada kesan ekonomi. Tukar van dengan mesin pengeluaran: ada kesan ekonomi."
+       }
       }
      ]
     },
@@ -1370,20 +1494,36 @@
      ],
      "x": [
       {
+       "en": "Depreciation spreads the cost of an asset over the years it is used, so that cost is matched with revenue. \"Available for use\" means ready to be used, even if not yet used.",
        "ms": "Susut nilai membahagikan kos aset kepada tahun-tahun aset itu digunakan, supaya kos dipadankan dengan hasil. \"Available for use\" bermaksud sudah sedia digunakan, walaupun belum digunakan lagi.",
-       "eg": "Mesin siap dipasang 1 April tetapi mula dipakai 1 Jun. Susut nilai bermula 1 April."
+       "eg": {
+        "en": "A machine is installed and ready on 1 April but first used on 1 June. Depreciation starts on 1 April.",
+        "ms": "Mesin siap dipasang 1 April tetapi mula dipakai 1 Jun. Susut nilai bermula 1 April."
+       }
       },
       {
+       "en": "An asset may have significant parts with different useful lives. Each part is depreciated separately so that the expense is more accurate.",
        "ms": "Satu aset mungkin ada bahagian penting yang hayatnya berbeza. Setiap bahagian disusutnilaikan mengikut hayatnya sendiri supaya belanja lebih tepat.",
-       "eg": "Kapal terbang: badan 25 tahun, enjin 10 tahun, tempat duduk 5 tahun. Setiap satu disusutnilaikan berasingan."
+       "eg": {
+        "en": "An aircraft: body 25 years, engine 10 years, seats 5 years. Each is depreciated on its own.",
+        "ms": "Kapal terbang: badan 25 tahun, enjin 10 tahun, tempat duduk 5 tahun. Setiap satu disusutnilaikan berasingan."
+       }
       },
       {
+       "en": "Land normally has an unlimited useful life, so its cost is not spread over time. The building on it is still depreciated.",
        "ms": "Tanah biasanya tidak haus atau tamat, jadi tiada kos yang perlu dibahagikan mengikut masa. Bangunan di atasnya tetap disusutnilaikan.",
-       "eg": "Beli kilang RM2 juta (tanah RM800,000, bangunan RM1.2 juta). Hanya RM1.2 juta disusutnilaikan."
+       "eg": {
+        "en": "A factory is bought for RM2 million (land RM800,000, building RM1.2 million). Only the RM1.2 million is depreciated.",
+        "ms": "Beli kilang RM2 juta (tanah RM800,000, bangunan RM1.2 juta). Hanya RM1.2 juta disusutnilaikan."
+       }
       },
       {
+       "en": "Useful life and residual value are estimates, so they must be reviewed every year. \"Prospectively\" means the change affects only the current and future years; past years are not restated.",
        "ms": "Hayat dan nilai sisa ialah anggaran, jadi mesti disemak setiap tahun. \"Prospectively\" bermaksud perubahan mempengaruhi tahun ini dan akan datang sahaja; tahun lepas tidak diubah.",
-       "eg": "Baki RM60,000 dengan hayat tinggal 6 tahun = RM10,000 setahun. Jika hayat disemak menjadi 3 tahun, mulai sekarang RM20,000 setahun."
+       "eg": {
+        "en": "A carrying amount of RM60,000 with 6 years left gives RM10,000 a year. If the remaining life is revised to 3 years, it becomes RM20,000 a year from now on.",
+        "ms": "Baki RM60,000 dengan hayat tinggal 6 tahun = RM10,000 setahun. Jika hayat disemak menjadi 3 tahun, mulai sekarang RM20,000 setahun."
+       }
       }
      ]
     },
@@ -1419,20 +1559,36 @@
      ],
      "x": [
       {
+       "en": "The cost model keeps the asset at its original cost, less accumulated depreciation and accumulated impairment losses. Increases in market price are ignored.",
        "ms": "Cost model mengekalkan aset pada kos asal, kemudian menolak susut nilai dan impairment yang terkumpul. Kenaikan harga pasaran tidak direkod.",
-       "eg": "Kos RM100,000 − susut nilai terkumpul RM40,000 − impairment RM10,000 = RM50,000."
+       "eg": {
+        "en": "Cost RM100,000 − accumulated depreciation RM40,000 − impairment RM10,000 = RM50,000.",
+        "ms": "Kos RM100,000 − susut nilai terkumpul RM40,000 − impairment RM10,000 = RM50,000."
+       }
       },
       {
+       "en": "If the carrying amount is higher than the recoverable amount, the asset is overstated. It is impaired and must be written down.",
        "ms": "Kalau nilai dalam buku lebih tinggi daripada jumlah yang boleh didapatkan semula, akaun menunjukkan nilai yang terlalu tinggi. Aset itu \"impaired\" dan perlu diturunkan.",
-       "eg": "Buku menunjukkan RM50,000, tetapi mesin hanya boleh memberi RM42,000. Aset impaired."
+       "eg": {
+        "en": "The books show RM50,000 but the machine can only recover RM42,000. It is impaired.",
+        "ms": "Buku menunjukkan RM50,000, tetapi mesin hanya boleh memberi RM42,000. Aset impaired."
+       }
       },
       {
+       "en": "A rational company chooses the better option: sell the asset or keep using it. That is why the HIGHER amount is taken.",
        "ms": "Syarikat yang bijak memilih pilihan yang lebih menguntungkan: jual atau terus guna. Sebab itu kita ambil yang LEBIH TINGGI.",
-       "eg": "Jual bersih = RM38,000. Terus guna (value in use) = RM42,000. Recoverable amount = RM42,000."
+       "eg": {
+        "en": "Net selling amount RM38,000; value in use RM42,000. The recoverable amount is RM42,000.",
+        "ms": "Jual bersih = RM38,000. Terus guna (value in use) = RM42,000. Recoverable amount = RM42,000."
+       }
       },
       {
+       "en": "The loss is recognised immediately, not spread over future years. It has two effects: profit falls and the asset falls.",
        "ms": "Kerugian direkod serta-merta, bukan disebar ke tahun hadapan. Kesannya dua: untung turun dan nilai aset turun.",
-       "eg": "CA RM50,000 − RA RM42,000 = RM8,000. Dr Impairment loss 8,000, Cr Accumulated impairment 8,000."
+       "eg": {
+        "en": "CA RM50,000 − RA RM42,000 = RM8,000. Dr Impairment loss 8,000, Cr Accumulated impairment 8,000.",
+        "ms": "CA RM50,000 − RA RM42,000 = RM8,000. Dr Impairment loss 8,000, Cr Accumulated impairment 8,000."
+       }
       }
      ]
     },
@@ -1723,24 +1879,44 @@
      ],
      "x": [
       {
+       "en": "The revaluation model changes the basis from cost to fair value. After a revaluation, depreciation is based on the new amount.",
        "ms": "Revaluation model menukar asas daripada kos kepada fair value. Selepas penilaian semula, susut nilai dikira atas jumlah baru itu.",
-       "eg": "Bangunan dinilai semula RM1,000,000 dengan baki hayat 20 tahun. Susut nilai tahun berikut = RM50,000; carrying amount RM950,000."
+       "eg": {
+        "en": "A building is revalued to RM1,000,000 with 20 years left. Next year's depreciation is RM50,000 and the carrying amount is RM950,000.",
+        "ms": "Bangunan dinilai semula RM1,000,000 dengan baki hayat 20 tahun. Susut nilai tahun berikut = RM50,000; carrying amount RM950,000."
+       }
       },
       {
+       "en": "Revaluation is not required every year. The frequency depends on how quickly fair value changes, so that the carrying amount is not materially different from fair value.",
        "ms": "Tidak semestinya setiap tahun. Kekerapan bergantung pada betapa cepat nilainya berubah, supaya angka dalam buku tidak jauh daripada nilai sebenar.",
-       "eg": "Tanah di kawasan harga melonjak mungkin dinilai setiap tahun. Tanah di kawasan harga stabil mungkin setiap 3 hingga 5 tahun."
+       "eg": {
+        "en": "Land in a fast-rising area may be revalued every year. Land in a stable area may be revalued every 3 to 5 years.",
+        "ms": "Tanah di kawasan harga melonjak mungkin dinilai setiap tahun. Tanah di kawasan harga stabil mungkin setiap 3 hingga 5 tahun."
+       }
       },
       {
+       "en": "This stops a company from revaluing only assets that have risen and hiding those that have fallen. A \"class\" is a group of similar assets.",
        "ms": "Ini menghalang syarikat daripada memilih aset yang naik nilai sahaja dan menyembunyikan yang turun. \"Class\" ialah kumpulan aset yang serupa.",
-       "eg": "Ada 3 bangunan. Kalau satu dinilai semula, ketiga-tiganya mesti dinilai semula. Kumpulan kenderaan boleh kekal cost model."
+       "eg": {
+        "en": "There are 3 buildings. If one is revalued, all three must be revalued. Motor vehicles may stay on the cost model.",
+        "ms": "Ada 3 bangunan. Kalau satu dinilai semula, ketiga-tiganya mesti dinilai semula. Kumpulan kenderaan boleh kekal cost model."
+       }
       },
       {
+       "en": "The increase is unrealised because the asset has not been sold. It goes to OCI, not profit, and builds up in equity as a revaluation surplus.",
        "ms": "Kenaikan itu belum direalisasikan kerana aset belum dijual. Jadi ia tidak masuk untung biasa, tetapi ke OCI dan terkumpul dalam ekuiti sebagai revaluation surplus.",
-       "eg": "Tanah RM500,000 naik ke RM650,000. Dr Land 150,000, Cr Revaluation surplus (OCI) 150,000."
+       "eg": {
+        "en": "Land rises from RM500,000 to RM650,000. Dr Land 150,000, Cr Revaluation surplus (OCI) 150,000.",
+        "ms": "Tanah RM500,000 naik ke RM650,000. Dr Land 150,000, Cr Revaluation surplus (OCI) 150,000."
+       }
       },
       {
+       "en": "A decrease first uses up the existing surplus of the SAME asset. Any excess is charged to profit or loss.",
        "ms": "Penurunan menggunakan dahulu surplus aset yang SAMA yang dikumpul sebelum ini. Lebihan penurunan yang tiada surplus lagi masuk profit or loss.",
-       "eg": "Surplus tanah RM150,000 dan nilai turun RM200,000. RM150,000 ke OCI, RM50,000 lagi ke P/L."
+       "eg": {
+        "en": "The land has a surplus of RM150,000 and its value falls by RM200,000. RM150,000 goes to OCI and RM50,000 to P/L.",
+        "ms": "Surplus tanah RM150,000 dan nilai turun RM200,000. RM150,000 ke OCI, RM50,000 lagi ke P/L."
+       }
       }
      ]
     },
@@ -1973,20 +2149,36 @@
      ],
      "x": [
       {
+       "en": "\"Derecognise\" means remove the asset from the accounts. There are two cases: the asset has been disposed of, or no future economic benefits are expected.",
        "ms": "\"Derecognise\" bermaksud keluarkan aset daripada akaun. Ada dua sebab: aset sudah tiada pada syarikat, atau masih ada tetapi tidak berguna lagi.",
-       "eg": "Lori dijual = keluarkan. Mesin yang rosak dan akan dibuang tanpa nilai = juga dikeluarkan."
+       "eg": {
+        "en": "A lorry that is sold is removed. A broken machine that will be scrapped for nothing is also removed.",
+        "ms": "Lori dijual = keluarkan. Mesin yang rosak dan akan dibuang tanpa nilai = juga dikeluarkan."
+       }
       },
       {
+       "en": "Disposal is not only by sale. Any way in which control of the asset passes to another party is a disposal.",
        "ms": "Disposal bukan hanya jualan. Apa sahaja cara kawalan ke atas aset berpindah kepada pihak lain dikira pelupusan.",
-       "eg": "Syarikat menderma van lama kepada rumah kebajikan. Tiada wang diterima, tetapi van tetap dikeluarkan daripada akaun."
+       "eg": {
+        "en": "A company donates an old van to a charity home. No cash is received, but the van is still removed from the accounts.",
+        "ms": "Syarikat menderma van lama kepada rumah kebajikan. Tiada wang diterima, tetapi van tetap dikeluarkan daripada akaun."
+       }
       },
       {
+       "en": "Once the asset is sold, the surplus is realised. It is transferred within equity directly to retained earnings and does NOT go through profit or loss.",
        "ms": "Selepas aset dijual, surplus itu sudah menjadi nyata. Ia dipindahkan terus dalam ekuiti ke retained earnings dan TIDAK melalui profit or loss.",
-       "eg": "Tanah dengan surplus RM150,000 dijual. Dr Revaluation surplus 150,000, Cr Retained earnings 150,000."
+       "eg": {
+        "en": "Land with a surplus of RM150,000 is sold. Dr Revaluation surplus 150,000, Cr Retained earnings 150,000.",
+        "ms": "Tanah dengan surplus RM150,000 dijual. Dr Revaluation surplus 150,000, Cr Retained earnings 150,000."
+       }
       },
       {
+       "en": "An asset still in use has not been disposed of. Its cost and accumulated depreciation stay in the records even if the net amount is zero or only the residual value.",
        "ms": "Selagi aset masih digunakan, ia belum dilupuskan. Kos dan susut nilai terkumpul kekal dalam rekod walaupun nilai bersihnya sifar atau hanya nilai sisa.",
-       "eg": "Mesin kos RM20,000 disusutnilaikan penuh, masih digunakan. Rekod: kos 20,000, susut nilai terkumpul 20,000, carrying amount 0."
+       "eg": {
+        "en": "A machine costing RM20,000 is fully depreciated but still used. Records: cost 20,000, accumulated depreciation 20,000, carrying amount 0.",
+        "ms": "Mesin kos RM20,000 disusutnilaikan penuh, masih digunakan. Rekod: kos 20,000, susut nilai terkumpul 20,000, carrying amount 0."
+       }
       }
      ]
     },
@@ -2027,20 +2219,36 @@
      ],
      "x": [
       {
+       "en": "The gross carrying amount is the cost or revalued amount BEFORE deducting depreciation. It shows users the company's original investment.",
        "ms": "Gross carrying amount ialah kos atau jumlah penilaian SEBELUM ditolak susut nilai. Pembaca dapat melihat jumlah pelaburan asal syarikat.",
-       "eg": "Mesin: gross RM500,000, bersih RM100,000. Pembaca tahu mesin sudah 80% disusutnilaikan dan mungkin perlu diganti."
+       "eg": {
+        "en": "Machinery: gross RM500,000, net RM100,000. Users can see it is 80% depreciated and may need replacing soon.",
+        "ms": "Mesin: gross RM500,000, bersih RM100,000. Pembaca tahu mesin sudah 80% disusutnilaikan dan mungkin perlu diganti."
+       }
       },
       {
+       "en": "The opening and closing balances show the movement during the year.",
        "ms": "Angka awal dan akhir tahun menunjukkan pergerakan, iaitu berapa yang bertambah pada tahun ini.",
-       "eg": "Awal RM300,000, akhir RM400,000: tahun ini susut nilai dan impairment menambah RM100,000 (jika tiada pelupusan)."
+       "eg": {
+        "en": "Opening RM300,000, closing RM400,000: depreciation and impairment added RM100,000 this year (if there were no disposals).",
+        "ms": "Awal RM300,000, akhir RM400,000: tahun ini susut nilai dan impairment menambah RM100,000 (jika tiada pelupusan)."
+       }
       },
       {
+       "en": "Impairment signals that an asset has lost value, so users need to know the amount and whether any earlier loss was reversed.",
        "ms": "Impairment ialah tanda aset hilang nilai, jadi pengguna perlu tahu jumlahnya dan sama ada ada kerugian lama yang dibalikkan.",
-       "eg": "Nota menunjukkan impairment RM2 juta ke atas satu kilang. Pelabur boleh bertanya sama ada kilang itu masih berdaya maju."
+       "eg": {
+        "en": "The notes show an impairment of RM2 million on one factory. Investors can ask whether the factory is still viable.",
+        "ms": "Nota menunjukkan impairment RM2 juta ke atas satu kilang. Pelabur boleh bertanya sama ada kilang itu masih berdaya maju."
+       }
       },
       {
+       "en": "Users need to know how much has been spent on unfinished assets and what commitments must be paid later.",
        "ms": "Pengguna perlu tahu wang yang sudah dibelanjakan untuk aset yang belum siap dan komitmen yang perlu dibayar kemudian.",
-       "eg": "Bangunan dalam pembinaan RM4 juta, kontrak baki RM6 juta. Pembaca tahu RM6 juta tunai akan keluar."
+       "eg": {
+        "en": "A building in progress of RM4 million with RM6 million left on the contract tells users that RM6 million of cash will go out.",
+        "ms": "Bangunan dalam pembinaan RM4 juta, kontrak baki RM6 juta. Pembaca tahu RM6 juta tunai akan keluar."
+       }
       }
      ]
     },
@@ -2067,24 +2275,44 @@
      ],
      "x": [
       {
+       "en": "The date shows whether the valuation is still up to date.",
        "ms": "Tarikh memberitahu sama ada nilai itu masih terkini.",
-       "eg": "Penilaian 2 bulan lalu lebih boleh dipercayai daripada penilaian 5 tahun lalu."
+       "eg": {
+        "en": "A valuation made 2 months ago is more reliable than one made 5 years ago.",
+        "ms": "Penilaian 2 bulan lalu lebih boleh dipercayai daripada penilaian 5 tahun lalu."
+       }
       },
       {
+       "en": "An independent valuer has no interest in the figure, so the valuation is more credible than management's own estimate.",
        "ms": "Penilai bebas tiada kepentingan dalam angka itu, jadi nilainya lebih dipercayai berbanding anggaran pengurusan sendiri.",
-       "eg": "\"Dinilai oleh firma penilai berdaftar\" lebih meyakinkan bank berbanding \"dinilai oleh pengarah\"."
+       "eg": {
+        "en": "\"Valued by a registered valuer\" convinces a bank more than \"valued by the directors\".",
+        "ms": "\"Dinilai oleh firma penilai berdaftar\" lebih meyakinkan bank berbanding \"dinilai oleh pengarah\"."
+       }
       },
       {
+       "en": "Fair value depends on methods and assumptions. Disclosure lets users judge whether the figure is reasonable.",
        "ms": "Fair value bergantung pada kaedah dan andaian. Dengan pendedahan ini, pembaca boleh menilai sama ada angka itu munasabah.",
-       "eg": "Andaian sewa RM5 sekaki persegi. Jika pasaran hanya RM3, pembaca tahu nilai bangunan mungkin terlalu tinggi."
+       "eg": {
+        "en": "The valuation assumes rent of RM5 per square foot. If the market pays only RM3, the building may be overstated.",
+        "ms": "Andaian sewa RM5 sekaki persegi. Jika pasaran hanya RM3, pembaca tahu nilai bangunan mungkin terlalu tinggi."
+       }
       },
       {
+       "en": "The amounts are shown by class so that it is clear which groups of assets are revalued.",
        "ms": "Jumlah ditunjukkan ikut kelas supaya jelas kumpulan aset mana yang menggunakan penilaian semula.",
-       "eg": "Tanah RM3 juta (dinilai semula), bangunan RM5 juta (dinilai semula), mesin RM1 juta (kos)."
+       "eg": {
+        "en": "Land RM3 million (revalued), buildings RM5 million (revalued), machinery RM1 million (cost).",
+        "ms": "Tanah RM3 juta (dinilai semula), bangunan RM5 juta (dinilai semula), mesin RM1 juta (kos)."
+       }
       },
       {
+       "en": "The surplus is an unrealised gain, so users need to know its movement and any restriction on distributing it to shareholders.",
        "ms": "Surplus ialah untung atas kertas yang belum direalisasikan, jadi pembaca perlu tahu pergerakannya dan sebarang sekatan untuk mengagihkannya kepada pemegang saham.",
-       "eg": "Surplus RM800,000 dalam ekuiti bukan bermakna ada RM800,000 tunai untuk dividen."
+       "eg": {
+        "en": "A surplus of RM800,000 in equity does not mean there is RM800,000 of cash for dividends.",
+        "ms": "Surplus RM800,000 dalam ekuiti bukan bermakna ada RM800,000 tunai untuk dividen."
+       }
       }
      ]
     }
@@ -2115,20 +2343,36 @@
      ],
      "x": [
       {
+       "en": "In the past the main focus was profit; now the value of assets and liabilities receives more attention. The question \"what is this asset worth now?\" matters, and the answer often needs estimates.",
        "ms": "Dulu fokus utama ialah untung; kini nilai aset dan liabiliti lebih diberi perhatian. Jadi soalan \"berapa nilai aset ini sekarang?\" jadi penting, dan jawapannya sering memerlukan anggaran.",
-       "eg": "Dua syarikat untung sama RM1 juta. Satu melaporkan tanah pada kos 1980, satu pada nilai semasa. Nilai syarikat nampak jauh berbeza."
+       "eg": {
+        "en": "Two companies each earn RM1 million. One reports land at 1980 cost, the other at current value. Their reported worth looks very different.",
+        "ms": "Dua syarikat untung sama RM1 juta. Satu melaporkan tanah pada kos 1980, satu pada nilai semasa. Nilai syarikat nampak jauh berbeza."
+       }
       },
       {
+       "en": "Indirect costs such as electricity and supervisors' salaries are shared between normal production and construction. There is no single correct way to allocate them.",
        "ms": "Kos tidak langsung seperti elektrik dan gaji penyelia dikongsi antara pengeluaran biasa dan pembinaan. Tiada satu cara yang mutlak betul untuk membahagikannya.",
-       "eg": "Bil elektrik RM10,000 untuk kilang dan projek bina gudang. Bahagi ikut jam buruh atau ikut keluasan? Setiap asas memberi kos aset berbeza."
+       "eg": {
+        "en": "An electricity bill of RM10,000 covers the factory and a construction project. Allocating by labour hours or by floor area gives different asset costs.",
+        "ms": "Bil elektrik RM10,000 untuk kilang dan projek bina gudang. Bahagi ikut jam buruh atau ikut keluasan? Setiap asas memberi kos aset berbeza."
+       }
       },
       {
+       "en": "Fair value is easiest to find when similar items are traded often. Specialised assets are rarely traded, so their value relies more on estimates.",
        "ms": "Fair value paling mudah jika ada banyak jual beli yang serupa. Untuk aset khusus, urus niaga jarang berlaku, jadi nilainya lebih banyak anggaran.",
-       "eg": "Kereta terpakai mudah dicari harganya. Mesin khas memproses getah mungkin tiada pembeli lain di Malaysia."
+       "eg": {
+        "en": "Used cars have clear market prices. A special rubber-processing machine may have no other buyer in Malaysia.",
+        "ms": "Kereta terpakai mudah dicari harganya. Mesin khas memproses getah mungkin tiada pembeli lain di Malaysia."
+       }
       },
       {
+       "en": "When a standard allows judgement, refer to the qualitative characteristics such as relevance, faithful representation and comparability. They guide the choice of the treatment most useful to users.",
        "ms": "Apabila standard memberi ruang pertimbangan, rujuk ciri kualitatif: relevance, faithful representation, comparability dan lain-lain. Ia panduan untuk memilih rawatan yang paling berguna kepada pembaca.",
-       "eg": "Memilih antara dua kaedah penilaian: pilih yang menggambarkan nilai sebenar, bukan yang menunjukkan untung paling tinggi."
+       "eg": {
+        "en": "When choosing between two valuation methods, choose the one that reflects the real value, not the one that shows the highest profit.",
+        "ms": "Memilih antara dua kaedah penilaian: pilih yang menggambarkan nilai sebenar, bukan yang menunjukkan untung paling tinggi."
+       }
       }
      ]
     },

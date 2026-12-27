@@ -57,16 +57,28 @@
      ],
      "x": [
       {
+       "en": "To inform: the audience KNOWS something after you speak.",
        "ms": "Tujuan: penonton TAHU sesuatu selepas anda bercakap.",
-       "eg": "Taklimat prosedur kebakaran."
+       "eg": {
+        "en": "A briefing on fire procedures.",
+        "ms": "Taklimat prosedur kebakaran."
+       }
       },
       {
+       "en": "To persuade: the audience AGREES or acts.",
        "ms": "Tujuan: penonton BERSETUJU atau bertindak.",
-       "eg": "Meyakinkan pengurusan membeli sistem baru."
+       "eg": {
+        "en": "Convincing management to buy a new system.",
+        "ms": "Meyakinkan pengurusan membeli sistem baru."
+       }
       },
       {
+       "en": "To collaborate: the audience CONTRIBUTES ideas.",
        "ms": "Tujuan: penonton TURUT menyumbang idea.",
-       "eg": "Bengkel merangka jadual kerja baru."
+       "eg": {
+        "en": "A workshop to plan a new work schedule.",
+        "ms": "Bengkel merangka jadual kerja baru."
+       }
       }
      ]
     },
@@ -87,12 +99,20 @@
      ],
      "x": [
       {
+       "en": "The audience's feelings decide your tone.",
        "ms": "Perasaan penonton menentukan nada anda.",
-       "eg": "Selepas berita pemberhentian, jangan mula dengan jenaka."
+       "eg": {
+        "en": "After news of layoffs, do not start with a joke.",
+        "ms": "Selepas berita pemberhentian, jangan mula dengan jenaka."
+       }
       },
       {
+       "en": "If the language is not their first language, simplify and slow down.",
        "ms": "Kalau bahasa itu bukan bahasa utama mereka, permudah dan perlahankan.",
-       "eg": "Elakkan simpulan bahasa; letak kata kunci pada slaid."
+       "eg": {
+        "en": "Avoid idioms; put the keywords on the slide.",
+        "ms": "Elakkan simpulan bahasa; letak kata kunci pada slaid."
+       }
       }
      ]
     },
@@ -117,20 +137,36 @@
      ],
      "x": [
       {
+       "en": "Classroom or theatre: everyone faces the front. Good for large groups, less so for discussion.",
        "ms": "Semua menghadap hadapan. Baik untuk ramai orang, kurang untuk perbincangan.",
-       "eg": "Kuliah 100 pelajar."
+       "eg": {
+        "en": "A lecture for 100 students.",
+        "ms": "Kuliah 100 pelajar."
+       }
       },
       {
+       "en": "Conference table: everyone sits around a table. Good for small groups.",
        "ms": "Semua duduk mengelilingi meja. Baik untuk kumpulan kecil.",
-       "eg": "Mesyuarat 8 orang."
+       "eg": {
+        "en": "A meeting of 8 people.",
+        "ms": "Mesyuarat 8 orang."
+       }
       },
       {
+       "en": "Horseshoe (U-shape): the presenter can move around and everyone can see one another.",
        "ms": "Bentuk U: penyampai boleh bergerak dan semua saling nampak.",
-       "eg": "Latihan 20 orang."
+       "eg": {
+        "en": "Training for 20 people.",
+        "ms": "Latihan 20 orang."
+       }
       },
       {
+       "en": "Cafe style: small group tables. Good for activities.",
        "ms": "Meja kecil berkumpulan. Baik untuk aktiviti.",
-       "eg": "Bengkel dengan 6 kumpulan."
+       "eg": {
+        "en": "A workshop with 6 groups.",
+        "ms": "Bengkel dengan 6 kumpulan."
+       }
       }
      ]
     },
@@ -155,20 +191,36 @@
      ],
      "x": [
       {
+       "en": "In-person presentations give the strongest connection.",
        "ms": "Bersemuka memberi hubungan paling kuat.",
-       "eg": "Pembentangan tender kepada lembaga pengarah."
+       "eg": {
+        "en": "A tender presentation to the board of directors.",
+        "ms": "Pembentangan tender kepada lembaga pengarah."
+       }
       },
       {
+       "en": "Webcast = a broadcast; screencast = a screen recording with voice.",
        "ms": "Webcast = siaran; screencast = rakaman skrin dengan suara.",
-       "eg": "Tutorial menggunakan sistem HR."
+       "eg": {
+        "en": "A tutorial on using the HR system.",
+        "ms": "Tutorial menggunakan sistem HR."
+       }
       },
       {
+       "en": "Share slides and talk from a distance.",
        "ms": "Berkongsi slaid dan berbual dari jauh.",
-       "eg": "Zoom atau Teams."
+       "eg": {
+        "en": "Zoom or Teams.",
+        "ms": "Zoom atau Teams."
+       }
       },
       {
+       "en": "A twebinar is a webinar combined with discussion on Twitter.",
        "ms": "Webinar yang disertai perbincangan di Twitter.",
-       "eg": "Peserta bertanya melalui hashtag semasa ceramah."
+       "eg": {
+        "en": "Participants ask questions through a hashtag during the talk.",
+        "ms": "Peserta bertanya melalui hashtag semasa ceramah."
+       }
       }
      ]
     },
@@ -224,12 +276,20 @@
      ],
      "x": [
       {
+       "en": "Linear = one path from start to finish. It is easy to plan.",
        "ms": "Linear = satu jalan dari awal ke akhir. Mudah dirancang.",
-       "eg": "Laporan suku tahun: hasil, kos, untung."
+       "eg": {
+        "en": "A quarterly report: revenue, costs, profit.",
+        "ms": "Laporan suku tahun: hasil, kos, untung."
+       }
       },
       {
+       "en": "Nonlinear = you can jump around to suit the audience's interests.",
        "ms": "Nonlinear = boleh melompat ikut minat penonton.",
-       "eg": "Demo produk: pelanggan memilih ciri mana mahu dilihat dahulu."
+       "eg": {
+        "en": "A product demonstration: customers choose which feature to see first.",
+        "ms": "Demo produk: pelanggan memilih ciri mana mahu dilihat dahulu."
+       }
       }
      ]
     },
@@ -250,12 +310,20 @@
      ],
      "x": [
       {
+       "en": "If the main idea cannot be summed up in one sentence, it is not yet clear.",
        "ms": "Kalau tidak boleh diringkaskan dalam satu ayat, ia belum jelas.",
-       "eg": "\"Meyakinkan pengurusan bahawa kerja hibrid menjimatkan RM200,000 setahun.\""
+       "eg": {
+        "en": "\"Convince management that hybrid work saves RM200,000 a year.\"",
+        "ms": "\"Meyakinkan pengurusan bahawa kerja hibrid menjimatkan RM200,000 setahun.\""
+       }
       },
       {
+       "en": "Limit the scope: choose a few points and cover them well.",
        "ms": "Pilih sedikit isi dan buat dengan baik.",
-       "eg": "15 minit = 3 isi, bukan 9."
+       "eg": {
+        "en": "15 minutes = 3 points, not 9.",
+        "ms": "15 minit = 3 isi, bukan 9."
+       }
       }
      ]
     },
@@ -306,12 +374,20 @@
      ],
      "x": [
       {
+       "en": "Short: direct for routine or good news; indirect for bad news or persuasion.",
        "ms": "Pendek: terus terang untuk biasa atau berita baik; berlapik untuk berita buruk atau pujukan.",
-       "eg": "\"Kita capai sasaran!\" (direct)."
+       "eg": {
+        "en": "\"We reached our target!\" (direct).",
+        "ms": "\"Kita capai sasaran!\" (direct)."
+       }
       },
       {
+       "en": "Long: direct to motivate or inform; indirect to analyse and persuade.",
        "ms": "Panjang: direct untuk memotivasi atau memaklumkan; indirect untuk menganalisis dan memujuk.",
-       "eg": "Bentang tiga pilihan dahulu, kemudian cadangkan satu."
+       "eg": {
+        "en": "Present three options first, then recommend one.",
+        "ms": "Bentang tiga pilihan dahulu, kemudian cadangkan satu."
+       }
       }
      ]
     },
@@ -340,28 +416,52 @@
      ],
      "x": [
       {
+       "en": "Write the purpose and main idea at the top of the outline as a guide.",
        "ms": "Tulis tujuan dan idea utama di atas rangka sebagai panduan.",
-       "eg": "\"Tujuan: dapatkan kelulusan RM10,000.\""
+       "eg": {
+        "en": "\"Purpose: obtain approval for RM10,000.\"",
+        "ms": "\"Tujuan: dapatkan kelulusan RM10,000.\""
+       }
       },
       {
+       "en": "Each major point is supported by 2 to 3 smaller points.",
        "ms": "Setiap isi besar disokong 2 hingga 3 isi kecil.",
-       "eg": "I. Kos: a. mesin b. latihan."
+       "eg": {
+        "en": "I. Cost: a. machine b. training.",
+        "ms": "I. Kos: a. mesin b. latihan."
+       }
       },
       {
+       "en": "Mark the major points in the introduction, body and close.",
        "ms": "Tandakan isi besar di pembuka, badan dan penutup.",
-       "eg": "Sebut \"tiga sebab\" di awal, bincang, dan ulang di akhir."
+       "eg": {
+        "en": "Mention \"three reasons\" at the start, discuss them and repeat them at the end.",
+        "ms": "Sebut \"tiga sebab\" di awal, bincang, dan ulang di akhir."
+       }
       },
       {
+       "en": "Write transitions, because listeners cannot see headings as readers can.",
        "ms": "Tulis ayat penghubung, kerana penonton tidak nampak tajuk seperti pembaca.",
-       "eg": "\"Itu tentang kos. Sekarang, faedahnya.\""
+       "eg": {
+        "en": "\"That was about cost. Now, the benefits.\"",
+        "ms": "\"Itu tentang kos. Sekarang, faedahnya.\""
+       }
       },
       {
+       "en": "Have your sources ready in case someone asks.",
        "ms": "Sediakan sumber sekiranya ditanya.",
-       "eg": "\"Angka ini daripada Bank Negara, 2025.\""
+       "eg": {
+        "en": "\"This figure is from Bank Negara, 2025.\"",
+        "ms": "\"Angka ini daripada Bank Negara, 2025.\""
+       }
       },
       {
+       "en": "A title attracts people to come and makes a promise.",
        "ms": "Tajuk menarik orang datang dan memberi janji.",
-       "eg": "\"Jimat 5 jam seminggu\" berbanding \"Taklimat Sistem\"."
+       "eg": {
+        "en": "\"Save 5 hours a week\" compared with \"System Briefing\".",
+        "ms": "\"Jimat 5 jam seminggu\" berbanding \"Taklimat Sistem\"."
+       }
       }
      ]
     },
@@ -386,20 +486,36 @@
      ],
      "x": [
       {
+       "en": "A speaking outline is your notes while you talk, so use keywords only.",
        "ms": "Speaking outline ialah nota semasa bercakap, jadi hanya kata kunci.",
-       "eg": "\"Kos: 45k → 30k\"."
+       "eg": {
+        "en": "\"Cost: 45k → 30k\".",
+        "ms": "\"Kos: 45k → 30k\"."
+       }
       },
       {
+       "en": "Reduce sentences to phrases so that you do not read aloud.",
        "ms": "Ringkaskan ayat kepada frasa supaya anda tidak membaca.",
-       "eg": "\"Cerita Kedai Lim\" sebagai peringatan."
+       "eg": {
+        "en": "\"Lim's shop story\" as a reminder.",
+        "ms": "\"Cerita Kedai Lim\" sebagai peringatan."
+       }
       },
       {
+       "en": "Write delivery cues for yourself.",
        "ms": "Tulis peringatan untuk diri sendiri.",
-       "eg": "[SENYUM], [BERHENTI 3 SAAT], [SLAID 4]."
+       "eg": {
+        "en": "[SMILE], [PAUSE 3 SECONDS], [SLIDE 4].",
+        "ms": "[SENYUM], [BERHENTI 3 SAAT], [SLAID 4]."
+       }
       },
       {
+       "en": "Number and arrange your notes so that they do not get mixed up.",
        "ms": "Nombor dan susun nota supaya tidak bercampur.",
-       "eg": "Kad bernombor 1 hingga 10."
+       "eg": {
+        "en": "Cards numbered 1 to 10.",
+        "ms": "Kad bernombor 1 hingga 10."
+       }
       }
      ]
     }
@@ -455,12 +571,20 @@
      ],
      "x": [
       {
+       "en": "Small group: like a conversation, and questions may be asked at any time.",
        "ms": "Kumpulan kecil: seperti perbualan, dan soalan boleh ditanya bila-bila masa.",
-       "eg": "\"Ada yang pernah mengalaminya?\""
+       "eg": {
+        "en": "\"Has anyone experienced this?\"",
+        "ms": "\"Ada yang pernah mengalaminya?\""
+       }
       },
       {
+       "en": "Large group: more formal, with questions collected at the end.",
        "ms": "Ramai orang: lebih formal, dan soalan dikumpulkan di akhir.",
-       "eg": "Soal jawab 10 minit terakhir."
+       "eg": {
+        "en": "Questions in the last 10 minutes.",
+        "ms": "Soal jawab 10 minit terakhir."
+       }
       }
      ]
     },
@@ -483,16 +607,28 @@
      ],
      "x": [
       {
+       "en": "Introduction: 10 to 15% of the time, to get attention and give direction.",
        "ms": "Pembuka: 10 hingga 15% masa untuk menarik perhatian dan memberi arah.",
-       "eg": "Dalam 20 minit, kira-kira 2 minit."
+       "eg": {
+        "en": "About 2 minutes out of 20.",
+        "ms": "Dalam 20 minit, kira-kira 2 minit."
+       }
       },
       {
+       "en": "Body: the main points with evidence.",
        "ms": "Badan: isi utama dengan bukti.",
-       "eg": "Kira-kira 15 minit."
+       "eg": {
+        "en": "About 15 minutes.",
+        "ms": "Kira-kira 15 minit."
+       }
       },
       {
+       "en": "Close: repeat the main message and ask for action.",
        "ms": "Penutup: ulang inti dan minta tindakan.",
-       "eg": "Kira-kira 2 hingga 3 minit."
+       "eg": {
+        "en": "About 2 to 3 minutes.",
+        "ms": "Kira-kira 2 hingga 3 minit."
+       }
       }
      ]
     },
@@ -515,16 +651,28 @@
      ],
      "x": [
       {
+       "en": "Start with a story, a question, an object or a surprising fact.",
        "ms": "Mula dengan cerita, soalan, objek atau fakta mengejutkan.",
-       "eg": "\"Dalam masa saya bercakap ini, kita membuang RM50.\""
+       "eg": {
+        "en": "\"While I am speaking, we are wasting RM50.\"",
+        "ms": "\"Dalam masa saya bercakap ini, kita membuang RM50.\""
+       }
       },
       {
+       "en": "Say why people should listen to you, without boasting.",
        "ms": "Beritahu mengapa patut mendengar anda, tanpa bermegah.",
-       "eg": "\"Saya sudah mengurus gudang ini selama 6 tahun.\""
+       "eg": {
+        "en": "\"I have managed this warehouse for 6 years.\"",
+        "ms": "\"Saya sudah mengurus gudang ini selama 6 tahun.\""
+       }
       },
       {
+       "en": "Give a brief preview.",
        "ms": "Beri peta ringkas.",
-       "eg": "\"Tiga perkara: masalah, kos, cadangan.\""
+       "eg": {
+        "en": "\"Three things: the problem, the cost and my proposal.\"",
+        "ms": "\"Tiga perkara: masalah, kos, cadangan.\""
+       }
       }
      ]
     },
@@ -547,16 +695,28 @@
      ],
      "x": [
       {
+       "en": "State each point clearly before its details.",
        "ms": "Setiap isi dinyatakan jelas sebelum butirannya.",
-       "eg": "\"Isi pertama: masa menunggu.\""
+       "eg": {
+        "en": "\"The first point: waiting time.\"",
+        "ms": "\"Isi pertama: masa menunggu.\""
+       }
       },
       {
+       "en": "Spoken transitions stop the audience from getting lost.",
        "ms": "Penghubung lisan membantu penonton tidak sesat.",
-       "eg": "\"Oleh sebab itu…\", \"Sebaliknya…\""
+       "eg": {
+        "en": "\"For this reason…\", \"On the other hand…\"",
+        "ms": "\"Oleh sebab itu…\", \"Sebaliknya…\""
+       }
       },
       {
+       "en": "Change the pace every few minutes to hold attention.",
        "ms": "Tukar rentak setiap beberapa minit.",
-       "eg": "Soalan, video pendek, contoh setempat."
+       "eg": {
+        "en": "A question, a short video, a local example.",
+        "ms": "Soalan, video pendek, contoh setempat."
+       }
       }
      ]
     },
@@ -579,16 +739,28 @@
      ],
      "x": [
       {
+       "en": "Repeat the main points because the audience remembers the last thing best.",
        "ms": "Ulang isi utama kerana penonton paling ingat yang terakhir.",
-       "eg": "\"Ingat tiga perkara: pantas, murah, selamat.\""
+       "eg": {
+        "en": "\"Remember three things: fast, cheap, safe.\"",
+        "ms": "\"Ingat tiga perkara: pantas, murah, selamat.\""
+       }
       },
       {
+       "en": "End with a strong sentence, not \"I think that's all\".",
        "ms": "Tutup dengan ayat kuat, bukan \"Itu sahaja kot\".",
-       "eg": "\"Mari kita mulakan esok.\""
+       "eg": {
+        "en": "\"Let us start tomorrow.\"",
+        "ms": "\"Mari kita mulakan esok.\""
+       }
       },
       {
+       "en": "Make clear who does what next.",
        "ms": "Jelaskan siapa buat apa selepas ini.",
-       "eg": "\"Borang percubaan akan dihantar petang ini.\""
+       "eg": {
+        "en": "\"The trial form will be sent this afternoon.\"",
+        "ms": "\"Borang percubaan akan dihantar petang ini.\""
+       }
       }
      ]
     },
@@ -629,20 +801,36 @@
      ],
      "x": [
       {
+       "en": "Memorising is risky: if you forget one sentence, everything stops. Memorise only the opening.",
        "ms": "Menghafal berisiko: terlupa satu ayat, semuanya terhenti. Hafal pembuka sahaja.",
-       "eg": "Hafal dua ayat pertama dan ayat penutup."
+       "eg": {
+        "en": "Memorise the first two sentences and the closing sentence.",
+        "ms": "Hafal dua ayat pertama dan ayat penutup."
+       }
       },
       {
+       "en": "Reading a script sounds stiff. It suits official statements only.",
        "ms": "Membaca skrip kedengaran kaku. Sesuai untuk kenyataan rasmi sahaja.",
-       "eg": "Kenyataan undang-undang syarikat."
+       "eg": {
+        "en": "A company's legal statement.",
+        "ms": "Kenyataan undang-undang syarikat."
+       }
       },
       {
+       "en": "Speaking from notes is usually the best choice: natural but still guided.",
        "ms": "Pilihan terbaik biasanya: semula jadi tetapi masih ada panduan.",
-       "eg": "Kad kecil dengan 5 kata kunci."
+       "eg": {
+        "en": "A small card with 5 keywords.",
+        "ms": "Kad kecil dengan 5 kata kunci."
+       }
       },
       {
+       "en": "Impromptu: speaking without preparation. Take a few seconds to choose one point.",
        "ms": "Bercakap tanpa persediaan. Ambil beberapa saat untuk memilih satu isi.",
-       "eg": "Tiba-tiba diminta memberi pandangan: \"Satu perkara: kos.\""
+       "eg": {
+        "en": "You are suddenly asked for a view: \"One thing: cost.\"",
+        "ms": "Tiba-tiba diminta memberi pandangan: \"Satu perkara: kos.\""
+       }
       }
      ]
     },
@@ -671,28 +859,52 @@
      ],
      "x": [
       {
+       "en": "If you sound as if you are reading, practise again.",
        "ms": "Kalau kedengaran seperti membaca, berlatih lagi.",
-       "eg": "Rakam diri dan dengar semula."
+       "eg": {
+        "en": "Record yourself and listen.",
+        "ms": "Rakam diri dan dengar semula."
+       }
       },
       {
+       "en": "Test the equipment before the day.",
        "ms": "Uji alat sebelum hari itu.",
-       "eg": "Sambung laptop ke projektor sehari awal."
+       "eg": {
+        "en": "Connect the laptop to the projector a day early.",
+        "ms": "Sambung laptop ke projektor sehari awal."
+       }
       },
       {
+       "en": "Have a plan without slides.",
        "ms": "Sediakan rancangan tanpa slaid.",
-       "eg": "Elektrik terputus: teruskan dengan nota dan papan putih."
+       "eg": {
+        "en": "The power fails: carry on with notes and a whiteboard.",
+        "ms": "Elektrik terputus: teruskan dengan nota dan papan putih."
+       }
       },
       {
+       "en": "Measure your actual time.",
        "ms": "Ukur masa sebenar.",
-       "eg": "Latihan 24 minit untuk slot 20 minit: buang satu contoh."
+       "eg": {
+        "en": "A 24-minute rehearsal for a 20-minute slot: remove one example.",
+        "ms": "Latihan 24 minit untuk slot 20 minit: buang satu contoh."
+       }
       },
       {
+       "en": "Check how names and terms are pronounced.",
        "ms": "Semak sebutan nama dan istilah.",
-       "eg": "Tanya cara menyebut nama tetamu kehormat."
+       "eg": {
+        "en": "Ask how to say the guest of honour's name.",
+        "ms": "Tanya cara menyebut nama tetamu kehormat."
+       }
       },
       {
+       "en": "List the difficult questions and their answers.",
        "ms": "Senaraikan soalan sukar dan jawapannya.",
-       "eg": "\"Kenapa tidak guna sistem percuma?\""
+       "eg": {
+        "en": "\"Why not use a free system?\"",
+        "ms": "\"Kenapa tidak guna sistem percuma?\""
+       }
       }
      ]
     },
@@ -717,20 +929,36 @@
      ],
      "x": [
       {
+       "en": "Arrive early and prepared.",
        "ms": "Datang awal dan bersedia.",
-       "eg": "Tiba 45 minit lebih awal."
+       "eg": {
+        "en": "Arrive 45 minutes early.",
+        "ms": "Tiba 45 minit lebih awal."
+       }
       },
       {
+       "en": "Seating affects the atmosphere. Change it if you can.",
        "ms": "Susunan kerusi mempengaruhi suasana. Ubah jika boleh.",
-       "eg": "Tukar barisan kepada bentuk U."
+       "eg": {
+        "en": "Change rows into a U-shape.",
+        "ms": "Tukar barisan kepada bentuk U."
+       }
       },
       {
+       "en": "Bring backups.",
        "ms": "Bawa ganti.",
-       "eg": "Bateri pemancar, kabel, salinan slaid dalam USB."
+       "eg": {
+        "en": "Batteries, cables and a copy of the slides on a USB drive.",
+        "ms": "Bateri pemancar, kabel, salinan slaid dalam USB."
+       }
       },
       {
+       "en": "Simplify your language and check the meaning of colours or gestures.",
        "ms": "Permudah bahasa dan semak maksud warna atau isyarat.",
-       "eg": "Bercakap perlahan dan elakkan jenaka tempatan."
+       "eg": {
+        "en": "Speak slowly and avoid local jokes.",
+        "ms": "Bercakap perlahan dan elakkan jenaka tempatan."
+       }
       }
      ]
     },
@@ -759,28 +987,52 @@
      ],
      "x": [
       {
+       "en": "The audience wants you to succeed. You do not need to be perfect.",
        "ms": "Penonton mahu anda berjaya. Tidak perlu sempurna.",
-       "eg": "Tersilap satu perkataan? Teruskan."
+       "eg": {
+        "en": "You say one word wrong? Carry on.",
+        "ms": "Tersilap satu perkataan? Teruskan."
+       }
       },
       {
+       "en": "Confidence comes from preparation.",
        "ms": "Keyakinan datang daripada persediaan.",
-       "eg": "Berlatih 5 kali di hadapan rakan."
+       "eg": {
+        "en": "Practise 5 times in front of a friend.",
+        "ms": "Berlatih 5 kali di hadapan rakan."
+       }
       },
       {
+       "en": "Imagine success and breathe slowly.",
        "ms": "Bayangkan berjaya dan bernafas perlahan.",
-       "eg": "Tarik nafas 4 saat, hembus 6 saat."
+       "eg": {
+        "en": "Breathe in for 4 seconds and out for 6 seconds.",
+        "ms": "Tarik nafas 4 saat, hembus 6 saat."
+       }
       },
       {
+       "en": "A memorised opening gets you through the most frightening minute.",
        "ms": "Pembuka yang sudah dihafal mengatasi minit paling menakutkan.",
-       "eg": "\"Selamat pagi. Izinkan saya bermula dengan satu cerita.\""
+       "eg": {
+        "en": "\"Good morning. Let me begin with a story.\"",
+        "ms": "\"Selamat pagi. Izinkan saya bermula dengan satu cerita.\""
+       }
       },
       {
+       "en": "A 3-second silence looks confident, not weak.",
        "ms": "Senyap 3 saat nampak yakin, bukan lemah.",
-       "eg": "Berhenti, pandang nota, sambung."
+       "eg": {
+        "en": "Stop, look at your notes, continue.",
+        "ms": "Berhenti, pandang nota, sambung."
+       }
       },
       {
+       "en": "Think of the audience, not of yourself.",
        "ms": "Fikirkan penonton, bukan diri sendiri.",
-       "eg": "\"Apa yang mereka perlu tahu?\" berbanding \"Bagaimana rupa saya?\""
+       "eg": {
+        "en": "\"What do they need to know?\" compared with \"How do I look?\"",
+        "ms": "\"Apa yang mereka perlu tahu?\" berbanding \"Bagaimana rupa saya?\""
+       }
       }
      ]
     },
@@ -805,20 +1057,36 @@
      ],
      "x": [
       {
+       "en": "Do not rush. Stand, look, then speak.",
        "ms": "Jangan tergesa-gesa. Berdiri, pandang, barulah bercakap.",
-       "eg": "Tunggu semua duduk sebelum bermula."
+       "eg": {
+        "en": "Wait until everyone is seated before you start.",
+        "ms": "Tunggu semua duduk sebelum bermula."
+       }
       },
       {
+       "en": "Stand straight with your weight balanced.",
        "ms": "Berdiri tegak dengan berat badan seimbang.",
-       "eg": "Jangan bersandar pada podium."
+       "eg": {
+        "en": "Do not lean on the podium.",
+        "ms": "Jangan bersandar pada podium."
+       }
       },
       {
+       "en": "Look at one person at a time for a few seconds.",
        "ms": "Pandang seorang demi seorang selama beberapa saat.",
-       "eg": "Kiri belakang, tengah, kanan hadapan."
+       "eg": {
+        "en": "Back left, centre, front right.",
+        "ms": "Kiri belakang, tengah, kanan hadapan."
+       }
       },
       {
+       "en": "Use gestures and a voice that match the content.",
        "ms": "Gerak tangan dan suara yang selari dengan isi.",
-       "eg": "Tunjuk tiga jari semasa berkata \"tiga sebab\"."
+       "eg": {
+        "en": "Show three fingers while saying \"three reasons\".",
+        "ms": "Tunjuk tiga jari semasa berkata \"tiga sebab\"."
+       }
       }
      ]
     },
@@ -847,28 +1115,52 @@
      ],
      "x": [
       {
+       "en": "State the rules for questions early.",
        "ms": "Beritahu peraturan soalan di awal.",
-       "eg": "\"Satu soalan seorang, di akhir sesi.\""
+       "eg": {
+        "en": "\"One question each, at the end of the session.\"",
+        "ms": "\"Satu soalan seorang, di akhir sesi.\""
+       }
       },
       {
+       "en": "Treat questions as part of your presentation.",
        "ms": "Anggap soal jawab sebahagian daripada pembentangan.",
-       "eg": "Sediakan slaid tambahan untuk butiran kos."
+       "eg": {
+        "en": "Prepare extra slides with cost details.",
+        "ms": "Sediakan slaid tambahan untuk butiran kos."
+       }
       },
       {
+       "en": "Read body language to understand what a question really means.",
        "ms": "Baca bahasa badan untuk faham maksud soalan.",
-       "eg": "Penyoal kelihatan risau: jawab kebimbangannya, bukan teknikalnya sahaja."
+       "eg": {
+        "en": "The person looks worried: answer the worry, not only the technical part.",
+        "ms": "Penyoal kelihatan risau: jawab kebimbangannya, bukan teknikalnya sahaja."
+       }
       },
       {
+       "en": "Admit it if you do not know and promise to follow up.",
        "ms": "Akui jika tidak tahu dan janji menyusul.",
-       "eg": "\"Soalan baik. Saya semak dan e-mel esok.\""
+       "eg": {
+        "en": "\"Good question. I will check and email you tomorrow.\"",
+        "ms": "\"Soalan baik. Saya semak dan e-mel esok.\""
+       }
       },
       {
+       "en": "Do not let one person dominate.",
        "ms": "Jangan biarkan seorang memonopoli.",
-       "eg": "\"Mari berbincang selepas ini. Soalan seterusnya?\""
+       "eg": {
+        "en": "\"Let's discuss it afterwards. Next question?\"",
+        "ms": "\"Mari berbincang selepas ini. Soalan seterusnya?\""
+       }
       },
       {
+       "en": "Stay calm even under attack. Repeat the question neutrally.",
        "ms": "Tenang walaupun diserang. Ulang soalan dengan neutral.",
-       "eg": "\"Soalannya ialah sama ada kos ini berbaloi. Ya, kerana…\""
+       "eg": {
+        "en": "\"The question is whether the cost is worthwhile. Yes, because…\"",
+        "ms": "\"Soalannya ialah sama ada kos ini berbaloi. Ya, kerana…\""
+       }
       }
      ]
     },
@@ -893,8 +1185,12 @@
      "en": "The **backchannel** is a line of communication that the **audience creates** (for example through social media) during a presentation.",
      "ms": "**Backchannel** ialah talian komunikasi yang **dicipta audiens** (contohnya melalui media sosial) semasa pembentangan.",
      "x": {
+      "en": "Backchannel: the audience talks among themselves online while you speak. It can help or hurt you.",
       "ms": "Penonton berbual sesama sendiri dalam talian semasa anda bercakap. Ia boleh membantu atau menjatuhkan anda.",
-      "eg": "Tweet dengan hashtag acara: \"Slaid terlalu kecil!\""
+      "eg": {
+       "en": "A tweet with the event hashtag: \"The slides are too small!\"",
+       "ms": "Tweet dengan hashtag acara: \"Slaid terlalu kecil!\""
+      }
      }
     },
     {
@@ -933,12 +1229,20 @@
      ],
      "x": [
       {
+       "en": "Risk: open criticism. Opportunity: the audience spreads support.",
        "ms": "Risiko: kritikan terbuka. Peluang: penonton menyebarkan sokongan.",
-       "eg": "\"Isi terbaik hari ini!\" dikongsi kepada ribuan orang."
+       "eg": {
+        "en": "\"Best talk today!\" is shared with thousands of people.",
+        "ms": "\"Isi terbaik hari ini!\" dikongsi kepada ribuan orang."
+       }
       },
       {
+       "en": "Risk: conversations out of your control. Opportunity: immediate feedback.",
        "ms": "Risiko: perbualan di luar kawalan. Peluang: maklum balas segera.",
-       "eg": "Ramai bertanya perkara sama, jadi anda menerangkannya semula."
+       "eg": {
+        "en": "Many people ask the same thing, so you explain it again.",
+        "ms": "Ramai bertanya perkara sama, jadi anda menerangkannya semula."
+       }
       }
      ]
     },
@@ -965,24 +1269,44 @@
      ],
      "x": [
       {
+       "en": "Include social media in your plan and do not fight it.",
        "ms": "Masukkan media sosial dalam rancangan dan jangan lawan.",
-       "eg": "Letak hashtag pada slaid pertama."
+       "eg": {
+        "en": "Put a hashtag on the first slide.",
+        "ms": "Letak hashtag pada slaid pertama."
+       }
       },
       {
+       "en": "Ask someone to monitor it for you.",
        "ms": "Minta seseorang memantau untuk anda.",
-       "eg": "Rakan memberi isyarat apabila ada soalan penting."
+       "eg": {
+        "en": "A colleague signals when there is an important question.",
+        "ms": "Rakan memberi isyarat apabila ada soalan penting."
+       }
       },
       {
+       "en": "Read comments after the event to improve.",
        "ms": "Baca komen selepas acara untuk memperbaiki diri.",
-       "eg": "Ramai kata contoh kurang: tambah lain kali."
+       "eg": {
+        "en": "Many people say there were too few examples: add more next time.",
+        "ms": "Ramai kata contoh kurang: tambah lain kali."
+       }
       },
       {
+       "en": "Schedule messages with key points so that they are easy to share.",
        "ms": "Jadualkan mesej isi utama supaya mudah dikongsi.",
-       "eg": "Tweet automatik ketika slaid 5 dipaparkan."
+       "eg": {
+        "en": "An automatic tweet when slide 5 is shown.",
+        "ms": "Tweet automatik ketika slaid 5 dipaparkan."
+       }
       },
       {
+       "en": "Say when online questions will be answered.",
        "ms": "Beritahu bila soalan dalam talian akan dijawab.",
-       "eg": "\"Saya semak Twitter setiap 15 minit.\""
+       "eg": {
+        "en": "\"I check Twitter every 15 minutes.\"",
+        "ms": "\"Saya semak Twitter setiap 15 minit.\""
+       }
       }
      ]
     }
@@ -1033,12 +1357,20 @@
      ],
      "x": [
       {
+       "en": "It saves travel, but not everyone has a good device or connection (digital divide).",
        "ms": "Jimat perjalanan, tetapi tidak semua orang ada peranti atau talian yang baik (digital divide).",
-       "eg": "Peserta di pedalaman sering terputus."
+       "eg": {
+        "en": "Participants in rural areas are often disconnected.",
+        "ms": "Peserta di pedalaman sering terputus."
+       }
       },
       {
+       "en": "It is easy to join, but the small talk that builds relationships is lost.",
        "ms": "Mudah disertai, tetapi hilang perbualan kecil yang membina hubungan.",
-       "eg": "Tiada minum kopi bersama selepas sesi."
+       "eg": {
+        "en": "No coffee together after the session.",
+        "ms": "Tiada minum kopi bersama selepas sesi."
+       }
       }
      ]
     },
@@ -1067,28 +1399,52 @@
      ],
      "x": [
       {
+       "en": "Send materials early as a backup.",
        "ms": "Hantar bahan awal sebagai sandaran.",
-       "eg": "PDF slaid dihantar sehari sebelumnya."
+       "eg": {
+        "en": "A PDF of the slides is sent the day before.",
+        "ms": "PDF slaid dihantar sehari sebelumnya."
+       }
       },
       {
+       "en": "Practise with the real system.",
        "ms": "Berlatih dengan sistem sebenar.",
-       "eg": "Cuba share screen dan mikrofon bersama rakan."
+       "eg": {
+        "en": "Test screen sharing and the microphone with a friend.",
+        "ms": "Cuba share screen dan mikrofon bersama rakan."
+       }
       },
       {
+       "en": "Use simple slides because participants' screens are small and connections may be slow.",
        "ms": "Slaid mudah kerana skrin peserta kecil dan talian mungkin perlahan.",
-       "eg": "Tiada animasi berat."
+       "eg": {
+        "en": "No heavy animation.",
+        "ms": "Tiada animasi berat."
+       }
       },
       {
+       "en": "You cannot see their faces, so ask.",
        "ms": "Anda tidak nampak muka mereka, jadi tanya.",
-       "eg": "\"Taip 1 jika jelas, 2 jika perlu ulang.\""
+       "eg": {
+        "en": "\"Type 1 if it is clear, 2 if I should repeat it.\"",
+        "ms": "\"Taip 1 jika jelas, 2 jika perlu ulang.\""
+       }
       },
       {
+       "en": "Imagine what they see and hear.",
        "ms": "Bayangkan apa yang mereka nampak dan dengar.",
-       "eg": "Beritahu \"Saya sekarang di slaid 6\"."
+       "eg": {
+        "en": "Say \"I am now on slide 6\".",
+        "ms": "Beritahu \"Saya sekarang di slaid 6\"."
+       }
       },
       {
+       "en": "Allow time for connection problems.",
        "ms": "Mula sedikit lewat untuk masalah sambungan.",
-       "eg": "Buka bilik 10 minit awal."
+       "eg": {
+        "en": "Open the room 10 minutes early.",
+        "ms": "Buka bilik 10 minit awal."
+       }
       }
      ]
     }

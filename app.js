@@ -104,9 +104,9 @@ function validate(o) {
       const q = p + '.blocks[' + j + ']';
       if (!isO(b) || !(b.k in KINDS)) return err(q + '.k', 'must be one of: ' + Object.keys(KINDS).join(', '));
       const kind = KINDS[b.k];
-      if (b.x !== undefined) { // explanations: one {ms, eg} for a text block, one per item or row for ul, flow and table
-        const okX = (x) => isO(x) && str(x.ms) && (x.eg === undefined || str(x.eg)), n = b.k === 'table' ? (b.rows || []).length : (b.en || []).length;
-        if (kind === 's' ? !okX(b.x) : !['a', 't'].includes(kind) || !Array.isArray(b.x) || b.x.length !== n || !b.x.every(x => x === null || okX(x))) err(q + '.x', kind === 's' ? 'must be {"ms": "...", "eg": "..."}' : 'must be an array with one {"ms": "...", "eg": "..."} (or null) per item or row');
+      if (b.x !== undefined) { // explanations: one {en, ms, eg} for a text block, one per item or row for ul, flow and table
+        const one = (v) => isO(v) && (str(v.en) || str(v.ms)) && ['en', 'ms'].every(l => v[l] === undefined || str(v[l])), okX = (x) => one(x) && (x.eg === undefined || str(x.eg) || one(x.eg)), n = b.k === 'table' ? (b.rows || []).length : (b.en || []).length;
+        if (kind === 's' ? !okX(b.x) : !['a', 't'].includes(kind) || !Array.isArray(b.x) || b.x.length !== n || !b.x.every(x => x === null || okX(x))) err(q + '.x', kind === 's' ? 'must be {"en": "...", "ms": "...", "eg": {"en": "...", "ms": "..."}}' : 'must be an array with one {"en": "...", "ms": "...", "eg": {"en": "...", "ms": "..."}} (or null) per item or row');
       }
       if (kind === 's' || kind === 'a') bi(b, q, kind);
       else if (kind === 'f') { if (!Array.isArray(b.tables) || !b.tables.length || b.tables.some(t => !isO(t) || !['table', 'je'].includes(t.k))) err(q + '.tables', 'must be an array of table or je blocks'); }
@@ -464,8 +464,12 @@ function askBox(q, extra) {
   const L = S.lang === 'ms' && q.ms && q.ms !== q.en ? 'ms' : 'en', a = ASK.parse(q[L] || q.en, L, extra);
   return `<div class="ask-q">${md(a.text)}</div>${a.keys.length ? `<ol class="co-q">${a.keys.map(k => `<li data-l="${k.l}"><span><mark class="hl ask">${esc(k.w)}</mark> ${two(k.en, k.ms)}</span></li>`).join('')}</ol>` : ''}`;
 }
-/* 💡 explanation of one point (Malay only): x = {ms, eg}; opened with a tap, or all at once with the button on top of the full notes */
-const xpBody = (x) => `<div class="xp-b" lang="ms"><p>${md(x.ms)}</p>${x.eg ? `<p class="xp-e"><b>${T('Example', 'Contoh')}:</b> ${md(x.eg)}</p>` : ''}</div>`;
+/* 💡 explanation of one point: x = {en, ms, eg: {en, ms}}; opened with a tap, or all at once with the button on top of the full notes.
+   English is worded for exam answers; older imported chapters have Malay only (eg = plain string), shown whatever the language */
+function xpBody(x) {
+  const eg = typeof x.eg === 'string' ? { ms: x.eg } : x.eg || {}, has = ['en', 'ms'].filter(l => x[l]), want = has.filter(l => S.lang === 'dual' || S.lang === l);
+  return `<div class="xp-b">${(want.length ? want : has).map(l => `<div class="${l}" lang="${l}"><p>${md(x[l])}</p>${eg[l] ? `<p class="xp-e"><b>${l === 'en' ? 'Example' : 'Contoh'}:</b> ${md(eg[l])}</p>` : ''}</div>`).join('')}</div>`;
+}
 const xp = (x) => x ? `<details class="xp" ${S.xp ? 'open' : ''}><summary>💡 ${T('Explanation', 'Penerangan')}</summary>${xpBody(x)}</details>` : '';
 const hasX = (s) => s.blocks.some(b => b.x);
 /* a list where every point is followed by its explanation; dual mode keeps English and Malay of a point together */

@@ -56,16 +56,28 @@
      ],
      "x": [
       {
+       "en": "The tax expense in the accounts is based on accounting profit.",
        "ms": "Belanja cukai dalam akaun mengikut untung perakaunan.",
-       "eg": "PBT RM100,000 × 24% = tax expense RM24,000."
+       "eg": {
+        "en": "PBT RM100,000 × 24% = tax expense RM24,000.",
+        "ms": "PBT RM100,000 × 24% = tax expense RM24,000."
+       }
       },
       {
+       "en": "The tax paid to LHDN is based on tax rules, which are different.",
        "ms": "Cukai yang dibayar kepada LHDN mengikut peraturan cukai yang berbeza.",
-       "eg": "Taxable income RM80,000 × 24% = RM19,200 dibayar."
+       "eg": {
+        "en": "Taxable income RM80,000 × 24% = RM19,200 paid.",
+        "ms": "Taxable income RM80,000 × 24% = RM19,200 dibayar."
+       }
       },
       {
+       "en": "Two methods give two figures. If the difference is only a matter of TIMING, it will reverse later and is recorded as deferred tax.",
        "ms": "Dua cara mengira memberi dua angka. Kalau bezanya hanya soal MASA, ia akan berbalik kemudian dan direkod sebagai deferred tax.",
-       "eg": "24,000 − 19,200 = RM4,800. Bayar kurang sekarang, bayar lebih kemudian: deferred tax liability."
+       "eg": {
+        "en": "24,000 − 19,200 = RM4,800. Pay less now, pay more later: a deferred tax liability.",
+        "ms": "24,000 − 19,200 = RM4,800. Bayar kurang sekarang, bayar lebih kemudian: deferred tax liability."
+       }
       }
      ]
     },
@@ -107,12 +119,20 @@
      ],
      "x": [
       {
+       "en": "Some income is never taxed and some expenses are never deductible.",
        "ms": "Ada hasil yang tidak pernah dikenakan cukai dan belanja yang tidak pernah boleh ditolak.",
-       "eg": "Denda trafik RM2,000: belanja dalam akaun, tetapi LHDN tidak akan membenarkannya sampai bila-bila."
+       "eg": {
+        "en": "A traffic fine of RM2,000 is an expense in the accounts, but it will never be allowed for tax.",
+        "ms": "Denda trafik RM2,000: belanja dalam akaun, tetapi LHDN tidak akan membenarkannya sampai bila-bila."
+       }
       },
       {
+       "en": "Because there is no reversal, there is no future tax to record.",
        "ms": "Kerana tiada pembalikan, tiada cukai masa depan yang perlu direkod.",
-       "eg": "Denda RM2,000 hanya menyebabkan cukai tahun ini lebih tinggi. Tiada DTA."
+       "eg": {
+        "en": "A fine of RM2,000 only makes this year's tax higher. There is no DTA.",
+        "ms": "Denda RM2,000 hanya menyebabkan cukai tahun ini lebih tinggi. Tiada DTA."
+       }
       }
      ]
     },
@@ -162,16 +182,28 @@
      ],
      "x": [
       {
+       "en": "Left: income that is not taxed. Right: expenses not allowed because they break the law.",
        "ms": "Kiri: hasil yang tidak dicukai. Kanan: belanja yang tidak dibenarkan kerana melanggar undang-undang.",
-       "eg": "Faedah dikecualikan cukai RM5,000 menambah untung perakaunan, tetapi tidak menambah cukai."
+       "eg": {
+        "en": "Tax-exempt interest of RM5,000 increases accounting profit but not tax.",
+        "ms": "Faedah dikecualikan cukai RM5,000 menambah untung perakaunan, tetapi tidak menambah cukai."
+       }
       },
       {
+       "en": "Life insurance proceeds on executives are not taxed. Donations to unapproved bodies are not deductible.",
        "ms": "Wang insurans hayat eksekutif tidak dicukai. Derma kepada badan yang tidak diluluskan tidak boleh ditolak.",
-       "eg": "Derma RM1,000 kepada kumpulan tanpa kelulusan LHDN: tambah balik."
+       "eg": {
+        "en": "A RM1,000 donation to a group without LHDN approval is added back.",
+        "ms": "Derma RM1,000 kepada kumpulan tanpa kelulusan LHDN: tambah balik."
+       }
       },
       {
+       "en": "Exempt dividends are not taxed. Entertainment may be wholly or partly disallowed under tax rules.",
        "ms": "Dividen dikecualikan tidak dicukai. Hiburan mungkin tidak dibenarkan sepenuhnya atau sebahagian, ikut peraturan cukai.",
-       "eg": "Makan malam bersama bakal pelanggan RM1,000: sebahagian mungkin ditolak balik dalam pengiraan cukai."
+       "eg": {
+        "en": "A RM1,000 dinner with a potential customer: part may be added back in the tax computation.",
+        "ms": "Makan malam bersama bakal pelanggan RM1,000: sebahagian mungkin ditolak balik dalam pengiraan cukai."
+       }
       }
      ]
     },
@@ -194,16 +226,28 @@
      ],
      "x": [
       {
+       "en": "Both sides recognise the item, but in different years. The final total is the same.",
        "ms": "Kedua-dua pihak mengiktirafnya, tetapi pada tahun berbeza. Jumlah akhirnya sama.",
-       "eg": "Mesin RM10,000: akaun membelanjakan RM2,000 setahun selama 5 tahun; cukai membenarkan RM5,000 pada tahun 1."
+       "eg": {
+        "en": "A machine of RM10,000: the accounts expense RM2,000 a year for 5 years; tax allows RM5,000 in year 1.",
+        "ms": "Mesin RM10,000: akaun membelanjakan RM2,000 setahun selama 5 tahun; cukai membenarkan RM5,000 pada tahun 1."
+       }
       },
       {
+       "en": "Most arise from timing, but some come from revaluations or business combinations.",
        "ms": "Kebanyakannya kerana masa, tetapi ada juga yang timbul daripada penilaian semula atau pembelian syarikat.",
-       "eg": "Bangunan dinilai semula naik RM200,000. Nilai buku berubah, tax base tidak."
+       "eg": {
+        "en": "A building is revalued up by RM200,000. Its carrying amount changes, but its tax base does not.",
+        "ms": "Bangunan dinilai semula naik RM200,000. Nilai buku berubah, tax base tidak."
+       }
       },
       {
+       "en": "If it leads to more tax in future = DTL. If it leads to tax savings = DTA.",
        "ms": "Kalau membawa cukai lebih pada masa depan = DTL. Kalau membawa penjimatan cukai = DTA.",
-       "eg": "Capital allowance lebih cepat = DTL. Provision for warranty = DTA."
+       "eg": {
+        "en": "Accelerated capital allowance = DTL. Provision for warranty = DTA.",
+        "ms": "Capital allowance lebih cepat = DTL. Provision for warranty = DTA."
+       }
       }
      ]
     },
@@ -294,20 +338,36 @@
      ],
      "x": [
       {
+       "en": "Look at the year the difference ARISES. Higher accounting profit means tax is postponed and will be paid later.",
        "ms": "Lihat tahun beza itu MUNCUL. Untung perakaunan lebih tinggi bermaksud cukai ditangguh, dan akan dibayar kemudian.",
-       "eg": "Tahun 1: untung 100,000, taxable income 80,000. Tahun depan taxable income akan lebih tinggi."
+       "eg": {
+        "en": "Year 1: accounting profit 100,000, taxable income 80,000. Taxable income will be higher in later years.",
+        "ms": "Tahun 1: untung 100,000, taxable income 80,000. Tahun depan taxable income akan lebih tinggi."
+       }
       },
       {
+       "en": "The tax base is the asset's value for tax purposes. A higher CA means more benefits will flow in than can be deducted.",
        "ms": "Tax base ialah nilai aset itu di mata cukai. CA lebih tinggi bermaksud masih banyak manfaat akan masuk tetapi sedikit sahaja yang boleh ditolak.",
-       "eg": "CA RM8,000, tax base RM5,000: beza RM3,000 → DTL RM720 (24%)."
+       "eg": {
+        "en": "CA RM8,000, tax base RM5,000: difference RM3,000 → DTL RM720 (24%).",
+        "ms": "CA RM8,000, tax base RM5,000: beza RM3,000 → DTL RM720 (24%)."
+       }
       },
       {
+       "en": "Liabilities work the opposite way. A CA higher than the tax base means there will be a tax deduction when the liability is paid.",
        "ms": "Liabiliti berfungsi terbalik. CA lebih tinggi daripada tax base bermaksud ada potongan cukai apabila hutang dibayar.",
-       "eg": "Provision for warranty RM10,000, tax base RM0: beza RM10,000 → DTA RM2,400."
+       "eg": {
+        "en": "Provision for warranty RM10,000, tax base RM0: difference RM10,000 → DTA RM2,400.",
+        "ms": "Provision for warranty RM10,000, tax base RM0: beza RM10,000 → DTA RM2,400."
+       }
       },
       {
+       "en": "DTL = more tax to pay in future. DTA = tax savings in future.",
        "ms": "DTL = janji membayar lebih cukai kemudian. DTA = janji mendapat penjimatan cukai kemudian.",
-       "eg": "DTL macam ansuran cukai tertangguh; DTA macam baucar diskaun cukai masa depan."
+       "eg": {
+        "en": "A DTL is like a postponed tax bill; a DTA is like a discount voucher for future tax.",
+        "ms": "DTL macam ansuran cukai tertangguh; DTA macam baucar diskaun cukai masa depan."
+       }
       }
      ]
     },
@@ -348,20 +408,36 @@
      ],
      "x": [
       {
+       "en": "Full provision means all temporary differences are included, not only selected ones. The method compares carrying amounts with tax bases.",
        "ms": "\"Full provision\" bermaksud semua temporary differences dikira, bukan yang dipilih sahaja. Kaedahnya membandingkan nilai dalam balance sheet dengan tax base.",
-       "eg": "Tiga aset dan satu provision berbeza daripada tax base: keempat-empat dikira."
+       "eg": {
+        "en": "Three assets and one provision differ from their tax bases: all four are included.",
+        "ms": "Tiga aset dan satu provision berbeza daripada tax base: keempat-empat dikira."
+       }
       },
       {
+       "en": "A company cannot say \"I will buy new machines later, so this difference will never reverse\".",
        "ms": "Syarikat tidak boleh berkata \"nanti saya beli mesin baru, jadi beza ini tidak akan berbalik\".",
-       "eg": "Walaupun syarikat membeli mesin setiap tahun, DTL mesin sedia ada tetap direkod penuh."
+       "eg": {
+        "en": "Even if the company buys machines every year, the DTL on existing machines is recorded in full.",
+        "ms": "Walaupun syarikat membeli mesin setiap tahun, DTL mesin sedia ada tetap direkod penuh."
+       }
       },
       {
+       "en": "One entry has two effects: tax expense in P/L and a DTA or DTL balance in the balance sheet.",
        "ms": "Satu catatan memberi dua kesan: belanja cukai dalam P/L dan baki DTA/DTL dalam balance sheet.",
-       "eg": "Dr Income tax expense 4,800, Cr Deferred tax liability 4,800."
+       "eg": {
+        "en": "Dr Income tax expense 4,800, Cr Deferred tax liability 4,800.",
+        "ms": "Dr Income tax expense 4,800, Cr Deferred tax liability 4,800."
+       }
       },
       {
+       "en": "The tax follows the original item. If the gain goes to OCI, its tax also goes to OCI.",
        "ms": "Cukai mengikut tempat item asal. Kalau untungnya ke OCI, cukainya pun ke OCI.",
-       "eg": "Surplus tanah RM100,000 ke OCI; deferred tax RM24,000 juga ke OCI (jika kadar 24%). Surplus bersih RM76,000."
+       "eg": {
+        "en": "Land surplus of RM100,000 to OCI; deferred tax of RM24,000 also to OCI (at a rate of 24%). Net surplus RM76,000.",
+        "ms": "Surplus tanah RM100,000 ke OCI; deferred tax RM24,000 juga ke OCI (jika kadar 24%). Surplus bersih RM76,000."
+       }
       }
      ]
     },
@@ -922,24 +998,44 @@
      ],
      "x": [
       {
+       "en": "A DTL is a liability, so it is recognised without waiting for certainty. There are only a few exceptions.",
        "ms": "DTL ialah hutang, jadi direkod tanpa perlu menunggu kepastian. Pengecualiannya sedikit sahaja.",
-       "eg": "Beza cukai atas mesin RM3,000: terus rekod DTL."
+       "eg": {
+        "en": "A temporary difference of RM3,000 on a machine: record the DTL straight away.",
+        "ms": "Beza cukai atas mesin RM3,000: terus rekod DTL."
+       }
       },
       {
+       "en": "A DTA is useful only if there are taxable profits to set it against. Without profits, the \"voucher\" cannot be used.",
        "ms": "DTA hanya berguna jika ada untung bercukai untuk ditolak. Tiada untung = \"baucar\" tidak boleh digunakan.",
-       "eg": "Syarikat rugi bertahun-tahun tanpa tanda pulih: jangan rekod DTA."
+       "eg": {
+        "en": "A company has made losses for years with no sign of recovery: do not recognise a DTA.",
+        "ms": "Syarikat rugi bertahun-tahun tanpa tanda pulih: jangan rekod DTA."
+       }
       },
       {
+       "en": "Without evidence, the benefit is not included in the balance sheet.",
        "ms": "Tanpa bukti, manfaat itu tidak dimasukkan ke dalam balance sheet.",
-       "eg": "Unutilised loss RM500,000 oleh syarikat yang masih rugi: tidak direkod, hanya didedahkan."
+       "eg": {
+        "en": "Unused losses of RM500,000 in a company still making losses: not recognised, only disclosed.",
+        "ms": "Unutilised loss RM500,000 oleh syarikat yang masih rugi: tidak direkod, hanya didedahkan."
+       }
       },
       {
+       "en": "Even if it is not recognised, users need to know that a potential benefit exists.",
        "ms": "Walaupun tidak direkod, pembaca tetap perlu tahu manfaat berpotensi itu wujud.",
-       "eg": "Nota: \"Kerugian cukai RM500,000 tidak diiktiraf sebagai DTA.\""
+       "eg": {
+        "en": "Note: \"Tax losses of RM500,000 are not recognised as a DTA.\"",
+        "ms": "Nota: \"Kerugian cukai RM500,000 tidak diiktiraf sebagai DTA.\""
+       }
       },
       {
+       "en": "Circumstances change. A DTA is reduced if future profits become doubtful, or recognised again if prospects recover.",
        "ms": "Keadaan berubah. DTA boleh dikurangkan jika untung masa depan jadi tidak pasti, atau direkod semula jika prospek pulih.",
-       "eg": "Kehilangan pelanggan utama: DTA RM50,000 dikurangkan kepada RM10,000."
+       "eg": {
+        "en": "A major customer is lost: a DTA of RM50,000 is reduced to RM10,000.",
+        "ms": "Kehilangan pelanggan utama: DTA RM50,000 dikurangkan kepada RM10,000."
+       }
       }
      ]
     },
@@ -964,20 +1060,36 @@
      ],
      "x": [
       {
+       "en": "Goodwill is a residual figure. Recording a DTL on it would increase goodwill again in an endless cycle, so the standard exempts it.",
        "ms": "Goodwill ialah angka baki. Merekod DTL atasnya akan menaikkan goodwill lagi, dan seterusnya, jadi standard mengecualikannya.",
-       "eg": "Goodwill RM1 juta, tax base RM0: tiada DTL walaupun ada beza."
+       "eg": {
+        "en": "Goodwill RM1 million, tax base RM0: no DTL although there is a difference.",
+        "ms": "Goodwill RM1 juta, tax base RM0: tiada DTL walaupun ada beza."
+       }
       },
       {
+       "en": "If a transaction affects neither accounting profit nor taxable profit on day one, there is no deferred tax. (A later amendment excludes leases that create equal differences.)",
        "ms": "Kalau pada hari pertama urus niaga tidak menyentuh untung perakaunan atau cukai, tiada deferred tax. (Pindaan kemudian mengecualikan sewaan yang mencipta beza sama besar.)",
-       "eg": "Beli bangunan yang langsung tidak layak potongan cukai: tiada deferred tax semasa pembelian."
+       "eg": {
+        "en": "A building that never qualifies for tax deductions is bought: no deferred tax at purchase.",
+        "ms": "Beli bangunan yang langsung tidak layak potongan cukai: tiada deferred tax semasa pembelian."
+       }
       },
       {
+       "en": "Use the rate that will apply when the difference reverses, provided the rate has been enacted or substantively enacted.",
        "ms": "Guna kadar yang akan terpakai semasa beza itu berbalik, asalkan kadar itu sudah diluluskan.",
-       "eg": "Kadar tahun ini 24%, tahun depan sudah digubal 22%. Guna 22% untuk beza yang berbalik tahun depan."
+       "eg": {
+        "en": "This year's rate is 24% and next year's enacted rate is 22%. Use 22% for differences that reverse next year.",
+        "ms": "Kadar tahun ini 24%, tahun depan sudah digubal 22%. Guna 22% untuk beza yang berbalik tahun depan."
+       }
       },
       {
+       "en": "Deferred tax is not discounted to present value, even if it is payable many years later, because the timing of reversal is hard to schedule.",
        "ms": "Tidak ditukar kepada present value walaupun akan dibayar bertahun-tahun lagi, kerana jadual pembalikan sukar ditentukan tepat.",
-       "eg": "DTL RM10,000 yang berbalik dalam 8 tahun tetap direkod RM10,000."
+       "eg": {
+        "en": "A DTL of RM10,000 reversing in 8 years is still recorded at RM10,000.",
+        "ms": "DTL RM10,000 yang berbalik dalam 8 tahun tetap direkod RM10,000."
+       }
       }
      ]
     }
@@ -1006,16 +1118,28 @@
      ],
      "x": [
       {
+       "en": "A tax loss is calculated under tax rules, so it may differ from the accounting loss.",
        "ms": "Tax loss dikira mengikut peraturan cukai, tidak semestinya sama dengan rugi perakaunan.",
-       "eg": "Hasil bercukai RM200,000, potongan RM260,000: tax loss RM60,000, cukai RM0."
+       "eg": {
+        "en": "Taxable revenue RM200,000, deductions RM260,000: tax loss RM60,000, tax RM0.",
+        "ms": "Hasil bercukai RM200,000, potongan RM260,000: tax loss RM60,000, cukai RM0."
+       }
       },
       {
+       "en": "Carryback = used to recover tax paid in earlier years. Carry forward = kept to reduce future tax.",
        "ms": "Carryback = guna untuk mendapatkan balik cukai tahun lepas. Carry forward = simpan untuk mengurangkan cukai akan datang.",
-       "eg": "Rugi RM60,000 dibawa ke hadapan. Tahun depan untung RM100,000, hanya RM40,000 dicukai."
+       "eg": {
+        "en": "A loss of RM60,000 is carried forward. Next year's profit is RM100,000, so only RM40,000 is taxed.",
+        "ms": "Rugi RM60,000 dibawa ke hadapan. Tahun depan untung RM100,000, hanya RM40,000 dicukai."
+       }
       },
       {
+       "en": "The loss has value only if there will be future profits to set it against.",
        "ms": "Kerugian itu bernilai hanya jika ada untung kelak untuk ditolak.",
-       "eg": "Rugi RM60,000 dan dijangka untung tahun depan: DTA = 60,000 × 24% = RM14,400."
+       "eg": {
+        "en": "A loss of RM60,000 with profit expected next year: DTA = 60,000 × 24% = RM14,400.",
+        "ms": "Rugi RM60,000 dan dijangka untung tahun depan: DTA = 60,000 × 24% = RM14,400."
+       }
       }
      ]
     },
@@ -1226,20 +1350,36 @@
      ],
      "x": [
       {
+       "en": "One instrument with two features: like a loan, and convertible into shares.",
        "ms": "Satu instrumen dengan dua sifat: seperti pinjaman, dan boleh ditukar menjadi syer.",
-       "eg": "Convertible bond RM100,000: pemegang mendapat faedah dan boleh menukarnya kepada syer."
+       "eg": {
+        "en": "A convertible bond of RM100,000: the holder receives interest and may convert it into shares.",
+        "ms": "Convertible bond RM100,000: pemegang mendapat faedah dan boleh menukarnya kepada syer."
+       }
       },
       {
+       "en": "Accounting splits it into liability and equity according to its substance.",
        "ms": "Perakaunan memecahkannya kepada hutang dan ekuiti berdasarkan sifat sebenarnya.",
-       "eg": "Terima RM100,000: liability RM92,000, equity RM8,000."
+       "eg": {
+        "en": "RM100,000 received: liability RM92,000, equity RM8,000.",
+        "ms": "Terima RM100,000: liability RM92,000, equity RM8,000."
+       }
       },
       {
+       "en": "Tax usually treats the whole amount as debt, so the liability's carrying amount differs from its tax base.",
        "ms": "Cukai biasanya masih melihat keseluruhannya sebagai hutang, jadi nilai liabiliti dalam buku berbeza daripada tax base.",
-       "eg": "CA RM92,000 lawan tax base RM100,000: beza RM8,000 → DTL, dan cukainya ke equity."
+       "eg": {
+        "en": "CA RM92,000 against tax base RM100,000: difference RM8,000 → DTL, with the tax charged to equity.",
+        "ms": "CA RM92,000 lawan tax base RM100,000: beza RM8,000 → DTL, dan cukainya ke equity."
+       }
       },
       {
+       "en": "This formula gives the liability's value for tax. Deduct amounts deductible later and add amounts taxable later.",
        "ms": "Formula ini memberi nilai liabiliti di mata cukai. Tolak jumlah yang boleh ditolak kemudian dan tambah jumlah yang akan dicukai.",
-       "eg": "Provision RM10,000 yang boleh ditolak apabila dibayar: tax base = 10,000 − 10,000 = 0."
+       "eg": {
+        "en": "A provision of RM10,000 deductible when paid: tax base = 10,000 − 10,000 = 0.",
+        "ms": "Provision RM10,000 yang boleh ditolak apabila dibayar: tax base = 10,000 − 10,000 = 0."
+       }
       }
      ]
     },
@@ -1486,20 +1626,36 @@
      ],
      "x": [
       {
+       "en": "The company pays employees or suppliers with shares, or with cash based on the share price.",
        "ms": "Syarikat membayar pekerja atau pembekal dengan syer, atau tunai yang nilainya ikut harga syer.",
-       "eg": "Pekerja diberi hak membeli 1,000 syer pada RM2 selepas 3 tahun bekerja."
+       "eg": {
+        "en": "An employee may buy 1,000 shares at RM2 after 3 years of service.",
+        "ms": "Pekerja diberi hak membeli 1,000 syer pada RM2 selepas 3 tahun bekerja."
+       }
       },
       {
+       "en": "The vesting period is the time the employee must work to qualify. The expense is spread over that period.",
        "ms": "Vesting period ialah tempoh pekerja mesti bekerja untuk layak. Belanjanya disebar sepanjang tempoh itu.",
-       "eg": "Opsyen bernilai RM30,000, vesting 3 tahun: belanja RM10,000 setahun."
+       "eg": {
+        "en": "Options worth RM30,000, vesting over 3 years: an expense of RM10,000 a year.",
+        "ms": "Opsyen bernilai RM30,000, vesting 3 tahun: belanja RM10,000 setahun."
+       }
       },
       {
+       "en": "Tax waits until the options are actually exercised.",
        "ms": "Cukai menunggu sehingga opsyen benar-benar digunakan.",
-       "eg": "Belanja direkod tahun 1 hingga 3, potongan cukai mungkin hanya pada tahun 4."
+       "eg": {
+        "en": "The expense is recorded in years 1 to 3, but the tax deduction may come only in year 4.",
+        "ms": "Belanja direkod tahun 1 hingga 3, potongan cukai mungkin hanya pada tahun 4."
+       }
       },
       {
+       "en": "The expense is already in the accounts but the tax deduction has not come yet. That future saving is a DTA.",
        "ms": "Belanja sudah direkod dalam akaun tetapi potongan cukai belum datang. Penjimatan masa depan itu ialah DTA.",
-       "eg": "Belanja RM10,000 tahun 1 × 24% = DTA RM2,400 (jika memenuhi syarat)."
+       "eg": {
+        "en": "Year 1 expense RM10,000 × 24% = DTA RM2,400 (if the criteria are met).",
+        "ms": "Belanja RM10,000 tahun 1 × 24% = DTA RM2,400 (jika memenuhi syarat)."
+       }
       }
      ]
     },
@@ -1555,12 +1711,20 @@
      ],
      "x": [
       {
+       "en": "Split the difference by the year it reverses and multiply by each year's rate.",
        "ms": "Pecahkan beza mengikut tahun ia berbalik dan darab dengan kadar tahun masing-masing.",
-       "eg": "Berbalik 2027: 10,000 × 24% = 2,400; 2028: 10,000 × 22% = 2,200. Deferred tax RM4,600."
+       "eg": {
+        "en": "Reversing in 2027: 10,000 × 24% = 2,400; 2028: 10,000 × 22% = 2,200. Deferred tax RM4,600.",
+        "ms": "Berbalik 2027: 10,000 × 24% = 2,400; 2028: 10,000 × 22% = 2,200. Deferred tax RM4,600."
+       }
       },
       {
+       "en": "Existing deferred tax must be recalculated when the rate changes. The adjustment goes to P/L in the year of the change.",
        "ms": "Baki deferred tax lama perlu dikira semula apabila kadar berubah. Perbezaannya masuk P/L tahun kadar itu berubah.",
-       "eg": "Beza RM50,000: DTL lama 25% = 12,500; kadar baru 24% = 12,000. Kurangkan DTL RM500 dan belanja cukai RM500."
+       "eg": {
+        "en": "Difference RM50,000: old DTL at 25% = 12,500; new rate 24% = 12,000. Reduce the DTL and tax expense by RM500.",
+        "ms": "Beza RM50,000: DTL lama 25% = 12,500; kadar baru 24% = 12,000. Kurangkan DTL RM500 dan belanja cukai RM500."
+       }
       }
      ]
     },
@@ -1779,16 +1943,28 @@
      ],
      "x": [
       {
+       "en": "In practice there are many items at once, so arrange them in a table: taxable and deductible.",
        "ms": "Dalam dunia sebenar ada banyak item serentak, jadi susun dalam jadual: taxable dan deductible.",
-       "eg": "Mesin (taxable 30,000), warranty (deductible 10,000), hutang ragu (deductible 5,000)."
+       "eg": {
+        "en": "Machine (taxable 30,000), warranty (deductible 10,000), doubtful debts (deductible 5,000).",
+        "ms": "Mesin (taxable 30,000), warranty (deductible 10,000), hutang ragu (deductible 5,000)."
+       }
       },
       {
+       "en": "Add up all taxable differences, then multiply by the rate.",
        "ms": "Jumlahkan semua beza taxable, kemudian darab kadar.",
-       "eg": "30,000 × 24% = DTL RM7,200."
+       "eg": {
+        "en": "30,000 × 24% = DTL RM7,200.",
+        "ms": "30,000 × 24% = DTL RM7,200."
+       }
       },
       {
+       "en": "Add up all deductible differences, then multiply by the rate.",
        "ms": "Jumlahkan semua beza deductible, kemudian darab kadar.",
-       "eg": "15,000 × 24% = DTA RM3,600."
+       "eg": {
+        "en": "15,000 × 24% = DTA RM3,600.",
+        "ms": "15,000 × 24% = DTA RM3,600."
+       }
       }
      ]
     },
@@ -2106,24 +2282,44 @@
      ],
      "x": [
       {
+       "en": "This is the tax on this year's taxable profit only.",
        "ms": "Cukai untuk untung tahun ini sahaja.",
-       "eg": "\"Current tax: RM19,200.\""
+       "eg": {
+        "en": "\"Current tax: RM19,200.\"",
+        "ms": "\"Current tax: RM19,200.\""
+       }
       },
       {
+       "en": "This is the part of tax expense from temporary differences arising or reversing this year.",
        "ms": "Bahagian belanja cukai yang datang daripada beza masa yang muncul atau berbalik tahun ini.",
-       "eg": "\"Deferred tax: RM4,800.\" Jumlah belanja cukai RM24,000."
+       "eg": {
+        "en": "\"Deferred tax: RM4,800.\" Total tax expense RM24,000.",
+        "ms": "\"Deferred tax: RM4,800.\" Jumlah belanja cukai RM24,000."
+       }
       },
       {
+       "en": "This shows where the tax was charged, because not all of it goes to P/L.",
        "ms": "Menunjukkan ke mana cukai dicaj, kerana tidak semuanya ke P/L.",
-       "eg": "P/L RM24,000; OCI RM24,000 bagi surplus tanah."
+       "eg": {
+        "en": "P/L RM24,000; OCI RM24,000 for the land surplus.",
+        "ms": "P/L RM24,000; OCI RM24,000 bagi surplus tanah."
+       }
       },
       {
+       "en": "A breakdown by type helps users to understand the causes of deferred tax.",
        "ms": "Pecahan mengikut jenis membantu pembaca memahami punca deferred tax.",
-       "eg": "\"PPE: DTL 7,200; Provisions: DTA 2,400; Unused losses: DTA 14,400.\""
+       "eg": {
+        "en": "\"PPE: DTL 7,200; Provisions: DTA 2,400; Unused losses: DTA 14,400.\"",
+        "ms": "\"PPE: DTL 7,200; Provisions: DTA 2,400; Unused losses: DTA 14,400.\""
+       }
       },
       {
+       "en": "Benefits that do not yet qualify for recognition are still disclosed.",
        "ms": "Manfaat yang belum layak direkod tetap diberitahu.",
-       "eg": "\"Kerugian cukai RM500,000 tidak diiktiraf kerana untung masa depan tidak pasti.\""
+       "eg": {
+        "en": "\"Tax losses of RM500,000 are not recognised because future profits are uncertain.\"",
+        "ms": "\"Kerugian cukai RM500,000 tidak diiktiraf kerana untung masa depan tidak pasti.\""
+       }
       }
      ]
     }
@@ -2157,16 +2353,28 @@
      ],
      "x": [
       {
+       "en": "The buyer raises the assets to fair value, but LHDN still uses the old cost.",
        "ms": "Pembeli menaikkan nilai aset kepada fair value, tetapi LHDN masih menggunakan kos lama.",
-       "eg": "Bangunan: fair value RM1.5 juta, tax base RM1 juta. Beza RM500,000 → DTL RM120,000."
+       "eg": {
+        "en": "Building: fair value RM1.5 million, tax base RM1 million. Difference RM500,000 → DTL RM120,000.",
+        "ms": "Bangunan: fair value RM1.5 juta, tax base RM1 juta. Beza RM500,000 → DTL RM120,000."
+       }
       },
       {
+       "en": "This is the same exemption as before, to avoid an endless cycle between goodwill and DTL.",
        "ms": "Pengecualian yang sama seperti sebelum ini, supaya tiada pusingan goodwill dan DTL yang tidak habis.",
-       "eg": "Goodwill RM2 juta: tiada DTL pada pengiktirafan awal."
+       "eg": {
+        "en": "Goodwill RM2 million: no DTL on initial recognition.",
+        "ms": "Goodwill RM2 juta: tiada DTL pada pengiktirafan awal."
+       }
       },
       {
+       "en": "New information about conditions at the acquisition date (within the 12-month measurement period) can change the DTA and goodwill.",
        "ms": "Maklumat baru tentang keadaan pada tarikh pembelian (dalam tempoh pengukuran 12 bulan) boleh mengubah DTA dan goodwill.",
-       "eg": "3 bulan selepas membeli, baru diketahui kerugian cukai syarikat itu sah digunakan. DTA direkod, goodwill berkurang."
+       "eg": {
+        "en": "Three months after the acquisition, the target's tax losses are found to be usable. A DTA is recognised and goodwill falls.",
+        "ms": "3 bulan selepas membeli, baru diketahui kerugian cukai syarikat itu sah digunakan. DTA direkod, goodwill berkurang."
+       }
       }
      ]
     },
@@ -2187,12 +2395,20 @@
      ],
      "x": [
       {
+       "en": "The group eliminates profit on sales between its own companies, so inventory is reduced. The buyer's tax base stays at the price it paid.",
        "ms": "Kumpulan menghapuskan untung jualan antara syarikat sendiri, jadi nilai stok turun. Tetapi tax base syarikat pembeli kekal pada harga yang dibayarnya.",
-       "eg": "Ibu menjual stok kos RM80 kepada anak pada RM100. CA kumpulan 80, tax base 100: beza deductible 20 → DTA RM4.80."
+       "eg": {
+        "en": "The parent sells stock costing RM80 to its subsidiary for RM100. Group CA 80, tax base 100: deductible difference 20 → DTA RM4.80.",
+        "ms": "Ibu menjual stok kos RM80 kepada anak pada RM100. CA kumpulan 80, tax base 100: beza deductible 20 → DTA RM4.80."
+       }
       },
       {
+       "en": "Tax rates differ between countries or companies. Use the buyer's rate because the buyer will get the deduction when the stock is sold.",
        "ms": "Kadar cukai berbeza antara negara atau syarikat. Guna kadar pembeli kerana dialah yang akan mendapat potongan apabila stok dijual.",
-       "eg": "Penjual 24%, pembeli 17%: DTA = 20 × 17% = RM3.40."
+       "eg": {
+        "en": "Seller 24%, buyer 17%: DTA = 20 × 17% = RM3.40.",
+        "ms": "Penjual 24%, pembeli 17%: DTA = 20 × 17% = RM3.40."
+       }
       }
      ]
     },

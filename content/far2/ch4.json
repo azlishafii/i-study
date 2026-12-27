@@ -54,20 +54,36 @@
      ],
      "x": [
       {
+       "en": "The owner earns rent and does not use the building in its own business. The building is an investment.",
        "ms": "Pemilik mendapat wang daripada sewa, bukan daripada menggunakan bangunan itu untuk perniagaannya. Bangunan itu ialah pelaburan.",
-       "eg": "Syarikat perkapalan membeli 3 unit kedai dan menyewakannya kepada klinik dan bank."
+       "eg": {
+        "en": "A shipping company buys 3 shop units and rents them to a clinic and a bank.",
+        "ms": "Syarikat perkapalan membeli 3 unit kedai dan menyewakannya kepada klinik dan bank."
+       }
       },
       {
+       "en": "The purpose is to wait for a long-term rise in value. There is no own use and no intention to sell quickly.",
        "ms": "Tujuannya menunggu nilai naik dalam jangka panjang. Tiada penggunaan dan tiada niat menjual cepat.",
-       "eg": "Syarikat membeli tanah kosong berhampiran lebuh raya baru dan menyimpannya 10 tahun."
+       "eg": {
+        "en": "A company buys vacant land near a new highway and keeps it for 10 years.",
+        "ms": "Syarikat membeli tanah kosong berhampiran lebuh raya baru dan menyimpannya 10 tahun."
+       }
       },
       {
+       "en": "If the company uses the property in its own operations, it is PPE. Ask: \"Who uses this building?\"",
        "ms": "Kalau syarikat menggunakan hartanah itu untuk operasinya sendiri, ia PPE. Tanya: \"Siapa yang menggunakan bangunan ini?\"",
-       "eg": "Gudang menyimpan barang syarikat sendiri = PPE. Gudang disewakan kepada syarikat lain = investment property."
+       "eg": {
+        "en": "A warehouse storing the company's own goods is PPE. A warehouse rented to another company is investment property.",
+        "ms": "Gudang menyimpan barang syarikat sendiri = PPE. Gudang disewakan kepada syarikat lain = investment property."
+       }
       },
       {
+       "en": "For a property developer, houses and shops are trading goods, like clothes to a clothing shop. They are therefore inventory.",
        "ms": "Bagi pemaju hartanah, rumah dan kedai ialah barang niaga, sama seperti baju bagi kedai pakaian. Jadi ia inventory.",
-       "eg": "Pemaju membina 100 rumah untuk dijual = inventory (MFRS 102)."
+       "eg": {
+        "en": "A developer builds 100 houses for sale: inventory (MFRS 102).",
+        "ms": "Pemaju membina 100 rumah untuk dijual = inventory (MFRS 102)."
+       }
       }
      ]
     },
@@ -76,8 +92,12 @@
      "en": "**Includes:** property held by the owner, and property held by a lessee under a finance lease.",
      "ms": "**Termasuk:** hartanah yang dipegang oleh pemilik, dan hartanah yang dipegang oleh pajakan (lessee) di bawah pajakan kewangan.",
      "x": {
+      "en": "Not only the registered owner can have investment property. A lessee that holds a right to use a property and sublets it can also have investment property.",
       "ms": "Bukan pemilik berdaftar sahaja boleh ada IP. Penyewa yang memegang hak menggunakan hartanah dan menyewakannya semula juga boleh mempunyai IP.",
-      "eg": "Syarikat menyewa bangunan 30 tahun, kemudian menyewakan setiap tingkat kepada orang lain untuk untung."
+      "eg": {
+       "en": "A company leases a building for 30 years and sublets each floor for profit.",
+       "ms": "Syarikat menyewa bangunan 30 tahun, kemudian menyewakan setiap tingkat kepada orang lain untuk untung."
+      }
      }
     },
     {
@@ -106,8 +126,12 @@
      "en": "**Owner-occupied property (OOP)** = property held (by the owner, or by a lessee under a finance lease) for use in the production/supply of goods or services, or for administrative purposes. → Accounted for under **MFRS 116 (PPE)**.",
      "ms": "**Hartanah diduduki pemilik (OOP)** = hartanah yang dipegang (oleh pemilik, atau lessee di bawah pajakan kewangan) untuk digunakan dalam pengeluaran/bekalan barang atau perkhidmatan, atau untuk tujuan pentadbiran. → Diakaunkan di bawah **MFRS 116 (PPE)**.",
      "x": {
+      "en": "Owner-occupied property is the opposite of investment property: it is used by the business itself. It supports operations like other assets, so MFRS 116 applies.",
       "ms": "OOP ialah lawan IP: hartanah yang digunakan oleh perniagaan sendiri. Kerana ia menyokong operasi seperti aset lain, ia ikut MFRS 116.",
-      "eg": "Pejabat tempat akauntan syarikat bekerja setiap hari."
+      "eg": {
+       "en": "The office where the company's accountants work every day.",
+       "ms": "Pejabat tempat akauntan syarikat bekerja setiap hari."
+      }
      }
     },
     {
@@ -124,16 +148,28 @@
      ],
      "x": [
       {
+       "en": "Staff housing supports the company's operations because employees need to live nearby. Rent is not its main purpose, so it is owner-occupied even at market rent.",
        "ms": "Rumah pekerja menyokong operasi syarikat: pekerja perlu tinggal berdekatan. Sewa bukan tujuan utamanya, jadi masih OOP walaupun sewa harga pasaran.",
-       "eg": "Ladang menyediakan rumah kepada pekerja dengan sewa RM500 sebulan. Tetap PPE."
+       "eg": {
+        "en": "A plantation houses its workers for RM500 a month. The houses are still PPE.",
+        "ms": "Ladang menyediakan rumah kepada pekerja dengan sewa RM500 sebulan. Tetap PPE."
+       }
       },
       {
+       "en": "It is used for administration, which is one of the uses of PPE.",
        "ms": "Digunakan untuk pentadbiran, iaitu salah satu kegunaan PPE.",
-       "eg": "Ibu pejabat bank yang menempatkan jabatan kewangan dan HR."
+       "eg": {
+        "en": "A bank's head office that houses its finance and HR departments.",
+        "ms": "Ibu pejabat bank yang menempatkan jabatan kewangan dan HR."
+       }
       },
       {
+       "en": "It is used to produce goods, which is also a use of PPE.",
        "ms": "Digunakan untuk pengeluaran barang, juga kegunaan PPE.",
-       "eg": "Kilang biskut milik syarikat biskut."
+       "eg": {
+        "en": "A biscuit factory owned by a biscuit company.",
+        "ms": "Kilang biskut milik syarikat biskut."
+       }
       }
      ]
     },
@@ -203,20 +239,36 @@
      ],
      "x": [
       {
+       "en": "Purpose is the main difference. Investment property earns rental or capital gains; PPE is used in the business.",
        "ms": "Tujuan ialah pembeza utama. IP = tunggu wang masuk; PPE = guna untuk buat kerja.",
-       "eg": "Bangunan yang sama: disewakan = IP, dijadikan pejabat sendiri = PPE."
+       "eg": {
+        "en": "The same building: rented out, it is investment property; used as the company's own office, it is PPE.",
+        "ms": "Bangunan yang sama: disewakan = IP, dijadikan pejabat sendiri = PPE."
+       }
       },
       {
+       "en": "Investment property generates cash flows largely independently of other assets. PPE needs machines, workers and materials together to generate cash.",
        "ms": "Sewa IP masuk tanpa bergantung pada aset lain. PPE pula memerlukan mesin, pekerja dan bahan bersama-sama untuk menghasilkan tunai.",
-       "eg": "Sewa kedai RM3,000 masuk setiap bulan sendiri. Kilang kosong tanpa mesin tidak menghasilkan apa-apa."
+       "eg": {
+        "en": "Shop rent of RM3,000 comes in every month by itself. An empty factory without machines produces nothing.",
+        "ms": "Sewa kedai RM3,000 masuk setiap bulan sendiri. Kilang kosong tanpa mesin tidak menghasilkan apa-apa."
+       }
       },
       {
+       "en": "A wrong classification means the wrong standard, and every later measurement is also wrong. Classify first.",
        "ms": "Salah kelas bermaksud salah standard, dan semua ukuran selepas itu turut salah. Jadi kelaskan dahulu.",
-       "eg": "Soalan exam: langkah pertama ialah nyatakan IP (MFRS 140) atau PPE (MFRS 116)."
+       "eg": {
+        "en": "Exam question: the first step is to state investment property (MFRS 140) or PPE (MFRS 116).",
+        "ms": "Soalan exam: langkah pertama ialah nyatakan IP (MFRS 140) atau PPE (MFRS 116)."
+       }
       },
       {
+       "en": "Both have a cost option. The difference: investment property may use fair value (gains to P/L, no depreciation); PPE may use revaluation (surplus to OCI, still depreciated).",
        "ms": "Kedua-duanya ada pilihan kos. Bezanya: IP guna fair value (untung ke P/L, tiada susut nilai); PPE guna revaluation (surplus ke OCI, masih susut nilai).",
-       "eg": "Nilai naik RM100,000: IP fair value model → P/L; PPE revaluation → OCI."
+       "eg": {
+        "en": "Value rises by RM100,000: investment property under the fair value model → P/L; PPE under the revaluation model → OCI.",
+        "ms": "Nilai naik RM100,000: IP fair value model → P/L; PPE revaluation → OCI."
+       }
       }
      ]
     },
@@ -259,24 +311,44 @@
      ],
      "x": [
       {
+       "en": "The key words are \"long-term\". If the purpose is to buy and sell quickly as a business, it is inventory.",
        "ms": "Kuncinya \"jangka panjang\". Kalau tujuannya beli dan jual cepat sebagai perniagaan, ia inventory.",
-       "eg": "Simpan tanah 15 tahun sebagai pelaburan = IP. Syarikat jual beli tanah setiap 3 bulan = inventory."
+       "eg": {
+        "en": "Land kept for 15 years as an investment is investment property. A company trading land every 3 months has inventory.",
+        "ms": "Simpan tanah 15 tahun sebagai pelaburan = IP. Syarikat jual beli tanah setiap 3 bulan = inventory."
+       }
       },
       {
+       "en": "If the future use is undecided, the standard treats the land as held for capital appreciation, so it is investment property.",
        "ms": "Kalau belum ada keputusan, standard menganggap tanah itu dipegang untuk kenaikan nilai. Jadi ia IP.",
-       "eg": "Lembaga pengarah membeli tanah tetapi belum memutuskan sama ada mahu bina kilang atau jual."
+       "eg": {
+        "en": "The board buys land but has not decided whether to build a factory or sell it.",
+        "ms": "Lembaga pengarah membeli tanah tetapi belum memutuskan sama ada mahu bina kilang atau jual."
+       }
       },
       {
+       "en": "Under an operating lease, the building is rented out but the risks and rewards of ownership stay with the owner.",
        "ms": "Operating lease bermaksud bangunan disewakan tetapi risiko dan ganjaran pemilikan kekal pada tuan punya.",
-       "eg": "Menara pejabat disewakan 3 tahun kepada beberapa penyewa."
+       "eg": {
+        "en": "An office tower leased for 3 years to several tenants.",
+        "ms": "Menara pejabat disewakan 3 tahun kepada beberapa penyewa."
+       }
       },
       {
+       "en": "Being vacant does not change its purpose. While it is held to be leased out, it is investment property.",
        "ms": "Kosong tidak mengubah tujuannya. Selagi ia dipegang untuk disewakan, ia IP.",
-       "eg": "Penyewa lama keluar pada Mac; pemilik mengiklankan unit itu. Sepanjang kosong, ia masih IP."
+       "eg": {
+        "en": "The old tenant leaves in March and the owner advertises the unit. While it is empty, it is still investment property.",
+        "ms": "Penyewa lama keluar pada Mac; pemilik mengiklankan unit itu. Sepanjang kosong, ia masih IP."
+       }
       },
       {
+       "en": "The intended future use determines the classification, even if the building is not finished.",
        "ms": "Niat penggunaan masa depan menentukan kelas, walaupun bangunan belum siap.",
-       "eg": "Syarikat sedang membina pusat beli-belah untuk disewakan. Semasa pembinaan pun ia IP."
+       "eg": {
+        "en": "A company is building a shopping mall to rent out. It is investment property even during construction.",
+        "ms": "Syarikat sedang membina pusat beli-belah untuk disewakan. Semasa pembinaan pun ia IP."
+       }
       }
      ]
     },
@@ -301,8 +373,12 @@
      "en": "Some property has a portion for rental/appreciation AND a portion for own use (e.g. a building where the owner uses floors 1–2 and rents out floors 3–10).",
      "ms": "Sesetengah hartanah ada satu bahagian untuk sewa/peningkatan nilai DAN satu bahagian untuk kegunaan sendiri (cth bangunan: pemilik guna tingkat 1–2, tingkat 3–10 disewakan).",
      "x": {
+      "en": "One building may have two uses. The question is whether to split it into two assets or treat it as one.",
       "ms": "Satu bangunan boleh ada dua tujuan. Soalannya: dipisahkan kepada dua aset atau dianggap satu aset sahaja?",
-      "eg": "Bangunan 10 tingkat: tingkat 1 dan 2 pejabat sendiri, tingkat 3 hingga 10 disewakan."
+      "eg": {
+       "en": "A 10-storey building: floors 1 and 2 are the company's office, floors 3 to 10 are rented out.",
+       "ms": "Bangunan 10 tingkat: tingkat 1 dan 2 pejabat sendiri, tingkat 3 hingga 10 disewakan."
+      }
      }
     },
     {
@@ -319,16 +395,28 @@
      ],
      "x": [
       {
+       "en": "Test whether each portion could be sold or leased separately. If yes, there are really two assets.",
        "ms": "Uji sama ada setiap bahagian boleh ada geran atau pajakan sendiri. Itu menunjukkan ia sebenarnya dua aset.",
-       "eg": "Bangunan dengan strata title: setiap tingkat boleh dijual berasingan."
+       "eg": {
+        "en": "A building with strata titles: each floor can be sold separately.",
+        "ms": "Bangunan dengan strata title: setiap tingkat boleh dijual berasingan."
+       }
       },
       {
+       "en": "If the portions can be separated, each follows its own standard.",
        "ms": "Kalau boleh dipisahkan, setiap bahagian ikut standardnya sendiri.",
-       "eg": "Tingkat 1 dan 2 = PPE (RM2 juta), tingkat 3 hingga 10 = IP (RM8 juta)."
+       "eg": {
+        "en": "Floors 1 and 2 = PPE (RM2 million); floors 3 to 10 = investment property (RM8 million).",
+        "ms": "Tingkat 1 dan 2 = PPE (RM2 juta), tingkat 3 hingga 10 = IP (RM8 juta)."
+       }
       },
       {
+       "en": "If they cannot be separated, the whole building follows its main use. It is investment property only if the owner-occupied portion is insignificant.",
        "ms": "Kalau tidak boleh dipisahkan, seluruh bangunan ikut kegunaan yang utama. IP hanya jika bahagian guna sendiri sangat kecil.",
-       "eg": "Guna sendiri 3% daripada keluasan: keseluruhan IP. Guna sendiri 40%: keseluruhan PPE."
+       "eg": {
+        "en": "Own use 3% of the area: all investment property. Own use 40%: all PPE.",
+        "ms": "Guna sendiri 3% daripada keluasan: keseluruhan IP. Guna sendiri 40%: keseluruhan PPE."
+       }
       }
      ]
     },
@@ -353,8 +441,12 @@
      "en": "If the owner provides services to the occupants, the question is: are the services **significant** to the whole arrangement?",
      "ms": "Jika pemilik menyediakan perkhidmatan kepada penghuni, soalannya: adakah perkhidmatan itu **signifikan** kepada keseluruhan pengaturan?",
      "x": {
+      "en": "Owners often provide services. If these are insignificant, the main income is still rent (investment property). If they are significant, the owner is really running a service business (PPE).",
       "ms": "Tuan bangunan sering memberi perkhidmatan. Kalau kecil, wang utama masih sewa (IP). Kalau besar, dia sebenarnya menjalankan perniagaan perkhidmatan (PPE).",
-      "eg": "Tanya: \"Pelanggan membayar untuk ruang, atau untuk servis?\""
+      "eg": {
+       "en": "Ask: \"Is the customer paying for space or for service?\"",
+       "ms": "Tanya: \"Pelanggan membayar untuk ruang, atau untuk servis?\""
+      }
      }
     },
     {
@@ -399,12 +491,20 @@
      ],
      "x": [
       {
+       "en": "Security and maintenance only support the rental. Tenants come because they want office space.",
        "ms": "Keselamatan dan penyelenggaraan hanya menyokong sewaan. Penyewa datang kerana mahukan ruang pejabat.",
-       "eg": "Menara pejabat menyediakan pengawal dan membaiki lif. Masih investment property."
+       "eg": {
+        "en": "An office tower provides guards and lift repairs. It is still investment property.",
+        "ms": "Menara pejabat menyediakan pengawal dan membaiki lif. Masih investment property."
+       }
       },
       {
+       "en": "Hotel guests pay for the experience: cleaned rooms, breakfast and a 24-hour desk. The building is a tool for running a business.",
        "ms": "Tetamu hotel membayar untuk pengalaman: bilik dikemas, sarapan, kaunter 24 jam. Bangunan hotel jadi alat menjalankan perniagaan.",
-       "eg": "Hotel yang diurus sendiri oleh pemilik = PPE. Kalau pemilik hanya menyewakan bangunan kepada pengendali hotel, ia mungkin IP."
+       "eg": {
+        "en": "A hotel managed by its owner is PPE. If the owner only leases the building to a hotel operator, it may be investment property.",
+        "ms": "Hotel yang diurus sendiri oleh pemilik = PPE. Kalau pemilik hanya menyewakan bangunan kepada pengendali hotel, ia mungkin IP."
+       }
       }
      ]
     },
@@ -429,8 +529,12 @@
      "en": "Recognise investment property as an asset **if and only if** BOTH conditions are met:",
      "ms": "Iktiraf hartanah pelaburan sebagai aset **jika dan hanya jika** KEDUA-DUA syarat dipenuhi:",
      "x": {
+      "en": "\"If and only if\" means both conditions are compulsory. They are the same as for PPE.",
       "ms": "\"If and only if\" bermaksud kedua-dua syarat wajib dan tiada jalan lain. Syaratnya sama seperti PPE.",
-      "eg": "Bangunan yang sudah dibeli dan disewakan: sewa akan masuk, kos ada dalam perjanjian jual beli. Direkod."
+      "eg": {
+       "en": "A building is bought and rented out: rent will flow in and the cost is in the sale agreement. It is recognised.",
+       "ms": "Bangunan yang sudah dibeli dan disewakan: sewa akan masuk, kos ada dalam perjanjian jual beli. Direkod."
+      }
      }
     },
     {
@@ -445,12 +549,20 @@
      ],
      "x": [
       {
+       "en": "The benefits are rental income or a rise in value.",
        "ms": "Manfaat ialah sewa yang diterima atau kenaikan nilai.",
-       "eg": "Sudah ada penyewa dengan kontrak 3 tahun."
+       "eg": {
+        "en": "There is already a tenant with a 3-year contract.",
+        "ms": "Sudah ada penyewa dengan kontrak 3 tahun."
+       }
       },
       {
+       "en": "There is a purchase price or construction cost supported by documents.",
        "ms": "Ada harga beli atau kos pembinaan yang boleh disokong dokumen.",
-       "eg": "Perjanjian jual beli RM1.5 juta."
+       "eg": {
+        "en": "A sale and purchase agreement for RM1.5 million.",
+        "ms": "Perjanjian jual beli RM1.5 juta."
+       }
       }
      ]
     }
@@ -475,8 +587,12 @@
      "en": "At **cost**. **Transaction costs are included** (e.g. legal fees, property transfer tax/stamp duty, professional fees).",
      "ms": "Pada **kos**. **Kos transaksi dimasukkan** (cth yuran guaman, duti setem/cukai pindah milik, yuran profesional).",
      "x": {
+      "en": "Initial measurement is always at cost, even if the company later chooses fair value. Transaction costs are included because they are necessary to acquire the property.",
       "ms": "Rekod pertama sentiasa pada kos, walaupun selepas itu syarikat memilih fair value. Kos urus niaga dimasukkan kerana perlu untuk mendapatkan hartanah.",
-      "eg": "Harga RM1,000,000 + duti setem RM24,000 + guaman RM10,000 = RM1,034,000."
+      "eg": {
+       "en": "Price RM1,000,000 + stamp duty RM24,000 + legal fees RM10,000 = RM1,034,000.",
+       "ms": "Harga RM1,000,000 + duti setem RM24,000 + guaman RM10,000 = RM1,034,000."
+      }
      }
     },
     {
@@ -489,8 +605,12 @@
      "en": "Entity **chooses ONE accounting policy**: **Cost model** OR **Fair value (FV) model**, and applies it **consistently** (para 30) to all its investment property.",
      "ms": "Entiti **pilih SATU dasar perakaunan**: **Model kos** ATAU **Model nilai saksama (FV)**, dan guna **secara konsisten** (para 30) untuk semua hartanah pelaburannya.",
      "x": {
+      "en": "One policy applies to all investment property. A company cannot use fair value for buildings that rise and cost for those that fall.",
       "ms": "Satu dasar untuk semua IP. Tidak boleh memilih fair value untuk bangunan yang naik nilai dan kos untuk yang turun.",
-      "eg": "Syarikat ada 5 IP. Jika memilih fair value model, kelima-limanya dinilai setiap tahun."
+      "eg": {
+       "en": "A company has 5 investment properties. If it chooses the fair value model, all five are valued every year.",
+       "ms": "Syarikat ada 5 IP. Jika memilih fair value model, kelima-limanya dinilai setiap tahun."
+      }
      }
     },
     {
@@ -571,24 +691,44 @@
      ],
      "x": [
       {
+       "en": "The cost model borrows the rules for PPE. The fair value model has its own rules in MFRS 140.",
        "ms": "Cost model meminjam peraturan PPE. Fair value model ada peraturan sendiri dalam MFRS 140.",
-       "eg": "Soalan menyebut \"cost model\" = fikir susut nilai dan impairment."
+       "eg": {
+        "en": "A question mentions \"cost model\": think of depreciation and impairment.",
+        "ms": "Soalan menyebut \"cost model\" = fikir susut nilai dan impairment."
+       }
       },
       {
+       "en": "Cost: original cost less wear. Fair value: the market value on the reporting date.",
        "ms": "Kos: nilai lama tolak haus. Fair value: nilai pasaran pada hari laporan.",
-       "eg": "Beli RM1 juta, 5 tahun kemudian: kos RM900,000 (selepas susut nilai), fair value RM1.4 juta."
+       "eg": {
+        "en": "Bought for RM1 million; 5 years later: cost RM900,000 (after depreciation), fair value RM1.4 million.",
+        "ms": "Beli RM1 juta, 5 tahun kemudian: kos RM900,000 (selepas susut nilai), fair value RM1.4 juta."
+       }
       },
       {
+       "en": "Fair value already reflects the building's actual condition, including ageing. Deducting depreciation as well would count it twice.",
        "ms": "Fair value sudah menggambarkan keadaan sebenar bangunan, termasuk usang. Menolak susut nilai lagi bermakna mengira dua kali.",
-       "eg": "Fair value turun daripada RM1 juta ke RM970,000 kerana bangunan makin lama. Kesan usang sudah ada di situ."
+       "eg": {
+        "en": "Fair value falls from RM1 million to RM970,000 because the building is older. The effect of age is already there.",
+        "ms": "Fair value turun daripada RM1 juta ke RM970,000 kerana bangunan makin lama. Kesan usang sudah ada di situ."
+       }
       },
       {
+       "en": "Impairment looks for overstated values. Under fair value, the value is already up to date, so no test is needed.",
        "ms": "Impairment mencari nilai yang terlalu tinggi. Di bawah fair value, nilai sudah dikemas kini, jadi tidak perlu.",
-       "eg": "Harga jatuh: cost model perlu ujian impairment; fair value model terus merekod kerugian."
+       "eg": {
+        "en": "Prices fall: the cost model needs an impairment test; the fair value model records the loss directly.",
+        "ms": "Harga jatuh: cost model perlu ujian impairment; fair value model terus merekod kerugian."
+       }
       },
       {
+       "en": "The fair value model makes profit move up and down with the market, even if no property is sold.",
        "ms": "Fair value model membuat untung turun naik ikut pasaran, walaupun tiada hartanah dijual.",
-       "eg": "Nilai naik RM80,000: fair value model → untung RM80,000 dalam P/L. Cost model → tiada catatan."
+       "eg": {
+        "en": "Value rises by RM80,000: fair value model → gain of RM80,000 in P/L. Cost model → no entry.",
+        "ms": "Nilai naik RM80,000: fair value model → untung RM80,000 dalam P/L. Cost model → tiada catatan."
+       }
       }
      ]
     },
@@ -624,20 +764,36 @@
      ],
      "x": [
       {
+       "en": "MFRS 140 does not repeat the cost rules; it refers to MFRS 116.",
        "ms": "MFRS 140 tidak mengulang peraturan kos; ia menyuruh anda guna MFRS 116.",
-       "eg": "Soalan IP dengan cost model dijawab dengan langkah yang sama seperti bangunan PPE."
+       "eg": {
+        "en": "A question on investment property with the cost model is answered with the same steps as a PPE building.",
+        "ms": "Soalan IP dengan cost model dijawab dengan langkah yang sama seperti bangunan PPE."
+       }
       },
       {
+       "en": "The carrying amount starts at cost and falls. Under the true cost model there is no increase to market value.",
        "ms": "Carrying amount bermula dengan kos dan berkurang. Di bawah cost model yang sebenar, tiada kenaikan ke nilai pasaran.",
-       "eg": "Bangunan RM500,000 kekal berasaskan RM500,000 walaupun jiran menjual RM700,000."
+       "eg": {
+        "en": "A building of RM500,000 stays based on RM500,000 even if the neighbour sells for RM700,000.",
+        "ms": "Bangunan RM500,000 kekal berasaskan RM500,000 walaupun jiran menjual RM700,000."
+       }
       },
       {
+       "en": "The building is depreciated over its useful life; the land is not.",
        "ms": "Bangunan disusutnilaikan sepanjang hayatnya; tanah tidak.",
-       "eg": "RM500,000 ÷ 50 tahun = RM10,000 setahun."
+       "eg": {
+        "en": "RM500,000 ÷ 50 years = RM10,000 a year.",
+        "ms": "RM500,000 ÷ 50 tahun = RM10,000 setahun."
+       }
       },
       {
+       "en": "If there is an indication of a fall in value, compare the carrying amount with the recoverable amount.",
        "ms": "Kalau ada tanda nilai jatuh, banding carrying amount dengan recoverable amount.",
-       "eg": "Kawasan sekitar banjir teruk, penyewa keluar. Buat ujian impairment."
+       "eg": {
+        "en": "The area is badly flooded and tenants leave. Carry out an impairment test.",
+        "ms": "Kawasan sekitar banjir teruk, penyewa keluar. Buat ujian impairment."
+       }
       }
      ]
     },
@@ -921,16 +1077,28 @@
      ],
      "x": [
       {
+       "en": "The value must reflect market conditions at the reporting date, not last year's value or next year's forecast.",
        "ms": "Nilai mesti mengikut pasaran pada tarikh laporan, bukan nilai tahun lepas atau jangkaan tahun depan.",
-       "eg": "Laporan 31 Disember: guna harga pasaran 31 Disember, walaupun harga dijangka naik selepas projek LRT siap."
+       "eg": {
+        "en": "Reporting on 31 December: use the 31 December market price, even if prices should rise after an LRT project is completed.",
+        "ms": "Laporan 31 Disember: guna harga pasaran 31 Disember, walaupun harga dijangka naik selepas projek LRT siap."
+       }
       },
       {
+       "en": "There is no depreciation because the asset is remeasured every year.",
        "ms": "Tiada susut nilai kerana aset dinilai semula setiap tahun.",
-       "eg": "Perangkap exam: soalan memberi hayat 50 tahun tetapi menggunakan FV model. Abaikan hayat itu."
+       "eg": {
+        "en": "Exam trap: the question gives a 50-year life but uses the fair value model. Ignore the life.",
+        "ms": "Perangkap exam: soalan memberi hayat 50 tahun tetapi menggunakan FV model. Abaikan hayat itu."
+       }
       },
       {
+       "en": "Changes in value go directly to P/L, not OCI. This is an important difference from PPE revaluation.",
        "ms": "Perubahan nilai terus masuk P/L, bukan OCI. Ini beza penting dengan PPE revaluation.",
-       "eg": "RM1,000,000 menjadi RM1,080,000. Dr Investment property 80,000, Cr Gain in P/L 80,000."
+       "eg": {
+        "en": "RM1,000,000 becomes RM1,080,000. Dr Investment property 80,000, Cr Gain in P/L 80,000.",
+        "ms": "RM1,000,000 menjadi RM1,080,000. Dr Investment property 80,000, Cr Gain in P/L 80,000."
+       }
       }
      ]
     },
@@ -1119,8 +1287,12 @@
      "en": "Transfer to or from IP is made **when and only when there is a CHANGE IN USE**, evidenced by:",
      "ms": "Pemindahan ke atau dari IP dibuat **apabila dan hanya apabila ada PERUBAHAN PENGGUNAAN**, dibuktikan oleh:",
      "x": {
+      "en": "A transfer is made only when there is an ACTUAL change in use, supported by evidence. Management's intention alone is not enough.",
       "ms": "Pindah kelas hanya apabila penggunaan BENAR-BENAR berubah dan ada bukti. Niat pengurusan sahaja tidak cukup.",
-      "eg": "\"Kami bercadang mahu guna bangunan itu nanti\" = belum boleh pindah. Syarikat sudah berpindah masuk = boleh."
+      "eg": {
+       "en": "\"We plan to use the building later\": no transfer yet. The company has moved in: transfer.",
+       "ms": "\"Kami bercadang mahu guna bangunan itu nanti\" = belum boleh pindah. Syarikat sudah berpindah masuk = boleh."
+      }
      }
     },
     {
@@ -1179,20 +1351,36 @@
      ],
      "x": [
       {
+       "en": "The owner starts to occupy a property that was rented out.",
        "ms": "Pemilik mula menduduki hartanah yang dulu disewakan.",
-       "eg": "Penyewa keluar, syarikat menjadikannya pejabat cawangan."
+       "eg": {
+        "en": "The tenant leaves and the company turns it into a branch office.",
+        "ms": "Penyewa keluar, syarikat menjadikannya pejabat cawangan."
+       }
       },
       {
+       "en": "The evidence is that development with a view to sale has started. If the company only plans to sell without development, it stays investment property until sold.",
        "ms": "Buktinya kerja pembangunan dimulakan untuk dijual. Kalau hanya mahu menjual tanpa pembangunan, ia kekal IP sehingga dijual.",
-       "eg": "Tanah pelaburan mula dibangunkan menjadi 50 rumah untuk dijual."
+       "eg": {
+        "en": "Investment land starts to be developed into 50 houses for sale.",
+        "ms": "Tanah pelaburan mula dibangunkan menjadi 50 rumah untuk dijual."
+       }
       },
       {
+       "en": "The company stops using it and holds it to earn rent.",
        "ms": "Syarikat berhenti menggunakannya dan memegangnya untuk sewa.",
-       "eg": "Pejabat lama dikosongkan selepas berpindah ke bangunan baru, lalu disewakan."
+       "eg": {
+        "en": "The old office is vacated after a move to a new building and is then rented out.",
+        "ms": "Pejabat lama dikosongkan selepas berpindah ke bangunan baru, lalu disewakan."
+       }
       },
       {
+       "en": "Trading property is not sold but is leased to another party instead.",
        "ms": "Barang niaga tidak jadi dijual, sebaliknya disewakan kepada pihak lain.",
-       "eg": "Pemaju tidak dapat menjual 5 unit kedai, lalu menandatangani perjanjian sewa 3 tahun."
+       "eg": {
+        "en": "A developer cannot sell 5 shop units and signs a 3-year lease.",
+        "ms": "Pemaju tidak dapat menjual 5 unit kedai, lalu menandatangani perjanjian sewa 3 tahun."
+       }
       }
      ]
     },
@@ -1217,20 +1405,36 @@
      ],
      "x": [
       {
+       "en": "Under the cost model only the classification changes. The amount is carried over without any gain or loss.",
        "ms": "Di bawah kos, hanya nama kelas yang berubah. Angkanya dibawa tanpa untung atau rugi.",
-       "eg": "IP RM600,000 menjadi PPE RM600,000."
+       "eg": {
+        "en": "Investment property of RM600,000 becomes PPE of RM600,000.",
+        "ms": "IP RM600,000 menjadi PPE RM600,000."
+       }
       },
       {
+       "en": "\"Deemed cost\" means the fair value on that day is treated as the starting cost under the new standard.",
        "ms": "\"Deemed cost\" bermaksud fair value hari itu dianggap kos permulaan bagi standard baru.",
-       "eg": "IP bernilai RM900,000 pada hari diduduki sendiri. PPE bermula dengan kos RM900,000 dan disusutnilaikan dari situ."
+       "eg": {
+        "en": "Investment property is worth RM900,000 on the day the owner moves in. PPE starts at RM900,000 and is depreciated from there.",
+        "ms": "IP bernilai RM900,000 pada hari diduduki sendiri. PPE bermula dengan kos RM900,000 dan disusutnilaikan dari situ."
+       }
       },
       {
+       "en": "Before the transfer, treat it as a PPE revaluation. An increase goes to OCI, not P/L.",
        "ms": "Sebelum berpindah, layan ia seperti penilaian semula PPE. Kenaikan ke OCI, bukan P/L.",
-       "eg": "PPE carrying amount RM700,000, fair value RM850,000. Surplus RM150,000 ke OCI."
+       "eg": {
+        "en": "PPE carrying amount RM700,000, fair value RM850,000. The surplus of RM150,000 goes to OCI.",
+        "ms": "PPE carrying amount RM700,000, fair value RM850,000. Surplus RM150,000 ke OCI."
+       }
       },
       {
+       "en": "The difference is treated like profit on trading goods, so it goes to P/L.",
        "ms": "Beza nilai dianggap seperti untung barang niaga, jadi ke P/L.",
-       "eg": "Unit kedai kos RM300,000, fair value RM380,000. Untung RM80,000 ke P/L."
+       "eg": {
+        "en": "A shop unit costs RM300,000 and its fair value is RM380,000. The gain of RM80,000 goes to P/L.",
+        "ms": "Unit kedai kos RM300,000, fair value RM380,000. Untung RM80,000 ke P/L."
+       }
       }
      ]
     },
@@ -1280,16 +1484,28 @@
      ],
      "x": [
       {
+       "en": "Investment property is already at fair value, so there is no difference at the date of transfer once the value is updated.",
        "ms": "IP sudah berada pada fair value, jadi tiada beza pada tarikh pindah selepas nilainya dikemas kini.",
-       "eg": "Kemas kini fair value hingga tarikh pindah (perubahan ke P/L), kemudian pindah."
+       "eg": {
+        "en": "Update the fair value to the transfer date (change to P/L), then transfer.",
+        "ms": "Kemas kini fair value hingga tarikh pindah (perubahan ke P/L), kemudian pindah."
+       }
       },
       {
+       "en": "Follow MFRS 116 because the asset was PPE before the transfer.",
        "ms": "Ikut peraturan MFRS 116 kerana aset itu PPE sebelum pindah.",
-       "eg": "Untung RM150,000 masuk ekuiti sebagai revaluation surplus."
+       "eg": {
+        "en": "The gain of RM150,000 enters equity as a revaluation surplus.",
+        "ms": "Untung RM150,000 masuk ekuiti sebagai revaluation surplus."
+       }
       },
       {
+       "en": "Follow the logic of selling trading goods.",
        "ms": "Ikut logik jualan barang niaga.",
-       "eg": "Untung RM80,000 menaikkan untung tahun itu."
+       "eg": {
+        "en": "The gain of RM80,000 increases that year's profit.",
+        "ms": "Untung RM80,000 menaikkan untung tahun itu."
+       }
       }
      ]
     },
@@ -1333,16 +1549,28 @@
      ],
      "x": [
       {
+       "en": "Remove investment property from the accounts when it is sold, or when it is permanently withdrawn from use and no benefits are expected.",
        "ms": "Keluarkan IP daripada akaun apabila dijual, atau tidak akan digunakan lagi dan tiada nilai.",
-       "eg": "Bangunan sewa dirobohkan kerana tidak selamat: dikeluarkan walaupun tidak dijual."
+       "eg": {
+        "en": "A rental building is demolished because it is unsafe: it is removed even though it was not sold.",
+        "ms": "Bangunan sewa dirobohkan kerana tidak selamat: dikeluarkan walaupun tidak dijual."
+       }
       },
       {
+       "en": "\"Net\" means after deducting selling costs such as the agent's commission.",
        "ms": "\"Net\" bermaksud selepas ditolak kos jualan seperti komisen ejen.",
-       "eg": "Jual RM1,200,000, komisen RM24,000, carrying amount RM1,100,000. Untung = RM76,000."
+       "eg": {
+        "en": "Sold for RM1,200,000, commission RM24,000, carrying amount RM1,100,000. Gain = RM76,000.",
+        "ms": "Jual RM1,200,000, komisen RM24,000, carrying amount RM1,100,000. Untung = RM76,000."
+       }
       },
       {
+       "en": "The gain is recognised in the year of disposal, not spread.",
        "ms": "Untung direkod dalam tahun pelupusan, bukan disebar.",
-       "eg": "Dijual Mei 2026: untung masuk P/L 2026."
+       "eg": {
+        "en": "Sold in May 2026: the gain goes to 2026 P/L.",
+        "ms": "Dijual Mei 2026: untung masuk P/L 2026."
+       }
       }
      ]
     },
@@ -1380,24 +1608,44 @@
      ],
      "x": [
       {
+       "en": "The two models give very different figures, so users must know which one is used.",
        "ms": "Dua model memberi angka yang sangat berbeza, jadi pembaca mesti tahu yang mana digunakan.",
-       "eg": "Syarikat A melaporkan RM5 juta (kos), B RM9 juta (fair value) untuk bangunan serupa. Tanpa pendedahan, perbandingan mengelirukan."
+       "eg": {
+        "en": "Company A reports RM5 million (cost) and B RM9 million (fair value) for similar buildings. Without disclosure, the comparison is misleading.",
+        "ms": "Syarikat A melaporkan RM5 juta (kos), B RM9 juta (fair value) untuk bangunan serupa. Tanpa pendedahan, perbandingan mengelirukan."
+       }
       },
       {
+       "en": "This shows whether the value comes from actual market prices or from estimates.",
        "ms": "Menunjukkan sama ada nilai datang daripada harga pasaran sebenar atau daripada anggaran.",
-       "eg": "\"Dinilai berdasarkan jualan hartanah serupa di jalan yang sama dalam 6 bulan lepas.\""
+       "eg": {
+        "en": "\"Valued using sales of similar properties on the same street in the last 6 months.\"",
+        "ms": "\"Dinilai berdasarkan jualan hartanah serupa di jalan yang sama dalam 6 bulan lepas.\""
+       }
       },
       {
+       "en": "A qualified independent valuer who knows the area is more reliable. If there was none, the company must say so.",
        "ms": "Penilai bebas yang berkelayakan dan tahu kawasan itu lebih dipercayai. Kalau tiada penilai, mesti mengaku.",
-       "eg": "\"Nilai saksama dianggar oleh pengarah; tiada penilaian bebas dibuat.\""
+       "eg": {
+        "en": "\"Fair value was estimated by the directors; no independent valuation was made.\"",
+        "ms": "\"Nilai saksama dianggar oleh pengarah; tiada penilaian bebas dibuat.\""
+       }
       },
       {
+       "en": "Users need to know if the property or its proceeds cannot be used freely.",
        "ms": "Pembaca perlu tahu kalau hartanah atau hasilnya tidak bebas digunakan.",
-       "eg": "Bangunan dicagar kepada bank, jadi tidak boleh dijual tanpa kebenaran."
+       "eg": {
+        "en": "The building is charged to a bank, so it cannot be sold without permission.",
+        "ms": "Bangunan dicagar kepada bank, jadi tidak boleh dijual tanpa kebenaran."
+       }
       },
       {
+       "en": "These are future payments already promised, so they affect cash.",
        "ms": "Ini bayaran masa depan yang sudah dijanjikan, jadi mempengaruhi tunai.",
-       "eg": "Kontrak pengubahsuaian RM2 juta sudah ditandatangani tetapi belum dibayar."
+       "eg": {
+        "en": "A renovation contract of RM2 million has been signed but not yet paid.",
+        "ms": "Kontrak pengubahsuaian RM2 juta sudah ditandatangani tetapi belum dibayar."
+       }
       }
      ]
     },

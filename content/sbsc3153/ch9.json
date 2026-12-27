@@ -67,28 +67,52 @@
      ],
      "x": [
       {
+       "en": "Pictures reinforce what is written.",
        "ms": "Gambar menguatkan apa yang ditulis.",
-       "eg": "Resipi dengan gambar setiap langkah."
+       "eg": {
+        "en": "A recipe with a picture of each step.",
+        "ms": "Resipi dengan gambar setiap langkah."
+       }
       },
       {
+       "en": "Some things are easier to show than to explain.",
        "ms": "Sesetengah perkara lebih mudah ditunjuk daripada diterangkan.",
-       "eg": "Gambar rajah memasang meja."
+       "eg": {
+        "en": "A diagram for assembling a table.",
+        "ms": "Gambar rajah memasang meja."
+       }
       },
       {
+       "en": "Figures become shapes that can be compared at a glance.",
        "ms": "Angka menjadi bentuk yang boleh dibandingkan sekali pandang.",
-       "eg": "Bar jualan utara dua kali lebih tinggi daripada selatan."
+       "eg": {
+        "en": "The bar for northern sales is twice as tall as the bar for the south.",
+        "ms": "Bar jualan utara dua kali lebih tinggi daripada selatan."
+       }
       },
       {
+       "en": "The eye is drawn to images first.",
        "ms": "Mata tertarik kepada imej dahulu.",
-       "eg": "Hantaran bergambar mendapat lebih perhatian daripada teks."
+       "eg": {
+        "en": "A post with a picture gets more attention than text alone.",
+        "ms": "Hantaran bergambar mendapat lebih perhatian daripada teks."
+       }
       },
       {
+       "en": "Images help people who speak different languages.",
        "ms": "Imej membantu orang yang berbeza bahasa.",
-       "eg": "Simbol tandas dan pintu kecemasan di lapangan terbang."
+       "eg": {
+        "en": "Toilet and emergency exit symbols at an airport.",
+        "ms": "Simbol tandas dan pintu kecemasan di lapangan terbang."
+       }
       },
       {
+       "en": "Images carry feelings, not just information.",
        "ms": "Imej membawa perasaan, bukan hanya maklumat.",
-       "eg": "Gambar keluarga ketawa dalam iklan insurans."
+       "eg": {
+        "en": "A laughing family in an insurance advertisement.",
+        "ms": "Gambar keluarga ketawa dalam iklan insurans."
+       }
       }
      ]
     },
@@ -113,20 +137,36 @@
      ],
      "x": [
       {
+       "en": "Audiences now expect visuals, especially younger people.",
        "ms": "Pembaca kini menjangka visual, terutama generasi muda.",
-       "eg": "Laporan tanpa carta nampak ketinggalan."
+       "eg": {
+        "en": "A report without charts looks outdated.",
+        "ms": "Laporan tanpa carta nampak ketinggalan."
+       }
       },
       {
+       "en": "Ordinary phones can already produce good photos and videos.",
        "ms": "Telefon biasa sudah boleh menghasilkan foto dan video yang baik.",
-       "eg": "Kedai kecil merakam video produknya sendiri."
+       "eg": {
+        "en": "A small shop records its own product video.",
+        "ms": "Kedai kecil merakam video produknya sendiri."
+       }
       },
       {
+       "en": "Software makes it easy for anyone to create graphics.",
        "ms": "Perisian memudahkan sesiapa membuat grafik.",
-       "eg": "Infografik dibuat dengan Canva dalam 20 minit."
+       "eg": {
+        "en": "An infographic made with Canva in 20 minutes.",
+        "ms": "Infografik dibuat dengan Canva dalam 20 minit."
+       }
       },
       {
+       "en": "Visual literacy = the ability to create and interpret images. It is now a job skill.",
        "ms": "Visual literacy = keupayaan mencipta dan mentafsir imej. Kini ia kemahiran kerja.",
-       "eg": "Menyedari bahawa paksi carta tidak bermula pada sifar."
+       "eg": {
+        "en": "You notice that a chart's axis does not start at zero.",
+        "ms": "Menyedari bahawa paksi carta tidak bermula pada sifar."
+       }
       }
      ]
     },
@@ -155,28 +195,52 @@
      ],
      "x": [
       {
+       "en": "Consistency: the same elements look the same so that readers are not confused.",
        "ms": "Elemen sama kelihatan sama supaya pembaca tidak keliru.",
-       "eg": "Merah sentiasa bermaksud rugi dalam semua carta."
+       "eg": {
+        "en": "Red always means a loss in every chart.",
+        "ms": "Merah sentiasa bermaksud rugi dalam semua carta."
+       }
       },
       {
+       "en": "Contrast: different things are made to look clearly different.",
        "ms": "Yang berbeza dibuat jelas berbeza.",
-       "eg": "Produk anda oren, pesaing kelabu."
+       "eg": {
+        "en": "Your product is orange and the competitors are grey.",
+        "ms": "Produk anda oren, pesaing kelabu."
+       }
       },
       {
+       "en": "Balance: a stable layout. Formal = symmetrical; informal = not symmetrical but still balanced.",
        "ms": "Susunan yang stabil. Formal = simetri; informal = tidak simetri tetapi seimbang.",
-       "eg": "Gambar besar di kiri, dua teks kecil di kanan."
+       "eg": {
+        "en": "A large picture on the left and two small blocks of text on the right.",
+        "ms": "Gambar besar di kiri, dua teks kecil di kanan."
+       }
       },
       {
+       "en": "Emphasis: highlight the most important thing.",
        "ms": "Tonjolkan yang paling penting.",
-       "eg": "Hanya bar tahun ini berwarna terang."
+       "eg": {
+        "en": "Only this year's bar has a bright colour.",
+        "ms": "Hanya bar tahun ini berwarna terang."
+       }
       },
       {
+       "en": "Convention: follow habits that people already understand.",
        "ms": "Ikut kebiasaan yang orang sudah faham.",
-       "eg": "Masa di paksi mendatar, dari kiri ke kanan."
+       "eg": {
+        "en": "Time is on the horizontal axis, from left to right.",
+        "ms": "Masa di paksi mendatar, dari kiri ke kanan."
+       }
       },
       {
+       "en": "Simplicity: remove whatever does not help.",
        "ms": "Buang yang tidak membantu.",
-       "eg": "Tanpa kesan 3D, bayang dan garisan berlebihan."
+       "eg": {
+        "en": "No 3D effects, shadows or extra lines.",
+        "ms": "Tanpa kesan 3D, bayang dan garisan berlebihan."
+       }
       }
      ]
     },
@@ -214,36 +278,68 @@
      ],
      "x": [
       {
+       "en": "An image may be interpreted differently from your intention.",
        "ms": "Imej boleh ditafsir berbeza daripada niat anda.",
-       "eg": "Burung hantu bermaksud bijak di Barat, tetapi petanda buruk di sesetengah budaya."
+       "eg": {
+        "en": "An owl means wisdom in the West but bad luck in some cultures.",
+        "ms": "Burung hantu bermaksud bijak di Barat, tetapi petanda buruk di sesetengah budaya."
+       }
       },
       {
+       "en": "Give enough context to understand the data.",
        "ms": "Beri latar yang cukup untuk memahami data.",
-       "eg": "Jualan jatuh 20%, tetapi seluruh industri jatuh 35%."
+       "eg": {
+        "en": "Sales fell 20%, but the whole industry fell 35%.",
+        "ms": "Jualan jatuh 20%, tetapi seluruh industri jatuh 35%."
+       }
       },
       {
+       "en": "Bad news must be visible, not in fine print.",
        "ms": "Berita buruk mesti kelihatan, bukan ditulis halus.",
-       "eg": "Jangan letak kerugian dalam nota kaki kecil."
+       "eg": {
+        "en": "Do not hide a loss in a small footnote.",
+        "ms": "Jangan letak kerugian dalam nota kaki kecil."
+       }
       },
       {
+       "en": "Do not exaggerate data that supports you.",
        "ms": "Jangan besarkan data yang menyokong anda.",
-       "eg": "Memendekkan paksi supaya kenaikan 2% nampak mendadak."
+       "eg": {
+        "en": "Shortening the axis so that a 2% rise looks dramatic.",
+        "ms": "Memendekkan paksi supaya kenaikan 2% nampak mendadak."
+       }
       },
       {
+       "en": "You may simplify, but not so much that it misleads.",
        "ms": "Memudahkan boleh, tetapi jangan sampai mengelirukan.",
-       "eg": "\"Satu punca\" sedangkan ada empat faktor besar."
+       "eg": {
+        "en": "\"One cause\" when there are really four major factors.",
+        "ms": "\"Satu punca\" sedangkan ada empat faktor besar."
+       }
       },
       {
+       "en": "Two lines rising together do not mean that one causes the other.",
        "ms": "Dua garisan naik bersama tidak bermaksud satu menyebabkan yang lain.",
-       "eg": "Jualan ais krim dan kes lemas naik serentak: puncanya cuaca panas."
+       "eg": {
+        "en": "Ice cream sales and drowning cases rise together: the cause is hot weather.",
+        "ms": "Jualan ais krim dan kes lemas naik serentak: puncanya cuaca panas."
+       }
       },
       {
+       "en": "Do not use pictures to press emotions so hard that people stop thinking.",
        "ms": "Jangan guna gambar untuk menekan emosi sehingga orang tidak berfikir.",
-       "eg": "Gambar kanak-kanak menangis untuk menjual insurans."
+       "eg": {
+        "en": "A crying child used to sell insurance.",
+        "ms": "Gambar kanak-kanak menangis untuk menjual insurans."
+       }
       },
       {
+       "en": "The way data is aggregated can hide something important.",
        "ms": "Cara data dikumpulkan boleh menyembunyikan perkara penting.",
-       "eg": "Purata gaji RM8,000 kerana seorang mendapat RM50,000."
+       "eg": {
+        "en": "The average salary is RM8,000 because one person earns RM50,000.",
+        "ms": "Purata gaji RM8,000 kerana seorang mendapat RM50,000."
+       }
       }
      ]
     },
@@ -268,8 +364,12 @@
      "en": "Think of the **5 Cs**: a visual should be **clear, complete, concise, connected and compelling**.",
      "ms": "Fikir **5 C**: visual patut **jelas (clear), lengkap (complete), ringkas (concise), bersambung (connected) dan meyakinkan (compelling)**.",
      "x": {
+      "en": "Test every visual: is it clear, complete, concise, connected to the text and compelling?",
       "ms": "Uji setiap visual: jelas? lengkap? ringkas? berkaitan dengan teks? menarik?",
-      "eg": "Gambar bangunan syarikat dalam laporan kos: tidak \"connected\", jadi buang."
+      "eg": {
+       "en": "A photo of the company building in a cost report is not \"connected\", so remove it.",
+       "ms": "Gambar bangunan syarikat dalam laporan kos: tidak \"connected\", jadi buang."
+      }
      }
     }
    ]
@@ -308,28 +408,52 @@
      ],
      "x": [
       {
+       "en": "Tables: use units that readers understand.",
        "ms": "Guna unit yang pembaca faham.",
-       "eg": "Kilogram, bukan \"tan pendek\", untuk pembaca Malaysia."
+       "eg": {
+        "en": "Kilograms, not \"short tons\", for Malaysian readers.",
+        "ms": "Kilogram, bukan \"tan pendek\", untuk pembaca Malaysia."
+       }
       },
       {
+       "en": "One column, one unit.",
        "ms": "Satu lajur, satu unit.",
-       "eg": "Semua dalam RM ribu, bukan campur RM dan RM juta."
+       "eg": {
+        "en": "Everything in RM thousand, not a mix of RM and RM million.",
+        "ms": "Semua dalam RM ribu, bukan campur RM dan RM juta."
+       }
       },
       {
+       "en": "Every column must have a clear heading.",
        "ms": "Setiap lajur mesti ada tajuk yang jelas.",
-       "eg": "\"Jualan (RM'000)\"."
+       "eg": {
+        "en": "\"Sales (RM'000)\".",
+        "ms": "\"Jualan (RM'000)\"."
+       }
       },
       {
+       "en": "Lines or spaces prevent readers from reading the wrong row.",
        "ms": "Garisan atau ruang mengelakkan salah baca baris.",
-       "eg": "Warna selang-seli bagi setiap baris."
+       "eg": {
+        "en": "Alternate row colours.",
+        "ms": "Warna selang-seli bagi setiap baris."
+       }
       },
       {
+       "en": "Totals and averages help readers to draw conclusions.",
        "ms": "Jumlah dan purata membantu pembaca membuat kesimpulan.",
-       "eg": "Baris terakhir: \"Jumlah 4,250\"."
+       "eg": {
+        "en": "Last row: \"Total 4,250\".",
+        "ms": "Baris terakhir: \"Jumlah 4,250\"."
+       }
       },
       {
+       "en": "A source lets readers verify the data.",
        "ms": "Sumber membolehkan pembaca menyemak.",
-       "eg": "\"Sumber: Jabatan Perangkaan Malaysia, 2025\"."
+       "eg": {
+        "en": "\"Source: Department of Statistics Malaysia, 2025\".",
+        "ms": "\"Sumber: Jabatan Perangkaan Malaysia, 2025\"."
+       }
       }
      ]
     },
@@ -409,28 +533,52 @@
      ],
      "x": [
       {
+       "en": "A line chart is good for showing change over time.",
        "ms": "Garis sesuai untuk melihat perubahan mengikut masa.",
-       "eg": "Jualan bulanan sepanjang 2025."
+       "eg": {
+        "en": "Monthly sales throughout 2025.",
+        "ms": "Jualan bulanan sepanjang 2025."
+       }
       },
       {
+       "en": "A surface chart stacks lines so that the top line is the total.",
        "ms": "Garis bertindan yang jumlahnya ialah garis paling atas.",
-       "eg": "Jumlah penggunaan tenaga daripada elektrik, gas dan solar."
+       "eg": {
+        "en": "Total energy use from electricity, gas and solar.",
+        "ms": "Jumlah penggunaan tenaga daripada elektrik, gas dan solar."
+       }
       },
       {
+       "en": "Bar charts compare sizes. Pictograms use symbols; Gantt charts show project schedules.",
        "ms": "Bar sesuai untuk membandingkan saiz. Pictogram guna simbol; Gantt menunjukkan jadual projek.",
-       "eg": "Jualan 5 cawangan. Gantt: reka bentuk Jan hingga Feb, bina Mac hingga Jun."
+       "eg": {
+        "en": "Sales of 5 branches. Gantt: design Jan to Feb, build March to June.",
+        "ms": "Jualan 5 cawangan. Gantt: reka bentuk Jan hingga Feb, bina Mac hingga Jun."
+       }
       },
       {
+       "en": "In a scatter diagram, each dot is one item with two measures, used to look for a relationship.",
        "ms": "Setiap titik ialah satu item dengan dua ukuran, untuk mencari hubungan.",
-       "eg": "Harga rumah (x) dan keluasan (y)."
+       "eg": {
+        "en": "House price (x) and floor area (y).",
+        "ms": "Harga rumah (x) dan keluasan (y)."
+       }
       },
       {
+       "en": "A bubble diagram is like a scatter diagram, but the size of the circle shows a third measure.",
        "ms": "Sama seperti scatter, tetapi saiz bulatan menunjukkan ukuran ketiga.",
-       "eg": "Harga, mutu, dan saiz bulatan = jumlah jualan."
+       "eg": {
+        "en": "Price, quality, and circle size = total sales.",
+        "ms": "Harga, mutu, dan saiz bulatan = jumlah jualan."
+       }
       },
       {
+       "en": "A pie chart shows parts of 100%. Limit the number of slices.",
        "ms": "Untuk bahagian daripada 100%. Hadkan bilangan hirisan.",
-       "eg": "Belanja: gaji 60%, sewa 25%, lain-lain 15%."
+       "eg": {
+        "en": "Expenses: wages 60%, rent 25%, others 15%.",
+        "ms": "Belanja: gaji 60%, sewa 25%, lain-lain 15%."
+       }
       }
      ]
     },
@@ -455,20 +603,36 @@
      ],
      "x": [
       {
+       "en": "Data visualisation finds patterns in data that is too large to read.",
        "ms": "Mencari corak dalam data yang terlalu banyak untuk dibaca.",
-       "eg": "Peta haba menunjukkan waktu sibuk restoran."
+       "eg": {
+        "en": "A heat map shows a restaurant's busy hours.",
+        "ms": "Peta haba menunjukkan waktu sibuk restoran."
+       }
       },
       {
+       "en": "It puts data together with other things so that it has meaning.",
        "ms": "Meletakkan data bersama perkara lain supaya bermakna.",
-       "eg": "Jualan setiap cawangan ditunjuk di atas peta negeri."
+       "eg": {
+        "en": "Each branch's sales are shown on a map of the states.",
+        "ms": "Jualan setiap cawangan ditunjuk di atas peta negeri."
+       }
       },
       {
+       "en": "Big data = data of great volume, speed and variety.",
        "ms": "Big data = data sangat banyak, laju dan pelbagai jenis.",
-       "eg": "Berjuta transaksi e-dompet setiap hari."
+       "eg": {
+        "en": "Millions of e-wallet transactions every day.",
+        "ms": "Berjuta transaksi e-dompet setiap hari."
+       }
       },
       {
+       "en": "Changing data is displayed live.",
        "ms": "Data yang berubah dipaparkan secara langsung.",
-       "eg": "Papan pemuka trafik yang dikemas kini setiap minit."
+       "eg": {
+        "en": "A traffic dashboard updated every minute.",
+        "ms": "Papan pemuka trafik yang dikemas kini setiap minit."
+       }
       }
      ]
     },
@@ -504,20 +668,36 @@
      ],
      "x": [
       {
+       "en": "A flowchart shows the steps and decisions in a process.",
        "ms": "Flowchart menunjukkan langkah dan keputusan dalam satu proses.",
-       "eg": "Pesanan masuk → stok ada? → ya: hantar; tidak: pesan pembekal."
+       "eg": {
+        "en": "Order received → in stock? → yes: ship; no: order from the supplier.",
+        "ms": "Pesanan masuk → stok ada? → ya: hantar; tidak: pesan pembekal."
+       }
       },
       {
+       "en": "Maps are for information linked to places. A GIS combines maps with data.",
        "ms": "Peta untuk maklumat yang berkaitan dengan tempat. GIS menggabungkan peta dengan data.",
-       "eg": "Menentukan lokasi cawangan baru mengikut kepadatan pelanggan."
+       "eg": {
+        "en": "Choosing the location of a new branch by customer density.",
+        "ms": "Menentukan lokasi cawangan baru mengikut kepadatan pelanggan."
+       }
       },
       {
+       "en": "A diagram can simplify and show the inside; a photo shows the real appearance. Respect copyright and permission.",
        "ms": "Diagram boleh memudahkan dan menunjukkan bahagian dalam; foto menunjukkan rupa sebenar. Jaga hak cipta dan kebenaran.",
-       "eg": "Manual enjin: diagram. Katalog baju: foto."
+       "eg": {
+        "en": "Engine manual: a diagram. Clothing catalogue: photos.",
+        "ms": "Manual enjin: diagram. Katalog baju: foto."
+       }
       },
       {
+       "en": "An infographic combines data, pictures and a story, and can be understood on its own.",
        "ms": "Infografik menggabungkan data, gambar dan cerita, dan boleh difahami sendiri.",
-       "eg": "\"Perjalanan sebutir biji kopi\" dalam satu poster."
+       "eg": {
+        "en": "\"The journey of a coffee bean\" on one poster.",
+        "ms": "\"Perjalanan sebutir biji kopi\" dalam satu poster."
+       }
       }
      ]
     }
@@ -553,20 +733,36 @@
      ],
      "x": [
       {
+       "en": "Apply the six design principles in every visual.",
        "ms": "Guna enam prinsip tadi dalam setiap visual.",
-       "eg": "Semak contrast dan simplicity sebelum menyimpan."
+       "eg": {
+        "en": "Check contrast and simplicity before saving.",
+        "ms": "Semak contrast dan simplicity sebelum menyimpan."
+       }
       },
       {
+       "en": "Learn your software so that results are better and faster.",
        "ms": "Belajar fungsi perisian supaya hasil lebih baik dan cepat.",
-       "eg": "Carta Excel yang dikemas kini sendiri apabila data berubah."
+       "eg": {
+        "en": "An Excel chart that updates itself when the data changes.",
+        "ms": "Carta Excel yang dikemas kini sendiri apabila data berubah."
+       }
       },
       {
+       "en": "Templates save time and keep the style.",
        "ms": "Templat menjimatkan masa dan menjaga gaya.",
-       "eg": "Templat slaid rasmi syarikat."
+       "eg": {
+        "en": "The company's official slide template.",
+        "ms": "Templat slaid rasmi syarikat."
+       }
       },
       {
+       "en": "All visuals in one document should look like one family.",
        "ms": "Semua visual dalam satu dokumen patut nampak sekeluarga.",
-       "eg": "Warna dan jenis huruf sama untuk semua 8 carta."
+       "eg": {
+        "en": "The same colours and typeface in all 8 charts.",
+        "ms": "Warna dan jenis huruf sama untuk semua 8 carta."
+       }
       }
      ]
     },
@@ -591,20 +787,36 @@
      ],
      "x": [
       {
+       "en": "Decide the balance between visuals and text.",
        "ms": "Tentukan berapa banyak visual berbanding teks.",
-       "eg": "Laporan data: banyak carta. Surat dasar: mungkin tiada."
+       "eg": {
+        "en": "A data report: many charts. A policy letter: perhaps none.",
+        "ms": "Laporan data: banyak carta. Surat dasar: mungkin tiada."
+       }
       },
       {
+       "en": "The text must refer to the visual.",
        "ms": "Teks mesti menyebut visual itu.",
-       "eg": "\"Seperti ditunjukkan dalam Rajah 2, jualan menurun.\""
+       "eg": {
+        "en": "\"As shown in Figure 2, sales fell.\"",
+        "ms": "\"Seperti ditunjukkan dalam Rajah 2, jualan menurun.\""
+       }
       },
       {
+       "en": "Place a visual near the text that explains it.",
        "ms": "Letak visual dekat dengan teks yang menerangkannya.",
-       "eg": "Rajah 2 betul-betul selepas perenggan yang menyebutnya."
+       "eg": {
+        "en": "Figure 2 comes right after the paragraph that mentions it.",
+        "ms": "Rajah 2 betul-betul selepas perenggan yang menyebutnya."
+       }
       },
       {
+       "en": "Titles, captions and legends help a visual to be understood on its own.",
        "ms": "Tajuk, kapsyen dan petunjuk membantu visual difahami sendiri.",
-       "eg": "Tajuk: \"Jualan 2025\"; petunjuk: biru = runcit, hijau = borong."
+       "eg": {
+        "en": "Title: \"2025 Sales\"; legend: blue = retail, green = wholesale.",
+        "ms": "Tajuk: \"Jualan 2025\"; petunjuk: biru = runcit, hijau = borong."
+       }
       }
      ]
     },
@@ -624,20 +836,36 @@
      ],
      "x": [
       {
+       "en": "Too many visuals interrupt reading; too few make it dull.",
        "ms": "Terlalu banyak visual memutuskan bacaan; terlalu sedikit membosankan.",
-       "eg": "Tiga rajah berturut-turut tanpa teks menyebabkan pembaca hilang arah."
+       "eg": {
+        "en": "Three figures in a row without text make readers lose track.",
+        "ms": "Tiga rajah berturut-turut tanpa teks menyebabkan pembaca hilang arah."
+       }
       },
       {
+       "en": "Number the visual and state its main point, not every figure.",
        "ms": "Nombor dan sebut isi utamanya, bukan semua angka.",
-       "eg": "\"Jadual 1 menunjukkan utara mendahului\" bukan \"Utara 50, selatan 40…\"."
+       "eg": {
+        "en": "\"Table 1 shows that the north leads\", not \"North 50, south 40…\".",
+        "ms": "\"Jadual 1 menunjukkan utara mendahului\" bukan \"Utara 50, selatan 40…\"."
+       }
       },
       {
+       "en": "Do not make readers flip back and forth.",
        "ms": "Jangan paksa pembaca membelek ke depan dan ke belakang.",
-       "eg": "Rajah di muka yang sama dengan penerangannya."
+       "eg": {
+        "en": "A figure on the same page as its explanation.",
+        "ms": "Rajah di muka yang sama dengan penerangannya."
+       }
       },
       {
+       "en": "Title = what it is; caption = extra explanation; legend = the meaning of colours and symbols.",
        "ms": "Title = apa ini; caption = penerangan tambahan; legend = maksud warna dan simbol.",
-       "eg": "Caption: \"Jualan jatuh pada Mac kerana cuti panjang.\""
+       "eg": {
+        "en": "Caption: \"Sales fell in March because of a long holiday.\"",
+        "ms": "Caption: \"Jualan jatuh pada Mac kerana cuti panjang.\""
+       }
       }
      ]
     },
@@ -660,16 +888,28 @@
      ],
      "x": [
       {
+       "en": "Is it accurate? Check the figures, labels and scale.",
        "ms": "Semak angka, label dan skala.",
-       "eg": "Bar 45 dilukis pada 54."
+       "eg": {
+        "en": "A bar for 45 is drawn at 54.",
+        "ms": "Bar 45 dilukis pada 54."
+       }
       },
       {
+       "en": "Is it documented? The source of data and pictures must be stated.",
        "ms": "Sumber data dan gambar mesti disebut.",
-       "eg": "\"Foto: Jabatan Pertanian, dengan izin.\""
+       "eg": {
+        "en": "\"Photo: Department of Agriculture, with permission.\"",
+        "ms": "\"Foto: Jabatan Pertanian, dengan izin.\""
+       }
       },
       {
+       "en": "Is it honest? Does it give a true picture?",
        "ms": "Adakah ia memberi gambaran yang betul?",
-       "eg": "Paksi bermula pada sifar atau dinyatakan jika tidak."
+       "eg": {
+        "en": "The axis starts at zero, or the chart says that it does not.",
+        "ms": "Paksi bermula pada sifar atau dinyatakan jika tidak."
+       }
       }
      ]
     },
@@ -696,24 +936,44 @@
      ],
      "x": [
       {
+       "en": "Small details disappear on a phone.",
        "ms": "Perincian kecil hilang di telefon.",
-       "eg": "Pecahkan infografik panjang kepada beberapa kad."
+       "eg": {
+        "en": "Break a long infographic into several cards.",
+        "ms": "Pecahkan infografik panjang kepada beberapa kad."
+       }
       },
       {
+       "en": "Choose only the visuals that are really needed.",
        "ms": "Pilih visual yang benar-benar perlu sahaja.",
-       "eg": "Satu carta utama, bukan enam."
+       "eg": {
+        "en": "One main chart, not six.",
+        "ms": "Satu carta utama, bukan enam."
+       }
       },
       {
+       "en": "Use zoom, scroll and tap functions for details.",
        "ms": "Guna fungsi zum, tatal dan ketik untuk butiran.",
-       "eg": "Ketik pada bar untuk melihat angka tepat."
+       "eg": {
+        "en": "Tap a bar to see the exact figure.",
+        "ms": "Ketik pada bar untuk melihat angka tepat."
+       }
       },
       {
+       "en": "What does the mobile user want at that moment?",
        "ms": "Apa yang pengguna telefon mahu ketika itu?",
-       "eg": "Pelanggan di jalan mahu peta kedai, bukan sejarah syarikat."
+       "eg": {
+        "en": "A customer on the road wants a map to the shop, not the company's history.",
+        "ms": "Pelanggan di jalan mahu peta kedai, bukan sejarah syarikat."
+       }
       },
       {
+       "en": "Light, movement and noise are different outside the office.",
        "ms": "Cahaya, gerakan dan bunyi berbeza di luar pejabat.",
-       "eg": "Kontras tinggi supaya boleh dibaca di bawah matahari."
+       "eg": {
+        "en": "High contrast so that it can be read in sunlight.",
+        "ms": "Kontras tinggi supaya boleh dibaca di bawah matahari."
+       }
       }
      ]
     }
@@ -774,16 +1034,28 @@
      ],
      "x": [
       {
+       "en": "Preproduction: plan before recording. B-roll = supporting clips shown while the main voice speaks.",
        "ms": "Merancang sebelum merakam. B-roll = klip sokongan yang ditayang semasa suara utama bercakap.",
-       "eg": "Senarai syot: pengurus bercakap, tangan membungkus, lori bertolak."
+       "eg": {
+        "en": "Shot list: the manager talking, hands packing, a lorry leaving.",
+        "ms": "Senarai syot: pengurus bercakap, tangan membungkus, lori bertolak."
+       }
       },
       {
+       "en": "Production: record steadily and simply. Special effects are added later, not in the camera.",
        "ms": "Rakam dengan stabil dan mudah. Kesan khas dibuat kemudian, bukan pada kamera.",
-       "eg": "Guna tripod; jangan zum keluar masuk."
+       "eg": {
+        "en": "Use a tripod; do not keep zooming in and out.",
+        "ms": "Guna tripod; jangan zum keluar masuk."
+       }
       },
       {
+       "en": "Postproduction: edit by choosing, cutting, arranging, adding sound, titles and transitions, then export.",
        "ms": "Menyunting: pilih, potong, susun, tambah bunyi, tajuk dan peralihan, kemudian eksport.",
-       "eg": "20 minit rakaman menjadi video 90 saat dengan intro dan sari kata."
+       "eg": {
+        "en": "20 minutes of footage becomes a 90-second video with an intro and subtitles.",
+        "ms": "20 minit rakaman menjadi video 90 saat dengan intro dan sari kata."
+       }
       }
      ]
     }

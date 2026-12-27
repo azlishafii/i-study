@@ -145,16 +145,28 @@
      ],
      "x": [
       {
+       "en": "Even short messages need checking. People judge the way you think by the way you write.",
        "ms": "Mesej pendek pun perlu disemak. Orang menilai cara anda berfikir melalui cara anda menulis.",
-       "eg": "\"Saya hntr esk\" kepada bos memberi kesan cuai, walaupun kerja anda bagus."
+       "eg": {
+        "en": "\"I wll snd tmr\" to your boss looks careless, even if your work is good.",
+        "ms": "\"Saya hntr esk\" kepada bos memberi kesan cuai, walaupun kerja anda bagus."
+       }
       },
       {
+       "en": "Take a break first so that you see the draft with fresh eyes. Check the big picture before spelling.",
        "ms": "Berehat dahulu supaya anda melihat draf dengan mata segar. Semak gambaran besar sebelum ejaan.",
-       "eg": "Tulis cadangan hari Isnin, semak hari Rabu. Baru perasan permintaan utama belum disebut."
+       "eg": {
+        "en": "Write a proposal on Monday and review it on Wednesday. You notice that the main request is missing.",
+        "ms": "Tulis cadangan hari Isnin, semak hari Rabu. Baru perasan permintaan utama belum disebut."
+       }
       },
       {
+       "en": "There is no point in fixing commas in a paragraph that will be deleted. Content comes first.",
        "ms": "Tidak guna membetulkan koma dalam perenggan yang akan dibuang. Isi dahulu.",
-       "eg": "Semak: isi betul? susunan logik? nada sesuai? Kemudian barulah tatabahasa."
+       "eg": {
+        "en": "Check: is the content right? Is the order logical? Is the tone suitable? Only then check grammar.",
+        "ms": "Semak: isi betul? susunan logik? nada sesuai? Kemudian barulah tatabahasa."
+       }
       }
      ]
     },
@@ -177,16 +189,28 @@
      ],
      "x": [
       {
+       "en": "Informal message: a quick check is enough.",
        "ms": "Mesej santai: semakan ringkas sudah memadai.",
-       "eg": "Baca sekali sebelum menghantar chat kepada rakan sepejabat."
+       "eg": {
+        "en": "Read a chat once before sending it to a colleague.",
+        "ms": "Baca sekali sebelum menghantar chat kepada rakan sepejabat."
+       }
       },
       {
+       "en": "Digital message: also check the recipients, links and attachments.",
        "ms": "Mesej digital: semak juga penerima, pautan dan lampiran.",
-       "eg": "Tekan pautan sendiri untuk memastikan ia berfungsi."
+       "eg": {
+        "en": "Click the link yourself to make sure it works.",
+        "ms": "Tekan pautan sendiri untuk memastikan ia berfungsi."
+       }
       },
       {
+       "en": "Complex message: several rounds of revision are needed.",
        "ms": "Mesej rumit perlu beberapa pusingan semakan.",
-       "eg": "Cadangan 20 muka: pusingan isi, pusingan bahasa, pusingan reka bentuk."
+       "eg": {
+        "en": "A 20-page proposal: one round for content, one for language, one for design.",
+        "ms": "Cadangan 20 muka: pusingan isi, pusingan bahasa, pusingan reka bentuk."
+       }
       }
      ]
     },
@@ -236,16 +260,28 @@
      ],
      "x": [
       {
+       "en": "Content: is it accurate, relevant and complete?",
        "ms": "Betul, berkaitan dan lengkap?",
-       "eg": "Notis kursus tanpa tempat = tidak lengkap."
+       "eg": {
+        "en": "A course notice without a venue = incomplete.",
+        "ms": "Notis kursus tanpa tempat = tidak lengkap."
+       }
       },
       {
+       "en": "Organisation: are the key points in prominent places? Is there needless repetition?",
        "ms": "Isi penting di tempat menonjol? Ada ulangan yang tidak perlu?",
-       "eg": "Harga disebut tiga kali di tempat berbeza: gabungkan."
+       "eg": {
+        "en": "The price is mentioned three times in different places: combine them.",
+        "ms": "Harga disebut tiga kali di tempat berbeza: gabungkan."
+       }
       },
       {
+       "en": "Tone: does it suit the audience and the topic?",
        "ms": "Nada sesuai dengan pembaca dan topik?",
-       "eg": "\"Hai semua!\" tidak sesuai untuk notis pemberhentian."
+       "eg": {
+        "en": "\"Hi everyone!\" is not suitable for a layoff notice.",
+        "ms": "\"Hai semua!\" tidak sesuai untuk notis pemberhentian."
+       }
       }
      ]
     },
@@ -268,16 +304,28 @@
      ],
      "x": [
       {
+       "en": "Your job is to help the writer to reach the goal, not to rewrite to your own taste.",
        "ms": "Tugas anda membantu penulis mencapai tujuannya, bukan menulis semula ikut cita rasa anda.",
-       "eg": "\"Apa yang kamu mahu pembaca buat?\" sebelum membuat cadangan."
+       "eg": {
+        "en": "Ask \"What do you want readers to do?\" before making suggestions.",
+        "ms": "\"Apa yang kamu mahu pembaca buat?\" sebelum membuat cadangan."
+       }
       },
       {
+       "en": "A different style is not necessarily wrong.",
        "ms": "Gaya berbeza tidak bermaksud salah.",
-       "eg": "Jangan tukar \"but\" kepada \"however\" hanya kerana anda lebih suka."
+       "eg": {
+        "en": "Do not change \"but\" to \"however\" just because you prefer it.",
+        "ms": "Jangan tukar \"but\" kepada \"however\" hanya kerana anda lebih suka."
+       }
       },
       {
+       "en": "Without knowing the purpose, editing can damage the message.",
        "ms": "Tanpa tahu tujuan, suntingan boleh merosakkan mesej.",
-       "eg": "Anda memendekkan surat takziah yang sengaja ditulis panjang dan lembut."
+       "eg": {
+        "en": "You shorten a condolence letter that was deliberately long and gentle.",
+        "ms": "Anda memendekkan surat takziah yang sengaja ditulis panjang dan lembut."
+       }
       }
      ]
     },
@@ -314,44 +362,84 @@
      ],
      "x": [
       {
+       "en": "Is the purpose clear? Without it, you cannot measure whether the message succeeds.",
        "ms": "Tanpa tujuan jelas, tiada ukuran sama ada mesej itu berjaya.",
-       "eg": "Tujuan: pelanggan memperbaharui langganan sebelum 30 Jun."
+       "eg": {
+        "en": "Purpose: customers renew their subscription by 30 June.",
+        "ms": "Tujuan: pelanggan memperbaharui langganan sebelum 30 Jun."
+       }
       },
       {
+       "en": "The audience determines the language and level of detail.",
        "ms": "Pembaca menentukan bahasa dan butiran.",
-       "eg": "Untuk pelajar baru: elakkan singkatan pejabat."
+       "eg": {
+        "en": "For new students: avoid office abbreviations.",
+        "ms": "Untuk pelajar baru: elakkan singkatan pejabat."
+       }
       },
       {
+       "en": "Is the information complete? Answer every question that may arise.",
        "ms": "Jawab semua soalan yang mungkin timbul.",
-       "eg": "Tarikh, tempat, kos, cara mendaftar."
+       "eg": {
+        "en": "Date, venue, cost, how to register.",
+        "ms": "Tarikh, tempat, kos, cara mendaftar."
+       }
       },
       {
+       "en": "Check the order, the emphasis and the grouping of details.",
        "ms": "Semak urutan, penekanan dan kumpulan butiran.",
-       "eg": "Semua hal bayaran dikumpulkan di satu bahagian."
+       "eg": {
+        "en": "All payment matters are grouped in one section.",
+        "ms": "Semua hal bayaran dikumpulkan di satu bahagian."
+       }
       },
       {
+       "en": "Can readers see the benefit to them?",
        "ms": "Adakah pembaca dapat melihat faedahnya?",
-       "eg": "Kira berapa kali \"kami\" berbanding \"anda\"."
+       "eg": {
+        "en": "Count \"we\" against \"you\".",
+        "ms": "Kira berapa kali \"kami\" berbanding \"anda\"."
+       }
       },
       {
+       "en": "Balance between too formal and too casual.",
        "ms": "Seimbang antara terlalu rasmi dan terlalu santai.",
-       "eg": "\"Mohon maaf atas kesulitan\" sesuai; \"Alamak, sorry!\" tidak."
+       "eg": {
+        "en": "\"We apologise for the inconvenience\" is suitable; \"Oops, sorry!\" is not.",
+        "ms": "\"Mohon maaf atas kesulitan\" sesuai; \"Alamak, sorry!\" tidak."
+       }
       },
       {
+       "en": "Readability: can it be scanned quickly?",
        "ms": "Bolehkah ia diimbas dengan cepat?",
-       "eg": "Pecahkan perenggan 12 baris kepada tiga."
+       "eg": {
+        "en": "Break a 12-line paragraph into three.",
+        "ms": "Pecahkan perenggan 12 baris kepada tiga."
+       }
       },
       {
+       "en": "Clarity: does every sentence have only one meaning?",
        "ms": "Adakah setiap ayat hanya ada satu maksud?",
-       "eg": "\"Jumpa pengurus dengan fail\" → \"Bawa fail kepada pengurus.\""
+       "eg": {
+        "en": "\"See the manager with the file\" → \"Take the file to the manager.\"",
+        "ms": "\"Jumpa pengurus dengan fail\" → \"Bawa fail kepada pengurus.\""
+       }
       },
       {
+       "en": "Conciseness: can it be shortened without losing meaning?",
        "ms": "Bolehkah dipendekkan tanpa hilang maksud?",
-       "eg": "\"Pada masa sekarang ini\" → \"Sekarang\"."
+       "eg": {
+        "en": "\"At this point in time\" → \"Now\".",
+        "ms": "\"Pada masa sekarang ini\" → \"Sekarang\"."
+       }
       },
       {
+       "en": "Design should help the message, not distract from it.",
        "ms": "Reka bentuk patut membantu, bukan mengganggu.",
-       "eg": "Lima warna dalam satu notis mengalih perhatian daripada tarikh akhir."
+       "eg": {
+        "en": "Five colours in one notice draw attention away from the deadline.",
+        "ms": "Lima warna dalam satu notis mengalih perhatian daripada tarikh akhir."
+       }
       }
      ]
     },
@@ -372,12 +460,20 @@
      ],
      "x": [
       {
+       "en": "Balance general background with specific details.",
        "ms": "Imbangkan latar belakang umum dengan butiran khusus.",
-       "eg": "Satu ayat konteks, kemudian angka dan tarikh."
+       "eg": {
+        "en": "One sentence of context, then figures and dates.",
+        "ms": "Satu ayat konteks, kemudian angka dan tarikh."
+       }
       },
       {
+       "en": "Readers judge a message by its beginning and remember its ending.",
        "ms": "Pembaca menilai mesej dari permulaan dan mengingati penutupnya.",
-       "eg": "Mula dengan permintaan; tutup dengan \"Sila sahkan sebelum Jumaat.\""
+       "eg": {
+        "en": "Start with the request; end with \"Please confirm by Friday.\"",
+        "ms": "Mula dengan permintaan; tutup dengan \"Sila sahkan sebelum Jumaat.\""
+       }
       }
      ]
     }
@@ -457,12 +553,20 @@
      ],
      "x": [
       {
+       "en": "A readability index only counts word and sentence length. A good score does not guarantee a good message.",
        "ms": "Indeks hanya mengira panjang perkataan dan ayat. Skor baik tidak menjamin mesej baik.",
-       "eg": "Teks dengan ayat pendek tetapi susunan bercelaru masih mendapat skor \"mudah\"."
+       "eg": {
+        "en": "Text with short sentences but a confused order can still score as \"easy\".",
+        "ms": "Teks dengan ayat pendek tetapi susunan bercelaru masih mendapat skor \"mudah\"."
+       }
       },
       {
+       "en": "Busy readers scan first and read later. Help them with the four techniques.",
        "ms": "Pembaca sibuk mengimbas dahulu, membaca kemudian. Bantu mereka dengan empat teknik itu.",
-       "eg": "Pengarah membaca tajuk dan cadangan sahaja dalam 30 saat."
+       "eg": {
+        "en": "A director reads only the headings and the recommendation in 30 seconds.",
+        "ms": "Pengarah membaca tajuk dan cadangan sahaja dalam 30 saat."
+       }
       }
      ]
     },
@@ -471,8 +575,12 @@
      "en": "Four techniques: **vary sentence length**, **keep paragraphs short**, **use lists**, and **add headings and subheadings**.",
      "ms": "Empat teknik: **ubah panjang ayat**, **pastikan perenggan pendek**, **guna senarai**, dan **tambah tajuk dan subtajuk**.",
      "x": {
+      "en": "These four techniques break up a \"wall of text\" so that the eye moves easily.",
       "ms": "Empat teknik ini memecahkan \"dinding teks\" supaya mata mudah bergerak.",
-      "eg": "Satu muka penuh teks berbanding muka dengan tajuk, tiga bullet dan perenggan pendek."
+      "eg": {
+       "en": "A page full of text compared with a page with headings, three bullets and short paragraphs.",
+       "ms": "Satu muka penuh teks berbanding muka dengan tajuk, tiga bullet dan perenggan pendek."
+      }
      }
     },
     {
@@ -521,16 +629,28 @@
      ],
      "x": [
       {
+       "en": "Short sentences are understood quickly and give emphasis.",
        "ms": "Pantas difahami dan memberi tekanan.",
-       "eg": "\"Kita gagal mencapai sasaran.\""
+       "eg": {
+        "en": "\"We missed the target.\"",
+        "ms": "\"Kita gagal mencapai sasaran.\""
+       }
       },
       {
+       "en": "Medium sentences are good for showing relationships between ideas.",
        "ms": "Sesuai untuk menunjukkan hubungan antara idea.",
-       "eg": "\"Jualan jatuh kerana pembekal utama lewat menghantar stok selama tiga minggu pada bulan Mac dan April.\""
+       "eg": {
+        "en": "\"Sales fell because our main supplier delivered stock three weeks late in March and April.\"",
+        "ms": "\"Jualan jatuh kerana pembekal utama lewat menghantar stok selama tiga minggu pada bulan Mac dan April.\""
+       }
       },
       {
+       "en": "Long sentences are for complex ideas, but use them only occasionally.",
        "ms": "Untuk idea rumit, tetapi guna sekali-sekala.",
-       "eg": "Ayat yang meringkaskan tiga faktor dan kesannya sekali gus."
+       "eg": {
+        "en": "A sentence that summarises three factors and their effect at once.",
+        "ms": "Ayat yang meringkaskan tiga faktor dan kesannya sekali gus."
+       }
       }
      ]
     },
@@ -548,16 +668,28 @@
      ],
      "x": [
       {
+       "en": "Short paragraphs invite people to read. Use a one-sentence paragraph only for emphasis.",
        "ms": "Perenggan pendek menjemput orang membaca. Perenggan satu ayat hanya untuk penekanan.",
-       "eg": "\"Tarikh tutup ialah esok.\" berdiri sendiri sebagai perenggan."
+       "eg": {
+        "en": "\"The deadline is tomorrow.\" stands alone as a paragraph.",
+        "ms": "\"Tarikh tutup ialah esok.\" berdiri sendiri sebagai perenggan."
+       }
       },
       {
+       "en": "Use numbers for a sequence and bullets for equal items. All items use the same form (parallel).",
        "ms": "Nombor untuk urutan, bullet untuk item setara. Semua item guna bentuk yang sama.",
-       "eg": "\"1. Buka aplikasi 2. Pilih borang 3. Tekan Hantar\": semuanya bermula dengan kata kerja."
+       "eg": {
+        "en": "\"1. Open the app 2. Choose the form 3. Press Send\": all start with a verb.",
+        "ms": "\"1. Buka aplikasi 2. Pilih borang 3. Tekan Hantar\": semuanya bermula dengan kata kerja."
+       }
       },
       {
+       "en": "Headings organise the text, attract attention and show how sections are connected.",
        "ms": "Tajuk menyusun, menarik perhatian dan menunjukkan hubungan bahagian.",
-       "eg": "\"Kos\", \"Faedah\", \"Cadangan\" membolehkan pembaca melompat ke bahagian yang perlu."
+       "eg": {
+        "en": "\"Costs\", \"Benefits\", \"Recommendation\" let readers jump to the section they need.",
+        "ms": "\"Kos\", \"Faedah\", \"Cadangan\" membolehkan pembaca melompat ke bahagian yang perlu."
+       }
       }
      ]
     },
@@ -587,20 +719,36 @@
      ],
      "x": [
       {
+       "en": "Short sentences are good for emphasis, but too many sound choppy.",
        "ms": "Baik untuk penekanan, tetapi terlalu banyak kedengaran terputus-putus.",
-       "eg": "\"Kami datang. Kami lihat. Kami beli.\" menjadi letih jika berterusan."
+       "eg": {
+        "en": "\"We came. We saw. We bought.\" becomes tiring if it continues.",
+        "ms": "\"Kami datang. Kami lihat. Kami beli.\" menjadi letih jika berterusan."
+       }
       },
       {
+       "en": "Medium sentences show relationships clearly but carry less emphasis.",
        "ms": "Jelas menunjukkan hubungan, tetapi kurang tekanan.",
-       "eg": "Sesuai untuk badan e-mel biasa."
+       "eg": {
+        "en": "They are suitable for the body of an ordinary email.",
+        "ms": "Sesuai untuk badan e-mel biasa."
+       }
       },
       {
+       "en": "Long sentences hold many ideas but are hard to scan.",
        "ms": "Memuatkan banyak idea, tetapi sukar diimbas.",
-       "eg": "Kalau perlu dibaca dua kali, pecahkan."
+       "eg": {
+        "en": "If you need to read it twice, split it.",
+        "ms": "Kalau perlu dibaca dua kali, pecahkan."
+       }
       },
       {
+       "en": "Variety gives rhythm so that readers do not get bored.",
        "ms": "Variasi memberi rentak supaya pembaca tidak bosan.",
-       "eg": "Dua ayat sederhana, kemudian satu ayat pendek yang kuat."
+       "eg": {
+        "en": "Two medium sentences, then one short, strong sentence.",
+        "ms": "Dua ayat sederhana, kemudian satu ayat pendek yang kuat."
+       }
       }
      ]
     },
@@ -619,8 +767,12 @@
      ],
      "x": [
       {
+       "en": "A descriptive heading only names the topic. An informative heading states the content, so it helps more.",
        "ms": "Descriptive hanya menamakan topik. Informative memberitahu isinya, jadi lebih membantu.",
-       "eg": "\"Kos\" (descriptive) berbanding \"Mesin baru menjimatkan RM8,000 setahun\" (informative)."
+       "eg": {
+        "en": "\"Costs\" (descriptive) compared with \"The new machine saves RM8,000 a year\" (informative).",
+        "ms": "\"Kos\" (descriptive) berbanding \"Mesin baru menjimatkan RM8,000 setahun\" (informative)."
+       }
       }
      ]
     }
@@ -727,36 +879,68 @@
      ],
      "x": [
       {
+       "en": "Break up a sentence that carries two different ideas.",
        "ms": "Pecahkan ayat yang membawa dua idea berbeza.",
-       "eg": "\"Mesin itu lama dan kita patut menukarnya dan pembekal baru lebih murah\" → dua ayat."
+       "eg": {
+        "en": "\"The machine is old and we should replace it and the new supplier is cheaper\" → two sentences.",
+        "ms": "\"Mesin itu lama dan kita patut menukarnya dan pembekal baru lebih murah\" → dua ayat."
+       }
       },
       {
+       "en": "Hedging = too many words such as \"maybe\" and \"it seems\". Use one only when you are really unsure.",
        "ms": "Hedging = terlalu banyak \"mungkin\", \"nampaknya\". Guna sekali sahaja jika benar-benar tidak pasti.",
-       "eg": "\"Mungkin nampaknya jualan boleh jadi jatuh\" → \"Jualan mungkin jatuh.\""
+       "eg": {
+        "en": "\"It seems sales may possibly fall\" → \"Sales may fall.\"",
+        "ms": "\"Mungkin nampaknya jualan boleh jadi jatuh\" → \"Jualan mungkin jatuh.\""
+       }
       },
       {
+       "en": "Parallelism: equal items must use the same grammatical form.",
        "ms": "Item yang setara mesti menggunakan bentuk tatabahasa yang sama.",
-       "eg": "Salah: \"membaca, menulis dan pengiraan\". Betul: \"membaca, menulis dan mengira\"."
+       "eg": {
+        "en": "Wrong: \"reading, writing and to count\". Right: \"reading, writing and counting\".",
+        "ms": "Salah: \"membaca, menulis dan pengiraan\". Betul: \"membaca, menulis dan mengira\"."
+       }
       },
       {
+       "en": "A dangling modifier: the opening phrase must describe the subject of the sentence.",
        "ms": "Frasa penerang mesti menerangkan subjek ayat itu.",
-       "eg": "Salah: \"Berjalan ke pejabat, hujan membasahi saya\" (hujan yang berjalan?). Betul: \"Semasa saya berjalan ke pejabat, hujan turun.\""
+       "eg": {
+        "en": "Wrong: \"Walking to the office, the rain soaked me\" (was the rain walking?). Right: \"While I was walking to the office, it rained.\"",
+        "ms": "Salah: \"Berjalan ke pejabat, hujan membasahi saya\" (hujan yang berjalan?). Betul: \"Semasa saya berjalan ke pejabat, hujan turun.\""
+       }
       },
       {
+       "en": "A long string of nouns is hard to understand.",
        "ms": "Kata nama yang bertimbun sukar difahami.",
-       "eg": "\"Aluminium window frame installation company\" → \"company that installs aluminium window frames\"."
+       "eg": {
+        "en": "\"Aluminium window frame installation company\" → \"company that installs aluminium window frames\".",
+        "ms": "\"Aluminium window frame installation company\" → \"company that installs aluminium window frames\"."
+       }
       },
       {
+       "en": "Camouflaged verbs: verbs turned into nouns weaken a sentence. Turn them back into verbs.",
        "ms": "Kata kerja yang bertukar menjadi kata nama melemahkan ayat. Kembalikan kepada kata kerja.",
-       "eg": "\"Make a decision\" → \"decide\"; \"membuat penilaian\" → \"menilai\"."
+       "eg": {
+        "en": "\"Make a decision\" → \"decide\"; \"conduct an evaluation\" → \"evaluate\".",
+        "ms": "\"Make a decision\" → \"decide\"; \"membuat penilaian\" → \"menilai\"."
+       }
       },
       {
+       "en": "Keep the subject close to its verb so that readers do not get lost.",
        "ms": "Dekatkan subjek dengan kata kerjanya supaya pembaca tidak tersesat.",
-       "eg": "\"Laporan, yang ditulis tahun lepas oleh pasukan lama di Ipoh, salah\" → \"Laporan itu salah. Ia ditulis tahun lepas…\""
+       "eg": {
+        "en": "\"The report, which was written last year by the old team in Ipoh, is wrong\" → \"The report is wrong. It was written last year…\"",
+        "ms": "\"Laporan, yang ditulis tahun lepas oleh pasukan lama di Ipoh, salah\" → \"Laporan itu salah. Ia ditulis tahun lepas…\""
+       }
       },
       {
+       "en": "Unclear references force readers to look back. Name the thing directly.",
        "ms": "Rujukan kabur memaksa pembaca mencari semula. Sebut terus.",
-       "eg": "\"Yang pertama lebih murah\" → \"Pembekal Ali lebih murah.\""
+       "eg": {
+        "en": "\"The former is cheaper\" → \"Supplier Ali is cheaper.\"",
+        "ms": "\"Yang pertama lebih murah\" → \"Pembekal Ali lebih murah.\""
+       }
       }
      ]
     },
@@ -781,20 +965,36 @@
      ],
      "x": [
       {
+       "en": "Test: remove the word. If the meaning stays the same, leave it out.",
        "ms": "Uji: buang perkataan itu. Kalau maksud sama, biarkan ia keluar.",
-       "eg": "\"Bagi tujuan untuk menjimatkan\" → \"Untuk menjimatkan\"."
+       "eg": {
+        "en": "\"For the purpose of saving\" → \"To save\".",
+        "ms": "\"Bagi tujuan untuk menjimatkan\" → \"Untuk menjimatkan\"."
+       }
       },
       {
+       "en": "Short words and phrases are read faster.",
        "ms": "Perkataan pendek lebih cepat dibaca.",
-       "eg": "\"In order to be able to\" → \"to\"."
+       "eg": {
+        "en": "\"In order to be able to\" → \"to\".",
+        "ms": "\"In order to be able to\" → \"to\"."
+       }
       },
       {
+       "en": "Do not repeat a meaning that another word already carries.",
        "ms": "Jangan ulang maksud yang sudah ada dalam perkataan lain.",
-       "eg": "\"Kerjasama bersama\", \"tambah lagi tambahan\", \"visible to the eye\" → buang satu."
+       "eg": {
+        "en": "\"Collaborate together\", \"add an additional\", \"visible to the eye\" → remove one.",
+        "ms": "\"Kerjasama bersama\", \"tambah lagi tambahan\", \"visible to the eye\" → buang satu."
+       }
       },
       {
+       "en": "Sentences that start with \"It is\" or \"There are\" can be rewritten.",
        "ms": "Ayat yang bermula dengan \"It is\" atau \"There are\" boleh ditulis semula.",
-       "eg": "\"There are three staff who agree\" → \"Three staff agree.\""
+       "eg": {
+        "en": "\"There are three staff who agree\" → \"Three staff agree.\"",
+        "ms": "\"There are three staff who agree\" → \"Three staff agree.\""
+       }
       }
      ]
     },
@@ -818,8 +1018,12 @@
      ],
      "x": [
       {
+       "en": "Start with the real doer, not with \"It is…\".",
        "ms": "Mulakan dengan pelaku sebenar, bukan \"It is…\".",
-       "eg": "\"It is believed that sales will rise\" → \"We believe sales will rise.\""
+       "eg": {
+        "en": "\"It is believed that sales will rise\" → \"We believe sales will rise.\"",
+        "ms": "\"It is believed that sales will rise\" → \"We believe sales will rise.\""
+       }
       }
      ]
     },
@@ -828,8 +1032,12 @@
      "en": "Readers appreciate conciseness and are more likely to read if you have a reputation for efficient writing.",
      "ms": "Pembaca menghargai keringkasan.",
      "x": {
+      "en": "People open your messages willingly if they know these are short and useful.",
       "ms": "Orang membuka mesej anda dengan rela jika mereka tahu ia pendek dan berguna.",
-      "eg": "Rakan berkata \"E-mel dia mesti penting\" berbanding \"Nanti sahajalah, mesti panjang\"."
+      "eg": {
+       "en": "A colleague says \"This email must be important\" compared with \"Later, it must be long\".",
+       "ms": "Rakan berkata \"E-mel dia mesti penting\" berbanding \"Nanti sahajalah, mesti panjang\"."
+      }
      }
     }
    ]
@@ -927,8 +1135,12 @@
      "en": "**Production quality** (page/screen design, graphics, typography) affects effectiveness and conveys professionalism. Good design sets tone and guides readers.",
      "ms": "**Kualiti pengeluaran** menjejaskan keberkesanan dan menunjukkan profesionalisme.",
      "x": {
+      "en": "The appearance of a document makes a first impression before its content is read.",
       "ms": "Rupa dokumen memberi kesan pertama sebelum isinya dibaca.",
-      "eg": "Resume bersepah ditolak sebelum kelayakan dilihat."
+      "eg": {
+       "en": "A messy resume is rejected before the qualifications are seen.",
+       "ms": "Resume bersepah ditolak sebelum kelayakan dilihat."
+      }
      }
     },
     {
@@ -952,20 +1164,36 @@
      ],
      "x": [
       {
+       "en": "Consistency: the same elements look the same everywhere.",
        "ms": "Elemen yang sama nampak sama di semua tempat.",
-       "eg": "Semua tajuk biru, saiz 16, di setiap muka."
+       "eg": {
+        "en": "All headings are blue, size 16, on every page.",
+        "ms": "Semua tajuk biru, saiz 16, di setiap muka."
+       }
       },
       {
+       "en": "Balance between text, pictures and space.",
        "ms": "Imbangan antara teks, gambar dan ruang.",
-       "eg": "Gambar besar di kiri diimbangi teks di kanan."
+       "eg": {
+        "en": "A large picture on the left is balanced by text on the right.",
+        "ms": "Gambar besar di kiri diimbangi teks di kanan."
+       }
       },
       {
+       "en": "Restraint: less decoration, more focus.",
        "ms": "Kurang hiasan, lebih fokus.",
-       "eg": "Satu atau dua jenis huruf, satu warna penekanan."
+       "eg": {
+        "en": "One or two typefaces and one accent colour.",
+        "ms": "Satu atau dua jenis huruf, satu warna penekanan."
+       }
       },
       {
+       "en": "Detail: small things distract if they are wrong.",
        "ms": "Butiran kecil mengganggu jika salah.",
-       "eg": "Lajur terlalu lebar menyebabkan mata tersilap baris."
+       "eg": {
+        "en": "A column that is too wide makes the eye jump to the wrong line.",
+        "ms": "Lajur terlalu lebar menyebabkan mata tersilap baris."
+       }
       }
      ]
     },
@@ -992,24 +1220,44 @@
      ],
      "x": [
       {
+       "en": "White space gives the eyes a place to rest.",
        "ms": "Ruang kosong memberi mata tempat berehat.",
-       "eg": "Jarak antara perenggan memudahkan bacaan."
+       "eg": {
+        "en": "Space between paragraphs makes reading easier.",
+        "ms": "Jarak antara perenggan memudahkan bacaan."
+       }
       },
       {
+       "en": "Margins and justification decide how the edges of the text look.",
        "ms": "Jidar dan penjajaran menentukan rupa tepi teks.",
-       "eg": "Kebanyakan surat: rata kiri, kanan tidak rata."
+       "eg": {
+        "en": "Most letters are aligned on the left with an uneven right edge.",
+        "ms": "Kebanyakan surat: rata kiri, kanan tidak rata."
+       }
       },
       {
+       "en": "Justified text (even on both sides) looks formal but may leave gaps between words.",
        "ms": "Justified (rata dua belah) nampak formal, tetapi boleh meninggalkan jurang antara perkataan.",
-       "eg": "Surat khabar justified; e-mel rata kiri."
+       "eg": {
+        "en": "Newspapers are justified; emails are left-aligned.",
+        "ms": "Surat khabar justified; e-mel rata kiri."
+       }
       },
       {
+       "en": "A typeface has a personality. Serif has small \"tails\"; sans serif does not.",
        "ms": "Typeface membawa personaliti. Serif ada \"ekor\" kecil, sans serif tidak.",
-       "eg": "Times New Roman = serif. Arial = sans serif. Jangan guna Comic Sans untuk kontrak."
+       "eg": {
+        "en": "Times New Roman = serif. Arial = sans serif. Do not use Comic Sans for a contract.",
+        "ms": "Times New Roman = serif. Arial = sans serif. Jangan guna Comic Sans untuk kontrak."
+       }
       },
       {
+       "en": "Use bold and colour only for important things. If everything is bold, nothing stands out.",
        "ms": "Bold dan warna hanya untuk perkara penting. Kalau semuanya bold, tiada yang menonjol.",
-       "eg": "Bold pada tarikh akhir sahaja."
+       "eg": {
+        "en": "Bold only the deadline.",
+        "ms": "Bold pada tarikh akhir sahaja."
+       }
       }
      ]
     },
@@ -1034,20 +1282,36 @@
      ],
      "x": [
       {
+       "en": "Break information into chunks so that each screen carries one idea.",
        "ms": "Pecahkan maklumat supaya setiap skrin membawa satu idea.",
-       "eg": "Satu soalan borang pada satu skrin."
+       "eg": {
+        "en": "One form question on one screen.",
+        "ms": "Satu soalan borang pada satu skrin."
+       }
       },
       {
+       "en": "Enough white space prevents wrong taps and crowding.",
        "ms": "Ruang yang cukup mengelakkan salah tekan dan kesesakan.",
-       "eg": "Jarak antara butang \"Setuju\" dan \"Batal\"."
+       "eg": {
+        "en": "Space between the \"Agree\" and \"Cancel\" buttons.",
+        "ms": "Jarak antara butang \"Setuju\" dan \"Batal\"."
+       }
       },
       {
+       "en": "Complex formatting breaks on a phone.",
        "ms": "Format rumit rosak di telefon.",
-       "eg": "Elakkan jadual lebar dan dua lajur."
+       "eg": {
+        "en": "Avoid wide tables and two columns.",
+        "ms": "Elakkan jadual lebar dan dua lajur."
+       }
       },
       {
+       "en": "Test the layout on a real phone, both upright and sideways.",
        "ms": "Uji susunan di telefon sebenar, menegak dan melintang.",
-       "eg": "Hantar kepada diri sendiri dahulu dan buka di telefon."
+       "eg": {
+        "en": "Send it to yourself first and open it on your phone.",
+        "ms": "Hantar kepada diri sendiri dahulu dan buka di telefon."
+       }
       }
      ]
     },
@@ -1075,16 +1339,28 @@
      ],
      "x": [
       {
+       "en": "A letterhead shows that the letter officially comes from the company.",
        "ms": "Kepala surat menunjukkan surat itu rasmi daripada syarikat.",
-       "eg": "Nama, alamat, telefon dan logo di bahagian atas."
+       "eg": {
+        "en": "Name, address, phone number and logo at the top.",
+        "ms": "Nama, alamat, telefon dan logo di bahagian atas."
+       }
       },
       {
+       "en": "A memo is a simplified internal letter. It has no salutation and no complimentary close.",
        "ms": "Memo ialah surat dalaman yang dipermudah. Tiada \"Tuan\" dan tiada \"Yang benar\".",
-       "eg": "DATE, TO, FROM, SUBJECT, kemudian terus isi."
+       "eg": {
+        "en": "DATE, TO, FROM, SUBJECT, then straight to the content.",
+        "ms": "DATE, TO, FROM, SUBJECT, kemudian terus isi."
+       }
       },
       {
+       "en": "Short paragraphs and simple formatting for small screens.",
        "ms": "Perenggan pendek dan format mudah untuk skrin kecil.",
-       "eg": "4 hingga 6 baris setiap perenggan."
+       "eg": {
+        "en": "4 to 6 lines per paragraph.",
+        "ms": "4 hingga 6 baris setiap perenggan."
+       }
       }
      ]
     }
@@ -1164,16 +1440,28 @@
      ],
      "x": [
       {
+       "en": "Proofreading is the final inspection before the \"product\" leaves the factory.",
        "ms": "Ini pemeriksaan akhir sebelum \"barang\" keluar kilang.",
-       "eg": "Surat tawaran tersilap menulis RM35,000 sebagai RM3,500."
+       "eg": {
+        "en": "An offer letter wrongly states RM35,000 as RM3,500.",
+        "ms": "Surat tawaran tersilap menulis RM35,000 sebagai RM3,500."
+       }
       },
       {
+       "en": "Errors come from two sources: writing and producing the document.",
        "ms": "Dua sumber ralat: semasa menulis dan semasa menghasilkan dokumen.",
-       "eg": "Ejaan betul, tetapi pautan rosak selepas ditukar kepada PDF."
+       "eg": {
+        "en": "The spelling is correct, but a link breaks after conversion to PDF.",
+        "ms": "Ejaan betul, tetapi pautan rosak selepas ditukar kepada PDF."
+       }
       },
       {
+       "en": "A short checklist makes sure that no category is missed.",
        "ms": "Senarai semak ringkas supaya tiada kategori tertinggal.",
-       "eg": "Bahasa, bahagian hilang, reka bentuk, salah taip."
+       "eg": {
+        "en": "Language, missing elements, design, typing errors.",
+        "ms": "Bahasa, bahagian hilang, reka bentuk, salah taip."
+       }
       }
      ]
     },
@@ -1198,20 +1486,36 @@
      ],
      "x": [
       {
+       "en": "Language errors: spelling, grammar, punctuation and word usage.",
        "ms": "Ejaan, tatabahasa, tanda baca dan penggunaan perkataan.",
-       "eg": "\"Their\" dan \"there\" tidak dikesan oleh pembetul ejaan."
+       "eg": {
+        "en": "A spell checker does not detect \"their\" used instead of \"there\".",
+        "ms": "\"Their\" dan \"there\" tidak dikesan oleh pembetul ejaan."
+       }
       },
       {
+       "en": "Missing elements: parts that should be there but are not.",
        "ms": "Bahagian yang sepatutnya ada tetapi tertinggal.",
-       "eg": "\"Lihat Jadual 3\", tetapi Jadual 3 tiada."
+       "eg": {
+        "en": "\"See Table 3\", but there is no Table 3.",
+        "ms": "\"Lihat Jadual 3\", tetapi Jadual 3 tiada."
+       }
       },
       {
+       "en": "Design errors: font size, spacing and layout.",
        "ms": "Masalah rupa: saiz huruf, jarak, susunan.",
-       "eg": "Tajuk bahagian tertinggal sendirian di hujung muka."
+       "eg": {
+        "en": "A section heading is left alone at the bottom of a page.",
+        "ms": "Tajuk bahagian tertinggal sendirian di hujung muka."
+       }
       },
       {
+       "en": "Typographical errors: typing and spacing mistakes.",
        "ms": "Salah taip dan salah jarak.",
-       "eg": "\"Pengurussan\", dua jarak antara perkataan."
+       "eg": {
+        "en": "\"Managment\", or two spaces between words.",
+        "ms": "\"Pengurussan\", dua jarak antara perkataan."
+       }
       }
      ]
     },
@@ -1244,36 +1548,68 @@
      ],
      "x": [
       {
+       "en": "Make multiple passes, each looking for one type of error, because the brain cannot easily look for everything at once.",
        "ms": "Setiap pusingan fokus satu jenis ralat, kerana otak sukar mencari semua serentak.",
-       "eg": "Pusingan 1 nama dan angka; pusingan 2 ejaan; pusingan 3 susun atur."
+       "eg": {
+        "en": "Round 1 names and figures; round 2 spelling; round 3 layout.",
+        "ms": "Pusingan 1 nama dan angka; pusingan 2 ejaan; pusingan 3 susun atur."
+       }
       },
       {
+       "en": "The brain reads what should be there, not what is really there. Perceptual tricks slow it down.",
        "ms": "Otak membaca apa yang sepatutnya ada, bukan yang sebenarnya ada. Teknik ini memperlahankannya.",
-       "eg": "Baca dari ayat terakhir ke ayat pertama."
+       "eg": {
+        "en": "Read from the last sentence to the first.",
+        "ms": "Baca dari ayat terakhir ke ayat pertama."
+       }
       },
       {
+       "en": "Errors in names and figures do the most damage.",
        "ms": "Ralat pada nama dan angka paling merosakkan.",
-       "eg": "Semak nama klien dan jumlah invois dua kali."
+       "eg": {
+        "en": "Check the client's name and the invoice total twice.",
+        "ms": "Semak nama klien dan jumlah invois dua kali."
+       }
       },
       {
+       "en": "Distance in time gives you fresh eyes.",
        "ms": "Jarak masa memberi mata segar.",
-       "eg": "Siap petang, semak esok pagi."
+       "eg": {
+        "en": "Finish in the evening and check the next morning.",
+        "ms": "Siap petang, semak esok pagi."
+       }
       },
       {
+       "en": "Stop when you are tired because errors will slip through.",
        "ms": "Berhenti apabila letih kerana ralat akan terlepas.",
-       "eg": "Semak 30 minit, rehat, sambung."
+       "eg": {
+        "en": "Check for 30 minutes, rest, then continue.",
+        "ms": "Semak 30 minit, rehat, sambung."
+       }
       },
       {
+       "en": "Remove distractions.",
        "ms": "Hilangkan gangguan.",
-       "eg": "Tutup chat dan letak telefon jauh."
+       "eg": {
+        "en": "Close the chat and put your phone away.",
+        "ms": "Tutup chat dan letak telefon jauh."
+       }
       },
       {
+       "en": "Paper makes it easier to see the whole layout.",
        "ms": "Kertas memudahkan melihat keseluruhan susunan.",
-       "eg": "Cetak laporan 30 muka dan tanda dengan pen merah."
+       "eg": {
+        "en": "Print a 30-page report and mark it with a red pen.",
+        "ms": "Cetak laporan 30 muka dan tanda dengan pen merah."
+       }
       },
       {
+       "en": "Reading quickly is not proofreading.",
        "ms": "Membaca laju bukan menyemak.",
-       "eg": "Peruntukkan masa khas dalam jadual, bukan 2 minit sebelum tarikh akhir."
+       "eg": {
+        "en": "Set aside time in your schedule, not 2 minutes before the deadline.",
+        "ms": "Peruntukkan masa khas dalam jadual, bukan 2 minit sebelum tarikh akhir."
+       }
       }
      ]
     },
@@ -1314,20 +1650,36 @@
      ],
      "x": [
       {
+       "en": "Compare the cost with the value of the message.",
        "ms": "Banding kos dengan nilai mesej itu.",
-       "eg": "Kurier RM80 untuk dokumen tender RM1 juta berbaloi; untuk notis biasa tidak."
+       "eg": {
+        "en": "An RM80 courier for an RM1 million tender document is worth it; for an ordinary notice it is not.",
+        "ms": "Kurier RM80 untuk dokumen tender RM1 juta berbaloi; untuk notis biasa tidak."
+       }
       },
       {
+       "en": "It must be convenient for you and for the receiver.",
        "ms": "Mudah untuk anda dan juga untuk penerima.",
-       "eg": "Hantar pautan Drive, bukan fail 500 MB melalui e-mel."
+       "eg": {
+        "en": "Send a Drive link, not a 500 MB file by email.",
+        "ms": "Hantar pautan Drive, bukan fail 500 MB melalui e-mel."
+       }
       },
       {
+       "en": "Match the speed to when the message will be read.",
        "ms": "Padankan kelajuan dengan bila ia akan dibaca.",
-       "eg": "Jangan tandakan \"urgent\" untuk mesyuarat bulan depan."
+       "eg": {
+        "en": "Do not mark a meeting next month as \"urgent\".",
+        "ms": "Jangan tandakan \"urgent\" untuk mesyuarat bulan depan."
+       }
       },
       {
+       "en": "The more sensitive the message, the more secure the channel must be.",
        "ms": "Semakin sensitif, semakin ketat salurannya.",
-       "eg": "Laporan perubatan dihantar melalui portal selamat, bukan e-mel biasa."
+       "eg": {
+        "en": "Medical reports are sent through a secure portal, not ordinary email.",
+        "ms": "Laporan perubatan dihantar melalui portal selamat, bukan e-mel biasa."
+       }
       }
      ]
     },
@@ -1336,8 +1688,12 @@
      "en": "Factors in choosing a distribution method: **cost**, **convenience**, **time**, and **security and privacy**.",
      "ms": "Faktor memilih kaedah pengedaran: **kos**, **kemudahan**, **masa**, serta **keselamatan dan privasi**.",
      "x": {
+      "en": "Four questions before distributing: how much does it cost, is it convenient, when must it arrive, is it secure?",
       "ms": "Empat soalan sebelum menghantar: berapa kos, mudahkah, bila perlu sampai, selamatkah?",
-      "eg": "Slip gaji: murah, mudah, setiap bulan, mesti sulit → portal."
+      "eg": {
+       "en": "Payslips: cheap, easy, monthly and confidential → portal.",
+       "ms": "Slip gaji: murah, mudah, setiap bulan, mesti sulit → portal."
+      }
      }
     },
     {

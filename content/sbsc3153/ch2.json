@@ -79,12 +79,20 @@
      ],
      "x": [
       {
+       "en": "Big problems can rarely be solved alone. Each person brings a different skill and the results are combined.",
        "ms": "Masalah besar jarang boleh diselesaikan seorang diri. Setiap orang membawa kemahiran berbeza dan hasilnya digabungkan.",
-       "eg": "Melancarkan produk: jurutera, akauntan dan pemasar bekerja bersama."
+       "eg": {
+        "en": "Launching a product: engineers, accountants and marketers work together.",
+        "ms": "Melancarkan produk: jurutera, akauntan dan pemasar bekerja bersama."
+       }
       },
       {
+       "en": "Success and failure are shared. Nobody can say \"my part is done, the rest is not my business\".",
        "ms": "Kejayaan dan kegagalan dikongsi. Tiada siapa boleh berkata \"bahagian saya siap, yang lain bukan urusan saya\".",
-       "eg": "Laporan kumpulan lewat: semua ahli kehilangan markah, bukan seorang sahaja."
+       "eg": {
+        "en": "A group report is late: all members lose marks, not just one.",
+        "ms": "Laporan kumpulan lewat: semua ahli kehilangan markah, bukan seorang sahaja."
+       }
       }
      ]
     },
@@ -93,8 +101,12 @@
      "en": "A **team** is a unit of **two or more people** who share a **mission** and the **responsibility** for working to achieve a **common goal**.",
      "ms": "**Pasukan** ialah unit **dua orang atau lebih** yang berkongsi **misi** dan **tanggungjawab** untuk mencapai **matlamat bersama**.",
      "x": {
+      "en": "There are three elements: two or more people, a shared mission, and shared responsibility. People in the same room without a common goal are not a team.",
       "ms": "Tiga unsur: dua orang atau lebih, misi yang sama, dan tanggungjawab bersama. Orang yang duduk sebilik tanpa matlamat bersama bukan pasukan.",
-      "eg": "Lima orang menunggu lif = kumpulan. Lima orang membina aplikasi = pasukan."
+      "eg": {
+       "en": "Five people waiting for a lift = a group. Five people building an app = a team.",
+       "ms": "Lima orang menunggu lif = kumpulan. Lima orang membina aplikasi = pasukan."
+      }
      }
     },
     {
@@ -143,16 +155,28 @@
      ],
      "x": [
       {
+       "en": "It is formed to solve one problem, with members from different departments (\"cross-functional\"), and then disbanded.",
        "ms": "Dibentuk untuk menyelesaikan satu masalah, dengan ahli daripada pelbagai jabatan (\"cross-functional\"), kemudian dibubarkan.",
-       "eg": "Aduan penghantaran lewat meningkat. Wakil gudang, jualan dan IT dikumpulkan selama sebulan."
+       "eg": {
+        "en": "Complaints about late delivery increase. Warehouse, sales and IT staff meet for a month.",
+        "ms": "Aduan penghantaran lewat meningkat. Wakil gudang, jualan dan IT dikumpulkan selama sebulan."
+       }
       },
       {
+       "en": "A task force is similar to a problem-solving team: one specific task, ending when the task is done.",
        "ms": "Hampir sama dengan problem-solving team: satu tugas khusus, tamat apabila siap.",
-       "eg": "Task force perpindahan pejabat dibubarkan selepas semua berpindah."
+       "eg": {
+        "en": "An office relocation task force is disbanded after everyone has moved.",
+        "ms": "Task force perpindahan pejabat dibubarkan selepas semua berpindah."
+       }
       },
       {
+       "en": "A committee lasts longer and meets regularly on recurring issues.",
        "ms": "Kekal lama dan bermesyuarat secara berkala untuk isu yang sentiasa berulang.",
-       "eg": "Jawatankuasa keselamatan bermesyuarat setiap bulan, tahun demi tahun."
+       "eg": {
+        "en": "A safety committee meets every month, year after year.",
+        "ms": "Jawatankuasa keselamatan bermesyuarat setiap bulan, tahun demi tahun."
+       }
       }
      ]
     },
@@ -245,8 +269,12 @@
      "en": "Effective teams pool knowledge, use diverse viewpoints, increase acceptance of solutions and achieve higher performance. They can improve productivity, creativity, employee involvement and even job security, and sit at the core of **participative management** (involving employees in decisions).",
      "ms": "Pasukan berkesan menghimpun pengetahuan, memanfaat pandangan pelbagai, meningkatkan penerimaan penyelesaian dan prestasi. Ia teras **pengurusan penyertaan**.",
      "x": {
+      "en": "A good team produces more than the sum of its individuals because ideas are combined. \"Participative management\" means employees take part in decisions.",
       "ms": "Pasukan yang baik menghasilkan lebih daripada jumlah individu kerana idea digabung. \"Participative management\" bermaksud pekerja turut serta membuat keputusan.",
-      "eg": "Pengurus kilang bertanya kepada operator cara mengurangkan pembaziran, lalu melaksanakan cadangan mereka."
+      "eg": {
+       "en": "A factory manager asks operators how to reduce waste, then carries out their suggestions.",
+       "ms": "Pengurus kilang bertanya kepada operator cara mengurangkan pembaziran, lalu melaksanakan cadangan mereka."
+      }
      }
     },
     {
@@ -265,20 +293,36 @@
      ],
      "x": [
       {
+       "en": "Pooled experience gives a more complete picture.",
        "ms": "Pengalaman yang dikumpulkan memberi gambaran lebih lengkap.",
-       "eg": "Orang jualan tahu kehendak pelanggan; orang gudang tahu had stok."
+       "eg": {
+        "en": "Sales staff know what customers want; warehouse staff know the stock limits.",
+        "ms": "Orang jualan tahu kehendak pelanggan; orang gudang tahu had stok."
+       }
       },
       {
+       "en": "Different views help the team to see what might be missed, as long as everyone works towards the same goal.",
        "ms": "Pandangan berbeza membantu melihat perkara yang terlepas, asalkan semua menuju matlamat sama.",
-       "eg": "Pekerja muda mencadangkan TikTok, pekerja senior mengingatkan pelanggan lama masih menelefon."
+       "eg": {
+        "en": "A young employee suggests TikTok; a senior one reminds the team that older customers still phone.",
+        "ms": "Pekerja muda mencadangkan TikTok, pekerja senior mengingatkan pelanggan lama masih menelefon."
+       }
       },
       {
+       "en": "People support what they help to build.",
        "ms": "Orang menyokong perkara yang mereka bantu bina.",
-       "eg": "Jadual kerja yang dibincang bersama kurang dibantah berbanding jadual yang tiba-tiba ditampal."
+       "eg": {
+        "en": "A work schedule discussed together meets less resistance than one suddenly put up on the wall.",
+        "ms": "Jadual kerja yang dibincang bersama kurang dibantah berbanding jadual yang tiba-tiba ditampal."
+       }
       },
       {
+       "en": "Members encourage and monitor one another, so energy and creativity rise.",
        "ms": "Ahli saling mendorong dan saling mengawasi, jadi tenaga dan kreativiti meningkat.",
-       "eg": "Pasukan 4 orang menemui punca ralat sistem yang gagal ditemui oleh pakar seorang diri."
+       "eg": {
+        "en": "A team of 4 finds the cause of a system error that one expert working alone could not find.",
+        "ms": "Pasukan 4 orang menemui punca ralat sistem yang gagal ditemui oleh pakar seorang diri."
+       }
       }
      ]
     },
@@ -338,20 +382,36 @@
      ],
      "x": [
       {
+       "en": "Good: more information. Bad: groupthink, when everyone agrees because they are afraid to be different.",
        "ms": "Baik: lebih banyak maklumat. Buruk: groupthink, iaitu semua bersetuju kerana takut berbeza.",
-       "eg": "Semua mengangguk walaupun tiga orang sebenarnya ragu dengan rancangan itu."
+       "eg": {
+        "en": "Everyone nods although three people actually doubt the plan.",
+        "ms": "Semua mengangguk walaupun tiga orang sebenarnya ragu dengan rancangan itu."
+       }
       },
       {
+       "en": "Good: diverse views. Bad: a hidden agenda, which is a concealed personal motive.",
        "ms": "Baik: pandangan pelbagai. Buruk: hidden agenda, iaitu niat peribadi yang disembunyikan.",
-       "eg": "Seorang ahli menolak setiap idea kerana mahu projeknya sendiri dipilih."
+       "eg": {
+        "en": "One member rejects every idea because he wants his own project to be chosen.",
+        "ms": "Seorang ahli menolak setiap idea kerana mahu projeknya sendiri dipilih."
+       }
       },
       {
+       "en": "Good: decisions are better accepted. Bad: coordination costs time and money.",
        "ms": "Baik: keputusan lebih diterima. Buruk: kos masa dan wang untuk menyelaras.",
-       "eg": "Lapan orang bermesyuarat 2 jam = 16 jam kerja."
+       "eg": {
+        "en": "Eight people in a 2-hour meeting = 16 working hours.",
+        "ms": "Lapan orang bermesyuarat 2 jam = 16 jam kerja."
+       }
       },
       {
+       "en": "Good: higher performance. Bad: the best members are overloaded with too many teams.",
        "ms": "Baik: prestasi lebih tinggi. Buruk: ahli terbaik dibebani terlalu banyak pasukan.",
-       "eg": "Pekerja cemerlang menyertai 5 projek dan menyiapkan kerjanya sendiri pada malam hari."
+       "eg": {
+        "en": "An excellent employee joins 5 projects and finishes her own work at night.",
+        "ms": "Pekerja cemerlang menyertai 5 projek dan menyiapkan kerjanya sendiri pada malam hari."
+       }
       }
      ]
     },
@@ -378,24 +438,44 @@
      ],
      "x": [
       {
+       "en": "Everyone knows why the team exists and what result is wanted.",
        "ms": "Semua tahu mengapa pasukan itu wujud dan apa hasil yang dikehendaki.",
-       "eg": "\"Kurangkan aduan kepada bawah 10 sebulan menjelang Jun.\""
+       "eg": {
+        "en": "\"Reduce complaints to below 10 a month by June.\"",
+        "ms": "\"Kurangkan aduan kepada bawah 10 sebulan menjelang Jun.\""
+       }
       },
       {
+       "en": "Members are free to raise problems without fear of being scolded.",
        "ms": "Ahli bebas menyuarakan masalah tanpa takut dimarahi.",
-       "eg": "\"Saya rasa jadual ini tidak realistik\" diterima sebagai maklumat, bukan serangan."
+       "eg": {
+        "en": "\"I think this schedule is unrealistic\" is accepted as information, not as an attack.",
+        "ms": "\"Saya rasa jadual ini tidak realistik\" diterima sebagai maklumat, bukan serangan."
+       }
       },
       {
+       "en": "Consensus means everyone can support the decision, even if it is not everyone's first choice.",
        "ms": "Consensus bermaksud semua boleh menyokong keputusan itu, walaupun bukan pilihan pertama setiap orang.",
-       "eg": "Bincang sehingga semua berkata \"saya boleh terima\", bukan terus mengundi."
+       "eg": {
+        "en": "Discuss until everyone says \"I can accept this\" instead of voting straight away.",
+        "ms": "Bincang sehingga semua berkata \"saya boleh terima\", bukan terus mengundi."
+       }
       },
       {
+       "en": "New ideas are encouraged, including unusual ones.",
        "ms": "Idea baru digalakkan, termasuk yang nampak pelik.",
-       "eg": "Sesi sumbang saran di mana kritikan ditangguhkan dahulu."
+       "eg": {
+        "en": "A brainstorming session where criticism is held back at first.",
+        "ms": "Sesi sumbang saran di mana kritikan ditangguhkan dahulu."
+       }
       },
       {
+       "en": "Conflict is managed fairly and quickly instead of being ignored.",
        "ms": "Konflik diurus dengan adil dan cepat, bukan dibiarkan.",
-       "eg": "Dua ahli berselisih tentang reka bentuk; pasukan menguji kedua-dua versi kepada pelanggan."
+       "eg": {
+        "en": "Two members disagree on a design; the team tests both versions with customers.",
+        "ms": "Dua ahli berselisih tentang reka bentuk; pasukan menguji kedua-dua versi kepada pelanggan."
+       }
       }
      ]
     },
@@ -420,20 +500,36 @@
      ],
      "x": [
       {
+       "en": "Pressure to agree makes people keep their objections to themselves, so risks are not discussed.",
        "ms": "Tekanan untuk sependapat membuat orang menyimpan bantahan, dan risiko tidak dibincangkan.",
-       "eg": "Bos sudah suka satu idea, jadi tiada siapa menyebut bahawa kosnya dua kali ganda."
+       "eg": {
+        "en": "The boss already likes an idea, so nobody mentions that it costs twice as much.",
+        "ms": "Bos sudah suka satu idea, jadi tiada siapa menyebut bahawa kosnya dua kali ganda."
+       }
       },
       {
+       "en": "Hidden motives that harm the team.",
        "ms": "Niat tersembunyi yang merugikan pasukan.",
-       "eg": "Ahli melambatkan kerja supaya ketua pasukan nampak gagal."
+       "eg": {
+        "en": "A member delays work so that the team leader looks like a failure.",
+        "ms": "Ahli melambatkan kerja supaya ketua pasukan nampak gagal."
+       }
       },
       {
+       "en": "Coordinating many people takes time and money.",
        "ms": "Menyelaras orang ramai memakan masa dan wang.",
-       "eg": "Mencari satu waktu kosong untuk 9 orang mengambil 20 e-mel."
+       "eg": {
+        "en": "Finding one free slot for 9 people takes 20 emails.",
+        "ms": "Mencari satu waktu kosong untuk 9 orang mengambil 20 e-mel."
+       }
       },
       {
+       "en": "Good people are always called on, so they become exhausted and productivity falls.",
        "ms": "Orang yang baik selalu dipanggil, akhirnya letih dan produktiviti jatuh.",
-       "eg": "Pakar data dijemput ke semua projek sehingga bekerja setiap hujung minggu."
+       "eg": {
+        "en": "A data expert is invited to every project and ends up working every weekend.",
+        "ms": "Pakar data dijemput ke semua projek sehingga bekerja setiap hujung minggu."
+       }
       }
      ]
     },
@@ -552,24 +648,44 @@
      ],
      "x": [
       {
+       "en": "\"Dynamics\" is how members influence one another. Norms are unwritten rules that everyone follows.",
        "ms": "\"Dynamics\" ialah cara ahli saling mempengaruhi. Norms ialah peraturan tidak bertulis yang diikuti semua orang.",
-       "eg": "Tiada siapa menulisnya, tetapi semua tahu mesyuarat mesti bermula tepat jam 9."
+       "eg": {
+        "en": "Nobody wrote it down, but everyone knows meetings must start at exactly 9.",
+        "ms": "Tiada siapa menulisnya, tetapi semua tahu mesyuarat mesti bermula tepat jam 9."
+       }
       },
       {
+       "en": "Individual talent does not guarantee a great team. Members contribute by focusing on the task or by maintaining relationships.",
        "ms": "Bakat individu tidak menjamin pasukan yang hebat. Yang menyumbang ialah ahli yang fokus pada tugas atau menjaga hubungan.",
-       "eg": "Lima penyerang bintang tanpa penjaga gol masih boleh kalah."
+       "eg": {
+        "en": "Five star strikers without a goalkeeper can still lose.",
+        "ms": "Lima penyerang bintang tanpa penjaga gol masih boleh kalah."
+       }
       },
       {
+       "en": "There are five phases: getting to know each other, conflict, agreeing how to work, producing, and separating. A team may move back to an earlier phase.",
        "ms": "Lima fasa: berkenalan, bercanggah, menetapkan cara kerja, menghasilkan, berpisah. Pasukan boleh berundur ke fasa sebelumnya.",
-       "eg": "Kumpulan tugasan: malu-malu → bergaduh tentang topik → bahagi tugas → siapkan → bentang dan bubar."
+       "eg": {
+        "en": "An assignment group: shy → argue over the topic → divide the tasks → finish → present and break up.",
+        "ms": "Kumpulan tugasan: malu-malu → bergaduh tentang topik → bahagi tugas → siapkan → bentang dan bubar."
+       }
       },
       {
+       "en": "Conflict usually has a clear cause. Identify the cause before looking for a solution.",
        "ms": "Konflik biasanya ada sebab yang jelas. Kenal pasti sebabnya sebelum mencari jalan keluar.",
-       "eg": "Dua jabatan berebut satu van (sumber), atau dua orang menyangka tugas itu milik yang lain (tanggungjawab)."
+       "eg": {
+        "en": "Two departments compete for one van (resources), or two people each think a task belongs to the other (responsibility).",
+        "ms": "Dua jabatan berebut satu van (sumber), atau dua orang menyangka tugas itu milik yang lain (tanggungjawab)."
+       }
       },
       {
+       "en": "Conflict is not always bad. It is constructive if it discusses issues and destructive if it attacks people.",
        "ms": "Konflik tidak semestinya buruk. Baik jika membincangkan isu; buruk jika menyerang orang.",
-       "eg": "Baik: \"Data ini tidak menyokong cadangan awak.\" Buruk: \"Awak memang selalu cuai.\""
+       "eg": {
+        "en": "Constructive: \"This data does not support your proposal.\" Destructive: \"You are always careless.\"",
+        "ms": "Baik: \"Data ini tidak menyokong cadangan awak.\" Buruk: \"Awak memang selalu cuai.\""
+       }
       }
      ]
     },
@@ -594,20 +710,36 @@
      ],
      "x": [
       {
+       "en": "Each member plays a different role that helps or disrupts the team.",
        "ms": "Setiap ahli memainkan peranan berbeza yang membantu atau mengganggu.",
-       "eg": "Seorang selalu meringkaskan perbincangan; seorang lagi selalu mengubah topik."
+       "eg": {
+        "en": "One always summarises the discussion; another always changes the subject.",
+        "ms": "Seorang selalu meringkaskan perbincangan; seorang lagi selalu mengubah topik."
+       }
       },
       {
+       "en": "A team's behaviour depends on its phase of development.",
        "ms": "Kelakuan pasukan bergantung pada fasa perkembangannya.",
-       "eg": "Pasukan baru (forming) masih segan, jadi jangan sangka mereka tiada idea."
+       "eg": {
+        "en": "A new team (forming) is still shy, so do not assume that it has no ideas.",
+        "ms": "Pasukan baru (forming) masih segan, jadi jangan sangka mereka tiada idea."
+       }
       },
       {
+       "en": "Skill in resolving conflict decides whether a team moves forward or breaks up.",
        "ms": "Kemahiran menyelesaikan konflik menentukan sama ada pasukan maju atau berpecah.",
-       "eg": "Ketua mendengar kedua-dua pihak sebelum membuat keputusan."
+       "eg": {
+        "en": "The leader listens to both sides before deciding.",
+        "ms": "Ketua mendengar kedua-dua pihak sebelum membuat keputusan."
+       }
       },
       {
+       "en": "Members often resist change. A team that can overcome this moves faster.",
        "ms": "Ahli sering menentang perubahan. Pasukan yang boleh mengatasinya bergerak lebih cepat.",
-       "eg": "Menerangkan faedah sistem baru dan memberi latihan sebelum menukarnya."
+       "eg": {
+        "en": "Explain the benefits of a new system and give training before switching to it.",
+        "ms": "Menerangkan faedah sistem baru dan memberi latihan sebelum menukarnya."
+       }
       }
      ]
     },
@@ -662,16 +794,28 @@
      ],
      "x": [
       {
+       "en": "Task roles push the WORK forward: initiating, giving information, coordinating and setting procedures.",
        "ms": "Peranan yang menolak KERJA ke hadapan: memulakan, memberi maklumat, menyelaras, menetapkan cara.",
-       "eg": "\"Mari kita mulakan dengan senarai masalah\" (initiating)."
+       "eg": {
+        "en": "\"Let's start with a list of problems\" (initiating).",
+        "ms": "\"Mari kita mulakan dengan senarai masalah\" (initiating)."
+       }
       },
       {
+       "en": "Team-maintenance roles look after RELATIONSHIPS so that members stay comfortable working together.",
        "ms": "Peranan yang menjaga HUBUNGAN supaya ahli terus selesa bekerjasama.",
-       "eg": "\"Idea Ali bagus, mungkin boleh digabung dengan idea Mei\" (harmonizing)."
+       "eg": {
+        "en": "\"Ali's idea is good; perhaps we can combine it with Mei's\" (harmonizing).",
+        "ms": "\"Idea Ali bagus, mungkin boleh digabung dengan idea Mei\" (harmonizing)."
+       }
       },
       {
+       "en": "Self-oriented roles put ONESELF first and disrupt the team.",
        "ms": "Peranan yang mementingkan DIRI SENDIRI dan mengganggu pasukan.",
-       "eg": "Ahli yang asyik bercerita tentang percutiannya semasa mesyuarat (diverting)."
+       "eg": {
+        "en": "A member who keeps talking about his holiday during a meeting (diverting).",
+        "ms": "Ahli yang asyik bercerita tentang percutiannya semasa mesyuarat (diverting)."
+       }
       }
      ]
     },
@@ -707,32 +851,60 @@
      ],
      "x": [
       {
+       "en": "Resolve the conflict while it is still small (proactive).",
        "ms": "Selesaikan ketika masih kecil.",
-       "eg": "Bercakap terus selepas rakan lewat kali pertama, bukan selepas kali kesepuluh."
+       "eg": {
+        "en": "Speak up the first time a colleague is late, not after the tenth time.",
+        "ms": "Bercakap terus selepas rakan lewat kali pertama, bukan selepas kali kesepuluh."
+       }
       },
       {
+       "en": "Involve the people directly concerned and choose your words carefully (communication).",
        "ms": "Libatkan orang yang terlibat secara langsung dan jaga kata-kata.",
-       "eg": "Berbincang dengan Siti sendiri, bukan mengadu kepada semua orang kecuali Siti."
+       "eg": {
+        "en": "Talk to Siti herself instead of complaining to everyone except Siti.",
+        "ms": "Berbincang dengan Siti sendiri, bukan mengadu kepada semua orang kecuali Siti."
+       }
       },
       {
+       "en": "Let people express their feelings first; it is easier to think clearly after that (openness).",
        "ms": "Beri ruang untuk meluahkan perasaan dahulu; selepas itu lebih mudah berfikir.",
-       "eg": "\"Saya faham awak kecewa. Ceritakan dahulu apa yang berlaku.\""
+       "eg": {
+        "en": "\"I understand you are upset. Tell me what happened first.\"",
+        "ms": "\"Saya faham awak kecewa. Ceritakan dahulu apa yang berlaku.\""
+       }
       },
       {
+       "en": "Look for the facts before making a decision (research).",
        "ms": "Cari fakta sebelum membuat keputusan.",
-       "eg": "Semak log e-mel: adakah fail itu benar-benar tidak dihantar?"
+       "eg": {
+        "en": "Check the email log: was the file really not sent?",
+        "ms": "Semak log e-mel: adakah fail itu benar-benar tidak dihantar?"
+       }
       },
       {
+       "en": "Do not insist on only one answer (flexibility).",
        "ms": "Jangan berkeras pada satu jawapan sahaja.",
-       "eg": "\"Saya mahu Jumaat, tetapi Isnin pun boleh jika ringkasan dihantar dahulu.\""
+       "eg": {
+        "en": "\"I would like it on Friday, but Monday is fine if you send the summary first.\"",
+        "ms": "\"Saya mahu Jumaat, tetapi Isnin pun boleh jika ringkasan dihantar dahulu.\""
+       }
       },
       {
+       "en": "The outcome must be fair and must not hide behind rules (fair play).",
        "ms": "Hasilnya mesti adil dan tidak berselindung di sebalik peraturan.",
-       "eg": "Bukan \"polisi kata begitu\", tetapi mencari pembahagian kerja yang seimbang."
+       "eg": {
+        "en": "Not \"the policy says so\", but finding a balanced division of work.",
+        "ms": "Bukan \"polisi kata begitu\", tetapi mencari pembahagian kerja yang seimbang."
+       }
       },
       {
+       "en": "Unite opposing sides against a shared outside challenge (alliance).",
        "ms": "Satukan pihak yang bertelagah dengan cabaran bersama dari luar.",
-       "eg": "\"Pesaing akan melancarkan produk bulan depan. Kita perlu bekerja bersama.\""
+       "eg": {
+        "en": "\"Our competitor launches a product next month. We need to work together.\"",
+        "ms": "\"Pesaing akan melancarkan produk bulan depan. Kita perlu bekerja bersama.\""
+       }
       }
      ]
     },
@@ -757,20 +929,36 @@
      ],
      "x": [
       {
+       "en": "Listen carefully to the reason for the resistance. People resist less after they have been heard.",
        "ms": "Dengar betul-betul sebab penolakannya. Orang kurang menentang selepas didengar.",
-       "eg": "\"Jadi awak bimbang sistem baru melambatkan kerja?\""
+       "eg": {
+        "en": "\"So you are worried that the new system will slow you down?\"",
+        "ms": "\"Jadi awak bimbang sistem baru melambatkan kerja?\""
+       }
       },
       {
+       "en": "Show that you really care.",
        "ms": "Tunjukkan anda benar-benar peduli.",
-       "eg": "Mengetepikan telefon dan mencatat apa yang disebut."
+       "eg": {
+        "en": "Put your phone away and write down what is said.",
+        "ms": "Mengetepikan telefon dan mencatat apa yang disebut."
+       }
       },
       {
+       "en": "Questions help to find the real cause.",
        "ms": "Soalan membantu menemui punca sebenar.",
-       "eg": "\"Bahagian mana yang paling merisaukan?\""
+       "eg": {
+        "en": "\"Which part worries you most?\"",
+        "ms": "\"Bahagian mana yang paling merisaukan?\""
+       }
       },
       {
+       "en": "Find a solution together so that everyone feels it is theirs.",
        "ms": "Cari penyelesaian bersama supaya semua rasa memilikinya.",
-       "eg": "\"Bagaimana kalau kita cuba di satu cawangan dahulu, dan awak menilai hasilnya?\""
+       "eg": {
+        "en": "\"What if we try it at one branch first and you assess the results?\"",
+        "ms": "\"Bagaimana kalau kita cuba di satu cawangan dahulu, dan awak menilai hasilnya?\""
+       }
       }
      ]
     },
@@ -784,8 +972,12 @@
      "en": "**Resistance to change** can be irrational (resisting any change) or logical (giving up authority or comfortable ways). Overcome it by actively listening, expressing interest, asking questions and moving toward resolution via collaboration.",
      "ms": "**Penentangan terhadap perubahan** boleh tidak rasional atau logik (kehilangan kuasa/cara selesa). Atasi dengan mendengar aktif, tunjuk minat, bertanya dan bergerak ke arah penyelesaian.",
      "x": {
+      "en": "Logical resistance has a real reason (loss of power or habit). Irrational resistance rejects all change. In both cases, start by listening.",
       "ms": "Penentangan logik ada sebab nyata (kehilangan kuasa atau kebiasaan). Penentangan irrational menolak semua perubahan. Kedua-duanya dimulakan dengan mendengar.",
-      "eg": "Penyelia menolak sistem automatik kerana takut jawatannya tidak diperlukan. Jawab kebimbangan itu, bukan hanya menerangkan sistem."
+      "eg": {
+       "en": "A supervisor rejects an automated system for fear that his job will not be needed. Answer that fear instead of only explaining the system.",
+       "ms": "Penyelia menolak sistem automatik kerana takut jawatannya tidak diperlukan. Jawab kebimbangan itu, bukan hanya menerangkan sistem."
+      }
      }
     }
    ]
@@ -887,8 +1079,12 @@
      "en": "Team collaboration can produce results beyond what individuals do alone, but needs special effort and planning. Members must be flexible and open, focusing on team objectives and avoiding a “my way is best” attitude.",
      "ms": "Kerjasama boleh menghasilkan lebih daripada kerja individu tetapi perlukan usaha dan perancangan. Ahli mesti fleksibel dan elak sikap “cara saya terbaik”.",
      "x": {
+      "en": "Collaborative writing requires humility: your sentences may be changed for a better result.",
       "ms": "Menulis berkumpulan memerlukan kerendahan hati: ayat anda mungkin diubah demi hasil yang lebih baik.",
-      "eg": "Perenggan kegemaran anda dipadam kerana tidak sesuai dengan tujuan laporan. Terima."
+      "eg": {
+       "en": "Your favourite paragraph is deleted because it does not fit the purpose of the report. Accept it.",
+       "ms": "Perenggan kegemaran anda dipadam kerana tidak sesuai dengan tujuan laporan. Terima."
+      }
      }
     },
     {
@@ -920,36 +1116,68 @@
      ],
      "x": [
       {
+       "en": "Choose members for their combination of knowledge and skills, not just friendship.",
        "ms": "Pilih ahli berdasarkan gabungan pengetahuan dan kemahiran, bukan persahabatan sahaja.",
-       "eg": "Seorang pakar data, seorang pandai menulis, seorang faham pelanggan."
+       "eg": {
+        "en": "One data expert, one good writer, one who understands customers.",
+        "ms": "Seorang pakar data, seorang pandai menulis, seorang faham pelanggan."
+       }
       },
       {
+       "en": "Agree on the final outcome first so that no work is wasted.",
        "ms": "Setuju dahulu apa hasil akhirnya supaya tiada kerja terbuang.",
-       "eg": "\"Laporan 10 muka untuk pengarah, tentang kos sahaja.\""
+       "eg": {
+        "en": "\"A 10-page report for the director, on costs only.\"",
+        "ms": "\"Laporan 10 muka untuk pengarah, tentang kos sahaja.\""
+       }
       },
       {
+       "en": "People who know one another are more comfortable giving honest opinions.",
        "ms": "Orang yang saling mengenali lebih selesa memberi pendapat jujur.",
-       "eg": "Minum kopi bersama sebelum memulakan projek."
+       "eg": {
+        "en": "Have coffee together before starting the project.",
+        "ms": "Minum kopi bersama sebelum memulakan projek."
+       }
       },
       {
+       "en": "Each section has one person who is responsible.",
        "ms": "Setiap bahagian ada seorang yang bertanggungjawab.",
-       "eg": "\"Bab 2: Hana, siap 5 Mac.\""
+       "eg": {
+        "en": "\"Chapter 2: Hana, due 5 March.\"",
+        "ms": "\"Bab 2: Hana, siap 5 Mac.\""
+       }
       },
       {
+       "en": "Set the process: where files are kept, who reviews and when the deadlines are.",
        "ms": "Tetapkan cara kerja: di mana fail disimpan, siapa menyemak, bila tarikh akhir.",
-       "eg": "Semua draf dalam satu folder Drive, nama fail ikut tarikh."
+       "eg": {
+        "en": "All drafts are in one Drive folder, with file names by date.",
+        "ms": "Semua draf dalam satu folder Drive, nama fail ikut tarikh."
+       }
       },
       {
+       "en": "Planning together is good, but writing sentences together is slow. Divide the writing and let one person unify the final style.",
        "ms": "Merancang bersama bagus, tetapi menulis ayat bersama lambat. Bahagikan penulisan dan biarkan seorang menyelaras gaya akhir.",
-       "eg": "Lima orang berdebat tentang satu ayat selama 20 minit. Lebih baik seorang menulis, yang lain menyemak."
+       "eg": {
+        "en": "Five people argue over one sentence for 20 minutes. It is better for one to write and the others to review.",
+        "ms": "Lima orang berdebat tentang satu ayat selama 20 minit. Lebih baik seorang menulis, yang lain menyemak."
+       }
       },
       {
+       "en": "Incompatible tools waste time. Test them before starting.",
        "ms": "Alat yang tidak serasi membuang masa. Uji sebelum mula.",
-       "eg": "Fail dibuka dalam versi lama Word dan formatnya bersepah."
+       "eg": {
+        "en": "A file is opened in an old version of Word and the format falls apart.",
+        "ms": "Fail dibuka dalam versi lama Word dan formatnya bersepah."
+       }
       },
       {
+       "en": "Do not assume all is well just because nobody speaks up.",
        "ms": "Jangan andaikan semuanya baik kerana tiada siapa bersuara.",
-       "eg": "Semakan ringkas setiap Rabu: siap, tersekat, perlukan bantuan."
+       "eg": {
+        "en": "A short check every Wednesday: done, stuck, need help.",
+        "ms": "Semakan ringkas setiap Rabu: siap, tersekat, perlukan bantuan."
+       }
       }
      ]
     },
@@ -980,32 +1208,60 @@
      ],
      "x": [
       {
+       "en": "Basic tools for commenting and showing changes without damaging the original text.",
        "ms": "Alat asas untuk memberi komen dan menunjukkan perubahan tanpa merosakkan teks asal.",
-       "eg": "Pensyarah menulis komen di tepi draf tugasan anda dalam Word."
+       "eg": {
+        "en": "A lecturer writes comments beside your assignment draft in Word.",
+        "ms": "Pensyarah menulis komen di tepi draf tugasan anda dalam Word."
+       }
       },
       {
+       "en": "Track changes shows who changed what, and each change can be accepted or rejected.",
        "ms": "Track changes menunjukkan siapa mengubah apa, dan setiap perubahan boleh diterima atau ditolak.",
-       "eg": "Perkataan yang dipadam nampak bergaris merah sehingga anda tekan \"Accept\"."
+       "eg": {
+        "en": "Deleted words appear in red until you click \"Accept\".",
+        "ms": "Perkataan yang dipadam nampak bergaris merah sehingga anda tekan \"Accept\"."
+       }
       },
       {
+       "en": "One place to share files, tasks and conversations.",
        "ms": "Satu tempat untuk berkongsi fail, tugas dan perbualan.",
-       "eg": "Microsoft Teams atau Google Workspace."
+       "eg": {
+        "en": "Microsoft Teams or Google Workspace.",
+        "ms": "Microsoft Teams atau Google Workspace."
+       }
       },
       {
+       "en": "A CMS lets many people manage website content under control.",
        "ms": "CMS membolehkan ramai orang mengurus kandungan laman web dengan kawalan.",
-       "eg": "WordPress: penulis menghantar artikel, editor meluluskannya sebelum terbit."
+       "eg": {
+        "en": "WordPress: writers submit articles and an editor approves them before publication.",
+        "ms": "WordPress: penulis menghantar artikel, editor meluluskannya sebelum terbit."
+       }
       },
       {
+       "en": "A virtual office. An intranet is for employees only; an extranet admits invited outsiders.",
        "ms": "Pejabat maya. Intranet untuk pekerja sahaja; extranet membenarkan orang luar yang dijemput.",
-       "eg": "Intranet: borang cuti. Extranet: pembekal menyemak status pesanan."
+       "eg": {
+        "en": "Intranet: leave forms. Extranet: suppliers check the status of orders.",
+        "ms": "Intranet: borang cuti. Extranet: pembekal menyemak status pesanan."
+       }
       },
       {
+       "en": "Social networks connect people across locations and departments.",
        "ms": "Menghubungkan orang merentas tempat dan jabatan.",
-       "eg": "Jurutera di Penang bertanya kepada komuniti jurutera syarikat di Jerman."
+       "eg": {
+        "en": "An engineer in Penang asks the company's engineering community in Germany.",
+        "ms": "Jurutera di Penang bertanya kepada komuniti jurutera syarikat di Jerman."
+       }
       },
       {
+       "en": "Collaboration can continue by phone. \"Unified communication\" combines calls, messages and video.",
        "ms": "Kerjasama boleh diteruskan melalui telefon. \"Unified communication\" menyatukan panggilan, mesej dan video.",
-       "eg": "Menyunting dokumen kongsi dan menyertai panggilan video daripada telefon."
+       "eg": {
+        "en": "Edit a shared document and join a video call from a phone.",
+        "ms": "Menyunting dokumen kongsi dan menyertai panggilan video daripada telefon."
+       }
       }
      ]
     },
@@ -1038,36 +1294,68 @@
      ],
      "x": [
       {
+       "en": "Think first so that your suggestion is helpful and not hasty.",
        "ms": "Fikir dahulu supaya cadangan anda membantu dan tidak terburu-buru.",
-       "eg": "Baca keseluruhan draf sebelum mengkritik muka pertama."
+       "eg": {
+        "en": "Read the whole draft before criticising the first page.",
+        "ms": "Baca keseluruhan draf sebelum mengkritik muka pertama."
+       }
       },
       {
+       "en": "Discuss improvements, not only weaknesses.",
        "ms": "Cakap tentang cara memperbaiki, bukan keburukan sahaja.",
-       "eg": "\"Contoh di sini akan menguatkan hujah\" berbanding \"Hujah ini lemah\"."
+       "eg": {
+        "en": "\"An example here would strengthen the argument\" compared with \"This argument is weak\".",
+        "ms": "\"Contoh di sini akan menguatkan hujah\" berbanding \"Hujah ini lemah\"."
+       }
       },
       {
+       "en": "Comment on behaviour that the person can control.",
        "ms": "Tegur perkara yang boleh diubah oleh orang itu.",
-       "eg": "\"Sila cakap lebih perlahan\" boleh diubah. \"Suara awak pelik\" tidak membantu."
+       "eg": {
+        "en": "\"Please speak more slowly\" can be changed. \"Your voice is strange\" does not help.",
+        "ms": "\"Sila cakap lebih perlahan\" boleh diubah. \"Suara awak pelik\" tidak membantu."
+       }
       },
       {
+       "en": "Be specific about where and how.",
        "ms": "Tunjuk tempat dan cara dengan tepat.",
-       "eg": "\"Perenggan 3 perlukan sumber bagi angka 40%\", bukan \"tambah baik lagi\"."
+       "eg": {
+        "en": "\"Paragraph 3 needs a source for the 40% figure\", not \"improve it\".",
+        "ms": "\"Perenggan 3 perlukan sumber bagi angka 40%\", bukan \"tambah baik lagi\"."
+       }
       },
       {
+       "en": "Comment on the work, not on the person.",
        "ms": "Komen kerja, bukan orangnya.",
-       "eg": "\"Jadual ini kurang jelas\" berbanding \"Awak tidak kemas\"."
+       "eg": {
+        "en": "\"This table is unclear\" compared with \"You are messy\".",
+        "ms": "\"Jadual ini kurang jelas\" berbanding \"Awak tidak kemas\"."
+       }
       },
       {
+       "en": "Verify that your meaning was understood correctly.",
        "ms": "Pastikan maksud anda difahami betul.",
-       "eg": "\"Boleh ulang apa yang akan awak ubah?\""
+       "eg": {
+        "en": "\"Could you tell me what you will change?\"",
+        "ms": "\"Boleh ulang apa yang akan awak ubah?\""
+       }
       },
       {
+       "en": "Bad timing can spoil good feedback.",
        "ms": "Masa yang salah boleh merosakkan teguran yang baik.",
-       "eg": "Bukan 5 minit sebelum pembentangan; beri sehari lebih awal."
+       "eg": {
+        "en": "Not 5 minutes before a presentation; give it a day earlier.",
+        "ms": "Bukan 5 minit sebelum pembentangan; beri sehari lebih awal."
+       }
       },
       {
+       "en": "Be honest about the limits of your knowledge.",
        "ms": "Jujur tentang had pengetahuan anda.",
-       "eg": "\"Saya bukan pakar cukai, jadi saya hanya mengulas bahasanya.\""
+       "eg": {
+        "en": "\"I am not a tax expert, so I am only commenting on the language.\"",
+        "ms": "\"Saya bukan pakar cukai, jadi saya hanya mengulas bahasanya.\""
+       }
       }
      ]
     },
@@ -1171,8 +1459,12 @@
      "en": "Well-run meetings solve problems, develop ideas, find opportunities and promote team building. Prepare carefully, conduct efficiently and use meeting technology wisely.",
      "ms": "Mesyuarat baik menyelesaikan masalah, membangun idea, mencari peluang dan membina pasukan.",
      "x": {
+      "en": "A meeting is an investment of many people's time. Prepare well to make it worthwhile.",
       "ms": "Mesyuarat ialah pelaburan masa ramai orang. Sediakan dengan baik supaya berbaloi.",
-      "eg": "Mesyuarat 30 minit dengan agenda jelas mengalahkan 2 jam tanpa tujuan."
+      "eg": {
+       "en": "A 30-minute meeting with a clear agenda beats 2 hours without a purpose.",
+       "ms": "Mesyuarat 30 minit dengan agenda jelas mengalahkan 2 jam tanpa tujuan."
+      }
      }
     },
     {
@@ -1196,20 +1488,36 @@
      ],
      "x": [
       {
+       "en": "Know the result you want before calling people together.",
        "ms": "Tahu hasil yang dikehendaki sebelum memanggil orang.",
-       "eg": "\"Selepas mesyuarat ini, kita sudah memilih satu pembekal.\""
+       "eg": {
+        "en": "\"After this meeting, we will have chosen one supplier.\"",
+        "ms": "\"Selepas mesyuarat ini, kita sudah memilih satu pembekal.\""
+       }
       },
       {
+       "en": "Each extra person slows down the decision. Invite only those who are needed.",
        "ms": "Setiap tambahan orang melambatkan keputusan. Jemput yang perlu sahaja.",
-       "eg": "Jemput 6 orang yang membuat keputusan dan hantar minit kepada 10 yang lain."
+       "eg": {
+        "en": "Invite the 6 people who decide and send the minutes to the other 10.",
+        "ms": "Jemput 6 orang yang membuat keputusan dan hantar minit kepada 10 yang lain."
+       }
       },
       {
+       "en": "Comfort and timing affect concentration.",
        "ms": "Keselesaan dan masa mempengaruhi tumpuan.",
-       "eg": "Jam 10 pagi di bilik sejuk dan terang lebih baik daripada jam 2 petang selepas makan."
+       "eg": {
+        "en": "10 am in a cool, bright room is better than 2 pm after lunch.",
+        "ms": "Jam 10 pagi di bilik sejuk dan terang lebih baik daripada jam 2 petang selepas makan."
+       }
       },
       {
+       "en": "An agenda states the topics, their purpose and the time limit for each.",
        "ms": "Agenda memberitahu topik, tujuan dan had masa setiap satu.",
-       "eg": "\"1. Bajet, putuskan, 15 minit. 2. Jadual, bincang, 10 minit.\""
+       "eg": {
+        "en": "\"1. Budget, decide, 15 minutes. 2. Schedule, discuss, 10 minutes.\"",
+        "ms": "\"1. Bajet, putuskan, 15 minit. 2. Jadual, bincang, 10 minit.\""
+       }
       }
      ]
     },
@@ -1238,28 +1546,52 @@
      ],
      "x": [
       {
+       "en": "The chairperson brings the discussion back when it goes off track.",
        "ms": "Pengerusi mengembalikan perbincangan apabila tersasar.",
-       "eg": "\"Itu penting, tetapi kita catat untuk mesyuarat lain. Kembali kepada bajet.\""
+       "eg": {
+        "en": "\"That is important, but let's note it for another meeting. Back to the budget.\"",
+        "ms": "\"Itu penting, tetapi kita catat untuk mesyuarat lain. Kembali kepada bajet.\""
+       }
       },
       {
+       "en": "Rules help everyone to get a turn. Large meetings are more formal.",
        "ms": "Peraturan membantu semua mendapat giliran. Mesyuarat besar lebih formal.",
-       "eg": "Mesyuarat agung: usul dibawa, disokong, kemudian diundi."
+       "eg": {
+        "en": "At an annual general meeting a motion is proposed, seconded and then voted on.",
+        "ms": "Mesyuarat agung: usul dibawa, disokong, kemudian diundi."
+       }
       },
       {
+       "en": "Draw out opinions from quiet members and control those who talk too much.",
        "ms": "Tarik keluar pendapat orang yang senyap dan kawal yang terlalu banyak bercakap.",
-       "eg": "\"Lina, apa pandangan dari sudut gudang?\""
+       "eg": {
+        "en": "\"Lina, what is the view from the warehouse?\"",
+        "ms": "\"Lina, apa pandangan dari sudut gudang?\""
+       }
       },
       {
+       "en": "Contribute when you add value, not to show off.",
        "ms": "Menyumbang apabila ada nilai, bukan untuk menunjuk-nunjuk.",
-       "eg": "Berkongsi data yang belum diketahui, bukan mengulang apa yang sudah disebut."
+       "eg": {
+        "en": "Share data that is not yet known instead of repeating what has been said.",
+        "ms": "Berkongsi data yang belum diketahui, bukan mengulang apa yang sudah disebut."
+       }
       },
       {
+       "en": "Devices may be used only for the purpose of the meeting.",
        "ms": "Peranti boleh digunakan untuk tujuan mesyuarat sahaja.",
-       "eg": "Mencatat nota di telefon boleh; menatal Facebook tidak."
+       "eg": {
+        "en": "Taking notes on a phone is fine; scrolling through Facebook is not.",
+        "ms": "Mencatat nota di telefon boleh; menatal Facebook tidak."
+       }
       },
       {
+       "en": "Close with a summary: what was decided, who will do it, and when.",
        "ms": "Tutup dengan ringkasan: apa diputuskan, siapa buat, bila.",
-       "eg": "\"Jadi: Raj mendapatkan sebut harga sebelum Selasa. Ada soalan?\""
+       "eg": {
+        "en": "\"So Raj will get the quotation by Tuesday. Any questions?\"",
+        "ms": "\"Jadi: Raj mendapatkan sebut harga sebelum Selasa. Ada soalan?\""
+       }
       }
      ]
     },
@@ -1278,8 +1610,12 @@
      ],
      "x": [
       {
+       "en": "Choose technology by complexity: IM for simple matters, telepresence for negotiations that need facial expressions.",
        "ms": "Pilih teknologi mengikut kerumitan: IM untuk ringkas, telepresence untuk rundingan yang memerlukan riak muka.",
-       "eg": "Semakan cepat = IM. Rundingan kontrak antarabangsa = telepresence. Taklimat kepada 300 orang = webinar."
+       "eg": {
+        "en": "A quick check = IM. An international contract negotiation = telepresence. A briefing for 300 people = webinar.",
+        "ms": "Semakan cepat = IM. Rundingan kontrak antarabangsa = telepresence. Taklimat kepada 300 orang = webinar."
+       }
       }
      ]
     },
@@ -1301,24 +1637,44 @@
      ],
      "x": [
       {
+       "en": "Virtual meetings offer fewer nonverbal signals, so they need more preparation.",
        "ms": "Mesyuarat maya kurang isyarat badan, jadi perlu lebih persediaan.",
-       "eg": "Hantar slaid sehari awal supaya masa dalam talian digunakan untuk berbincang."
+       "eg": {
+        "en": "Send the slides a day early so that online time is used for discussion.",
+        "ms": "Hantar slaid sehari awal supaya masa dalam talian digunakan untuk berbincang."
+       }
       },
       {
+       "en": "The connection may drop and sound may lag.",
        "ms": "Sambungan boleh terputus dan bunyi boleh lewat.",
-       "eg": "Sediakan nombor telefon ganti jika video gagal."
+       "eg": {
+        "en": "Have a backup phone number in case the video fails.",
+        "ms": "Sediakan nombor telefon ganti jika video gagal."
+       }
       },
       {
+       "en": "People are easily distracted behind a screen.",
        "ms": "Orang mudah leka di belakang skrin.",
-       "eg": "Guna undian atau sebut nama setiap 5 minit."
+       "eg": {
+        "en": "Use a poll or call on someone by name every 5 minutes.",
+        "ms": "Guna undian atau sebut nama setiap 5 minit."
+       }
       },
       {
+       "en": "Make sure everyone has the materials and knows how to join.",
        "ms": "Pastikan semua sudah ada bahan dan tahu cara masuk.",
-       "eg": "Hantar pautan, agenda dan fail sehari sebelumnya."
+       "eg": {
+        "en": "Send the link, agenda and files the day before.",
+        "ms": "Hantar pautan, agenda dan fail sehari sebelumnya."
+       }
       },
       {
+       "en": "Give clear turns to speak.",
        "ms": "Beri giliran bercakap yang jelas.",
-       "eg": "\"Kita pusing seorang demi seorang, bermula dengan Johor.\""
+       "eg": {
+        "en": "\"Let's go one by one, starting with Johor.\"",
+        "ms": "\"Kita pusing seorang demi seorang, bermula dengan Johor.\""
+       }
       }
      ]
     },
@@ -1342,8 +1698,12 @@
      ],
      "x": [
       {
+       "en": "Minutes are not a record of every sentence but a record of decisions and actions.",
        "ms": "Minutes bukan rakaman setiap ayat, tetapi catatan keputusan dan tugasan.",
-       "eg": "\"Keputusan: guna Pembekal B. Tindakan: Raj, sebelum 12 Mei.\""
+       "eg": {
+        "en": "\"Decision: use Supplier B. Action: Raj, by 12 May.\"",
+        "ms": "\"Keputusan: guna Pembekal B. Tindakan: Raj, sebelum 12 Mei.\""
+       }
       }
      ]
     }
@@ -1460,8 +1820,12 @@
      ],
      "x": [
       {
+       "en": "Many problems at work begin because people do not listen carefully.",
        "ms": "Kebanyakan masalah kerja bermula kerana tidak mendengar betul-betul.",
-       "eg": "Salah dengar \"15\" sebagai \"50\" dan memesan stok berlebihan."
+       "eg": {
+        "en": "Hearing \"50\" instead of \"15\" and ordering too much stock.",
+        "ms": "Salah dengar \"15\" sebagai \"50\" dan memesan stok berlebihan."
+       }
       }
      ]
     },
@@ -1486,20 +1850,36 @@
      ],
      "x": [
       {
+       "en": "Content listening: the goal is to receive and remember information. It is not yet time to judge.",
        "ms": "Matlamatnya menerima dan mengingat maklumat. Belum masa menilai.",
-       "eg": "Mendengar taklimat keselamatan atau kuliah."
+       "eg": {
+        "en": "Listening to a safety briefing or a lecture.",
+        "ms": "Mendengar taklimat keselamatan atau kuliah."
+       }
       },
       {
+       "en": "Critical listening: the goal is to evaluate. Is it logical? Is there evidence? Is anything hidden?",
        "ms": "Matlamatnya menilai: logik? ada bukti? ada yang disembunyikan?",
-       "eg": "Mendengar jurujual mendakwa \"jimat 50%\" dan bertanya \"berbanding apa?\""
+       "eg": {
+        "en": "You hear a salesperson claim \"save 50%\" and ask \"compared with what?\"",
+        "ms": "Mendengar jurujual mendakwa \"jimat 50%\" dan bertanya \"berbanding apa?\""
+       }
       },
       {
+       "en": "Empathic listening: the goal is to understand feelings, not to give advice at once.",
        "ms": "Matlamatnya memahami perasaan, bukan terus memberi nasihat.",
-       "eg": "Rakan yang kecewa tidak naik pangkat: \"Mesti berat, lebih-lebih lagi selepas usaha awak.\""
+       "eg": {
+        "en": "A colleague is upset at not being promoted: \"That must be hard, especially after all your effort.\"",
+        "ms": "Rakan yang kecewa tidak naik pangkat: \"Mesti berat, lebih-lebih lagi selepas usaha awak.\""
+       }
       },
       {
+       "en": "Active listening: set aside bias, ask questions to confirm, and show positive body language.",
        "ms": "Teknik melibatkan diri: ketepikan prasangka, tanya untuk mengesahkan, tunjuk bahasa badan positif.",
-       "eg": "Mengangguk, bertentang mata dan berkata \"Maksud awak, stok habis esok?\""
+       "eg": {
+        "en": "Nod, keep eye contact and say \"You mean the stock runs out tomorrow?\"",
+        "ms": "Mengangguk, bertentang mata dan berkata \"Maksud awak, stok habis esok?\""
+       }
       }
      ]
     },
@@ -1531,24 +1911,44 @@
      ],
      "x": [
       {
+       "en": "Receiving: physically hear the message and notice it.",
        "ms": "Dengar secara fizikal dan sedar ada mesej.",
-       "eg": "Mematikan radio supaya dapat mendengar panggilan."
+       "eg": {
+        "en": "Turn off the radio so that you can hear a call.",
+        "ms": "Mematikan radio supaya dapat mendengar panggilan."
+       }
       },
       {
+       "en": "Decoding: give meaning to what you hear.",
        "ms": "Memberi makna kepada bunyi itu.",
-       "eg": "Mendengar \"bagus sangatlah\" dan menyedari ia sindiran."
+       "eg": {
+        "en": "You hear \"oh, very good\" and realise it is sarcasm.",
+        "ms": "Mendengar \"bagus sangatlah\" dan menyedari ia sindiran."
+       }
       },
       {
+       "en": "Remembering: store the information for later use.",
        "ms": "Menyimpan maklumat untuk digunakan.",
-       "eg": "Mencatat tarikh akhir sebaik sahaja mendengarnya."
+       "eg": {
+        "en": "Write down a deadline as soon as you hear it.",
+        "ms": "Mencatat tarikh akhir sebaik sahaja mendengarnya."
+       }
       },
       {
+       "en": "Evaluating: weigh the quality of the information. Is it fact or opinion?",
        "ms": "Menimbang mutu maklumat: fakta atau pendapat?",
-       "eg": "\"Semua orang suka\" ialah pendapat, bukan data."
+       "eg": {
+        "en": "\"Everyone loves it\" is an opinion, not data.",
+        "ms": "\"Semua orang suka\" ialah pendapat, bukan data."
+       }
       },
       {
+       "en": "Responding: react so that the speaker knows you understand.",
        "ms": "Memberi reaksi supaya penutur tahu anda faham.",
-       "eg": "\"Baik, saya hantar esok pagi.\""
+       "eg": {
+        "en": "\"All right, I will send it tomorrow morning.\"",
+        "ms": "\"Baik, saya hantar esok pagi.\""
+       }
       }
      ]
     },
@@ -1678,48 +2078,92 @@
      ],
      "x": [
       {
+       "en": "Effective listeners take part; ineffective listeners only sit there.",
        "ms": "Pendengar baik mengambil bahagian; pendengar lemah hanya duduk.",
-       "eg": "Bertanya satu soalan penjelasan berbanding termenung."
+       "eg": {
+        "en": "Asking one clarifying question compared with daydreaming.",
+        "ms": "Bertanya satu soalan penjelasan berbanding termenung."
+       }
       },
       {
+       "en": "Notes support memory and concentration.",
        "ms": "Nota membantu ingatan dan tumpuan.",
-       "eg": "Menulis 3 isi utama, bukan menyalin semua ayat."
+       "eg": {
+        "en": "Write 3 main points instead of copying every sentence.",
+        "ms": "Menulis 3 isi utama, bukan menyalin semua ayat."
+       }
       },
       {
+       "en": "Eye contact shows interest, but the right amount depends on culture.",
        "ms": "Pandangan mata menunjukkan minat, tetapi kadarnya bergantung pada budaya.",
-       "eg": "Di sesetengah budaya, merenung orang lebih tua dianggap biadab."
+       "eg": {
+        "en": "In some cultures, staring at an older person is considered rude.",
+        "ms": "Di sesetengah budaya, merenung orang lebih tua dianggap biadab."
+       }
       },
       {
+       "en": "The brain works faster than speech, so the mind wanders easily. Bring it back.",
        "ms": "Otak lebih laju daripada percakapan, jadi mudah merayau. Bawa ia kembali.",
-       "eg": "Apabila teringat makan tengah hari, fokus semula kepada isi terakhir yang disebut."
+       "eg": {
+        "en": "When you start thinking about lunch, refocus on the last point mentioned.",
+        "ms": "Apabila teringat makan tengah hari, fokus semula kepada isi terakhir yang disebut."
+       }
       },
       {
+       "en": "Paraphrase in your head to check that you understand.",
        "ms": "Ulang dalam kepala dengan ayat sendiri untuk memastikan faham.",
-       "eg": "\"Jadi intinya: kos naik kerana minyak.\""
+       "eg": {
+        "en": "\"So the point is: costs rose because of fuel.\"",
+        "ms": "\"Jadi intinya: kos naik kerana minyak.\""
+       }
       },
       {
+       "en": "The way you listen must suit the situation.",
        "ms": "Cara mendengar mesti sesuai dengan keadaan.",
-       "eg": "Kuliah: content. Cadangan jualan: critical. Rakan bersedih: empathic."
+       "eg": {
+        "en": "Lecture: content. Sales proposal: critical. Sad friend: empathic.",
+        "ms": "Kuliah: content. Cadangan jualan: critical. Rakan bersedih: empathic."
+       }
       },
       {
+       "en": "Small nonverbal signals tell the speaker that you are following.",
        "ms": "Isyarat kecil memberitahu penutur bahawa anda mengikuti.",
-       "eg": "Mengangguk atau condong sedikit ke hadapan."
+       "eg": {
+        "en": "Nod or lean slightly forward.",
+        "ms": "Mengangguk atau condong sedikit ke hadapan."
+       }
       },
       {
+       "en": "Interrupting breaks the speaker's flow.",
        "ms": "Mencelah memutuskan aliran penutur.",
-       "eg": "Tulis soalan dan tanya pada akhir bahagian itu."
+       "eg": {
+        "en": "Write down your question and ask it at the end of that part.",
+        "ms": "Tulis soalan dan tanya pada akhir bahagian itu."
+       }
       },
       {
+       "en": "Do not reject the content because of accent, clothes or style.",
        "ms": "Jangan menolak isi hanya kerana loghat, pakaian atau gaya.",
-       "eg": "Penutur gugup, tetapi datanya sangat berguna."
+       "eg": {
+        "en": "The speaker is nervous, but the data is very useful.",
+        "ms": "Penutur gugup, tetapi datanya sangat berguna."
+       }
       },
       {
+       "en": "Find the main ideas and separate them from small details.",
        "ms": "Cari idea besar dan bezakan daripada contoh kecil.",
-       "eg": "Isi utama: jualan jatuh. Butiran: angka setiap cawangan."
+       "eg": {
+        "en": "Main idea: sales fell. Details: the figures for each branch.",
+        "ms": "Isi utama: jualan jatuh. Butiran: angka setiap cawangan."
+       }
       },
       {
+       "en": "Something can be learned from everyone.",
        "ms": "Setiap orang ada sesuatu yang boleh dipelajari.",
-       "eg": "Pekerja baru mungkin tahu jalan pintas yang anda belum tahu."
+       "eg": {
+        "en": "A new employee may know a shortcut that you do not know yet.",
+        "ms": "Pekerja baru mungkin tahu jalan pintas yang anda belum tahu."
+       }
       }
      ]
     },
@@ -1751,24 +2195,44 @@
      ],
      "x": [
       {
+       "en": "If the message is not heard, the other steps cannot happen.",
        "ms": "Kalau tidak didengar, langkah lain tidak akan berlaku.",
-       "eg": "Mesin bising menyebabkan arahan penyelia tidak sampai."
+       "eg": {
+        "en": "A noisy machine stops the supervisor's instruction from being heard.",
+        "ms": "Mesin bising menyebabkan arahan penyelia tidak sampai."
+       }
       },
       {
+       "en": "Meaning is built from values, expectations and nonverbal signals.",
        "ms": "Makna dibina dengan nilai, jangkaan dan isyarat bukan lisan.",
-       "eg": "\"Cantiklah tu\" dengan mata berguling bermaksud sebaliknya."
+       "eg": {
+        "en": "\"Oh, lovely\" said with rolling eyes means the opposite.",
+        "ms": "\"Cantiklah tu\" dengan mata berguling bermaksud sebaliknya."
+       }
       },
       {
+       "en": "Information must move from short-term to long-term memory.",
        "ms": "Maklumat perlu bergerak daripada ingatan pendek ke panjang.",
-       "eg": "Mengulang nama orang baru: \"Selamat berkenalan, Kumar.\""
+       "eg": {
+        "en": "Repeat a new person's name: \"Nice to meet you, Kumar.\"",
+        "ms": "Mengulang nama orang baru: \"Selamat berkenalan, Kumar.\""
+       }
       },
       {
+       "en": "Use critical thinking before accepting a message.",
        "ms": "Gunakan pemikiran kritis sebelum menerima.",
-       "eg": "\"Produk ini terbaik\": mana buktinya?"
+       "eg": {
+        "en": "\"This product is the best\": where is the evidence?",
+        "ms": "\"Produk ini terbaik\": mana buktinya?"
+       }
       },
       {
+       "en": "The response depends on the situation: words, applause, laughter or action.",
        "ms": "Respons berbeza ikut keadaan: ayat, tepukan, ketawa atau tindakan.",
-       "eg": "Penonton senyap mungkin bermaksud tidak faham."
+       "eg": {
+        "en": "A silent audience may mean that they do not understand.",
+        "ms": "Penonton senyap mungkin bermaksud tidak faham."
+       }
       }
      ]
     },
@@ -1791,16 +2255,28 @@
      ],
      "x": [
       {
+       "en": "Some barriers cannot be controlled; focus on those that can.",
        "ms": "Ada halangan yang tidak boleh dikawal; fokus pada yang boleh.",
-       "eg": "Tidak boleh mengubah bunyi pembinaan, tetapi boleh menutup tingkap dan menyimpan telefon."
+       "eg": {
+        "en": "You cannot stop construction noise, but you can close the window and put your phone away.",
+        "ms": "Tidak boleh mengubah bunyi pembinaan, tetapi boleh menutup tingkap dan menyimpan telefon."
+       }
       },
       {
+       "en": "Selective listening: you hear only part, then your brain fills in the rest by guessing.",
        "ms": "Anda mendengar sebahagian, kemudian otak \"mengisi\" yang tertinggal dengan tekaan.",
-       "eg": "Terlepas \"kecuali Jumaat\" dan menyangka diskaun setiap hari."
+       "eg": {
+        "en": "You miss \"except Friday\" and think the discount applies every day.",
+        "ms": "Terlepas \"kecuali Jumaat\" dan menyangka diskaun setiap hari."
+       }
       },
       {
+       "en": "Defensive listening: you close your ears because the message threatens your ego or beliefs.",
        "ms": "Menutup telinga kerana mesej itu mencabar ego atau kepercayaan anda.",
-       "eg": "Bos menegur, dan anda sibuk menyusun jawapan membela diri."
+       "eg": {
+        "en": "Your boss corrects you and you are busy preparing a defence.",
+        "ms": "Bos menegur, dan anda sibuk menyusun jawapan membela diri."
+       }
       }
      ]
     }
@@ -1865,8 +2341,12 @@
      "en": "Nonverbal communication can supplement or even replace verbal messages.",
      "ms": "Komunikasi bukan lisan boleh menambah atau menggantikan mesej lisan.",
      "x": {
+      "en": "People read faces, tone and movement together with words. When these conflict, they usually trust the nonverbal signal more.",
       "ms": "Orang membaca muka, nada dan gerak badan serentak dengan kata-kata. Apabila bercanggah, mereka lebih percaya bahasa badan.",
-      "eg": "Berkata \"Saya okey\" sambil menunduk dan bersuara perlahan."
+      "eg": {
+       "en": "Saying \"I'm fine\" while looking down and speaking softly.",
+       "ms": "Berkata \"Saya okey\" sambil menunduk dan bersuara perlahan."
+      }
      }
     },
     {
@@ -1899,28 +2379,52 @@
      ],
      "x": [
       {
+       "en": "The face shows the type and strength of emotion. The eyes show attention or power.",
        "ms": "Muka menunjukkan jenis dan kekuatan emosi. Mata menunjukkan perhatian atau kuasa.",
-       "eg": "Senyuman yang tidak sampai ke mata nampak dibuat-buat."
+       "eg": {
+        "en": "A smile that does not reach the eyes looks fake.",
+        "ms": "Senyuman yang tidak sampai ke mata nampak dibuat-buat."
+       }
       },
       {
+       "en": "Some gestures are intentional and others are unconscious.",
        "ms": "Ada yang sengaja, ada yang tanpa sedar.",
-       "eg": "Melambai = sengaja. Menyilang tangan apabila tidak selesa = tanpa sedar."
+       "eg": {
+        "en": "Waving = intentional. Crossing your arms when uncomfortable = unconscious.",
+        "ms": "Melambai = sengaja. Menyilang tangan apabila tidak selesa = tanpa sedar."
+       }
       },
       {
+       "en": "Tone, speed and stress change the meaning of the same sentence.",
        "ms": "Nada, kelajuan dan tekanan suara mengubah maksud ayat yang sama.",
-       "eg": "\"SAYA tidak kata dia curi\" lawan \"Saya tidak kata DIA curi\"."
+       "eg": {
+        "en": "\"I didn't say he stole it\" (stress on I) compared with \"I didn't say HE stole it\".",
+        "ms": "\"SAYA tidak kata dia curi\" lawan \"Saya tidak kata DIA curi\"."
+       }
       },
       {
+       "en": "People form first impressions from appearance, even if this is unfair.",
        "ms": "Orang membuat tanggapan awal daripada rupa, walaupun tidak adil.",
-       "eg": "Datang temuduga dengan baju kemas memberi kesan sebelum anda bercakap."
+       "eg": {
+        "en": "Neat clothes at an interview make an impression before you speak.",
+        "ms": "Datang temuduga dengan baju kemas memberi kesan sebelum anda bercakap."
+       }
       },
       {
+       "en": "Touch depends greatly on culture and religion. If in doubt, do not touch.",
        "ms": "Sentuhan sangat bergantung pada budaya dan agama. Kalau ragu, jangan.",
-       "eg": "Tunggu orang itu menghulur tangan dahulu sebelum bersalam."
+       "eg": {
+        "en": "Wait for the other person to offer a hand before shaking hands.",
+        "ms": "Tunggu orang itu menghulur tangan dahulu sebelum bersalam."
+       }
       },
       {
+       "en": "Distance and time carry messages about power or closeness.",
        "ms": "Jarak dan masa membawa mesej kuasa atau rapat.",
-       "eg": "Datang lewat 20 minit boleh dibaca sebagai \"masa awak tidak penting\"."
+       "eg": {
+        "en": "Arriving 20 minutes late may be read as \"your time is not important\".",
+        "ms": "Datang lewat 20 minit boleh dibaca sebagai \"masa awak tidak penting\"."
+       }
       }
      ]
     },
@@ -1943,16 +2447,28 @@
      ],
      "x": [
       {
+       "en": "Match your nonverbal signals with your words.",
        "ms": "Selaraskan isyarat badan dengan kata-kata.",
-       "eg": "Menyampaikan berita baik sambil tersenyum, bukan bermuka masam."
+       "eg": {
+        "en": "Give good news with a smile, not with a sour face.",
+        "ms": "Menyampaikan berita baik sambil tersenyum, bukan bermuka masam."
+       }
       },
       {
+       "en": "You are still communicating even when you are silent.",
        "ms": "Anda tetap berkomunikasi walaupun senyap.",
-       "eg": "Bersandar dan melihat jam semasa orang membentang."
+       "eg": {
+        "en": "Leaning back and looking at the clock during someone's presentation.",
+        "ms": "Bersandar dan melihat jam semasa orang membentang."
+       }
       },
       {
+       "en": "Watch the speaker's signals and ask politely if something seems wrong.",
        "ms": "Perhatikan isyarat penutur; tanya dengan sopan jika sesuatu tidak kena.",
-       "eg": "\"Nampaknya puan kurang yakin dengan tarikh itu. Boleh saya tahu sebabnya?\""
+       "eg": {
+        "en": "\"You seem unsure about the date. May I ask why?\"",
+        "ms": "\"Nampaknya puan kurang yakin dengan tarikh itu. Boleh saya tahu sebabnya?\""
+       }
       }
      ]
     },
@@ -2085,8 +2601,12 @@
      ],
      "x": [
       {
+       "en": "Etiquette shows respect, and small impressions stay in people's memory for a long time.",
        "ms": "Etiquette menunjukkan hormat, dan kesan kecil kekal lama dalam ingatan orang.",
-       "eg": "Orang mungkin lupa slaid anda, tetapi ingat anda memegang pintu untuk mereka."
+       "eg": {
+        "en": "People may forget your slides but remember that you held the door for them.",
+        "ms": "Orang mungkin lupa slaid anda, tetapi ingat anda memegang pintu untuk mereka."
+       }
       }
      ]
     },
@@ -2109,16 +2629,28 @@
      ],
      "x": [
       {
+       "en": "Match your style to the workplace and avoid strong smells.",
        "ms": "Padankan gaya dengan tempat kerja dan elakkan bau yang terlalu kuat.",
-       "eg": "Pejabat memakai kemeja: jangan datang dengan baju-T berkolar lusuh."
+       "eg": {
+        "en": "If the office wears shirts, do not come in a worn-out T-shirt.",
+        "ms": "Pejabat memakai kemeja: jangan datang dengan baju-T berkolar lusuh."
+       }
       },
       {
+       "en": "Personal hygiene is a basic sign of respect for people around you.",
        "ms": "Kebersihan diri ialah asas hormat kepada orang sekeliling.",
-       "eg": "Rambut kemas, kuku bersih, pakaian bergosok."
+       "eg": {
+        "en": "Neat hair, clean nails and ironed clothes.",
+        "ms": "Rambut kemas, kuku bersih, pakaian bergosok."
+       }
       },
       {
+       "en": "On the phone people cannot see you, so your voice carries your whole image.",
        "ms": "Dalam telefon, orang tidak nampak anda, jadi suara membawa seluruh imej.",
-       "eg": "Menjawab dengan jelas dan menyebut nama syarikat."
+       "eg": {
+        "en": "Answer clearly and state the company's name.",
+        "ms": "Menjawab dengan jelas dan menyebut nama syarikat."
+       }
       }
      ]
     },
@@ -2147,28 +2679,52 @@
      ],
      "x": [
       {
+       "en": "A flat voice sounds bored. Vary your tone and slow down when needed.",
        "ms": "Suara mendatar kedengaran bosan. Ubah nada dan perlahan apabila perlu.",
-       "eg": "Bercakap perlahan kepada pelanggan yang bukan penutur asli bahasa itu."
+       "eg": {
+        "en": "Speak slowly to a customer who is not a native speaker of the language.",
+        "ms": "Bercakap perlahan kepada pelanggan yang bukan penutur asli bahasa itu."
+       }
       },
       {
+       "en": "Say who you are and why you are calling, and ask whether it is a good time.",
        "ms": "Beritahu siapa anda, sebab menelefon, dan tanya jika masa itu sesuai.",
-       "eg": "\"Saya Nora dari ABC, tentang invois Mei. Boleh bercakap sekarang?\""
+       "eg": {
+        "en": "\"This is Nora from ABC, about the May invoice. Is this a good time?\"",
+        "ms": "\"Saya Nora dari ABC, tentang invois Mei. Boleh bercakap sekarang?\""
+       }
       },
       {
+       "en": "Answer quickly with a friendly voice. A smile can be heard.",
        "ms": "Jawab cepat dengan suara mesra. Senyuman boleh kedengaran dalam suara.",
-       "eg": "\"Selamat pagi, Syarikat ABC, Nora bercakap. Boleh saya bantu?\""
+       "eg": {
+        "en": "\"Good morning, ABC Company, Nora speaking. May I help you?\"",
+        "ms": "\"Selamat pagi, Syarikat ABC, Nora bercakap. Boleh saya bantu?\""
+       }
       },
       {
+       "en": "Close clearly and confirm the important details.",
        "ms": "Tutup dengan jelas dan sahkan butiran penting.",
-       "eg": "\"Jadi 40 kotak, hantar Khamis. Terima kasih, encik.\""
+       "eg": {
+        "en": "\"So that is 40 boxes, delivered on Thursday. Thank you, sir.\"",
+        "ms": "\"Jadi 40 kotak, hantar Khamis. Terima kasih, encik.\""
+       }
       },
       {
+       "en": "An outgoing voicemail message tells callers what to do.",
        "ms": "Mesej suara keluar memberitahu pemanggil apa yang patut dibuat.",
-       "eg": "\"Saya bercuti hingga 5 Mei. Untuk hal segera, hubungi Azman di sambungan 210.\""
+       "eg": {
+        "en": "\"I am on leave until 5 May. For urgent matters, call Azman at extension 210.\"",
+        "ms": "\"Saya bercuti hingga 5 Mei. Untuk hal segera, hubungi Azman di sambungan 210.\""
+       }
       },
       {
+       "en": "Leave complete information slowly so that it can be written down.",
        "ms": "Tinggalkan maklumat lengkap dengan perlahan supaya boleh dicatat.",
-       "eg": "\"Nora, ABC, 012-345 6789, tentang invois. Saya ada selepas jam 2.\""
+       "eg": {
+        "en": "\"Nora, ABC, 012-345 6789, about the invoice. I am available after 2 pm.\"",
+        "ms": "\"Nora, ABC, 012-345 6789, tentang invois. Saya ada selepas jam 2.\""
+       }
       }
      ]
     },
@@ -2191,16 +2747,28 @@
      ],
      "x": [
       {
+       "en": "A good introduction starts a relationship. Check the customs of other countries.",
        "ms": "Pengenalan diri yang baik memulakan hubungan. Semak adat negara lain.",
-       "eg": "Di Jepun, kad nama diterima dengan dua tangan dan dibaca dahulu."
+       "eg": {
+        "en": "In Japan, a business card is received with both hands and read first.",
+        "ms": "Di Jepun, kad nama diterima dengan dua tangan dan dibaca dahulu."
+       }
       },
       {
+       "en": "You are there for business, not for the food. Avoid messy food and sensitive topics.",
        "ms": "Anda di situ untuk berniaga, bukan untuk makan. Elakkan makanan berselerak dan topik sensitif.",
-       "eg": "Pilih nasi dengan ikan fillet, bukan ketam bercangkerang. Elakkan politik."
+       "eg": {
+        "en": "Choose rice with a fish fillet, not crab in its shell. Avoid politics.",
+        "ms": "Pilih nasi dengan ikan fillet, bukan ketam bercangkerang. Elakkan politik."
+       }
       },
       {
+       "en": "Wherever you are, people see you as a representative of the company.",
        "ms": "Di mana-mana pun, orang melihat anda sebagai wakil syarikat.",
-       "eg": "Berterima kasih kepada pelayan dan menunggu semua orang dihidang."
+       "eg": {
+        "en": "Thank the waiter and wait until everyone has been served.",
+        "ms": "Berterima kasih kepada pelayan dan menunggu semua orang dihidang."
+       }
       }
      ]
     },
@@ -2235,40 +2803,76 @@
      ],
      "x": [
       {
+       "en": "Attack the issue, not the person. Start a new message for a new topic.",
        "ms": "Serang isu, bukan orang. Mulakan mesej baru untuk topik baru.",
-       "eg": "\"Angka ini berbeza daripada laporan\" dan bukan \"Awak memang tidak pandai mengira\"."
+       "eg": {
+        "en": "\"This figure differs from the report\", not \"You really cannot count\".",
+        "ms": "\"Angka ini berbeza daripada laporan\" dan bukan \"Awak memang tidak pandai mengira\"."
+       }
       },
       {
+       "en": "Careless writing suggests careless work. Computer security is also a form of respect.",
        "ms": "Penulisan cuai memberi gambaran kerja cuai. Keselamatan komputer juga satu bentuk hormat.",
-       "eg": "Semak ejaan nama penerima sebelum menekan Send."
+       "eg": {
+        "en": "Check the spelling of the receiver's name before you press Send.",
+        "ms": "Semak ejaan nama penerima sebelum menekan Send."
+       }
       },
       {
+       "en": "One hacked account affects everyone.",
        "ms": "Satu akaun yang digodam menjejaskan semua orang.",
-       "eg": "Jangan guna \"password123\"; hidupkan pengesahan dua langkah."
+       "eg": {
+        "en": "Do not use \"password123\"; turn on two-step verification.",
+        "ms": "Jangan guna \"password123\"; hidupkan pengesahan dua langkah."
+       }
       },
       {
+       "en": "IM still interrupts people's work. Ask first and assume that your message may be saved.",
        "ms": "IM masih mengganggu kerja orang. Tanya dahulu dan andaikan mesej anda boleh disimpan.",
-       "eg": "\"Ada 2 minit?\" sebelum menghantar lima soalan."
+       "eg": {
+        "en": "\"Do you have 2 minutes?\" before sending five questions.",
+        "ms": "\"Ada 2 minit?\" sebelum menghantar lima soalan."
+       }
       },
       {
+       "en": "Rude language and too many emojis are not suitable at work.",
        "ms": "Bahasa kesat dan emoji berlebihan kurang sesuai di tempat kerja.",
-       "eg": "Kepada klien: \"Terima kasih atas maklum balas.\" Tanpa tiga emoji ketawa."
+       "eg": {
+        "en": "To a client: \"Thank you for your feedback.\" Without three laughing emojis.",
+        "ms": "Kepada klien: \"Terima kasih atas maklum balas.\" Tanpa tiga emoji ketawa."
+       }
       },
       {
+       "en": "A private message can be captured in a screenshot and spread.",
        "ms": "Mesej peribadi boleh ditangkap layar dan disebarkan.",
-       "eg": "Umpatan tentang bos dalam chat sampai kepada bos."
+       "eg": {
+        "en": "Gossip about the boss in a chat reaches the boss.",
+        "ms": "Umpatan tentang bos dalam chat sampai kepada bos."
+       }
       },
       {
+       "en": "Use Reply All only if everyone really needs to know.",
        "ms": "Reply All hanya jika semua benar-benar perlu tahu.",
-       "eg": "120 orang menerima \"Noted, thanks\" sebanyak 40 kali."
+       "eg": {
+        "en": "120 people receive \"Noted, thanks\" 40 times.",
+        "ms": "120 orang menerima \"Noted, thanks\" sebanyak 40 kali."
+       }
       },
       {
+       "en": "An untidy message forces people to ask again. Respect their rest time too.",
        "ms": "Mesej tidak kemas memaksa orang bertanya balik. Hormati juga waktu rehat orang.",
-       "eg": "Lengkapkan maklumat dalam satu mesej, dan jadualkan penghantaran untuk pagi."
+       "eg": {
+        "en": "Put all the information in one message and schedule it for the morning.",
+        "ms": "Lengkapkan maklumat dalam satu mesej, dan jadualkan penghantaran untuk pagi."
+       }
       },
       {
+       "en": "Comments on public sites can expose your company's name.",
        "ms": "Komen di laman awam boleh mendedahkan nama syarikat anda.",
-       "eg": "Mengutuk pesaing menggunakan akaun Facebook yang memaparkan jawatan anda."
+       "eg": {
+        "en": "Insulting a competitor from a Facebook account that shows your job title.",
+        "ms": "Mengutuk pesaing menggunakan akaun Facebook yang memaparkan jawatan anda."
+       }
       }
      ]
     },
@@ -2291,16 +2895,28 @@
      ],
      "x": [
       {
+       "en": "Disruptive phone habits look disrespectful.",
        "ms": "Tabiat telefon yang mengganggu nampak tidak hormat.",
-       "eg": "Senyapkan telefon dalam mesyuarat; keluar bilik jika perlu menjawab."
+       "eg": {
+        "en": "Silence your phone in meetings; leave the room if you must answer.",
+        "ms": "Senyapkan telefon dalam mesyuarat; keluar bilik jika perlu menjawab."
+       }
       },
       {
+       "en": "Talking to a voice assistant in an open office disturbs others and exposes information.",
        "ms": "Bercakap dengan pembantu suara di pejabat terbuka mengganggu orang lain dan mendedahkan maklumat.",
-       "eg": "Menyebut \"Hey Siri, mesej klien ABC…\" dengan kuat di pejabat."
+       "eg": {
+        "en": "Saying \"Hey Siri, message client ABC…\" loudly in the office.",
+        "ms": "Menyebut \"Hey Siri, mesej klien ABC…\" dengan kuat di pejabat."
+       }
       },
       {
+       "en": "Tolerance differs by age and place. Know the company's policy.",
        "ms": "Tahap toleransi berbeza mengikut umur dan tempat. Ketahui polisi syarikat.",
-       "eg": "Klien berumur mungkin tersinggung apabila anda membaca mesej semasa berbual."
+       "eg": {
+        "en": "An older client may be offended if you read messages during a conversation.",
+        "ms": "Klien berumur mungkin tersinggung apabila anda membaca mesej semasa berbual."
+       }
       }
      ]
     },

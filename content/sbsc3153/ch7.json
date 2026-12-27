@@ -73,44 +73,84 @@
      ],
      "x": [
       {
+       "en": "Email: the usual formal channel for medium-length messages that need a record.",
        "ms": "Saluran rasmi biasa untuk mesej sederhana panjang yang perlu rekod.",
-       "eg": "Menghantar sebut harga kepada klien."
+       "eg": {
+        "en": "Sending a quotation to a client.",
+        "ms": "Menghantar sebut harga kepada klien."
+       }
       },
       {
+       "en": "Instant messaging: quick messages for short questions.",
        "ms": "Mesej segera untuk soalan pendek.",
-       "eg": "\"Bilik 2 kosong sekarang?\" melalui Teams."
+       "eg": {
+        "en": "\"Is Room 2 free now?\" on Teams.",
+        "ms": "\"Bilik 2 kosong sekarang?\" melalui Teams."
+       }
       },
       {
+       "en": "Website content: information anyone can refer to at any time.",
        "ms": "Maklumat yang boleh dirujuk oleh sesiapa pada bila-bila masa.",
-       "eg": "Halaman soalan lazim (FAQ) di laman syarikat."
+       "eg": {
+        "en": "A page of frequently asked questions (FAQ) on the company's site.",
+        "ms": "Halaman soalan lazim (FAQ) di laman syarikat."
+       }
       },
       {
+       "en": "Podcasts: audio recordings people can listen to while doing something else.",
        "ms": "Rakaman audio yang boleh didengar sambil membuat kerja lain.",
-       "eg": "Siri 10 minit tentang petua cukai untuk peniaga."
+       "eg": {
+        "en": "A 10-minute series of tax tips for traders.",
+        "ms": "Siri 10 minit tentang petua cukai untuk peniaga."
+       }
       },
       {
+       "en": "Social networks: places to build relationships and communities.",
        "ms": "Tempat membina hubungan dan komuniti.",
-       "eg": "Halaman LinkedIn syarikat."
+       "eg": {
+        "en": "The company's LinkedIn page.",
+        "ms": "Halaman LinkedIn syarikat."
+       }
       },
       {
+       "en": "Curation sites: for sharing and organising information and links.",
        "ms": "Laman untuk berkongsi dan menyusun maklumat serta pautan.",
-       "eg": "Senarai artikel industri yang dikumpulkan untuk pelanggan."
+       "eg": {
+        "en": "A list of industry articles collected for customers.",
+        "ms": "Senarai artikel industri yang dikumpulkan untuk pelanggan."
+       }
       },
       {
+       "en": "User-generated content sites: for uploading your own videos and pictures.",
        "ms": "Laman untuk memuat naik kandungan sendiri seperti video dan gambar.",
-       "eg": "YouTube atau Instagram."
+       "eg": {
+        "en": "YouTube or Instagram.",
+        "ms": "YouTube atau Instagram."
+       }
       },
       {
+       "en": "Wikis: pages that many people can edit together.",
        "ms": "Halaman yang boleh disunting bersama oleh ramai orang.",
-       "eg": "Manual dalaman yang dikemas kini oleh setiap jabatan."
+       "eg": {
+        "en": "An internal manual updated by every department.",
+        "ms": "Manual dalaman yang dikemas kini oleh setiap jabatan."
+       }
       },
       {
+       "en": "A blog is for long writing; a microblog is for very short messages.",
        "ms": "Blog untuk tulisan panjang; microblog untuk mesej sangat pendek.",
-       "eg": "Blog: \"5 cara menjimatkan stok\". Microblog: \"Kaunter dibuka semula jam 3.\""
+       "eg": {
+        "en": "Blog: \"5 ways to save stock\". Microblog: \"The counter reopens at 3.\"",
+        "ms": "Blog: \"5 cara menjimatkan stok\". Microblog: \"Kaunter dibuka semula jam 3.\""
+       }
       },
       {
+       "en": "Video: showing how is more effective than explaining.",
        "ms": "Menunjuk cara lebih berkesan daripada menerangkan.",
-       "eg": "Video 2 minit memasang rak."
+       "eg": {
+        "en": "A 2-minute video on assembling a shelf.",
+        "ms": "Video 2 minit memasang rak."
+       }
       }
      ]
     },
@@ -135,20 +175,36 @@
      ],
      "x": [
       {
+       "en": "Good quality paper shows that you care.",
        "ms": "Kertas berkualiti menunjukkan kesungguhan.",
-       "eg": "Jemputan majlis makan malam tahunan."
+       "eg": {
+        "en": "An invitation to the annual dinner.",
+        "ms": "Jemputan majlis makan malam tahunan."
+       }
       },
       {
+       "en": "Some documents must be printed or signed by law.",
        "ms": "Sesetengah dokumen mesti dalam bentuk bercetak atau bertandatangan mengikut undang-undang.",
-       "eg": "Notis undang-undang atau perjanjian tertentu."
+       "eg": {
+        "en": "Legal notices or certain agreements.",
+        "ms": "Notis undang-undang atau perjanjian tertentu."
+       }
       },
       {
+       "en": "People receive hundreds of emails but few letters, so print stands out.",
        "ms": "Orang menerima ratusan e-mel, tetapi sedikit surat.",
-       "eg": "Kad terima kasih bertulis tangan diingati klien."
+       "eg": {
+        "en": "A client remembers a handwritten thank-you card.",
+        "ms": "Kad terima kasih bertulis tangan diingati klien."
+       }
       },
       {
+       "en": "Print is hard to change without leaving a trace, so it is permanent.",
        "ms": "Cetakan sukar diubah tanpa kesan.",
-       "eg": "Sijil dan kontrak asal disimpan dalam fail."
+       "eg": {
+        "en": "Original certificates and contracts are kept in files.",
+        "ms": "Sijil dan kontrak asal disimpan dalam fail."
+       }
       }
      ]
     },
@@ -183,40 +239,76 @@
      ],
      "x": [
       {
+       "en": "A compositional mode is a \"content style\". Conversation: a back-and-forth exchange, like talking.",
        "ms": "Compositional mode ialah \"gaya kandungan\". Conversation: berbalas-balas seperti berbual.",
-       "eg": "Menjawab soalan pelanggan melalui chat."
+       "eg": {
+        "en": "Answering customers' questions by chat.",
+        "ms": "Menjawab soalan pelanggan melalui chat."
+       }
       },
       {
+       "en": "Comments and critiques: opinions on other people's content. They should be short and add value.",
        "ms": "Memberi pendapat tentang kandungan orang lain. Perlu pendek dan bernilai.",
-       "eg": "Mengulas artikel dengan pengalaman sendiri, bukan hanya \"Bagus!\"."
+       "eg": {
+        "en": "Comment on an article with your own experience, not just \"Great!\".",
+        "ms": "Mengulas artikel dengan pengalaman sendiri, bukan hanya \"Bagus!\"."
+       }
       },
       {
+       "en": "Orientation helps new people to find their way in a system or topic.",
        "ms": "Orientation membantu orang baru mencari jalan dalam sistem atau topik.",
-       "eg": "Halaman \"Mula di sini\" untuk pekerja baru."
+       "eg": {
+        "en": "A \"Start here\" page for new employees.",
+        "ms": "Halaman \"Mula di sini\" untuk pekerja baru."
+       }
       },
       {
+       "en": "A summary gives the key points without the need to read everything.",
        "ms": "Summary memberi isi penting tanpa perlu membaca penuh.",
-       "eg": "Ringkasan eksekutif di awal laporan."
+       "eg": {
+        "en": "An executive summary at the start of a report.",
+        "ms": "Ringkasan eksekutif di awal laporan."
+       }
       },
       {
+       "en": "Reference material is looked up when needed, not read from the beginning.",
        "ms": "Bahan rujukan dicari apabila perlu, bukan dibaca dari awal.",
-       "eg": "Senarai kod produk."
+       "eg": {
+        "en": "A list of product codes.",
+        "ms": "Senarai kod produk."
+       }
       },
       {
+       "en": "A narrative is a story with a beginning, a middle and an end.",
        "ms": "Cerita dengan permulaan, tengah dan akhir.",
-       "eg": "Kisah pelanggan yang berjaya mengembangkan kedainya."
+       "eg": {
+        "en": "The story of a customer who expanded her shop.",
+        "ms": "Kisah pelanggan yang berjaya mengembangkan kedainya."
+       }
       },
       {
+       "en": "A teaser gives a little information so that people want to know more. It must be honest.",
        "ms": "Teaser memberi sedikit maklumat supaya orang mahu tahu lagi. Mesti jujur.",
-       "eg": "\"Satu kesilapan resit yang boleh menelan RM5,000. Baca di sini.\""
+       "eg": {
+        "en": "\"One receipt mistake that could cost you RM5,000. Read here.\"",
+        "ms": "\"Satu kesilapan resit yang boleh menelan RM5,000. Baca di sini.\""
+       }
       },
       {
+       "en": "Status updates and announcements: short news that is useful to readers.",
        "ms": "Kemas kini pendek yang berguna kepada pembaca.",
-       "eg": "\"Pesanan sebelum jam 2 dihantar hari ini.\""
+       "eg": {
+        "en": "\"Orders before 2 pm are shipped today.\"",
+        "ms": "\"Pesanan sebelum jam 2 dihantar hari ini.\""
+       }
       },
       {
+       "en": "A tutorial teaches step by step.",
        "ms": "Tutorial mengajar langkah demi langkah.",
-       "eg": "\"Cara memohon cuti dalam 4 langkah.\""
+       "eg": {
+        "en": "\"How to apply for leave in 4 steps.\"",
+        "ms": "\"Cara memohon cuti dalam 4 langkah.\""
+       }
       }
      ]
     },
@@ -247,32 +339,60 @@
      ],
      "x": [
       {
+       "en": "Location-based services use the user's position to give relevant information.",
        "ms": "Menggunakan kedudukan pengguna untuk memberi maklumat berkaitan.",
-       "eg": "Notifikasi \"Diskaun 10%\" apabila anda berhampiran kedai."
+       "eg": {
+        "en": "A \"10% discount\" notification when you are near a shop.",
+        "ms": "Notifikasi \"Diskaun 10%\" apabila anda berhampiran kedai."
+       }
       },
       {
+       "en": "Gamification adds game elements to get people involved.",
        "ms": "Memasukkan unsur permainan supaya orang terlibat.",
-       "eg": "Mata dan lencana selepas menamatkan modul latihan."
+       "eg": {
+        "en": "Points and badges after finishing a training module.",
+        "ms": "Mata dan lencana selepas menamatkan modul latihan."
+       }
       },
       {
+       "en": "Augmented reality adds digital images to the real view.",
        "ms": "Menambah imej digital pada pandangan sebenar.",
-       "eg": "Mencuba cermin mata melalui kamera telefon."
+       "eg": {
+        "en": "Trying on glasses through a phone camera.",
+        "ms": "Mencuba cermin mata melalui kamera telefon."
+       }
       },
       {
+       "en": "Wearable devices such as smart watches need very short messages.",
        "ms": "Peranti yang dipakai seperti jam pintar memerlukan mesej sangat pendek.",
-       "eg": "Peringatan mesyuarat bergetar di pergelangan tangan."
+       "eg": {
+        "en": "A meeting reminder vibrates on the wrist.",
+        "ms": "Peringatan mesyuarat bergetar di pergelangan tangan."
+       }
       },
       {
+       "en": "Mobile blogs are written or read on a phone.",
        "ms": "Blog ditulis atau dibaca melalui telefon.",
-       "eg": "Menulis laporan ringkas terus dari pameran."
+       "eg": {
+        "en": "Writing a short report straight from an exhibition.",
+        "ms": "Menulis laporan ringkas terus dari pameran."
+       }
       },
       {
+       "en": "Mobile podcasts are recorded or heard on a phone.",
        "ms": "Merakam atau mendengar podcast di telefon.",
-       "eg": "Mendengar latihan produk semasa memandu."
+       "eg": {
+        "en": "Listening to product training while driving.",
+        "ms": "Mendengar latihan produk semasa memandu."
+       }
       },
       {
+       "en": "Cloud-based services: files are stored online and opened from any device.",
        "ms": "Fail disimpan dalam talian dan dicapai dari mana-mana peranti.",
-       "eg": "Membuka slaid Google di telefon apabila laptop rosak."
+       "eg": {
+        "en": "Opening Google Slides on a phone when a laptop fails.",
+        "ms": "Membuka slaid Google di telefon apabila laptop rosak."
+       }
       }
      ]
     },
@@ -368,28 +488,52 @@
      ],
      "x": [
       {
+       "en": "Everyone has email, but other options may now be more suitable.",
        "ms": "Semua orang ada e-mel, tetapi kini ada pilihan lain yang mungkin lebih sesuai.",
-       "eg": "Perbincangan pasukan lebih mudah dalam Teams daripada 30 e-mel."
+       "eg": {
+        "en": "A team discussion is easier in Teams than in 30 emails.",
+        "ms": "Perbincangan pasukan lebih mudah dalam Teams daripada 30 e-mel."
+       }
       },
       {
+       "en": "Email is more private than social media, but people send it too freely.",
        "ms": "Lebih peribadi berbanding media sosial, tetapi orang menghantarnya sesuka hati.",
-       "eg": "\"CC\" kepada seluruh jabatan untuk perkara dua orang."
+       "eg": {
+        "en": "Copying (\"CC\") the whole department on a matter for two people.",
+        "ms": "\"CC\" kepada seluruh jabatan untuk perkara dua orang."
+       }
       },
       {
+       "en": "Email can carry long messages, but many people send messages of no value.",
        "ms": "Boleh memuatkan mesej panjang, tetapi ramai menghantar mesej tidak bernilai.",
-       "eg": "E-mel berantai \"Selamat pagi\" setiap hari."
+       "eg": {
+        "en": "A \"Good morning\" chain email every day.",
+        "ms": "E-mel berantai \"Selamat pagi\" setiap hari."
+       }
       },
       {
+       "en": "Not being instant gives time to think. The problem is that spam fills the inbox.",
        "ms": "Tidak serta-merta memberi masa untuk berfikir. Masalahnya, spam memenuhi peti masuk.",
-       "eg": "Anda boleh menunggu sejam sebelum membalas e-mel yang menyakitkan hati."
+       "eg": {
+        "en": "You can wait an hour before replying to a hurtful email.",
+        "ms": "Anda boleh menunggu sejam sebelum membalas e-mel yang menyakitkan hati."
+       }
       },
       {
+       "en": "Emails can be scheduled. The risk is that attachments may carry viruses.",
        "ms": "Boleh dijadualkan. Risikonya, lampiran boleh membawa virus.",
-       "eg": "Jadualkan e-mel jam 8 pagi; jangan buka lampiran daripada orang tidak dikenali."
+       "eg": {
+        "en": "Schedule an email for 8 am; do not open attachments from strangers.",
+        "ms": "Jadualkan e-mel jam 8 pagi; jangan buka lampiran daripada orang tidak dikenali."
+       }
       },
       {
+       "en": "Email can be accessed anywhere. The risk is phishing: fake emails that steal information.",
        "ms": "Boleh dicapai dari mana-mana. Risikonya phishing, iaitu e-mel palsu untuk mencuri maklumat.",
-       "eg": "\"Akaun bank anda digantung, klik di sini\" = phishing."
+       "eg": {
+        "en": "\"Your bank account is suspended, click here\" = phishing.",
+        "ms": "\"Akaun bank anda digantung, klik di sini\" = phishing."
+       }
       }
      ]
     },
@@ -417,16 +561,28 @@
      ],
      "x": [
       {
+       "en": "Make sure there is a business reason before sending.",
        "ms": "Pastikan ada sebab kerja sebelum menghantar.",
-       "eg": "Adakah penerima perlu tahu atau bertindak? Kalau tidak, jangan hantar."
+       "eg": {
+        "en": "Does the receiver need to know or act? If not, do not send it.",
+        "ms": "Adakah penerima perlu tahu atau bertindak? Kalau tidak, jangan hantar."
+       }
       },
       {
+       "en": "Work email can be monitored and used as evidence.",
        "ms": "E-mel kerja boleh dipantau dan menjadi bukti.",
-       "eg": "Jangan hantar jenaka menyinggung dengan akaun syarikat."
+       "eg": {
+        "en": "Do not send offensive jokes from a company account.",
+        "ms": "Jangan hantar jenaka menyinggung dengan akaun syarikat."
+       }
       },
       {
+       "en": "The three planning tasks are the same as in Chapter 4.",
        "ms": "Tiga tugas merancang yang sama seperti Bab 4.",
-       "eg": "Tahu pembaca, kumpul fakta, letak permintaan di atas."
+       "eg": {
+        "en": "Know the audience, gather the facts and put the request first.",
+        "ms": "Tahu pembaca, kumpul fakta, letak permintaan di atas."
+       }
       }
      ]
     },
@@ -451,20 +607,36 @@
      ],
      "x": [
       {
+       "en": "Business email is expected to be of higher quality than personal messages.",
        "ms": "E-mel perniagaan dijangka lebih bermutu daripada mesej peribadi.",
-       "eg": "Ayat penuh, ejaan betul, salam dan penutup."
+       "eg": {
+        "en": "Full sentences, correct spelling, a greeting and a closing.",
+        "ms": "Ayat penuh, ejaan betul, salam dan penutup."
+       }
       },
       {
+       "en": "The subject line decides whether an email is opened.",
        "ms": "Subjek menentukan sama ada e-mel dibuka.",
-       "eg": "\"Sila luluskan bajet Mei sebelum Khamis\" berbanding \"Bajet\"."
+       "eg": {
+        "en": "\"Please approve the May budget by Thursday\" compared with \"Budget\".",
+        "ms": "\"Sila luluskan bajet Mei sebelum Khamis\" berbanding \"Bajet\"."
+       }
       },
       {
+       "en": "Many phones show the first line under the subject. Make use of it.",
        "ms": "Banyak telefon menunjukkan baris pertama di bawah subjek. Gunakannya.",
-       "eg": "Subjek: \"Bajet Mei\". Baris pertama: \"Jumlah RM12,000, perlukan kelulusan sebelum Khamis.\""
+       "eg": {
+        "en": "Subject: \"May budget\". First line: \"Total RM12,000, approval needed by Thursday.\"",
+        "ms": "Subjek: \"Bajet Mei\". Baris pertama: \"Jumlah RM12,000, perlukan kelulusan sebelum Khamis.\""
+       }
       },
       {
+       "en": "Emoticons can soften the tone in a close team but are risky in formal email.",
        "ms": "Emoji boleh melembutkan nada dalam pasukan rapat, tetapi berisiko dalam e-mel rasmi.",
-       "eg": "Satu senyuman kepada rakan boleh; kepada klien baru elakkan."
+       "eg": {
+        "en": "One smile to a colleague is fine; avoid it with a new client.",
+        "ms": "Satu senyuman kepada rakan boleh; kepada klien baru elakkan."
+       }
       }
      ]
     },
@@ -489,20 +661,36 @@
      ],
      "x": [
       {
+       "en": "An email is difficult to take back.",
        "ms": "E-mel sukar ditarik balik.",
-       "eg": "Simpan e-mel marah dalam draf dan baca semula esok."
+       "eg": {
+        "en": "Save an angry email as a draft and reread it tomorrow.",
+        "ms": "Simpan e-mel marah dalam draf dan baca semula esok."
+       }
       },
       {
+       "en": "Check the content, recipient names, attachments and spelling.",
        "ms": "Semak isi, nama penerima, lampiran dan ejaan.",
-       "eg": "\"Seperti dilampirkan\", tetapi lampiran tiada."
+       "eg": {
+        "en": "\"As attached\", but there is no attachment.",
+        "ms": "\"Seperti dilampirkan\", tetapi lampiran tiada."
+       }
       },
       {
+       "en": "Reply All may reveal something to the wrong person.",
        "ms": "Reply All boleh mendedahkan sesuatu kepada orang yang salah.",
-       "eg": "Komen tentang klien terhantar kepada klien itu."
+       "eg": {
+        "en": "A comment about a client is sent to that client.",
+        "ms": "Komen tentang klien terhantar kepada klien itu."
+       }
       },
       {
+       "en": "A high-priority flag that is used too often will be ignored.",
        "ms": "Tanda keutamaan tinggi yang kerap digunakan akan diabaikan.",
-       "eg": "Guna hanya apabila perlu tindakan hari ini."
+       "eg": {
+        "en": "Use it only when action is needed today.",
+        "ms": "Guna hanya apabila perlu tindakan hari ini."
+       }
       }
      ]
     }
@@ -563,16 +751,28 @@
      ],
      "x": [
       {
+       "en": "IM feels like a conversation, but waiting for someone to type can be annoying.",
        "ms": "Terasa seperti berbual, tetapi menunggu orang menaip boleh menjengkelkan.",
-       "eg": "\"Sedang menaip…\" selama 3 minit."
+       "eg": {
+        "en": "\"Typing…\" for 3 minutes.",
+        "ms": "\"Sedang menaip…\" selama 3 minit."
+       }
       },
       {
+       "en": "You can choose the participants, but security differs between systems.",
        "ms": "Boleh memilih peserta, tetapi keselamatan sistem tidak sama.",
-       "eg": "Kumpulan 4 orang dalam aplikasi syarikat lebih selamat daripada aplikasi awam."
+       "eg": {
+        "en": "A 4-person group in the company's app is safer than a public app.",
+        "ms": "Kumpulan 4 orang dalam aplikasi syarikat lebih selamat daripada aplikasi awam."
+       }
       },
       {
+       "en": "IM causes less overload than email, but short messages are easily misunderstood.",
        "ms": "Kurang lambakan berbanding e-mel, tetapi mesej pendek mudah disalah faham.",
-       "eg": "\"Fine.\" bermaksud setuju atau marah?"
+       "eg": {
+        "en": "\"Fine.\" Does it mean agreement or anger?",
+        "ms": "\"Fine.\" bermaksud setuju atau marah?"
+       }
       }
      ]
     },
@@ -603,32 +803,60 @@
      ],
      "x": [
       {
+       "en": "The other person may be busy. Start politely.",
        "ms": "Orang mungkin sedang sibuk. Mulakan dengan sopan.",
-       "eg": "\"Maaf mengganggu, ada seminit?\""
+       "eg": {
+        "en": "\"Sorry to disturb you, do you have a minute?\"",
+        "ms": "\"Maaf mengganggu, ada seminit?\""
+       }
       },
       {
+       "en": "Do not pull people into sudden meetings, and set your own status.",
        "ms": "Jangan tarik orang ke mesyuarat mengejut, dan tetapkan status anda.",
-       "eg": "Status \"Sibuk hingga 3 petang\"."
+       "eg": {
+        "en": "Status: \"Busy until 3 pm\".",
+        "ms": "Status \"Sibuk hingga 3 petang\"."
+       }
       },
       {
+       "en": "If you need more than a few sentences, use a call or an email.",
        "ms": "Kalau perlu lebih daripada beberapa ayat, guna panggilan atau e-mel.",
-       "eg": "\"Jam berapa mesyuarat?\" sesuai; menerangkan polisi cuti tidak."
+       "eg": {
+        "en": "\"What time is the meeting?\" is suitable; explaining the leave policy is not.",
+        "ms": "\"Jam berapa mesyuarat?\" sesuai; menerangkan polisi cuti tidak."
+       }
       },
       {
+       "en": "Assume that other people may read the message.",
        "ms": "Anggap mesej boleh dibaca orang lain.",
-       "eg": "Jangan hantar kata laluan melalui chat."
+       "eg": {
+        "en": "Do not send passwords by chat.",
+        "ms": "Jangan hantar kata laluan melalui chat."
+       }
       },
       {
+       "en": "Too many chats at once lead to messages sent to the wrong person.",
        "ms": "Terlalu banyak chat serentak menyebabkan salah hantar.",
-       "eg": "Menghantar komen tentang bos kepada bos."
+       "eg": {
+        "en": "A comment about the boss is sent to the boss.",
+        "ms": "Menghantar komen tentang bos kepada bos."
+       }
       },
       {
+       "en": "Company systems belong to the company, including your personal messages in them.",
        "ms": "Sistem syarikat ialah milik syarikat, termasuk mesej peribadi anda di dalamnya.",
-       "eg": "Atur makan malam menggunakan telefon sendiri."
+       "eg": {
+        "en": "Arrange your dinner plans on your own phone.",
+        "ms": "Atur makan malam menggunakan telefon sendiri."
+       }
       },
       {
+       "en": "Follow IT instructions on apps and links.",
        "ms": "Ikut arahan IT tentang aplikasi dan pautan.",
-       "eg": "Jangan tekan pautan ganjil walaupun daripada rakan."
+       "eg": {
+        "en": "Do not click strange links, even from a colleague.",
+        "ms": "Jangan tekan pautan ganjil walaupun daripada rakan."
+       }
       }
      ]
     },
@@ -684,12 +912,20 @@
      ],
      "x": [
       {
+       "en": "A website serves many purposes, so it is hard to plan.",
        "ms": "Laman web melayan banyak tujuan, jadi sukar dirancang.",
-       "eg": "Menjual, memberi sokongan dan mengiklankan jawatan kosong dalam satu laman."
+       "eg": {
+        "en": "Selling, giving support and advertising vacancies on one site.",
+        "ms": "Menjual, memberi sokongan dan mengiklankan jawatan kosong dalam satu laman."
+       }
       },
       {
+       "en": "Different visitors want different things, so it is hard to organise.",
        "ms": "Pelawat berbeza mahu perkara berbeza, jadi sukar disusun.",
-       "eg": "Pelabur, pelanggan dan wartawan datang ke halaman yang sama."
+       "eg": {
+        "en": "Investors, customers and journalists come to the same page.",
+        "ms": "Pelabur, pelanggan dan wartawan datang ke halaman yang sama."
+       }
       }
      ]
     },
@@ -712,16 +948,28 @@
      ],
      "x": [
       {
+       "en": "Visitors may enter from any page through Google.",
        "ms": "Pelawat boleh masuk dari mana-mana halaman melalui Google.",
-       "eg": "Orang tiba terus di halaman harga tanpa melihat halaman utama."
+       "eg": {
+        "en": "People arrive directly at the price page without seeing the home page.",
+        "ms": "Orang tiba terus di halaman harga tanpa melihat halaman utama."
+       }
       },
       {
+       "en": "Vertical: levels from general to specific. Horizontal: equal sections. Links connect them all.",
        "ms": "Menegak: aras dari umum ke khusus. Mendatar: bahagian setara. Pautan menghubungkan semuanya.",
-       "eg": "Produk → Kasut → Kasut lari; di sebelah Produk ada Sokongan dan Hubungi."
+       "eg": {
+        "en": "Products → Shoes → Running shoes; next to Products are Support and Contact.",
+        "ms": "Produk → Kasut → Kasut lari; di sebelah Produk ada Sokongan dan Hubungi."
+       }
       },
       {
+       "en": "One long scrolling page suits phones.",
        "ms": "Satu halaman panjang yang ditatal sesuai untuk telefon.",
-       "eg": "Laman majlis perkahwinan atau acara dengan semua maklumat dalam satu halaman."
+       "eg": {
+        "en": "A wedding or event site with all the information on one page.",
+        "ms": "Laman majlis perkahwinan atau acara dengan semua maklumat dalam satu halaman."
+       }
       }
      ]
     },
@@ -750,28 +998,52 @@
      ],
      "x": [
       {
+       "en": "Think about why people come.",
        "ms": "Fikirkan sebab orang datang.",
-       "eg": "\"Mahu tahu waktu buka\", \"mahu buat tempahan\"."
+       "eg": {
+        "en": "\"I want to know the opening hours\", \"I want to book\".",
+        "ms": "\"Mahu tahu waktu buka\", \"mahu buat tempahan\"."
+       }
       },
       {
+       "en": "Entry point = the first page a visitor sees.",
        "ms": "Entry point = halaman pertama yang dilihat pelawat.",
-       "eg": "Pautan iklan membawa ke halaman promosi, bukan halaman utama."
+       "eg": {
+        "en": "An advertisement link leads to the promotion page, not the home page.",
+        "ms": "Pautan iklan membawa ke halaman promosi, bukan halaman utama."
+       }
       },
       {
+       "en": "Draw a site map before building.",
        "ms": "Lukis peta laman sebelum membinanya.",
-       "eg": "Kotak dan garisan di atas kertas bagi setiap halaman."
+       "eg": {
+        "en": "Boxes and lines on paper for each page.",
+        "ms": "Kotak dan garisan di atas kertas bagi setiap halaman."
+       }
       },
       {
+       "en": "Lost visitors need a way back.",
        "ms": "Pelawat yang sesat perlu jalan pulang.",
-       "eg": "Logo yang boleh ditekan untuk ke halaman utama."
+       "eg": {
+        "en": "A logo that can be clicked to return to the home page.",
+        "ms": "Logo yang boleh ditekan untuk ke halaman utama."
+       }
       },
       {
+       "en": "Some people like to search and others like to browse menus.",
        "ms": "Ada orang suka mencari, ada yang suka menelusur menu.",
-       "eg": "Kotak carian dan menu kategori disediakan bersama."
+       "eg": {
+        "en": "Provide both a search box and a category menu.",
+        "ms": "Kotak carian dan menu kategori disediakan bersama."
+       }
       },
       {
+       "en": "One thing, one name.",
        "ms": "Satu perkara, satu nama.",
-       "eg": "Jangan guna \"Troli\" di satu halaman dan \"Bakul\" di halaman lain."
+       "eg": {
+        "en": "Do not use \"Cart\" on one page and \"Basket\" on another.",
+        "ms": "Jangan guna \"Troli\" di satu halaman dan \"Bakul\" di halaman lain."
+       }
       }
      ]
     },
@@ -800,28 +1072,52 @@
      ],
      "x": [
       {
+       "en": "Show who you are and give real contact information.",
        "ms": "Tunjukkan siapa anda dan maklumat hubungan yang benar.",
-       "eg": "Alamat, nombor telefon dan tarikh kemas kini."
+       "eg": {
+        "en": "Address, phone number and the date of the last update.",
+        "ms": "Alamat, nombor telefon dan tarikh kemas kini."
+       }
       },
       {
+       "en": "Inverted pyramid: the conclusion first, details later.",
        "ms": "Inverted pyramid: kesimpulan dahulu, butiran kemudian.",
-       "eg": "\"Kedai tutup 5 Mei.\" Sebab dan butirannya di bawah."
+       "eg": {
+        "en": "\"The shop is closed on 5 May.\" The reason and details come below.",
+        "ms": "\"Kedai tutup 5 Mei.\" Sebab dan butirannya di bawah."
+       }
       },
       {
+       "en": "Break text into small, complete parts.",
        "ms": "Pecahkan teks kepada bahagian kecil yang lengkap.",
-       "eg": "Setiap soalan FAQ dijawab dalam 3 baris."
+       "eg": {
+        "en": "Each FAQ is answered in 3 lines.",
+        "ms": "Setiap soalan FAQ dijawab dalam 3 baris."
+       }
       },
       {
+       "en": "Visitors scan; they seldom read everything.",
        "ms": "Pelawat mengimbas, jarang membaca penuh.",
-       "eg": "Tajuk, bullet dan bold pada kata kunci."
+       "eg": {
+        "en": "Headings, bullets and bold keywords.",
+        "ms": "Tajuk, bullet dan bold pada kata kunci."
+       }
       },
       {
+       "en": "A link name must tell readers where it goes.",
        "ms": "Nama pautan mesti memberitahu ke mana ia pergi.",
-       "eg": "\"Muat turun borang cuti\" berbanding \"Klik di sini\"."
+       "eg": {
+        "en": "\"Download the leave form\" compared with \"Click here\".",
+        "ms": "\"Muat turun borang cuti\" berbanding \"Klik di sini\"."
+       }
       },
       {
+       "en": "Adapt the language, currency and examples for foreign visitors.",
        "ms": "Sesuaikan bahasa, mata wang dan contoh untuk pelawat luar negara.",
-       "eg": "Tunjukkan harga dalam SGD untuk pelawat Singapura."
+       "eg": {
+        "en": "Show prices in SGD to visitors from Singapore.",
+        "ms": "Tunjukkan harga dalam SGD untuk pelawat Singapura."
+       }
       }
      ]
     },
@@ -862,20 +1158,36 @@
      ],
      "x": [
       {
+       "en": "Employees can learn in their own time.",
        "ms": "Pekerja boleh belajar pada masa sendiri.",
-       "eg": "Siri audio tentang keselamatan kilang."
+       "eg": {
+        "en": "An audio series on factory safety.",
+        "ms": "Siri audio tentang keselamatan kilang."
+       }
       },
       {
+       "en": "It builds interest and trust in the brand.",
        "ms": "Membina minat dan kepercayaan kepada jenama.",
-       "eg": "Podcast resipi oleh syarikat rempah."
+       "eg": {
+        "en": "A recipe podcast by a spice company.",
+        "ms": "Podcast resipi oleh syarikat rempah."
+       }
       },
       {
+       "en": "It explains the product to potential buyers.",
        "ms": "Menerangkan produk kepada bakal pembeli.",
-       "eg": "Temu bual pengguna tentang kelebihan sistem baru."
+       "eg": {
+        "en": "An interview with a user on the benefits of a new system.",
+        "ms": "Temu bual pengguna tentang kelebihan sistem baru."
+       }
       },
       {
+       "en": "It shows candidates what working there is like.",
        "ms": "Menunjukkan suasana kerja kepada calon.",
-       "eg": "Pekerja menceritakan sehari di syarikat."
+       "eg": {
+        "en": "An employee describes a day at the company.",
+        "ms": "Pekerja menceritakan sehari di syarikat."
+       }
       }
      ]
     },
@@ -925,16 +1237,28 @@
      ],
      "x": [
       {
+       "en": "Plan: decide the audience, purpose and structure before recording.",
        "ms": "Tentukan pendengar, tujuan dan susunan sebelum merakam.",
-       "eg": "Pendengar: pemilik kedai kecil. Topik: tiga cara mengurus stok."
+       "eg": {
+        "en": "Audience: small shop owners. Topic: three ways to manage stock.",
+        "ms": "Pendengar: pemilik kedai kecil. Topik: tiga cara mengurus stok."
+       }
       },
       {
+       "en": "Write: listeners cannot \"see\" the structure, so state it clearly. A script is neater; notes sound more natural.",
        "ms": "Pendengar tidak boleh \"melihat\" struktur, jadi beritahu dengan jelas. Skrip lebih kemas; nota lebih semula jadi.",
-       "eg": "\"Hari ini tiga perkara: pertama…\""
+       "eg": {
+        "en": "\"Today, three things: first…\"",
+        "ms": "\"Hari ini tiga perkara: pertama…\""
+       }
       },
       {
+       "en": "Complete: editing audio is harder than editing text, so plan well before recording.",
        "ms": "Menyunting audio lebih susah daripada teks, jadi rancang dengan baik sebelum merakam.",
-       "eg": "Potong jeda panjang, tambah pengenalan, terbitkan di Spotify."
+       "eg": {
+        "en": "Cut long pauses, add an introduction and publish on Spotify.",
+        "ms": "Potong jeda panjang, tambah pengenalan, terbitkan di Spotify."
+       }
       }
      ]
     },

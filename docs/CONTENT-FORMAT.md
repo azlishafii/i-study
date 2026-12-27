@@ -32,9 +32,9 @@ The authoritative, AI-ready description (with an example) is [`content/ai-prompt
 
 ### Explanations: `x`
 
-Slides are only summaries, so each point of the notes can carry its own explanation, shown as a tap-to-open "💡 Penerangan" (all at once with the button at the top of the full notes). Malay only, simple words, technical terms in English: `ms` = what the point means or why, `eg` = a concrete situation or number (optional).
+Slides are only summaries, so each point of the notes can carry its own explanation, shown as a tap-to-open "💡 Penerangan" (all at once with the button at the top of the full notes). In both languages: `en` / `ms` = what the point means or why, `eg` = a concrete situation or number (optional), with the same numbers in both. The English is worded so that it can be reused in an exam answer (the exam is in English); the Malay is simple, with technical terms in English. A Malay-only `x` with a plain string `eg` still works (older imports).
 
-- `p`, `tip`, `note`, `h`, `ex`, `calc`: `"x": {"ms": "...", "eg": "..."}`
+- `p`, `tip`, `note`, `h`, `ex`, `calc`: `"x": {"en": "...", "ms": "...", "eg": {"en": "...", "ms": "..."}}`
 - `ul`, `flow`, `table`: `"x": [...]` with one object (or `null`) per item / row, in the same order.
 
 `tip` and `note` normally need none (they already explain), nor do worked questions (they have `coach`).

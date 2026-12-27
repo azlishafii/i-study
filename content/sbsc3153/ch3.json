@@ -61,20 +61,36 @@
      ],
      "x": [
       {
+       "en": "International communication skills reduce costly misunderstandings and open up more business.",
        "ms": "Kemahiran komunikasi antarabangsa mengurangkan salah faham yang mahal dan membuka lebih banyak urusan.",
-       "eg": "Rundingan lancar dengan pembekal Vietnam menurunkan kos bahan."
+       "eg": {
+        "en": "Smooth negotiation with a Vietnamese supplier lowers the cost of materials.",
+        "ms": "Rundingan lancar dengan pembekal Vietnam menurunkan kos bahan."
+       }
       },
       {
+       "en": "A company can sell to more people in more countries.",
        "ms": "Syarikat boleh menjual kepada lebih ramai orang di lebih banyak negara.",
-       "eg": "Laman web dalam bahasa Arab menambah jualan ke Timur Tengah."
+       "eg": {
+        "en": "A website in Arabic increases sales to the Middle East.",
+        "ms": "Laman web dalam bahasa Arab menambah jualan ke Timur Tengah."
+       }
       },
       {
+       "en": "Competitors who do not understand the local culture will fall behind.",
        "ms": "Pesaing yang tidak faham budaya setempat akan ketinggalan.",
-       "eg": "Restoran menawarkan menu halal dan mendahului pesaing di Malaysia."
+       "eg": {
+        "en": "A restaurant offers a halal menu and moves ahead of its rivals in Malaysia.",
+        "ms": "Restoran menawarkan menu halal dan mendahului pesaing di Malaysia."
+       }
       },
       {
+       "en": "Employees who can deal across cultures are more valuable to employers.",
        "ms": "Pekerja yang boleh berurusan merentas budaya lebih bernilai kepada majikan.",
-       "eg": "Eksekutif yang fasih Mandarin dipilih mengurus akaun China."
+       "eg": {
+        "en": "An executive fluent in Mandarin is chosen to manage the China account.",
+        "ms": "Eksekutif yang fasih Mandarin dipilih mengurus akaun China."
+       }
       }
      ]
     },
@@ -97,16 +113,28 @@
      ],
      "x": [
       {
+       "en": "Different backgrounds bring different ways of thinking.",
        "ms": "Latar belakang berbeza membawa cara berfikir berbeza.",
-       "eg": "Pekerja kurang upaya mengesan masalah pintu masuk yang tidak disedari orang lain."
+       "eg": {
+        "en": "An employee with a disability notices an entrance problem that others missed.",
+        "ms": "Pekerja kurang upaya mengesan masalah pintu masuk yang tidak disedari orang lain."
+       }
       },
       {
+       "en": "A market is made up of many small groups. Employees from those groups understand them.",
        "ms": "Pasaran terdiri daripada banyak kumpulan kecil. Pekerja daripada kumpulan itu memahaminya.",
-       "eg": "Pekerja muda membantu mereka kempen untuk pelajar."
+       "eg": {
+        "en": "A young employee helps to design a campaign for students.",
+        "ms": "Pekerja muda membantu mereka kempen untuk pelajar."
+       }
       },
       {
+       "en": "An open company can choose from a larger pool of talented candidates.",
        "ms": "Syarikat yang terbuka boleh memilih daripada lebih ramai calon berbakat.",
-       "eg": "Kerja jarak jauh membolehkan mengambil ibu yang tinggal di Sabah."
+       "eg": {
+        "en": "Remote work makes it possible to hire a mother living in Sabah.",
+        "ms": "Kerja jarak jauh membolehkan mengambil ibu yang tinggal di Sabah."
+       }
       }
      ]
     },
@@ -129,16 +157,28 @@
      ],
      "x": [
       {
+       "en": "People are motivated by different things, so one approach does not suit everyone.",
        "ms": "Setiap orang didorong oleh perkara berbeza, jadi satu cara tidak sesuai untuk semua.",
-       "eg": "Seorang mahu pujian di hadapan umum; seorang lagi malu dan lebih suka ucapan peribadi."
+       "eg": {
+        "en": "One person wants public praise; another is shy and prefers a private thank you.",
+        "ms": "Seorang mahu pujian di hadapan umum; seorang lagi malu dan lebih suka ucapan peribadi."
+       }
       },
       {
+       "en": "Differences can cause friction if they are not managed.",
        "ms": "Perbezaan boleh mencetuskan geseran jika tidak diurus.",
-       "eg": "Menjadualkan makan malam pasukan yang mengambil kira bulan puasa dan pantang makanan."
+       "eg": {
+        "en": "Schedule a team dinner that takes the fasting month and dietary restrictions into account.",
+        "ms": "Menjadualkan makan malam pasukan yang mengambil kira bulan puasa dan pantang makanan."
+       }
       },
       {
+       "en": "A message must be understood as intended, even across languages.",
        "ms": "Mesej mesti difahami sama seperti yang dimaksudkan, walaupun merentas bahasa.",
-       "eg": "Gambar rajah keselamatan digunakan bersama teks untuk pekerja pelbagai bahasa."
+       "eg": {
+        "en": "Safety diagrams are used together with text for workers who speak different languages.",
+        "ms": "Gambar rajah keselamatan digunakan bersama teks untuk pekerja pelbagai bahasa."
+       }
       }
      ]
     },
@@ -165,24 +205,44 @@
      ],
      "x": [
       {
+       "en": "Language contains culture. Translating words alone is often not enough.",
        "ms": "Bahasa mengandungi budaya. Terjemahan perkataan sahaja sering tidak cukup.",
-       "eg": "\"Jemput makan\" di Malaysia selalunya sekadar sopan, bukan benar-benar jemputan."
+       "eg": {
+        "en": "\"Jemput makan\" in Malaysia is often just politeness, not a real invitation.",
+        "ms": "\"Jemput makan\" di Malaysia selalunya sekadar sopan, bukan benar-benar jemputan."
+       }
       },
       {
+       "en": "The same gesture carries different meanings.",
        "ms": "Gerak badan yang sama membawa maksud berbeza.",
-       "eg": "Menggeleng boleh bermaksud \"ya\" di sesetengah tempat."
+       "eg": {
+        "en": "Shaking the head may mean \"yes\" in some places.",
+        "ms": "Menggeleng boleh bermaksud \"ya\" di sesetengah tempat."
+       }
       },
       {
+       "en": "One word may have different meanings in countries that share a language.",
        "ms": "Satu perkataan boleh berbeza makna antara negara yang menggunakan bahasa sama.",
-       "eg": "\"Budak\" di Malaysia ialah kanak-kanak; di Indonesia bermaksud hamba."
+       "eg": {
+        "en": "\"Budak\" means a child in Malaysia but a slave in Indonesia.",
+        "ms": "\"Budak\" di Malaysia ialah kanak-kanak; di Indonesia bermaksud hamba."
+       }
       },
       {
+       "en": "Some cultures are very punctual and others are more relaxed. Standing distance also differs.",
        "ms": "Ada budaya yang sangat menepati masa, ada yang lebih santai. Jarak berdiri juga berbeza.",
-       "eg": "Mesyuarat jam 9 di Jerman bermula jam 9 tepat."
+       "eg": {
+        "en": "A 9 o'clock meeting in Germany starts at exactly 9.",
+        "ms": "Mesyuarat jam 9 di Jerman bermula jam 9 tepat."
+       }
       },
       {
+       "en": "Every culture has rules about respect, rank and relationships.",
        "ms": "Setiap budaya ada peraturan tentang hormat, pangkat dan hubungan.",
-       "eg": "Di sesetengah tempat, orang paling senior mesti disapa dahulu."
+       "eg": {
+        "en": "In some places, the most senior person must be greeted first.",
+        "ms": "Di sesetengah tempat, orang paling senior mesti disapa dahulu."
+       }
       }
      ]
     }
@@ -202,8 +262,12 @@
      "en": "We each belong to **several cultures** (ethnic, religious, professional groups), each with its own special language or customs. Culture is **automatic, coherent and complete** (slide 10).",
      "ms": "Kita masing-masing tergolong dalam **beberapa budaya** (kumpulan etnik, agama, profesional), dengan bahasa atau adat tersendiri. Budaya bersifat **automatik, koheren dan lengkap** (slaid 10).",
      "x": {
+      "en": "You belong to several cultures at once. \"Automatic\" = it works without thinking; \"coherent\" = it makes sense to its members; \"complete\" = nothing seems to be missing.",
       "ms": "Anda berada dalam beberapa budaya serentak. \"Automatic\" = berlaku tanpa sedar; \"coherent\" = nampak masuk akal kepada ahlinya; \"complete\" = rasa tiada yang kurang.",
-      "eg": "Anda mungkin Melayu, pelajar perakaunan dan peminat bola: setiap kumpulan ada bahasa dan kebiasaan sendiri."
+      "eg": {
+       "en": "You may be Malay, an accounting student and a football fan: each group has its own language and habits.",
+       "ms": "Anda mungkin Melayu, pelajar perakaunan dan peminat bola: setiap kumpulan ada bahasa dan kebiasaan sendiri."
+      }
      }
     },
     {
@@ -262,20 +326,36 @@
      ],
      "x": [
       {
+       "en": "Ethnocentrism: judging other groups by the standards of your own.",
        "ms": "Menganggap cara sendiri ialah ukuran yang betul.",
-       "eg": "\"Makan dengan tangan itu tidak sopan\" kata orang yang biasa menggunakan garpu."
+       "eg": {
+        "en": "\"Eating with your hands is rude,\" says a person used to forks.",
+        "ms": "\"Makan dengan tangan itu tidak sopan\" kata orang yang biasa menggunakan garpu."
+       }
       },
       {
+       "en": "Xenophobia: fear or dislike of foreigners.",
        "ms": "Takut atau tidak suka kepada orang asing.",
-       "eg": "Enggan duduk semeja dengan rakan sekerja baru dari luar negara."
+       "eg": {
+        "en": "Refusing to share a table with a new colleague from abroad.",
+        "ms": "Enggan duduk semeja dengan rakan sekerja baru dari luar negara."
+       }
       },
       {
+       "en": "Stereotyping: treating everyone from one culture as the same.",
        "ms": "Menyamaratakan semua orang daripada satu budaya.",
-       "eg": "\"Dia orang Jepun, mesti pandai matematik.\""
+       "eg": {
+        "en": "\"He is Japanese, so he must be good at maths.\"",
+        "ms": "\"Dia orang Jepun, mesti pandai matematik.\""
+       }
       },
       {
+       "en": "Cultural pluralism: accepting other cultures on their own terms. This is the attitude we want.",
        "ms": "Menerima budaya lain mengikut kerangka mereka sendiri. Inilah sikap yang dikehendaki.",
-       "eg": "Menghormati rakan yang tidak bersalam, tanpa meminta penjelasan."
+       "eg": {
+        "en": "Respecting a colleague who does not shake hands, without demanding an explanation.",
+        "ms": "Menghormati rakan yang tidak bersalam, tanpa meminta penjelasan."
+       }
       }
      ]
     },
@@ -298,16 +378,28 @@
      ],
      "x": [
       {
+       "en": "Avoid assumptions: do not assume that others think or act like you.",
        "ms": "Jangan menganggap orang lain berfikir atau bertindak seperti anda.",
-       "eg": "Tanya \"Ada pantang makanan?\" sebelum menempah."
+       "eg": {
+        "en": "Ask \"Do you have any dietary restrictions?\" before ordering.",
+        "ms": "Tanya \"Ada pantang makanan?\" sebelum menempah."
+       }
       },
       {
+       "en": "Avoid judgments: there may be a cultural reason.",
        "ms": "Jangan terus menghukum; mungkin ada sebab budaya.",
-       "eg": "Rakan tidak bertentang mata: mungkin tanda hormat, bukan menipu."
+       "eg": {
+        "en": "A colleague avoids eye contact: this may be a sign of respect, not dishonesty.",
+        "ms": "Rakan tidak bertentang mata: mungkin tanda hormat, bukan menipu."
+       }
       },
       {
+       "en": "Acknowledge distinctions: do not pretend that everyone is the same.",
        "ms": "Akui perbezaan itu wujud dan jangan berpura-pura semua orang sama.",
-       "eg": "Membenarkan cuti ganti untuk perayaan yang tidak menjadi cuti umum."
+       "eg": {
+        "en": "Allow replacement leave for festivals that are not public holidays.",
+        "ms": "Membenarkan cuti ganti untuk perayaan yang tidak menjadi cuti umum."
+       }
       }
      ]
     },
@@ -423,36 +515,68 @@
      ],
      "x": [
       {
+       "en": "High-context: much of the meaning is implied, so you must read the situation. Low-context: the meaning is stated directly in words.",
        "ms": "High-context: maksud banyak tersirat, perlu membaca keadaan. Low-context: maksud dinyatakan terus dalam perkataan.",
-       "eg": "High: \"Agak sukar ya\" bermaksud tidak. Low: \"Tidak, kami tidak setuju.\""
+       "eg": {
+        "en": "High: \"It is a little difficult\" means no. Low: \"No, we do not agree.\"",
+        "ms": "High: \"Agak sukar ya\" bermaksud tidak. Low: \"Tidak, kami tidak setuju.\""
+       }
       },
       {
+       "en": "Laws and ethics differ between countries. Look for common ground and be honest.",
        "ms": "Undang-undang dan etika berbeza antara negara. Cari titik persamaan dan jujur.",
-       "eg": "Hadiah kepada pegawai mungkin adat di satu tempat dan rasuah di tempat lain."
+       "eg": {
+        "en": "A gift to an official may be a custom in one place and a bribe in another.",
+        "ms": "Hadiah kepada pegawai mungkin adat di satu tempat dan rasuah di tempat lain."
+       }
       },
       {
+       "en": "Social customs: how society views work, status, manners and time.",
        "ms": "Cara masyarakat melihat kerja, pangkat, adab dan masa.",
-       "eg": "Ada budaya memanggil bos dengan nama pertama; ada yang wajib menggunakan gelaran."
+       "eg": {
+        "en": "Some cultures call the boss by first name; others require a title.",
+        "ms": "Ada budaya memanggil bos dengan nama pertama; ada yang wajib menggunakan gelaran."
+       }
       },
       {
+       "en": "Greetings, distance, touch and facial expressions are read differently.",
        "ms": "Salam, jarak, sentuhan dan riak muka dibaca secara berbeza.",
-       "eg": "Tunduk di Jepun, jabat tangan kuat di Amerika."
+       "eg": {
+        "en": "A bow in Japan, a firm handshake in the United States.",
+        "ms": "Tunduk di Jepun, jabat tangan kuat di Amerika."
+       }
       },
       {
+       "en": "Some cultures value youth; others respect age and experience.",
        "ms": "Ada budaya memuja kemudaan, ada yang menghormati usia dan pengalaman.",
-       "eg": "Menghantar wakil muda sahaja ke mesyuarat dengan pengurusan senior Korea boleh menyinggung."
+       "eg": {
+        "en": "Sending only young representatives to meet senior Korean management may offend them.",
+        "ms": "Menghantar wakil muda sahaja ke mesyuarat dengan pengurusan senior Korea boleh menyinggung."
+       }
       },
       {
+       "en": "Views on the roles of men and women differ and are changing.",
        "ms": "Pandangan tentang peranan lelaki dan wanita berbeza dan sedang berubah.",
-       "eg": "Jangan andaikan wanita dalam bilik mesyuarat ialah setiausaha."
+       "eg": {
+        "en": "Do not assume that a woman in a meeting room is the secretary.",
+        "ms": "Jangan andaikan wanita dalam bilik mesyuarat ialah setiausaha."
+       }
       },
       {
+       "en": "Religious beliefs affect working hours, food and clothing. Employers need to accommodate them.",
        "ms": "Kepercayaan agama mempengaruhi waktu kerja, makanan dan pakaian. Majikan perlu mengimbangi.",
-       "eg": "Menyediakan surau dan mengelakkan mesyuarat waktu solat Jumaat."
+       "eg": {
+        "en": "Provide a prayer room and avoid meetings during Friday prayers.",
+        "ms": "Menyediakan surau dan mengelakkan mesyuarat waktu solat Jumaat."
+       }
       },
       {
+       "en": "People with disabilities must be respected and supported with assistive technology.",
        "ms": "Orang kurang upaya perlu dihormati dan disokong dengan teknologi.",
-       "eg": "Menyediakan sari kata video dan dokumen yang boleh dibaca oleh screen reader."
+       "eg": {
+        "en": "Provide video captions and documents that a screen reader can read.",
+        "ms": "Menyediakan sari kata video dan dokumen yang boleh dibaca oleh screen reader."
+       }
       }
      ]
     },
@@ -493,20 +617,36 @@
      ],
      "x": [
       {
+       "en": "We all have biases. Recognising them is the first step to controlling them.",
        "ms": "Kita semua ada prasangka. Menyedarinya ialah langkah pertama mengawalnya.",
-       "eg": "Menyedari anda lebih cepat percaya kepada orang sekampung."
+       "eg": {
+        "en": "You notice that you trust people from your own hometown more quickly.",
+        "ms": "Menyedari anda lebih cepat percaya kepada orang sekampung."
+       }
       },
       {
+       "en": "The Golden Rule: treat people as you want to be treated. The problem is that they may want to be treated differently.",
        "ms": "Golden Rule: layan orang seperti anda mahu dilayan. Masalahnya, mereka mungkin mahu dilayan secara berbeza.",
-       "eg": "Anda suka teguran terus terang; rakan dari budaya lain berasa dimalukan."
+       "eg": {
+        "en": "You like direct criticism; a colleague from another culture feels humiliated by it.",
+        "ms": "Anda suka teguran terus terang; rakan dari budaya lain berasa dimalukan."
+       }
       },
       {
+       "en": "Be ready to accept other ways and change your plans.",
        "ms": "Bersedia menerima cara lain dan mengubah rancangan.",
-       "eg": "Mesyuarat bermula dengan minum teh 20 minit: ikut sahaja, itu cara membina hubungan."
+       "eg": {
+        "en": "A meeting starts with 20 minutes of tea: go along with it, because this builds the relationship.",
+        "ms": "Mesyuarat bermula dengan minum teh 20 minit: ikut sahaja, itu cara membina hubungan."
+       }
       },
       {
+       "en": "Misunderstandings will happen. Be patient and do not take offence easily.",
        "ms": "Salah faham pasti berlaku. Sabar dan jangan cepat tersinggung.",
-       "eg": "Tersalah sebut nama, minta maaf sambil tersenyum dan cuba lagi."
+       "eg": {
+        "en": "If you mispronounce a name, apologise with a smile and try again.",
+        "ms": "Tersalah sebut nama, minta maaf sambil tersenyum dan cuba lagi."
+       }
       }
      ]
     },
@@ -535,28 +675,52 @@
      ],
      "x": [
       {
+       "en": "Individualism: Americans value personal achievement and personal decisions.",
        "ms": "Orang Amerika menghargai pencapaian dan keputusan sendiri.",
-       "eg": "\"Saya mencapai sasaran\" dianggap yakin, bukan sombong."
+       "eg": {
+        "en": "\"I achieved the target\" is seen as confident, not boastful.",
+        "ms": "\"Saya mencapai sasaran\" dianggap yakin, bukan sombong."
+       }
       },
       {
+       "en": "Equality: everyone should be treated equally whatever their rank.",
        "ms": "Semua orang sepatutnya dilayan setara, tanpa mengira pangkat.",
-       "eg": "Pekerja memanggil CEO dengan nama pertamanya."
+       "eg": {
+        "en": "Employees call the CEO by first name.",
+        "ms": "Pekerja memanggil CEO dengan nama pertamanya."
+       }
       },
       {
+       "en": "Privacy and personal space: they keep a physical distance and dislike personal questions.",
        "ms": "Mereka menjaga jarak fizikal dan tidak suka soalan peribadi.",
-       "eg": "Jangan tanya \"Berapa gaji awak?\" atau \"Bila mahu kahwin?\""
+       "eg": {
+        "en": "Do not ask \"What is your salary?\" or \"When will you get married?\"",
+        "ms": "Jangan tanya \"Berapa gaji awak?\" atau \"Bila mahu kahwin?\""
+       }
       },
       {
+       "en": "Time is money; schedules are followed.",
        "ms": "Masa ialah wang; jadual dipatuhi.",
-       "eg": "Lewat 10 minit tanpa memberitahu dianggap tidak hormat."
+       "eg": {
+        "en": "Being 10 minutes late without notice is considered disrespectful.",
+        "ms": "Lewat 10 minit tanpa memberitahu dianggap tidak hormat."
+       }
       },
       {
+       "en": "There are many religions, and religion is usually seen as a private matter at work.",
        "ms": "Banyak agama wujud; agama biasanya dianggap hal peribadi di tempat kerja.",
-       "eg": "Elakkan membahaskan agama dalam mesyuarat."
+       "eg": {
+        "en": "Avoid debating religion in meetings.",
+        "ms": "Elakkan membahaskan agama dalam mesyuarat."
+       }
       },
       {
+       "en": "Communication style is usually direct and focused on results.",
        "ms": "Biasanya terus terang dan fokus pada hasil.",
-       "eg": "E-mel terus kepada permintaan tanpa mukadimah yang panjang."
+       "eg": {
+        "en": "Emails go straight to the request without a long introduction.",
+        "ms": "E-mel terus kepada permintaan tanpa mukadimah yang panjang."
+       }
       }
      ]
     }
@@ -593,32 +757,60 @@
      ],
      "x": [
       {
+       "en": "Three things are needed: knowledge, ability and willingness.",
        "ms": "Tiga perkara diperlukan: tahu, boleh dan mahu.",
-       "eg": "Membaca tentang adat Arab, berlatih memberi salam, dan benar-benar berminat."
+       "eg": {
+        "en": "Read about Arab customs, practise the greetings and be genuinely interested.",
+        "ms": "Membaca tentang adat Arab, berlatih memberi salam, dan benar-benar berminat."
+       }
       },
       {
+       "en": "Even a few simple phrases show respect.",
        "ms": "Beberapa ayat mudah pun menunjukkan hormat.",
-       "eg": "Menyapa \"Xin chào\" kepada rakan dari Vietnam."
+       "eg": {
+        "en": "Greet a Vietnamese colleague with \"Xin chào\".",
+        "ms": "Menyapa \"Xin chào\" kepada rakan dari Vietnam."
+       }
       },
       {
+       "en": "Adapt directness, formality and medium to their preferences.",
        "ms": "Sesuaikan tahap terus terang, formaliti dan medium dengan kesukaan mereka.",
-       "eg": "Klien Jepun: e-mel formal dahulu, bukan terus WhatsApp."
+       "eg": {
+        "en": "A Japanese client: a formal email first, not WhatsApp straight away.",
+        "ms": "Klien Jepun: e-mel formal dahulu, bukan terus WhatsApp."
+       }
       },
       {
+       "en": "Readers who are not native speakers need simple and clear sentences.",
        "ms": "Pembaca bukan penutur asli memerlukan ayat mudah dan jelas.",
-       "eg": "\"Please send the form by Friday, 5 May.\""
+       "eg": {
+        "en": "\"Please send the form by Friday, 5 May.\"",
+        "ms": "\"Please send the form by Friday, 5 May.\""
+       }
       },
       {
+       "en": "Clear pronunciation and patience help both sides.",
        "ms": "Sebutan jelas dan sabar membantu kedua-dua pihak.",
-       "eg": "Berhenti seketika selepas setiap isi."
+       "eg": {
+        "en": "Pause briefly after each point.",
+        "ms": "Berhenti seketika selepas setiap isi."
+       }
       },
       {
+       "en": "Use experts when a mistake would be too costly.",
        "ms": "Gunakan pakar apabila kesilapan terlalu mahal.",
-       "eg": "Kontrak undang-undang diterjemah oleh penterjemah bertauliah."
+       "eg": {
+        "en": "A legal contract is translated by a certified translator.",
+        "ms": "Kontrak undang-undang diterjemah oleh penterjemah bertauliah."
+       }
       },
       {
+       "en": "Adaptation works both ways. Help others to understand your culture too.",
        "ms": "Penyesuaian ialah dua hala. Bantu mereka memahami cara anda juga.",
-       "eg": "Terangkan kepada rakan baru bahawa \"lepak\" ialah acara santai."
+       "eg": {
+        "en": "Explain to a new colleague that \"lepak\" is a casual gathering.",
+        "ms": "Terangkan kepada rakan baru bahawa \"lepak\" ialah acara santai."
+       }
       }
      ]
     },
@@ -645,24 +837,44 @@
      ],
      "x": [
       {
+       "en": "Use precise words, short sentences and transitions so that the flow is clear.",
        "ms": "Perkataan tepat, ayat pendek, dan kata penghubung supaya aliran jelas.",
-       "eg": "\"First… Then… As a result…\""
+       "eg": {
+        "en": "\"First… Then… As a result…\"",
+        "ms": "\"First… Then… As a result…\""
+       }
       },
       {
+       "en": "Address formats and titles differ between countries.",
        "ms": "Format alamat dan gelaran berbeza setiap negara.",
-       "eg": "Di Jepun, nama keluarga ditulis dahulu."
+       "eg": {
+        "en": "In Japan, the family name is written first.",
+        "ms": "Di Jepun, nama keluarga ditulis dahulu."
+       }
       },
       {
+       "en": "Dates and numbers can be read differently. Write out the month.",
        "ms": "Tarikh dan nombor boleh dibaca secara berbeza. Tulis nama bulan.",
-       "eg": "05/06/2026 ialah 5 Jun di Malaysia, tetapi 6 Mei di Amerika."
+       "eg": {
+        "en": "05/06/2026 is 5 June in Malaysia but 6 May in the United States.",
+        "ms": "05/06/2026 ialah 5 Jun di Malaysia, tetapi 6 Mei di Amerika."
+       }
       },
       {
+       "en": "Idioms cannot be translated literally.",
        "ms": "Simpulan bahasa tidak boleh diterjemah terus.",
-       "eg": "\"Ballpark figure\" → tulis \"approximate amount\"."
+       "eg": {
+        "en": "\"Ballpark figure\" → write \"approximate amount\".",
+        "ms": "\"Ballpark figure\" → tulis \"approximate amount\"."
+       }
       },
       {
+       "en": "Humour and film references are often not understood or may offend.",
        "ms": "Jenaka dan rujukan filem sering tidak difahami atau menyinggung.",
-       "eg": "Rujukan kepada watak kartun tempatan tidak difahami pelanggan di Brazil."
+       "eg": {
+        "en": "A reference to a local cartoon character means nothing to customers in Brazil.",
+        "ms": "Rujukan kepada watak kartun tempatan tidak difahami pelanggan di Brazil."
+       }
       }
      ]
     },
@@ -689,24 +901,44 @@
      ],
      "x": [
       {
+       "en": "Adjust your content and delivery to the listener and the situation.",
        "ms": "Ubah isi dan cara mengikut pendengar dan keadaan.",
-       "eg": "Telefon dengan talian kurang jelas: ayat lebih pendek dan ulang nombor."
+       "eg": {
+        "en": "A poor phone line: use shorter sentences and repeat numbers.",
+        "ms": "Telefon dengan talian kurang jelas: ayat lebih pendek dan ulang nombor."
+       }
       },
       {
+       "en": "Watch body language and cultural habits.",
        "ms": "Perhatikan bahasa badan dan kebiasaan budaya.",
-       "eg": "Senyap mungkin bermaksud sedang berfikir, bukan tidak setuju."
+       "eg": {
+        "en": "Silence may mean the person is thinking, not disagreeing.",
+        "ms": "Senyap mungkin bermaksud sedang berfikir, bukan tidak setuju."
+       }
       },
       {
+       "en": "Speaking slowly does not mean speaking as if to a child.",
        "ms": "Perlahan bukan bermaksud bercakap seperti kepada kanak-kanak.",
-       "eg": "Kelajuan sederhana, nada biasa, tanpa meninggikan suara."
+       "eg": {
+        "en": "A moderate speed and normal tone, without raising your voice.",
+        "ms": "Kelajuan sederhana, nada biasa, tanpa meninggikan suara."
+       }
       },
       {
+       "en": "If a person does not understand, rephrase instead of repeating the same sentence more loudly.",
        "ms": "Jika tidak faham, tukar ayat dan bukan mengulang ayat sama dengan lebih kuat.",
-       "eg": "\"Tarikh tutup\" → \"hari terakhir untuk menghantar\"."
+       "eg": {
+        "en": "\"Deadline\" → \"the last day to submit\".",
+        "ms": "\"Tarikh tutup\" → \"hari terakhir untuk menghantar\"."
+       }
       },
       {
+       "en": "Make sure \"yes\" means agreement and not just \"I hear you\".",
        "ms": "Pastikan \"ya\" bermaksud setuju, bukan sekadar \"saya dengar\".",
-       "eg": "\"Jadi kita setuju harga RM20 seunit, betul?\""
+       "eg": {
+        "en": "\"So we agree on RM20 per unit, correct?\"",
+        "ms": "\"Jadi kita setuju harga RM20 seunit, betul?\""
+       }
       }
      ]
     },
@@ -729,16 +961,28 @@
      ],
      "x": [
       {
+       "en": "An interpreter converts speech from one language to another in real time.",
        "ms": "Interpreter menukar bahasa secara lisan, serta-merta.",
-       "eg": "Interpreter duduk bersama semasa rundingan."
+       "eg": {
+        "en": "An interpreter sits in during a negotiation.",
+        "ms": "Interpreter duduk bersama semasa rundingan."
+       }
       },
       {
+       "en": "According to the slides, translators handle both spoken and written language. (Most books link translators with written work.)",
        "ms": "Ikut slaid: translator untuk lisan dan bertulis. (Kebanyakan buku mengaitkan translator dengan bertulis.)",
-       "eg": "Menterjemah manual mesin ke bahasa Thai."
+       "eg": {
+        "en": "Translating a machine manual into Thai.",
+        "ms": "Menterjemah manual mesin ke bahasa Thai."
+       }
       },
       {
+       "en": "Machine translation is fast and cheap for a rough idea, but risky for important documents.",
        "ms": "Cepat dan murah untuk gambaran kasar, tetapi berisiko untuk dokumen penting.",
-       "eg": "Guna untuk memahami e-mel; jangan guna untuk kontrak tanpa semakan manusia."
+       "eg": {
+        "en": "Use it to understand an email; do not use it for a contract without a human check.",
+        "ms": "Guna untuk memahami e-mel; jangan guna untuk kontrak tanpa semakan manusia."
+       }
       }
      ]
     },
@@ -763,20 +1007,36 @@
      ],
      "x": [
       {
+       "en": "Notice when a colleague looks confused and offer help.",
        "ms": "Perhatikan jika rakan kelihatan keliru dan tawarkan bantuan.",
-       "eg": "\"Mahu saya terangkan maksud singkatan tadi?\""
+       "eg": {
+        "en": "\"Would you like me to explain that abbreviation?\"",
+        "ms": "\"Mahu saya terangkan maksud singkatan tadi?\""
+       }
       },
       {
+       "en": "Help them to choose suitable words.",
        "ms": "Bantu mereka memilih perkataan yang sesuai.",
-       "eg": "Mencadangkan \"could you\" menggantikan \"you must\"."
+       "eg": {
+        "en": "Suggest \"could you\" instead of \"you must\".",
+        "ms": "Mencadangkan \"could you\" menggantikan \"you must\"."
+       }
       },
       {
+       "en": "Tell them the channels and style normally used at your workplace.",
        "ms": "Beritahu saluran dan gaya yang biasa digunakan di tempat anda.",
-       "eg": "\"Untuk cuti, isi portal, bukan e-mel kepada bos.\""
+       "eg": {
+        "en": "\"For leave, use the portal, not an email to the boss.\"",
+        "ms": "\"Untuk cuti, isi portal, bukan e-mel kepada bos.\""
+       }
       },
       {
+       "en": "Simplify communication for everyone.",
        "ms": "Permudah cara berkomunikasi untuk semua.",
-       "eg": "Hantar ringkasan bertulis selepas mesyuarat lisan."
+       "eg": {
+        "en": "Send a written summary after a spoken meeting.",
+        "ms": "Hantar ringkasan bertulis selepas mesyuarat lisan."
+       }
       }
      ]
     },

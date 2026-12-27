@@ -96,8 +96,12 @@
      "en": "Employers are often frustrated by poor communication skills, particularly in recent graduates who have not yet learned to adapt their style to a professional business environment. If you write well, speak well, listen well and recognise the appropriate way to communicate in any situation, you gain a major advantage throughout your career.",
      "ms": "Majikan sering kecewa dengan kemahiran komunikasi yang lemah, terutama graduan baharu yang belum belajar menyesuaikan gaya dengan persekitaran perniagaan profesional. Jika anda menulis, bercakap dan mendengar dengan baik serta tahu cara berkomunikasi yang sesuai, anda mendapat kelebihan besar sepanjang kerjaya.",
      "x": {
+      "en": "Many graduates know their field well but write and speak at work as they do with friends. \"Adapt\" means changing your style to suit the situation. People who adapt are trusted and promoted more easily.",
       "ms": "Ramai graduan bijak dalam bidangnya tetapi menulis dan bercakap di pejabat seperti dengan kawan. \"Adapt\" bermaksud ubah gaya mengikut keadaan. Yang pandai menyesuaikan diri lebih mudah dipercayai dan dinaikkan pangkat.",
-      "eg": "Kepada kawan: \"Bro, x siap lagi.\" Kepada bos: \"Laporan akan siap esok sebelum jam 12 tengah hari.\""
+      "eg": {
+       "en": "To a friend: \"Bro, not done yet.\" To your boss: \"The report will be ready by 12 noon tomorrow.\"",
+       "ms": "Kepada kawan: \"Bro, x siap lagi.\" Kepada bos: \"Laporan akan siap esok sebelum jam 12 tengah hari.\""
+      }
      }
     },
     {
@@ -105,8 +109,12 @@
      "en": "In any role (employee, executive, consultant, freelancer, entrepreneur) you communicate, collaborate and share ideas with people **inside and outside** the organisation. Communication skills may be the **single most important skill** you have.",
      "ms": "Dalam apa-apa peranan (pekerja, eksekutif, perunding, pekerja bebas, usahawan) anda berkomunikasi, bekerjasama dan berkongsi idea dengan orang **dalam dan luar** organisasi. Kemahiran komunikasi mungkin **kemahiran terpenting** anda.",
      "x": {
+      "en": "Whatever your job, work gets done through other people. A good idea is useless if it cannot be explained.",
       "ms": "Apa pun jawatan anda, kerja siap melalui orang lain. Idea yang baik tidak berguna jika tidak dapat diterangkan.",
-      "eg": "Akauntan yang boleh menerangkan angka kepada pengurus jualan lebih berpengaruh daripada yang hanya menghantar jadual Excel."
+      "eg": {
+       "en": "An accountant who can explain the figures to a sales manager has more influence than one who only sends a spreadsheet.",
+       "ms": "Akauntan yang boleh menerangkan angka kepada pengurus jualan lebih berpengaruh daripada yang hanya menghantar jadual Excel."
+      }
      }
     },
     {
@@ -134,28 +142,52 @@
      ],
      "x": [
       {
+       "en": "Honest and clear communication makes people trust the company. Trust makes every other dealing easier.",
        "ms": "Komunikasi yang jujur dan jelas membuat orang percaya kepada syarikat. Kepercayaan memudahkan semua urusan lain.",
-       "eg": "Syarikat penerbangan terus memberitahu punca kelewatan. Penumpang kecewa, tetapi masih percaya."
+       "eg": {
+        "en": "An airline immediately explains the cause of a delay. Passengers are disappointed but still trust it.",
+        "ms": "Syarikat penerbangan terus memberitahu punca kelewatan. Penumpang kecewa, tetapi masih percaya."
+       }
       },
       {
+       "en": "A company that keeps in touch with the local community gains more support and faces less opposition.",
        "ms": "Syarikat yang berhubung dengan masyarakat setempat lebih disokong dan kurang dibantah.",
-       "eg": "Kilang memberitahu penduduk tentang kerja malam dan menyediakan nombor aduan."
+       "eg": {
+        "en": "A factory informs residents about night work and provides a complaint hotline.",
+        "ms": "Kilang memberitahu penduduk tentang kerja malam dan menyediakan nombor aduan."
+       }
       },
       {
+       "en": "Clients stay when they feel understood and informed.",
        "ms": "Klien kekal apabila mereka rasa difahami dan dimaklumkan.",
-       "eg": "Ejen menghantar perkembangan projek setiap Jumaat tanpa perlu ditanya."
+       "eg": {
+        "en": "An agent sends a project update every Friday without being asked.",
+        "ms": "Ejen menghantar perkembangan projek setiap Jumaat tanpa perlu ditanya."
+       }
       },
       {
+       "en": "Clear instructions reduce mistakes and rework.",
        "ms": "Arahan yang jelas mengurangkan kesilapan dan kerja ulang.",
-       "eg": "\"Hantar 20 salinan ke Bilik 3 jam 9\" siap sekali. \"Hantar salinan nanti\" menimbulkan tiga panggilan telefon."
+       "eg": {
+        "en": "\"Send 20 copies to Room 3 by 9 am\" is done once. \"Send the copies later\" leads to three phone calls.",
+        "ms": "\"Hantar 20 salinan ke Bilik 3 jam 9\" siap sekali. \"Hantar salinan nanti\" menimbulkan tiga panggilan telefon."
+       }
       },
       {
+       "en": "Accurate marketing messages attract customers and explain why they should buy.",
        "ms": "Mesej pemasaran yang tepat menarik pelanggan dan menerangkan sebab mereka patut membeli.",
-       "eg": "\"Jimat RM40 bil elektrik sebulan\" lebih berkesan daripada \"Teknologi canggih\"."
+       "eg": {
+        "en": "\"Save RM40 a month on electricity\" works better than \"Advanced technology\".",
+        "ms": "\"Jimat RM40 bil elektrik sebulan\" lebih berkesan daripada \"Teknologi canggih\"."
+       }
       },
       {
+       "en": "Employees who are informed and listened to are happier and less likely to leave.",
        "ms": "Pekerja yang dimaklumkan dan didengar lebih gembira dan kurang berhenti.",
-       "eg": "Pengurus menerangkan sebab waktu kerja berubah, dan bukan hanya menampal notis."
+       "eg": {
+        "en": "A manager explains why working hours are changing instead of only putting up a notice.",
+        "ms": "Pengurus menerangkan sebab waktu kerja berubah, dan bukan hanya menampal notis."
+       }
       }
      ]
     },
@@ -183,16 +215,28 @@
      ],
      "x": [
       {
+       "en": "The meaning arrives exactly as it was sent and the receiver simply accepts it.",
        "ms": "Maksud sampai tepat seperti yang dihantar, dan penerima terus menerimanya.",
-       "eg": "\"Mesyuarat jam 3.\" Penerima faham jam 3, selesai."
+       "eg": {
+        "en": "\"The meeting is at 3.\" The receiver understands 3 o'clock, and that is all.",
+        "ms": "\"Mesyuarat jam 3.\" Penerima faham jam 3, selesai."
+       }
       },
       {
+       "en": "Meaning is built through discussion. Both sides clarify until they understand each other.",
        "ms": "Maksud terbentuk melalui perbincangan. Kedua-dua pihak menjelaskan sehingga sama-sama faham.",
-       "eg": "\"Projek okey.\" \"Okey sepenuhnya?\" \"Setakat ini ya, tetapi risiko lewat sudah meningkat.\""
+       "eg": {
+        "en": "\"The project is OK.\" \"Completely OK?\" \"So far yes, but the risk of delay has increased.\"",
+        "ms": "\"Projek okey.\" \"Okey sepenuhnya?\" \"Setakat ini ya, tetapi risiko lewat sudah meningkat.\""
+       }
       },
       {
+       "en": "One word can trigger an emotional reaction. The receiver creates a meaning different from the sender's intention.",
        "ms": "Satu perkataan boleh menimbulkan reaksi emosi. Penerima membina maksud sendiri yang berbeza daripada niat penghantar.",
-       "eg": "\"Saya RASA kita boleh siap.\" Bos mendengar \"rasa\" dan terus menganggap projek bermasalah."
+       "eg": {
+        "en": "\"I THINK we can finish.\" The boss hears \"think\" and immediately assumes the project is in trouble.",
+        "ms": "\"Saya RASA kita boleh siap.\" Bos mendengar \"rasa\" dan terus menganggap projek bermasalah."
+       }
       }
      ]
     }
@@ -223,20 +267,36 @@
      ],
      "x": [
       {
+       "en": "Facts can be checked; vague impressions raise questions. Opinions are also stronger with evidence.",
        "ms": "Fakta boleh disemak; gambaran kabur menimbulkan soalan. Pendapat juga lebih kuat jika disertai bukti.",
-       "eg": "Kabur: \"Jualan sangat bagus.\" Fakta: \"Jualan Mac naik 18%, daripada RM50,000 ke RM59,000.\""
+       "eg": {
+        "en": "Vague: \"Sales are great.\" Factual: \"March sales rose 18%, from RM50,000 to RM59,000.\"",
+        "ms": "Kabur: \"Jualan sangat bagus.\" Fakta: \"Jualan Mac naik 18%, daripada RM50,000 ke RM59,000.\""
+       }
       },
       {
+       "en": "People are busy. A short message that gets to the point is more likely to be read and answered.",
        "ms": "Orang sibuk. Mesej pendek yang terus kepada maksud lebih mungkin dibaca dan dijawab.",
-       "eg": "Ganti \"Saya menulis untuk memaklumkan bahawa…\" dengan \"Mesyuarat ditunda ke Rabu, jam 10.\""
+       "eg": {
+        "en": "Replace \"I am writing to inform you that…\" with \"The meeting has moved to Wednesday, 10 am.\"",
+        "ms": "Ganti \"Saya menulis untuk memaklumkan bahawa…\" dengan \"Mesyuarat ditunda ke Rabu, jam 10.\""
+       }
       },
       {
+       "en": "Readers must know who needs to do what and when. Otherwise everyone assumes someone else will do it.",
        "ms": "Pembaca mesti tahu siapa perlu buat apa dan bila. Kalau tidak, semua orang menyangka orang lain yang buat.",
-       "eg": "\"Aina sediakan bajet sebelum Khamis; Farid tempah bilik hari ini.\""
+       "eg": {
+        "en": "\"Aina will prepare the budget by Thursday; Farid will book the room today.\"",
+        "ms": "\"Aina sediakan bajet sebelum Khamis; Farid tempah bilik hari ini.\""
+       }
       },
       {
+       "en": "Do not only say what you want; show readers how they benefit.",
        "ms": "Jangan hanya beritahu apa yang anda mahu; tunjukkan faedah kepada pembaca.",
-       "eg": "\"Sistem baru ini menjimatkan 5 jam kerja anda setiap minggu\" lebih meyakinkan daripada \"Sila guna sistem baru\"."
+       "eg": {
+        "en": "\"This new system saves you 5 hours a week\" is more persuasive than \"Please use the new system\".",
+        "ms": "\"Sistem baru ini menjimatkan 5 jam kerja anda setiap minggu\" lebih meyakinkan daripada \"Sila guna sistem baru\"."
+       }
       }
      ]
     },
@@ -260,8 +320,12 @@
      ],
      "x": [
       {
+       "en": "Practical information is information people can use at once: what to do, how and when.",
        "ms": "Maklumat praktikal ialah maklumat yang boleh terus digunakan: apa perlu dibuat, bagaimana dan bila.",
-       "eg": "Notis cuti: \"Isi Borang A di portal, 7 hari sebelum tarikh cuti.\""
+       "eg": {
+        "en": "Leave notice: \"Fill in Form A on the portal 7 days before your leave date.\"",
+        "ms": "Notis cuti: \"Isi Borang A di portal, 7 hari sebelum tarikh cuti.\""
+       }
       }
      ]
     }
@@ -336,8 +400,12 @@
      "en": "**Professionalism** is the quality of performing at a high level and conducting oneself with purpose and pride. True professionals go beyond minimum expectations (more than putting in hours and collecting a paycheck) and commit to meaningful contributions.",
      "ms": "**Profesionalisme** ialah kualiti melaksanakan tugas pada tahap tinggi dan membawa diri dengan tujuan dan bangga. Profesional sebenar melampaui jangkaan minimum dan komited membuat sumbangan bermakna.",
      "x": {
+      "en": "Professionalism is not only about position or clothes. It is the desire to deliver your best, not just the minimum.",
       "ms": "Profesional bukan soal jawatan atau pakaian sahaja. Ia sikap mahu memberi hasil terbaik, bukan sekadar cukup syarat.",
-      "eg": "Pekerja biasa menghantar laporan. Pekerja profesional menyemak angka, membetulkan ralat dan menyertakan ringkasan."
+      "eg": {
+       "en": "An ordinary employee sends a report. A professional one checks the figures, corrects errors and adds a summary.",
+       "ms": "Pekerja biasa menghantar laporan. Pekerja profesional menyemak angka, membetulkan ralat dan menyertakan ringkasan."
+      }
      }
     },
     {
@@ -365,28 +433,52 @@
      ],
      "x": [
       {
+       "en": "Always try to improve, keep your promises and admit your mistakes.",
        "ms": "Sentiasa berusaha memperbaiki diri, menepati janji dan mengaku salah apabila tersilap.",
-       "eg": "\"Saya tersilap memasukkan angka Mac. Saya sudah betulkan dan menambah langkah semakan.\""
+       "eg": {
+        "en": "\"I entered the March figure wrongly. I have corrected it and added a checking step.\"",
+        "ms": "\"Saya tersilap memasukkan angka Mac. Saya sudah betulkan dan menambah langkah semakan.\""
+       }
       },
       {
+       "en": "People can depend on you, and you are accountable for your own work.",
        "ms": "Orang boleh bergantung pada anda, dan anda bertanggungjawab atas hasil kerja sendiri.",
-       "eg": "Berjanji menghantar pada Jumaat dan menghantarnya, atau memaklumkan awal jika akan lewat."
+       "eg": {
+        "en": "You promise to deliver on Friday and do so, or you say early that it will be late.",
+        "ms": "Berjanji menghantar pada Jumaat dan menghantarnya, atau memaklumkan awal jika akan lewat."
+       }
       },
       {
+       "en": "Put the team's success first instead of seeking personal praise.",
        "ms": "Mengutamakan kejayaan pasukan, bukan mencari pujian sendiri.",
-       "eg": "Siap awal, lalu membantu rakan yang masih mengejar tarikh akhir."
+       "eg": {
+        "en": "You finish early and help a colleague who is still rushing to meet a deadline.",
+        "ms": "Siap awal, lalu membantu rakan yang masih mengejar tarikh akhir."
+       }
       },
       {
+       "en": "Good etiquette shows respect. People cooperate more easily with those who respect them.",
        "ms": "Etika sopan menunjukkan hormat. Orang mudah bekerjasama dengan orang yang menghormati mereka.",
-       "eg": "Datang tepat masa, menyenyapkan telefon dan tidak memotong cakap orang."
+       "eg": {
+        "en": "Arrive on time, silence your phone and do not interrupt others.",
+        "ms": "Datang tepat masa, menyenyapkan telefon dan tidak memotong cakap orang."
+       }
       },
       {
+       "en": "Choose what is right even if it is costly or difficult, and consider the effect on everyone.",
        "ms": "Memilih yang betul walaupun rugi atau susah, dan menimbang kesannya kepada semua pihak.",
-       "eg": "Menolak permintaan mengubah angka jualan supaya nampak cantik."
+       "eg": {
+        "en": "You refuse to change the sales figures to make them look better.",
+        "ms": "Menolak permintaan mengubah angka jualan supaya nampak cantik."
+       }
       },
       {
+       "en": "Focus on solutions, not complaints. A positive attitude spreads through the team.",
        "ms": "Fokus kepada penyelesaian, bukan rungutan. Sikap positif menular kepada pasukan.",
-       "eg": "\"Pembekal lewat. Ini dua pilihan lain yang boleh kita guna hari ini.\""
+       "eg": {
+        "en": "\"The supplier is late. Here are two other options we can use today.\"",
+        "ms": "\"Pembekal lewat. Ini dua pilihan lain yang boleh kita guna hari ini.\""
+       }
       }
      ]
     },
@@ -423,44 +515,84 @@
      ],
      "x": [
       {
+       "en": "Know how to find, evaluate and use digital information, not just how to use a phone.",
        "ms": "Tahu mencari, menilai dan menggunakan maklumat digital, bukan sekadar pandai menggunakan telefon.",
-       "eg": "Menemui statistik dalam talian, lalu menyemak sumber dan tarikhnya sebelum memetiknya."
+       "eg": {
+        "en": "You find a statistic online, then check its source and date before quoting it.",
+        "ms": "Menemui statistik dalam talian, lalu menyemak sumber dan tarikhnya sebelum memetiknya."
+       }
       },
       {
+       "en": "Organise ideas so that readers can follow them easily: main point, support, action.",
        "ms": "Menyusun idea supaya pembaca mudah mengikuti: isi utama, sokongan, tindakan.",
-       "eg": "E-mel bermula dengan permintaan, diikuti tiga sebab, kemudian tarikh akhir."
+       "eg": {
+        "en": "The email starts with the request, then gives three reasons, then the deadline.",
+        "ms": "E-mel bermula dengan permintaan, diikuti tiga sebab, kemudian tarikh akhir."
+       }
       },
       {
+       "en": "Concise = short; coherent = logically connected; persuasive = convincing. All three are needed together.",
        "ms": "Concise = pendek; coherent = tersusun dan bersambung; persuasive = meyakinkan. Ketiga-tiganya perlu serentak.",
-       "eg": "\"Kita patut tukar pembekal: harga 12% lebih rendah, dan penghantaran 2 hari lebih cepat.\""
+       "eg": {
+        "en": "\"We should change suppliers: the price is 12% lower and delivery is 2 days faster.\"",
+        "ms": "\"Kita patut tukar pembekal: harga 12% lebih rendah, dan penghantaran 2 hari lebih cepat.\""
+       }
       },
       {
+       "en": "Listen to understand, not to wait for your turn to speak.",
        "ms": "Mendengar untuk memahami, bukan menunggu giliran bercakap.",
-       "eg": "\"Jadi puan mahu pemulangan wang, bukan barang ganti. Betul?\""
+       "eg": {
+        "en": "\"So you would like a refund, not a replacement. Is that right?\"",
+        "ms": "\"Jadi puan mahu pemulangan wang, bukan barang ganti. Betul?\""
+       }
       },
       {
+       "en": "Adapt the way you communicate to different cultures, ages and backgrounds.",
        "ms": "Menyesuaikan cara berkomunikasi dengan budaya, umur dan latar belakang berbeza.",
-       "eg": "Mengelakkan simpulan bahasa Inggeris apabila menulis kepada pelanggan di Jepun."
+       "eg": {
+        "en": "Avoid English idioms when writing to customers in Japan.",
+        "ms": "Mengelakkan simpulan bahasa Inggeris apabila menulis kepada pelanggan di Jepun."
+       }
       },
       {
+       "en": "Choose the right tool and use it efficiently.",
        "ms": "Memilih alat yang betul dan menggunakannya dengan cekap.",
-       "eg": "Soalan cepat melalui chat; keputusan rasmi melalui e-mel."
+       "eg": {
+        "en": "Quick questions by chat; formal decisions by email.",
+        "ms": "Soalan cepat melalui chat; keputusan rasmi melalui e-mel."
+       }
       },
       {
+       "en": "Good grammar, spelling and pronunciation show attention to detail.",
        "ms": "Tatabahasa, ejaan dan sebutan yang baik menunjukkan ketelitian.",
-       "eg": "Surat cadangan dengan 5 salah eja membuat klien ragu dengan mutu kerja anda."
+       "eg": {
+        "en": "A proposal with 5 spelling errors makes a client doubt the quality of your work.",
+        "ms": "Surat cadangan dengan 5 salah eja membuat klien ragu dengan mutu kerja anda."
+       }
       },
       {
+       "en": "Business etiquette always applies, including online and at social events.",
        "ms": "Adab perniagaan perlu sentiasa ada, termasuk dalam talian dan majlis sosial.",
-       "eg": "Tetap sopan dalam kumpulan WhatsApp kerja pada waktu malam."
+       "eg": {
+        "en": "Stay polite in the work WhatsApp group, even at night.",
+        "ms": "Tetap sopan dalam kumpulan WhatsApp kerja pada waktu malam."
+       }
       },
       {
+       "en": "Be honest and complete in every message, not only when someone is watching.",
        "ms": "Jujur dan lengkap dalam setiap mesej, bukan hanya apabila diawasi.",
-       "eg": "Memberitahu pelanggan tentang caj tersembunyi sebelum mereka menandatangani."
+       "eg": {
+        "en": "Tell customers about extra charges before they sign.",
+        "ms": "Memberitahu pelanggan tentang caj tersembunyi sebelum mereka menandatangani."
+       }
       },
       {
+       "en": "Manage your time and think carefully before drawing conclusions.",
        "ms": "Mengurus masa dan berfikir dengan teliti sebelum membuat kesimpulan.",
-       "eg": "Menyusun tugas ikut keutamaan dan bertanya \"Apa buktinya?\" sebelum menerima dakwaan."
+       "eg": {
+        "en": "Arrange tasks by priority and ask \"What is the evidence?\" before accepting a claim.",
+        "ms": "Menyusun tugas ikut keutamaan dan bertanya \"Apa buktinya?\" sebelum menerima dakwaan."
+       }
       }
      ]
     }
@@ -517,8 +649,12 @@
      "en": "Adopt an **audience-centred approach**: focus on the **“you” attitude**, use **emotional intelligence** and practise **business etiquette**.",
      "ms": "Guna **pendekatan berpusatkan audiens**: fokus kepada **sikap “you”**, guna **kecerdasan emosi** dan amalkan **etiket perniagaan**.",
      "x": {
+      "en": "Put the audience at the centre. The \"you\" attitude means writing from the point of view of their needs, not yours.",
       "ms": "Letakkan pembaca di tengah. \"You attitude\" bermaksud menulis dari sudut keperluan mereka, bukan keperluan anda.",
-      "eg": "\"Kami menawarkan 3 pakej\" menjadi \"Anda boleh memilih pakej yang sesuai dengan bajet anda\"."
+      "eg": {
+       "en": "\"We offer 3 packages\" becomes \"You can choose the package that suits your budget\".",
+       "ms": "\"Kami menawarkan 3 pakej\" menjadi \"Anda boleh memilih pakej yang sesuai dengan bajet anda\"."
+      }
      }
     },
     {
@@ -542,20 +678,36 @@
      ],
      "x": [
       {
+       "en": "Biases affect how people receive a message. Identify them first so that you can deal with them.",
        "ms": "Prasangka mempengaruhi cara orang menerima mesej. Kenal pasti dahulu supaya anda boleh menanganinya.",
-       "eg": "Pengurus yang pernah ditipu vendor akan curiga. Mulakan dengan bukti dan rujukan pelanggan."
+       "eg": {
+        "en": "A manager once cheated by a vendor will be suspicious. Start with evidence and customer references.",
+        "ms": "Pengurus yang pernah ditipu vendor akan curiga. Mulakan dengan bukti dan rujukan pelanggan."
+       }
       },
       {
+       "en": "Education, age and status decide the suitable language and level of detail.",
        "ms": "Tahap pendidikan, umur dan kedudukan menentukan bahasa serta butiran yang sesuai.",
-       "eg": "Kepada jurutera: istilah teknikal. Kepada pelanggan biasa: bahasa mudah."
+       "eg": {
+        "en": "To engineers: technical terms. To ordinary customers: plain language.",
+        "ms": "Kepada jurutera: istilah teknikal. Kepada pelanggan biasa: bahasa mudah."
+       }
       },
       {
+       "en": "Everyone has a preferred style: formal or casual, brief or detailed.",
        "ms": "Setiap orang ada gaya yang disukai: formal atau santai, ringkas atau terperinci.",
-       "eg": "Bos A mahu satu perenggan. Bos B mahu jadual penuh."
+       "eg": {
+        "en": "Boss A wants one paragraph. Boss B wants a full table.",
+        "ms": "Bos A mahu satu perenggan. Bos B mahu jadual penuh."
+       }
       },
       {
+       "en": "People pay attention to things that affect their work or life.",
        "ms": "Orang memberi perhatian kepada perkara yang menyentuh kerja atau hidup mereka.",
-       "eg": "Memaklumkan perpindahan pejabat: jawab terus tentang tempat letak kereta dan perjalanan."
+       "eg": {
+        "en": "When announcing an office move, address parking and travel straight away.",
+        "ms": "Memaklumkan perpindahan pejabat: jawab terus tentang tempat letak kereta dan perjalanan."
+       }
       }
      ]
     },
@@ -574,8 +726,12 @@
      "en": "Defined by the relationships between job positions. Messages flow **upward** (lower to higher level), **downward** (higher to lower) and **horizontally** (between employees at the same or similar levels).",
      "ms": "Ditakrif oleh hubungan antara jawatan. Mesej mengalir **ke atas** (rendah ke tinggi), **ke bawah** (tinggi ke rendah) dan **mendatar** (antara pekerja pada tahap sama atau serupa).",
      "x": {
+      "en": "This is the official route of information along the organisation chart. It flows in three directions.",
       "ms": "Ini laluan rasmi maklumat mengikut carta organisasi. Ada tiga arah.",
-      "eg": "Naik: kerani melapor kepada pengurus. Turun: pengurus memberi arahan. Mendatar: jualan berbincang dengan gudang."
+      "eg": {
+       "en": "Upward: a clerk reports to the manager. Downward: the manager gives instructions. Horizontal: sales talks to the warehouse.",
+       "ms": "Naik: kerani melapor kepada pengurus. Turun: pengurus memberi arahan. Mendatar: jualan berbincang dengan gudang."
+      }
      }
     },
     {
@@ -595,12 +751,20 @@
      ],
      "x": [
       {
+       "en": "Put yourself in the reader's place: what do they worry about, know and want? This is emotional intelligence.",
        "ms": "Bayangkan anda di tempat pembaca: apa yang dia risau, tahu dan mahu? Itulah emotional intelligence.",
-       "eg": "Menulis kepada pelanggan yang marah: mulakan dengan mengakui kesulitannya, bukan dengan polisi syarikat."
+       "eg": {
+        "en": "Writing to an angry customer: start by acknowledging the inconvenience, not with company policy.",
+        "ms": "Menulis kepada pelanggan yang marah: mulakan dengan mengakui kesulitannya, bukan dengan polisi syarikat."
+       }
       },
       {
+       "en": "Etiquette is the behaviour people expect in a situation. You represent the company.",
        "ms": "Etiquette ialah kelakuan yang orang jangka dalam sesuatu keadaan. Anda membawa nama syarikat.",
-       "eg": "Memarahi pelayan semasa makan tengah hari dengan klien merosakkan imej syarikat anda."
+       "eg": {
+        "en": "Scolding a waiter at lunch with a client damages your company's image.",
+        "ms": "Memarahi pelayan semasa makan tengah hari dengan klien merosakkan imej syarikat anda."
+       }
       }
      ]
     }
@@ -645,8 +809,12 @@
      "en": "The basic model shows a **sender** encoding a message, sending it through a **channel**, and a **receiver** decoding it and giving **feedback**. (Slide 16 is a figure: Figure 1.5.)",
      "ms": "Model asas menunjukkan **penghantar** mengekod mesej, menghantarnya melalui **saluran**, dan **penerima** menyahkod serta memberi **maklum balas**. (Slaid 16 ialah rajah: Rajah 1.5.)",
      "x": {
+      "en": "Encode = turn an idea into words; channel = the path of the message; decode = the receiver interprets it; feedback = the response that shows whether it was understood.",
       "ms": "Encode = menukar idea kepada perkataan; channel = laluan mesej; decode = penerima mentafsir; feedback = maklum balas yang memberitahu sama ada mesej difahami.",
-      "eg": "Anda berfikir, menaip e-mel (encode), menghantar (channel), rakan membaca (decode), lalu membalas \"Noted\" (feedback)."
+      "eg": {
+       "en": "You think, type an email (encode), send it (channel), a colleague reads it (decode) and replies \"Noted\" (feedback).",
+       "ms": "Anda berfikir, menaip e-mel (encode), menghantar (channel), rakan membaca (decode), lalu membalas \"Noted\" (feedback)."
+      }
      }
     },
     {
@@ -675,20 +843,36 @@
      ],
      "x": [
       {
+       "en": "External or internal disturbances that take away attention.",
        "ms": "Gangguan luar atau dalam yang mengalihkan perhatian.",
-       "eg": "Bilik bising, telefon berbunyi, atau penerima sedang risau tentang hal keluarga."
+       "eg": {
+        "en": "A noisy room, a ringing phone, or a receiver worried about family matters.",
+        "ms": "Bilik bising, telefon berbunyi, atau penerima sedang risau tentang hal keluarga."
+       }
       },
       {
+       "en": "Your message competes with many other messages.",
        "ms": "Mesej anda bersaing dengan banyak mesej lain.",
-       "eg": "E-mel anda ialah satu daripada 80 yang diterima pagi itu. Tajuk yang jelas membantu."
+       "eg": {
+        "en": "Your email is one of 80 received that morning. A clear subject line helps.",
+        "ms": "E-mel anda ialah satu daripada 80 yang diterima pagi itu. Tajuk yang jelas membantu."
+       }
       },
       {
+       "en": "Filters, whether people or systems, stop the message from arriving.",
        "ms": "Penapis, sama ada manusia atau sistem, menghalang mesej sampai.",
-       "eg": "E-mel masuk folder spam, atau setiausaha tidak menyampaikan pesanan."
+       "eg": {
+        "en": "An email goes to the spam folder, or a secretary does not pass on a message.",
+        "ms": "E-mel masuk folder spam, atau setiausaha tidak menyampaikan pesanan."
+       }
       },
       {
+       "en": "The channel itself fails.",
        "ms": "Saluran itu sendiri gagal.",
-       "eg": "Talian terputus semasa mesyuarat video, atau fail lampiran rosak."
+       "eg": {
+        "en": "The line drops during a video meeting, or an attachment is damaged.",
+        "ms": "Talian terputus semasa mesyuarat video, atau fail lampiran rosak."
+       }
       }
      ]
     },
@@ -702,8 +886,12 @@
      "en": "Even with the best intentions, communication can fail: messages get lost or ignored, or the receiver interprets them in ways the sender never imagined. The process is studied in two stages: the **basic communication model** (one sender, one receiver) and then the **social communication model** (many messages and participants).",
      "ms": "Walaupun niat baik, komunikasi boleh gagal: mesej hilang atau diabaikan, atau ditafsir cara yang tidak dijangka. Proses dikaji dalam dua peringkat: **model komunikasi asas** (satu penghantar, satu penerima) kemudian **model komunikasi sosial** (banyak mesej dan peserta).",
      "x": {
+      "en": "Good intentions do not guarantee understanding. The basic model shows one sender and one receiver; the social model shows many people interacting at once.",
       "ms": "Niat baik tidak menjamin mesej difahami. Model asas menerangkan satu penghantar dan satu penerima; model sosial menerangkan ramai orang serentak.",
-      "eg": "\"Nanti saya tengok\" difahami sebagai \"ya\" oleh seorang dan \"tidak\" oleh seorang lagi."
+      "eg": {
+       "en": "\"I'll look at it later\" is taken as \"yes\" by one person and \"no\" by another.",
+       "ms": "\"Nanti saya tengok\" difahami sebagai \"ya\" oleh seorang dan \"tidak\" oleh seorang lagi."
+      }
      }
     },
     {
@@ -716,8 +904,12 @@
      "en": "Within any communication environment, messages can be disrupted by barriers. Minimising barriers and distractions is **everyone’s responsibility**.",
      "ms": "Dalam mana-mana persekitaran komunikasi, mesej boleh terganggu oleh halangan. Meminimumkan halangan ialah **tanggungjawab semua orang**.",
      "x": {
+      "en": "Everyone in the organisation can reduce barriers, not only the sender.",
       "ms": "Semua orang dalam organisasi boleh mengurangkan gangguan, bukan hanya penghantar.",
-      "eg": "Menghantar kepada orang yang perlu sahaja; menutup notifikasi semasa mesyuarat."
+      "eg": {
+       "en": "Send only to those who need the message; turn off notifications during meetings.",
+       "ms": "Menghantar kepada orang yang perlu sahaja; menutup notifikasi semasa mesyuarat."
+      }
      }
     }
    ]
@@ -868,16 +1060,28 @@
      ],
      "x": [
       {
+       "en": "First make sure the message arrives and is noticed. Use a familiar channel, make it easy to open and make it look recognisable.",
        "ms": "Pastikan mesej sampai dan disedari dahulu. Caranya: guna saluran biasa, mudah dibuka dan nampak dikenali.",
-       "eg": "Notis penting dihantar melalui e-mel syarikat yang disemak semua orang, bukan blog baru."
+       "eg": {
+        "en": "An important notice is sent by company email, which everyone checks, not on a new blog.",
+        "ms": "Notis penting dihantar melalui e-mel syarikat yang disemak semua orang, bukan blog baru."
+       }
       },
       {
+       "en": "The receiver's mind interprets a message through experience and beliefs, not through your intention.",
        "ms": "Otak penerima mentafsir mengikut pengalaman dan kepercayaannya, bukan niat anda.",
-       "eg": "Ibu jari ke atas bermaksud \"bagus\" bagi ramai orang, tetapi boleh dianggap kasar di sesetengah tempat."
+       "eg": {
+        "en": "A thumbs-up means \"good\" to many people but may be rude in some places.",
+        "ms": "Ibu jari ke atas bermaksud \"bagus\" bagi ramai orang, tetapi boleh dianggap kasar di sesetengah tempat."
+       }
       },
       {
+       "en": "There are three conditions for a response: the receiver must remember, be able and be motivated.",
        "ms": "Tiga syarat untuk bertindak: ingat, boleh dan mahu.",
-       "eg": "Jemputan kursus: tarikh jelas (ingat), pautan daftar (boleh), sijil percuma (mahu)."
+       "eg": {
+        "en": "Course invitation: a clear date (remember), a registration link (able), a free certificate (motivated).",
+        "ms": "Jemputan kursus: tarikh jelas (ingat), pautan daftar (boleh), sijil percuma (mahu)."
+       }
       }
      ]
     },
@@ -901,8 +1105,12 @@
      "en": "To truly receive a message, the audience must **sense** it, **select** it, then **perceive** it as a message. Five ways to improve the odds:",
      "ms": "Untuk benar-benar menerima mesej, audiens mesti **mengesan**, **memilih**, kemudian **mentafsir**nya sebagai mesej. Lima cara menambah peluang:",
      "x": {
+      "en": "There are three steps: the senses detect it, the brain selects it, then recognises it as a message. If one fails, the message is lost.",
       "ms": "Tiga langkah: deria menangkapnya, otak memilihnya, kemudian menganggapnya mesej. Gagal satu, mesej hilang.",
-      "eg": "Papan iklan: anda nampak, anda beri perhatian, anda sedar ia mengiklankan kedai."
+      "eg": {
+       "en": "A billboard: you see it, pay attention to it and realise it is advertising a shop.",
+       "ms": "Papan iklan: anda nampak, anda beri perhatian, anda sedar ia mengiklankan kedai."
+      }
      }
     },
     {
@@ -923,24 +1131,44 @@
      ],
      "x": [
       {
+       "en": "People look for information in the usual place. Changing the channel without notice makes them miss it.",
        "ms": "Orang mencari maklumat di tempat biasa. Menukar saluran tanpa memberitahu menyebabkan mereka terlepas.",
-       "eg": "Jadual selalu di WhatsApp, tiba-tiba diletak di portal. Separuh pekerja tidak tahu."
+       "eg": {
+        "en": "The schedule is always on WhatsApp, then suddenly it is on the portal. Half the staff do not know.",
+        "ms": "Jadual selalu di WhatsApp, tiba-tiba diletak di portal. Separuh pekerja tidak tahu."
+       }
       },
       {
+       "en": "The harder a message is to read or find, the more people give up.",
        "ms": "Semakin susah dibaca atau dicari, semakin ramai yang berhenti.",
-       "eg": "Fail PDF 40 muka tanpa isi kandungan berbanding halaman ringkas dengan tajuk."
+       "eg": {
+        "en": "A 40-page PDF without a contents page compared with a short page with headings.",
+        "ms": "Fail PDF 40 muka tanpa isi kandungan berbanding halaman ringkas dengan tajuk."
+       }
       },
       {
+       "en": "Familiar things are understood quickly.",
        "ms": "Perkara yang dikenali cepat difahami.",
-       "eg": "Laman web menggunakan \"About Us\" dan \"Contact\", bukan nama kreatif yang mengelirukan."
+       "eg": {
+        "en": "A website uses \"About Us\" and \"Contact\", not creative names that confuse visitors.",
+        "ms": "Laman web menggunakan \"About Us\" dan \"Contact\", bukan nama kreatif yang mengelirukan."
+       }
       },
       {
+       "en": "Write about the audience's problems, not your achievements.",
        "ms": "Tulis tentang masalah mereka, bukan kebanggaan anda.",
-       "eg": "\"Letih menunggu di kaunter? Bayar dalam 2 minit\" berbanding \"Kami melancarkan sistem baru\"."
+       "eg": {
+        "en": "\"Tired of queuing? Pay in 2 minutes\" compared with \"We have launched a new system\".",
+        "ms": "\"Letih menunggu di kaunter? Bayar dalam 2 minit\" berbanding \"Kami melancarkan sistem baru\"."
+       }
       },
       {
+       "en": "Make sure the receiver's device can open your message.",
        "ms": "Pastikan alat penerima boleh membuka mesej anda.",
-       "eg": "Hantar PDF, bukan format perisian khas yang tidak ada pada klien."
+       "eg": {
+        "en": "Send a PDF, not a special file format the client does not have.",
+        "ms": "Hantar PDF, bukan format perisian khas yang tidak ada pada klien."
+       }
       }
      ]
     },
@@ -967,24 +1195,44 @@
      ],
      "x": [
       {
+       "en": "The meaning in the receiver's mind is not always the meaning you intended.",
        "ms": "Maksud dalam kepala penerima tidak semestinya sama dengan maksud anda.",
-       "eg": "\"Laporan ini perlu diperbaiki sedikit\" difahami sebagai tukar satu ayat, sedangkan anda maksudkan tulis semula bahagian 2."
+       "eg": {
+        "en": "\"This report needs a little improvement\" is taken as changing one sentence, but you meant rewriting section 2.",
+        "ms": "\"Laporan ini perlu diperbaiki sedikit\" difahami sebagai tukar satu ayat, sedangkan anda maksudkan tulis semula bahagian 2."
+       }
       },
       {
+       "en": "People see what they want to see and reject what goes against it (selective perception).",
        "ms": "Orang nampak apa yang mereka mahu nampak dan menolak yang bertentangan.",
-       "eg": "Pengurus yang sayang pada projeknya mengabaikan data jualan yang jatuh."
+       "eg": {
+        "en": "A manager who loves his project ignores the falling sales data.",
+        "ms": "Pengurus yang sayang pada projeknya mengabaikan data jualan yang jatuh."
+       }
       },
       {
+       "en": "General words mean different things to different people. Use figures and dates.",
        "ms": "Perkataan yang umum membawa maksud berbeza kepada orang berbeza. Guna angka dan tarikh.",
-       "eg": "Ganti \"secepat mungkin\" dengan \"sebelum jam 5 petang hari ini\"."
+       "eg": {
+        "en": "Replace \"as soon as possible\" with \"by 5 pm today\".",
+        "ms": "Ganti \"secepat mungkin\" dengan \"sebelum jam 5 petang hari ini\"."
+       }
       },
       {
+       "en": "Shared experience makes understanding easier. If experience differs, explain more.",
        "ms": "Pengalaman yang sama memudahkan kefahaman. Kalau berbeza, jelaskan lebih banyak.",
-       "eg": "Dua akauntan faham \"accruals\" terus. Kepada pelukis grafik, anda perlu menerangkannya."
+       "eg": {
+        "en": "Two accountants understand \"accruals\" at once. You need to explain it to a graphic designer.",
+        "ms": "Dua akauntan faham \"accruals\" terus. Kepada pelukis grafik, anda perlu menerangkannya."
+       }
       },
       {
+       "en": "Some people decide by logic and others by feeling. Provide both.",
        "ms": "Ada orang memutuskan dengan logik, ada dengan perasaan. Sediakan kedua-duanya.",
-       "eg": "Cadangan pejabat baru: jadual kos (logik) dan cerita pekerja lebih selesa (perasaan)."
+       "eg": {
+        "en": "A new office proposal: a cost table (logic) and a story about more comfortable staff (feeling).",
+        "ms": "Cadangan pejabat baru: jadual kos (logik) dan cerita pekerja lebih selesa (perasaan)."
+       }
       }
      ]
     },
@@ -1009,20 +1257,36 @@
      ],
      "x": [
       {
+       "en": "Sensory memory lasts only a moment. Only what receives attention moves to short-term memory.",
        "ms": "Ingatan deria hanya sekelip mata. Hanya yang diberi perhatian bergerak ke ingatan jangka pendek.",
-       "eg": "Anda melintasi 50 iklan, tetapi hanya mengingati satu yang menarik perhatian."
+       "eg": {
+        "en": "You pass 50 advertisements but remember only the one that caught your attention.",
+        "ms": "Anda melintasi 50 iklan, tetapi hanya mengingati satu yang menarik perhatian."
+       }
       },
       {
+       "en": "Information disappears unless it is repeated or linked to something already known.",
        "ms": "Maklumat hilang kecuali dihafal atau dikaitkan dengan sesuatu yang sudah diketahui.",
-       "eg": "Nombor PIN baru lebih mudah diingat jika dikaitkan dengan tarikh lahir adik."
+       "eg": {
+        "en": "A new PIN is easier to remember if linked to a family birthday.",
+        "ms": "Nombor PIN baru lebih mudah diingat jika dikaitkan dengan tarikh lahir adik."
+       }
       },
       {
+       "en": "Memory must be retrievable. People remember what matters to them.",
        "ms": "Ingatan perlu boleh dipanggil semula. Orang mengingati perkara yang penting kepada mereka.",
-       "eg": "Pekerja lupa misi syarikat, tetapi ingat tarikh gaji."
+       "eg": {
+        "en": "Employees forget the company's mission but remember payday.",
+        "ms": "Pekerja lupa misi syarikat, tetapi ingat tarikh gaji."
+       }
       },
       {
+       "en": "After understanding and remembering, people must have the power and the interest to act.",
        "ms": "Selepas faham dan ingat, mereka mesti berkuasa dan berminat untuk bertindak.",
-       "eg": "Anda meyakinkan kerani, tetapi hanya pengurus boleh meluluskan. Hantar kepada pengurus."
+       "eg": {
+        "en": "You convince a clerk, but only the manager can approve. Send it to the manager.",
+        "ms": "Anda meyakinkan kerani, tetapi hanya pengurus boleh meluluskan. Hantar kepada pengurus."
+       }
       }
      ]
     },
@@ -1045,16 +1309,28 @@
      ],
      "x": [
       {
+       "en": "Communication is two-way and open. Customers no longer only read; they also speak up.",
        "ms": "Komunikasi dua hala dan terbuka. Pelanggan bukan lagi hanya membaca, mereka turut bersuara.",
-       "eg": "Dulu: iklan akhbar sehala. Sekarang: pelanggan mengulas di Instagram dan syarikat membalas."
+       "eg": {
+        "en": "Before: one-way newspaper advertisements. Now: customers comment on Instagram and the company replies.",
+        "ms": "Dulu: iklan akhbar sehala. Sekarang: pelanggan mengulas di Instagram dan syarikat membalas."
+       }
       },
       {
+       "en": "Information moves quickly and cheaply, and people can easily find experts in the company.",
        "ms": "Maklumat bergerak cepat, murah, dan orang mudah mencari pakar dalam syarikat.",
-       "eg": "Pekerja bertanya dalam ruang dalaman dan mendapat jawapan daripada pakar di cawangan lain dalam 10 minit."
+       "eg": {
+        "en": "An employee asks in an internal forum and gets an answer from an expert in another branch within 10 minutes.",
+        "ms": "Pekerja bertanya dalam ruang dalaman dan mendapat jawapan daripada pakar di cawangan lain dalam 10 minit."
+       }
       },
       {
+       "en": "There is less control over messages, and mistakes spread fast.",
        "ms": "Kawalan mesej berkurang, dan kesilapan tersebar cepat.",
-       "eg": "Satu komen kasar pekerja menjadi viral dalam beberapa jam."
+       "eg": {
+        "en": "One rude comment by an employee goes viral within hours.",
+        "ms": "Satu komen kasar pekerja menjadi viral dalam beberapa jam."
+       }
       }
      ]
     }
@@ -1148,16 +1424,28 @@
      ],
      "x": [
       {
+       "en": "A phone is not just for talking; it is a place to work, pay and buy.",
        "ms": "Telefon bukan sekadar alat bercakap; ia menjadi tempat bekerja, membayar dan membeli.",
-       "eg": "Aplikasi bank membolehkan pelanggan membayar bil tanpa ke cawangan."
+       "eg": {
+        "en": "A banking app lets customers pay bills without visiting a branch.",
+        "ms": "Aplikasi bank membolehkan pelanggan membayar bil tanpa ke cawangan."
+       }
       },
       {
+       "en": "Conversations have no clear beginning or end; they continue throughout the day.",
        "ms": "Perbualan tidak bermula dan tamat dengan jelas; ia bersambung sepanjang hari.",
-       "eg": "Perbincangan bermula di pejabat, bersambung di WhatsApp dan disambung esok pagi."
+       "eg": {
+        "en": "A discussion starts in the office, continues on WhatsApp and carries on the next morning.",
+        "ms": "Perbincangan bermula di pejabat, bersambung di WhatsApp dan disambung esok pagi."
+       }
       },
       {
+       "en": "Mobile is changing communication as much as social media did, so new skills are needed.",
        "ms": "Mobile mengubah komunikasi sama besarnya seperti media sosial, jadi perlukan kemahiran baru.",
-       "eg": "Menulis mesej yang jelas untuk skrin kecil ialah satu kemahiran tersendiri."
+       "eg": {
+        "en": "Writing a clear message for a small screen is a skill in itself.",
+        "ms": "Menulis mesej yang jelas untuk skrin kecil ialah satu kemahiran tersendiri."
+       }
       }
      ]
     },
@@ -1179,24 +1467,44 @@
      ],
      "x": [
       {
+       "en": "Most people browse the web on mobile devices, so design must suit phones.",
        "ms": "Kebanyakan orang melayari web dengan peranti mudah alih, jadi reka bentuk mesti sesuai dengan telefon.",
-       "eg": "Laman yang hanya cantik di komputer akan hilang pelanggan telefon."
+       "eg": {
+        "en": "A site that looks good only on a computer will lose mobile customers.",
+        "ms": "Laman yang hanya cantik di komputer akan hilang pelanggan telefon."
+       }
       },
       {
+       "en": "For many professionals the phone is the main work tool, especially for younger executives.",
        "ms": "Bagi ramai profesional, telefon ialah alat kerja utama, terutama eksekutif muda.",
-       "eg": "CEO meluluskan cadangan melalui telefon semasa di lapangan terbang."
+       "eg": {
+        "en": "A CEO approves a proposal by phone at the airport.",
+        "ms": "CEO meluluskan cadangan melalui telefon semasa di lapangan terbang."
+       }
       },
       {
+       "en": "Besides calls, phones are used most for email and the web.",
        "ms": "Selain panggilan, telefon paling banyak digunakan untuk e-mel dan web.",
-       "eg": "Sebab itu e-mel dan laman web perlu diuji di telefon dahulu."
+       "eg": {
+        "en": "That is why emails and websites should be tested on a phone first.",
+        "ms": "Sebab itu e-mel dan laman web perlu diuji di telefon dahulu."
+       }
       },
       {
+       "en": "Assume readers open your email on a phone. Put the important point in the first line.",
        "ms": "Andaikan pembaca membuka e-mel anda di telefon. Letak perkara penting pada baris pertama.",
-       "eg": "Baris pertama: \"Sila sahkan kehadiran sebelum Isnin.\""
+       "eg": {
+        "en": "First line: \"Please confirm your attendance by Monday.\"",
+        "ms": "Baris pertama: \"Sila sahkan kehadiran sebelum Isnin.\""
+       }
       },
       {
+       "en": "A large share of users search only by phone (this figure is for the United States).",
        "ms": "Sebahagian besar pengguna mencari melalui telefon sahaja (angka ini untuk Amerika Syarikat).",
-       "eg": "Kedai tanpa maklumat yang mesra telefon sukar ditemui oleh mereka."
+       "eg": {
+        "en": "They will find it hard to discover a shop without mobile-friendly information.",
+        "ms": "Kedai tanpa maklumat yang mesra telefon sukar ditemui oleh mereka."
+       }
       }
      ]
     },
@@ -1271,24 +1579,44 @@
      ],
      "x": [
       {
+       "en": "Constant connection can be tiring, but it helps people to work from anywhere.",
        "ms": "Sentiasa berhubung boleh memenatkan, tetapi membantu orang bekerja dari mana-mana.",
-       "eg": "Boleh menjawab klien semasa dalam LRT, tetapi juga diganggu pada hujung minggu."
+       "eg": {
+        "en": "You can answer a client on the train, but you are also disturbed at weekends.",
+        "ms": "Boleh menjawab klien semasa dalam LRT, tetapi juga diganggu pada hujung minggu."
+       }
       },
       {
+       "en": "A small screen makes long reading difficult, but special apps make certain tasks easy.",
        "ms": "Skrin kecil menyukarkan bacaan panjang, tetapi aplikasi khas memudahkan tugas tertentu.",
-       "eg": "Laporan 30 muka susah dibaca; aplikasi stok menunjukkan satu angka yang diperlukan."
+       "eg": {
+        "en": "A 30-page report is hard to read; a stock app shows the one figure you need.",
+        "ms": "Laporan 30 muka susah dibaca; aplikasi stok menunjukkan satu angka yang diperlukan."
+       }
       },
       {
+       "en": "Users do not give full attention, but decisions can be made faster.",
        "ms": "Pengguna tidak memberi perhatian penuh, tetapi keputusan boleh dibuat lebih cepat.",
-       "eg": "Pengurus membaca sambil berjalan, tetapi boleh meluluskan pembelian dalam 5 minit."
+       "eg": {
+        "en": "A manager reads while walking but can approve a purchase within 5 minutes.",
+        "ms": "Pengurus membaca sambil berjalan, tetapi boleh meluluskan pembelian dalam 5 minit."
+       }
       },
       {
+       "en": "Short language harms grammar but increases audience engagement.",
        "ms": "Bahasa ringkas menjejaskan tatabahasa, tetapi penglibatan pembaca meningkat.",
-       "eg": "\"Tq, ok boss\" cepat, tetapi tidak sesuai untuk klien."
+       "eg": {
+        "en": "\"Tq, ok boss\" is quick but not suitable for a client.",
+        "ms": "\"Tq, ok boss\" cepat, tetapi tidak sesuai untuk klien."
+       }
       },
       {
+       "en": "A lost phone may leak data. A phone is also an extension of the user's memory and senses.",
        "ms": "Telefon hilang boleh membocorkan data. Telefon juga menjadi sambungan ingatan dan deria pengguna.",
-       "eg": "Telefon kerja tanpa kata laluan tertinggal di kafe bersama senarai pelanggan."
+       "eg": {
+        "en": "A work phone without a password is left in a cafe with the customer list inside.",
+        "ms": "Telefon kerja tanpa kata laluan tertinggal di kafe bersama senarai pelanggan."
+       }
       }
      ]
     },
@@ -1320,24 +1648,44 @@
      ],
      "x": [
       {
+       "en": "There are advantages and disadvantages: you can work anywhere, but work follows you home.",
        "ms": "Ada baik dan buruknya: bebas bekerja di mana-mana, tetapi kerja mengikut anda ke rumah.",
-       "eg": "Boleh bekerja dari kampung, tetapi e-mel bos masuk jam 11 malam."
+       "eg": {
+        "en": "You can work from your hometown, but your boss's email arrives at 11 pm.",
+        "ms": "Boleh bekerja dari kampung, tetapi e-mel bos masuk jam 11 malam."
+       }
       },
       {
+       "en": "Writing and reading on a small screen is harder, so messages must be short and neatly formatted.",
        "ms": "Menulis dan membaca di skrin kecil lebih sukar, jadi mesej perlu pendek dan berformat kemas.",
-       "eg": "Perenggan 2 hingga 3 baris dan tajuk kecil, bukan blok teks panjang."
+       "eg": {
+        "en": "Paragraphs of 2 to 3 lines with subheadings, not a long block of text.",
+        "ms": "Perenggan 2 hingga 3 baris dan tajuk kecil, bukan blok teks panjang."
+       }
       },
       {
+       "en": "Attention is divided, so the message must be understood at a glance.",
        "ms": "Perhatian terbahagi, jadi mesej mesti difahami dengan sekali imbas.",
-       "eg": "Pembaca berjalan ke mesyuarat sambil membaca. Letak masa dan tempat di atas sekali."
+       "eg": {
+        "en": "A reader walks to a meeting while reading. Put the time and place at the very top.",
+        "ms": "Pembaca berjalan ke mesyuarat sambil membaca. Letak masa dan tempat di atas sekali."
+       }
       },
       {
+       "en": "Texting habits may carry over into formal writing.",
        "ms": "Kebiasaan berteks boleh terbawa-bawa ke dalam penulisan rasmi.",
-       "eg": "\"u\" dan \"pls\" dalam surat permohonan kerja memberi gambaran tidak serius."
+       "eg": {
+        "en": "\"u\" and \"pls\" in a job application look unprofessional.",
+        "ms": "\"u\" dan \"pls\" dalam surat permohonan kerja memberi gambaran tidak serius."
+       }
       },
       {
+       "en": "A phone gives extra information about the user's surroundings.",
        "ms": "Telefon memberi maklumat tambahan tentang dunia sekeliling pengguna.",
-       "eg": "Halakan kamera ke perabot dan lihat rupanya dalam bilik anda (augmented reality)."
+       "eg": {
+        "en": "Point the camera to see how furniture would look in your room (augmented reality).",
+        "ms": "Halakan kamera ke perabot dan lihat rupanya dalam bilik anda (augmented reality)."
+       }
       }
      ]
     },
@@ -1364,24 +1712,44 @@
      ],
      "x": [
       {
+       "en": "BYOD = Bring Your Own Device. It is convenient for employees, but the company finds security hard to control.",
        "ms": "BYOD = Bring Your Own Device. Mudah untuk pekerja, tetapi syarikat susah mengawal keselamatannya.",
-       "eg": "Pekerja menyimpan fail pelanggan dalam telefon peribadi yang turut dipakai anaknya."
+       "eg": {
+        "en": "An employee keeps customer files on a personal phone that a child also uses.",
+        "ms": "Pekerja menyimpan fail pelanggan dalam telefon peribadi yang turut dipakai anaknya."
+       }
       },
       {
+       "en": "Idle time can be used for small tasks.",
        "ms": "Masa yang terbuang boleh digunakan untuk kerja kecil.",
-       "eg": "Meluluskan dokumen sementara menunggu penerbangan."
+       "eg": {
+        "en": "Approving documents while waiting for a flight.",
+        "ms": "Meluluskan dokumen sementara menunggu penerbangan."
+       }
       },
       {
+       "en": "Many apps support work, and a company can build its own.",
        "ms": "Pelbagai aplikasi menyokong kerja, dan syarikat boleh membina aplikasi sendiri.",
-       "eg": "Aplikasi jualan memaparkan katalog dan stok semasa berjumpa pelanggan."
+       "eg": {
+        "en": "A sales app shows the catalogue and stock during a customer meeting.",
+        "ms": "Aplikasi jualan memaparkan katalog dan stok semasa berjumpa pelanggan."
+       }
       },
       {
+       "en": "Information reaches the people who can act on it immediately.",
        "ms": "Maklumat sampai segera kepada orang yang boleh bertindak.",
-       "eg": "Mesin rosak: juruteknik menghantar gambar kepada pakar dan mendapat arahan serta-merta."
+       "eg": {
+        "en": "A machine breaks down: the technician sends a photo to an expert and gets instructions at once.",
+        "ms": "Mesin rosak: juruteknik menghantar gambar kepada pakar dan mendapat arahan serta-merta."
+       }
       },
       {
+       "en": "Phone sensors allow experiences that paper cannot offer.",
        "ms": "Sensor telefon membolehkan pengalaman yang tidak boleh dibuat dengan kertas.",
-       "eg": "Aplikasi pelancong menunjukkan maklumat tempat apabila anda berdiri di hadapannya (GPS)."
+       "eg": {
+        "en": "A tourist app shows information about a place when you stand in front of it (GPS).",
+        "ms": "Aplikasi pelancong menunjukkan maklumat tempat apabila anda berdiri di hadapannya (GPS)."
+       }
       }
      ]
     }
@@ -1487,12 +1855,20 @@
      ],
      "x": [
       {
+       "en": "Wrong or poorly designed technology adds work instead of reducing it.",
        "ms": "Teknologi yang salah atau direka dengan buruk menambah kerja, bukan mengurangkannya.",
-       "eg": "Sistem tuntutan yang memerlukan 12 langkah lebih lambat daripada borang kertas."
+       "eg": {
+        "en": "A claims system with 12 steps is slower than a paper form.",
+        "ms": "Sistem tuntutan yang memerlukan 12 langkah lebih lambat daripada borang kertas."
+       }
       },
       {
+       "en": "Four habits: keep technology in perspective, guard against information overload, use tools productively, and reconnect with people often.",
        "ms": "Empat kebiasaan: letak teknologi pada tempatnya, kawal lambakan maklumat, guna dengan produktif, dan kerap berjumpa orang.",
-       "eg": "Tutup e-mel selama sejam untuk menulis, kemudian berjalan ke meja rakan untuk berbincang."
+       "eg": {
+        "en": "Close your email for an hour to write, then walk to a colleague's desk to discuss.",
+        "ms": "Tutup e-mel selama sejam untuk menulis, kemudian berjalan ke meja rakan untuk berbincang."
+       }
       }
      ]
     },
@@ -1542,16 +1918,28 @@
      ],
      "x": [
       {
+       "en": "Technology helps, but you still make the decisions.",
        "ms": "Teknologi membantu, tetapi keputusan masih kerja anda.",
-       "eg": "Pembetul ejaan tidak tahu bahawa anda menulis nama klien yang salah."
+       "eg": {
+        "en": "A spell checker does not know that you typed the wrong client's name.",
+        "ms": "Pembetul ejaan tidak tahu bahawa anda menulis nama klien yang salah."
+       }
       },
       {
+       "en": "It speeds up communication but does not replace missing skills.",
        "ms": "Ia mempercepat komunikasi, tetapi tidak menampung kemahiran yang tiada.",
-       "eg": "Templat slaid cantik tidak menolong orang yang tidak faham topiknya."
+       "eg": {
+        "en": "A beautiful slide template does not help someone who does not understand the topic.",
+        "ms": "Templat slaid cantik tidak menolong orang yang tidak faham topiknya."
+       }
       },
       {
+       "en": "It is a tool for getting work done, not a substitute for real conversation.",
        "ms": "Ia alat menyiapkan kerja, bukan ganti perbualan sebenar.",
-       "eg": "Sepuluh e-mel tidak dapat menyelesaikan salah faham yang boleh selesai dengan satu panggilan."
+       "eg": {
+        "en": "Ten emails cannot solve a misunderstanding that one call can settle.",
+        "ms": "Sepuluh e-mel tidak dapat menyelesaikan salah faham yang boleh selesai dengan satu panggilan."
+       }
       }
      ]
     },
@@ -1576,20 +1964,36 @@
      ],
      "x": [
       {
+       "en": "Do not let impressive tools overshadow the message.",
        "ms": "Jangan biarkan kecanggihan alat menenggelamkan mesej.",
-       "eg": "Animasi berpusing-pusing membuat penonton lupa isi slaid."
+       "eg": {
+        "en": "Spinning animations make the audience forget the slide's content.",
+        "ms": "Animasi berpusing-pusing membuat penonton lupa isi slaid."
+       }
       },
       {
+       "en": "Too many messages cause people to miss the important ones. You can control this yourself.",
        "ms": "Terlalu banyak mesej menyebabkan yang penting terlepas. Anda sendiri boleh mengawalnya.",
-       "eg": "Berhenti melanggan 15 newsletter dan menanda e-mel bos sebagai keutamaan."
+       "eg": {
+        "en": "Unsubscribe from 15 newsletters and mark your boss's emails as priority.",
+        "ms": "Berhenti melanggan 15 newsletter dan menanda e-mel bos sebagai keutamaan."
+       }
       },
       {
+       "en": "Learn your tools well enough, and avoid wasting time or sharing unsuitable content.",
        "ms": "Pelajari alat dengan cukup baik, dan elakkan penyalahgunaan masa atau kandungan tidak sesuai.",
-       "eg": "Setengah jam belajar pintasan Excel menjimatkan berjam-jam. Menghantar gambar lucah di pejabat boleh membawa saman."
+       "eg": {
+        "en": "Half an hour learning Excel shortcuts saves many hours. Sending obscene pictures at work may lead to a lawsuit.",
+        "ms": "Setengah jam belajar pintasan Excel menjimatkan berjam-jam. Menghantar gambar lucah di pejabat boleh membawa saman."
+       }
       },
       {
+       "en": "Relationships are built between people. Meeting face to face helps others to know you.",
        "ms": "Hubungan dibina antara manusia. Berjumpa membantu orang mengenali anda.",
-       "eg": "Makan tengah hari bersama rakan jabatan lain memudahkan kerjasama kemudian."
+       "eg": {
+        "en": "Lunch with colleagues from another department makes later cooperation easier.",
+        "ms": "Makan tengah hari bersama rakan jabatan lain memudahkan kerjasama kemudian."
+       }
       }
      ]
     },
@@ -1616,24 +2020,44 @@
      ],
      "x": [
       {
+       "en": "You decide which messages you receive and when.",
        "ms": "Anda yang menentukan apa dan bila anda menerima mesej.",
-       "eg": "Matikan notifikasi kumpulan yang tidak berkaitan kerja."
+       "eg": {
+        "en": "Turn off notifications from groups not related to work.",
+        "ms": "Matikan notifikasi kumpulan yang tidak berkaitan kerja."
+       }
       },
       {
+       "en": "Use automatic rules so that messages sort themselves.",
        "ms": "Guna peraturan automatik supaya mesej tersusun sendiri.",
-       "eg": "Tetapkan semua e-mel \"newsletter\" masuk ke satu folder."
+       "eg": {
+        "en": "Set all \"newsletter\" emails to go into one folder.",
+        "ms": "Tetapkan semua e-mel \"newsletter\" masuk ke satu folder."
+       }
       },
       {
+       "en": "Review subscriptions and remove those you no longer read.",
        "ms": "Semak langganan dan buang yang tidak lagi dibaca.",
-       "eg": "Berhenti melanggan promosi yang tidak pernah dibuka selama 3 bulan."
+       "eg": {
+        "en": "Unsubscribe from promotions you have not opened for 3 months.",
+        "ms": "Berhenti melanggan promosi yang tidak pernah dibuka selama 3 bulan."
+       }
       },
       {
+       "en": "Control starts with the sender. \"Urgent\" loses its effect if used too often.",
        "ms": "Kawalan bermula dengan penghantar. Perkataan \"urgent\" yang kerap digunakan akan hilang kesannya.",
-       "eg": "Jangan tekan \"Reply all\" untuk menulis \"Terima kasih\" kepada 60 orang."
+       "eg": {
+        "en": "Do not press \"Reply all\" to write \"Thank you\" to 60 people.",
+        "ms": "Jangan tekan \"Reply all\" untuk menulis \"Terima kasih\" kepada 60 orang."
+       }
       },
       {
+       "en": "This makes important information easy to find again.",
        "ms": "Supaya maklumat penting mudah dicari semula.",
-       "eg": "Beri bintang pada e-mel kelulusan bajet dan simpan dalam folder projek."
+       "eg": {
+        "en": "Star the budget approval email and save it in the project folder.",
+        "ms": "Beri bintang pada e-mel kelulusan bajet dan simpan dalam folder projek."
+       }
       }
      ]
     },
@@ -1658,20 +2082,36 @@
      ],
      "x": [
       {
+       "en": "The medium must suit the message. Sensitive matters need a more personal medium.",
        "ms": "Medium mesti sesuai dengan mesej. Perkara sensitif memerlukan medium yang lebih peribadi.",
-       "eg": "Berita pemberhentian kerja disampaikan bersemuka, bukan melalui WhatsApp."
+       "eg": {
+        "en": "News of a dismissal is given face to face, not by WhatsApp.",
+        "ms": "Berita pemberhentian kerja disampaikan bersemuka, bukan melalui WhatsApp."
+       }
       },
       {
+       "en": "Tone of voice and facial expression reduce misunderstanding.",
        "ms": "Nada suara dan riak muka mengurangkan salah faham.",
-       "eg": "\"Okey.\" dalam teks nampak marah; dalam panggilan jelas ia biasa sahaja."
+       "eg": {
+        "en": "\"Okay.\" looks angry in a text; in a call it is clearly normal.",
+        "ms": "\"Okey.\" dalam teks nampak marah; dalam panggilan jelas ia biasa sahaja."
+       }
       },
       {
+       "en": "Technology supports relationships; it does not replace them.",
        "ms": "Teknologi menyokong hubungan, tidak menggantikannya.",
-       "eg": "Mesyuarat video setiap minggu, tetapi tetap berjumpa klien besar setiap suku tahun."
+       "eg": {
+        "en": "Hold weekly video meetings, but still visit major clients every quarter.",
+        "ms": "Mesyuarat video setiap minggu, tetapi tetap berjumpa klien besar setiap suku tahun."
+       }
       },
       {
+       "en": "People trust real humans, not stiff messages.",
        "ms": "Orang mempercayai manusia sebenar, bukan mesej kaku.",
-       "eg": "Berkongsi sedikit tentang diri dan mengaku apabila tidak tahu jawapan."
+       "eg": {
+        "en": "Share a little about yourself and admit when you do not know the answer.",
+        "ms": "Berkongsi sedikit tentang diri dan mengaku apabila tidak tahu jawapan."
+       }
       }
      ]
     },
@@ -1792,32 +2232,60 @@
      ],
      "x": [
       {
+       "en": "Ethics are the accepted principles of right and wrong. Communication is the face of the company, so many parties watch it.",
        "ms": "Etika ialah prinsip betul dan salah yang diterima masyarakat. Komunikasi ialah wajah syarikat, jadi ia diperhatikan ramai pihak.",
-       "eg": "Satu iklan yang menipu boleh menarik perhatian pengawal selia, pelanggan dan pelabur serentak."
+       "eg": {
+        "en": "One misleading advertisement can attract regulators, customers and investors at the same time.",
+        "ms": "Satu iklan yang menipu boleh menarik perhatian pengawal selia, pelanggan dan pelabur serentak."
+       }
       },
       {
+       "en": "Give all the information people need to make a fair decision, including telling them that something is an advertisement.",
        "ms": "Beri semua maklumat yang diperlukan supaya orang boleh membuat keputusan yang adil, termasuk memberitahu bahawa sesuatu itu iklan.",
-       "eg": "Influencer menulis \"Paid partnership\" pada hantarannya."
+       "eg": {
+        "en": "An influencer writes \"Paid partnership\" on a post.",
+        "ms": "Influencer menulis \"Paid partnership\" pada hantarannya."
+       }
       },
       {
+       "en": "Stealth marketing: people promote a product without saying that they are rewarded for it.",
        "ms": "Pengiklanan terselindung: orang mempromosikan produk tanpa memberitahu mereka mendapat ganjaran.",
-       "eg": "Rakan memuji krim muka kepada anda tanpa memberitahu dia mendapat krim percuma."
+       "eg": {
+        "en": "A friend praises a face cream without telling you that it was given free.",
+        "ms": "Rakan memuji krim muka kepada anda tanpa memberitahu dia mendapat krim percuma."
+       }
       },
       {
+       "en": "Ethical dilemma: a choice between two options that both have valid arguments, so it is hard to decide.",
        "ms": "Dilema: dua pilihan yang kedua-duanya ada kebenaran, jadi sukar memilih.",
-       "eg": "Naikkan gaji pekerja atau beri dividen lebih kepada pelabur? Kedua-duanya permintaan yang munasabah."
+       "eg": {
+        "en": "Raise wages or pay higher dividends to investors? Both requests are reasonable.",
+        "ms": "Naikkan gaji pekerja atau beri dividen lebih kepada pelabur? Kedua-duanya permintaan yang munasabah."
+       }
       },
       {
+       "en": "Ethical lapse: you KNOW it is wrong but do it anyway.",
        "ms": "Lapse: anda TAHU ia salah tetapi tetap melakukannya.",
-       "eg": "Berjanji siap Jumaat untuk mendapatkan kontrak, walaupun tahu mustahil."
+       "eg": {
+        "en": "Promising to finish by Friday to win a contract, although you know it is impossible.",
+        "ms": "Berjanji siap Jumaat untuk mendapatkan kontrak, walaupun tahu mustahil."
+       }
       },
       {
+       "en": "Individuals, leaders and policies depend on one another. If one is weak, the others lose their effect.",
        "ms": "Individu, pemimpin dan polisi saling bergantung. Satu lemah, yang lain hilang kesan.",
-       "eg": "Polisi melarang hadiah, tetapi pengarah menerimanya. Pekerja akan meniru."
+       "eg": {
+        "en": "The policy bans gifts, but a director accepts them. Employees will copy the director.",
+        "ms": "Polisi melarang hadiah, tetapi pengarah menerimanya. Pekerja akan meniru."
+       }
       },
       {
+       "en": "Legal mistakes are expensive. It is safer to ask first.",
        "ms": "Kesilapan undang-undang mahal. Bertanya dahulu lebih selamat.",
-       "eg": "Sebelum menulis dakwaan \"terbaik di Malaysia\", semak dengan bahagian undang-undang."
+       "eg": {
+        "en": "Before writing the claim \"the best in Malaysia\", check with the legal department.",
+        "ms": "Sebelum menulis dakwaan \"terbaik di Malaysia\", semak dengan bahagian undang-undang."
+       }
       }
      ]
     },
@@ -1840,16 +2308,28 @@
      ],
      "x": [
       {
+       "en": "Do not leave out anything that would change the reader's decision.",
        "ms": "Tidak meninggalkan perkara yang akan mengubah keputusan pembaca.",
-       "eg": "Iklan pinjaman menyebut kadar faedah DAN caj pemprosesan."
+       "eg": {
+        "en": "A loan advertisement states both the interest rate AND the processing fee.",
+        "ms": "Iklan pinjaman menyebut kadar faedah DAN caj pemprosesan."
+       }
       },
       {
+       "en": "The message must be true in every sense, not only technically true.",
        "ms": "Benar dari semua sudut, bukan benar secara teknikal sahaja.",
-       "eg": "\"9 daripada 10 doktor\" hanya jujur jika benar-benar 10 doktor yang mewakili telah ditanya."
+       "eg": {
+        "en": "\"9 out of 10 doctors\" is honest only if a representative group of doctors was really asked.",
+        "ms": "\"9 daripada 10 doktor\" hanya jujur jika benar-benar 10 doktor yang mewakili telah ditanya."
+       }
       },
       {
+       "en": "Do not create a false impression, even if every sentence is true.",
        "ms": "Tidak menimbulkan gambaran salah, walaupun setiap ayatnya benar.",
-       "eg": "Tidak memaparkan gambar bilik suite untuk harga bilik biasa."
+       "eg": {
+        "en": "Do not show a photo of a suite next to the price of a standard room.",
+        "ms": "Tidak memaparkan gambar bilik suite untuk harga bilik biasa."
+       }
       }
      ]
     },
@@ -1878,28 +2358,52 @@
      ],
      "x": [
       {
+       "en": "Plagiarism: presenting someone else's words or ideas as your own.",
        "ms": "Mengambil ayat atau idea orang lain seolah-olah milik sendiri.",
-       "eg": "Menyalin perenggan daripada laman web ke dalam laporan tanpa sumber."
+       "eg": {
+        "en": "Copying a paragraph from a website into a report without the source.",
+        "ms": "Menyalin perenggan daripada laman web ke dalam laporan tanpa sumber."
+       }
       },
       {
+       "en": "Omitting essential information.",
        "ms": "Menyembunyikan fakta penting.",
-       "eg": "Menjual kereta terpakai tanpa memberitahu ia pernah ditenggelami banjir."
+       "eg": {
+        "en": "Selling a used car without saying that it was once flooded.",
+        "ms": "Menjual kereta terpakai tanpa memberitahu ia pernah ditenggelami banjir."
+       }
       },
       {
+       "en": "Selective misquoting: quoting part of a sentence so that its meaning changes.",
        "ms": "Memetik sebahagian ayat supaya maksudnya berubah.",
-       "eg": "Asal: \"Filem ini hebat, kalau anda mahu tidur.\" Dipetik: \"Filem ini hebat.\""
+       "eg": {
+        "en": "Original: \"This film is great, if you want to sleep.\" Quoted: \"This film is great.\"",
+        "ms": "Asal: \"Filem ini hebat, kalau anda mahu tidur.\" Dipetik: \"Filem ini hebat.\""
+       }
       },
       {
+       "en": "Misrepresenting numbers: changing or choosing figures to look better.",
        "ms": "Mengubah atau memilih angka supaya nampak lebih baik.",
-       "eg": "\"Untung naik 100%\" padahal daripada RM100 kepada RM200."
+       "eg": {
+        "en": "\"Profit up 100%\", when it only rose from RM100 to RM200.",
+        "ms": "\"Untung naik 100%\" padahal daripada RM100 kepada RM200."
+       }
       },
       {
+       "en": "Distorting visuals: changing charts or pictures to mislead.",
        "ms": "Mengubah carta atau gambar supaya mengelirukan.",
-       "eg": "Paksi carta bermula pada 95, jadi beza 96 dan 98 nampak seperti dua kali ganda."
+       "eg": {
+        "en": "A chart's axis starts at 95, so the gap between 96 and 98 looks enormous.",
+        "ms": "Paksi carta bermula pada 95, jadi beza 96 dan 98 nampak seperti dua kali ganda."
+       }
       },
       {
+       "en": "Failing to respect privacy or information security.",
        "ms": "Mendedahkan maklumat orang tanpa izin atau cuai menjaganya.",
-       "eg": "Menghantar e-mel kepada 300 pelanggan dengan semua alamat kelihatan di ruang \"To\"."
+       "eg": {
+        "en": "Emailing 300 customers with all their addresses visible in the \"To\" field.",
+        "ms": "Menghantar e-mel kepada 300 pelanggan dengan semua alamat kelihatan di ruang \"To\"."
+       }
       }
      ]
     },
@@ -1929,8 +2433,12 @@
      ],
      "x": [
       {
+       "en": "A simple test: if you are unsure which is right, it is a dilemma. If you know it is wrong, it is a lapse.",
        "ms": "Ujian mudah: kalau anda ragu mana yang betul = dilema. Kalau anda tahu ia salah = lapse.",
-       "eg": "Memilih antara dua pekerja layak untuk dinaikkan pangkat = dilema. Menerima rasuah = lapse."
+       "eg": {
+        "en": "Choosing between two qualified employees for promotion = dilemma. Taking a bribe = lapse.",
+        "ms": "Memilih antara dua pekerja layak untuk dinaikkan pangkat = dilema. Menerima rasuah = lapse."
+       }
       }
      ]
     },
@@ -1953,16 +2461,28 @@
      ],
      "x": [
       {
+       "en": "Everything starts with honest people.",
        "ms": "Semuanya bermula dengan orang yang jujur.",
-       "eg": "Kerani memulangkan lebihan bayaran walaupun tiada siapa yang perasan."
+       "eg": {
+        "en": "A clerk returns an overpayment even though nobody noticed it.",
+        "ms": "Kerani memulangkan lebihan bayaran walaupun tiada siapa yang perasan."
+       }
       },
       {
+       "en": "Employees copy what leaders do, not what they say.",
        "ms": "Pekerja meniru tindakan pemimpin, bukan ucapannya.",
-       "eg": "Pengarah mengakui kesilapan syarikat secara terbuka."
+       "eg": {
+        "en": "A director openly admits the company's mistake.",
+        "ms": "Pengarah mengakui kesilapan syarikat secara terbuka."
+       }
       },
       {
+       "en": "Written rules, training and reporting channels help people to choose correctly. An ethics audit checks whether they work.",
        "ms": "Peraturan bertulis, latihan dan saluran aduan membantu orang membuat pilihan betul. Ethics audit menyemak sama ada ia berjalan.",
-       "eg": "Buku kod etika dan talian aduan tanpa nama."
+       "eg": {
+        "en": "A code of ethics and an anonymous reporting line.",
+        "ms": "Buku kod etika dan talian aduan tanpa nama."
+       }
       }
      ]
     },
@@ -1976,8 +2496,12 @@
      "en": "Laws and regulations govern: promotional communication, contracts, employment communication, intellectual property, financial reporting, defamation and transparency requirements.",
      "ms": "Undang-undang dan peraturan mengawal: komunikasi promosi, kontrak, komunikasi pekerjaan, harta intelek, pelaporan kewangan, fitnah (defamation) dan keperluan ketelusan.",
      "x": {
+      "en": "Each of these areas has its own laws. A communication mistake can become a court case.",
       "ms": "Setiap bidang ini ada undang-undang sendiri. Kesilapan komunikasi boleh menjadi kes mahkamah.",
-      "eg": "Promosi: iklan palsu. Pekerjaan: iklan jawatan diskriminasi. Defamation: menuduh pesaing menipu tanpa bukti. IP: guna lagu tanpa lesen."
+      "eg": {
+       "en": "Promotion: false advertising. Employment: discriminatory job advertisements. Defamation: accusing a competitor of fraud without proof. IP: using a song without a licence.",
+       "ms": "Promosi: iklan palsu. Pekerjaan: iklan jawatan diskriminasi. Defamation: menuduh pesaing menipu tanpa bukti. IP: guna lagu tanpa lesen."
+      }
      }
     },
     {
@@ -2015,28 +2539,52 @@
      ],
      "x": [
       {
+       "en": "First make sure you understand the true situation from all sides.",
        "ms": "Pastikan anda faham keadaan sebenar dari semua pihak dahulu.",
-       "eg": "Sebelum menuduh rakan lewat, semak sama ada dia menerima fail daripada anda."
+       "eg": {
+        "en": "Before accusing a colleague of being late, check whether the file was received from you.",
+        "ms": "Sebelum menuduh rakan lewat, semak sama ada dia menerima fail daripada anda."
+       }
       },
       {
+       "en": "Be honest with yourself: are you helping or manipulating?",
        "ms": "Jujur dengan diri: membantu, atau memanipulasi?",
-       "eg": "Menghantar e-mel kepada bos rakan: mahu menyelesaikan masalah, atau mahu memalukannya?"
+       "eg": {
+        "en": "Emailing a colleague's boss: do you want to solve a problem or embarrass the colleague?",
+        "ms": "Menghantar e-mel kepada bos rakan: mahu menyelesaikan masalah, atau mahu memalukannya?"
+       }
       },
       {
+       "en": "Think of everyone affected, not only the receiver.",
        "ms": "Fikirkan semua orang yang terkesan, bukan penerima sahaja.",
-       "eg": "Pengumuman penutupan kilang memberi kesan kepada pekerja, keluarga mereka dan kedai berhampiran."
+       "eg": {
+        "en": "A factory closure affects workers, their families and nearby shops.",
+        "ms": "Pengumuman penutupan kilang memberi kesan kepada pekerja, keluarga mereka dan kedai berhampiran."
+       }
       },
       {
+       "en": "Choose the option that does the most good and the least harm.",
        "ms": "Pilih cara yang paling banyak manfaat dan paling sedikit mudarat.",
-       "eg": "Menegur kesilapan secara peribadi, bukan di hadapan semua orang."
+       "eg": {
+        "en": "Correct a mistake in private, not in front of everyone.",
+        "ms": "Menegur kesilapan secara peribadi, bukan di hadapan semua orang."
+       }
       },
       {
+       "en": "Something that seems right today may be wrong tomorrow when conditions change.",
        "ms": "Sesuatu yang nampak betul hari ini mungkin salah esok apabila keadaan berubah.",
-       "eg": "\"Data pelanggan ini selamat disimpan\" mungkin tidak lagi benar selepas sistem digodam."
+       "eg": {
+        "en": "\"Your data is safe with us\" may no longer be true after the system is hacked.",
+        "ms": "\"Data pelanggan ini selamat disimpan\" mungkin tidak lagi benar selepas sistem digodam."
+       }
       },
       {
+       "en": "The newspaper test: if you would be ashamed for everyone to know, do not do it.",
        "ms": "Ujian surat khabar: kalau anda malu apabila semua orang tahu, jangan lakukan.",
-       "eg": "Bayangkan e-mel anda menjadi tajuk berita esok. Masih selesa?"
+       "eg": {
+        "en": "Imagine your email as tomorrow's headline. Are you still comfortable?",
+        "ms": "Bayangkan e-mel anda menjadi tajuk berita esok. Masih selesa?"
+       }
       }
      ]
     }

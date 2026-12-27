@@ -47,8 +47,12 @@
      "en": "An item is recognised as an **intangible asset** if it meets **(1) the definition** of an intangible asset and **(2) the recognition criteria**.",
      "ms": "Sesuatu item diiktiraf sebagai **aset tak ketara** jika memenuhi **(1) definisi** aset tak ketara dan **(2) kriteria pengiktirafan**.",
      "x": {
+      "en": "Two tests must be passed. First, is it really an intangible asset (identifiable, controlled, without physical substance)? Second, does it meet the recognition criteria (probable benefits, reliable cost)?",
       "ms": "Dua pintu mesti dilalui. Pintu pertama: adakah ia benar-benar intangible asset (boleh dikenal pasti, dikawal, tiada bentuk fizikal)? Pintu kedua: adakah ia layak direkod (manfaat berkemungkinan, kos boleh diukur)?",
-      "eg": "Pekerja mahir memberi manfaat, tetapi syarikat tidak mengawalnya kerana dia boleh berhenti. Gagal pintu pertama."
+      "eg": {
+       "en": "Skilled workers bring benefits, but the company does not control them because they can resign. They fail the first test.",
+       "ms": "Pekerja mahir memberi manfaat, tetapi syarikat tidak mengawalnya kerana dia boleh berhenti. Gagal pintu pertama."
+      }
      }
     },
     {
@@ -63,12 +67,20 @@
      ],
      "x": [
       {
+       "en": "\"Probable\" means more likely than not. Benefits may be revenue, cost savings or other advantages.",
        "ms": "\"Probable\" bermaksud lebih berkemungkinan berlaku daripada tidak. Manfaat boleh jadi hasil jualan, penjimatan kos atau kelebihan lain.",
-       "eg": "Beli paten ubat yang sudah ada pembeli tetap: manfaat berkemungkinan besar masuk."
+       "eg": {
+        "en": "A drug patent is bought that already has regular customers: benefits are very likely to flow in.",
+        "ms": "Beli paten ubat yang sudah ada pembeli tetap: manfaat berkemungkinan besar masuk."
+       }
       },
       {
+       "en": "The cost must be supported by evidence. This is why purchased intangibles are easy to recognise while internally generated ones are difficult.",
        "ms": "Kos mesti disokong bukti. Ini sebab utama intangible yang dibeli mudah direkod, manakala yang dibina sendiri susah.",
-       "eg": "Beli lesen RM200,000: kos jelas. Reputasi yang dibina 20 tahun: tiada siapa boleh kata kosnya berapa."
+       "eg": {
+        "en": "A licence bought for RM200,000 has a clear cost. Nobody can state the cost of a reputation built over 20 years.",
+        "ms": "Beli lesen RM200,000: kos jelas. Reputasi yang dibina 20 tahun: tiada siapa boleh kata kosnya berapa."
+       }
       }
      ]
     },
@@ -136,16 +148,28 @@
      ],
      "x": [
       {
+       "en": "The law gives the owner exclusive rights for a certain period. A patent protects an invention; copyright protects works such as books, songs and software.",
        "ms": "Undang-undang memberi pemilik hak eksklusif untuk tempoh tertentu. Patent melindungi reka cipta; copyright melindungi karya seperti buku, lagu dan perisian.",
-       "eg": "Patent penapis air: pesaing tidak boleh meniru reka bentuknya selama tempoh paten."
+       "eg": {
+        "en": "A water filter patent: competitors cannot copy the design during the patent period.",
+        "ms": "Patent penapis air: pesaing tidak boleh meniru reka bentuknya selama tempoh paten."
+       }
       },
       {
+       "en": "These are rights to operate a business or use certain resources, usually through a contract or government approval.",
        "ms": "Hak untuk menjalankan perniagaan atau menggunakan sumber tertentu, biasanya melalui kontrak atau kelulusan kerajaan.",
-       "eg": "Membayar yuran francais untuk membuka restoran jenama terkenal, atau konsesi mengutip tol selama 30 tahun."
+       "eg": {
+        "en": "Paying a franchise fee to open a well-known restaurant, or holding a 30-year concession to collect toll.",
+        "ms": "Membayar yuran francais untuk membuka restoran jenama terkenal, atau konsesi mengutip tol selama 30 tahun."
+       }
       },
       {
+       "en": "A trademark distinguishes a company's products from others. Its value comes from customer recognition.",
        "ms": "Trademark ialah tanda yang membezakan produk syarikat daripada produk lain. Nilainya datang daripada pengenalan pelanggan.",
-       "eg": "Logo pada kasut sukan. Dua kasut hampir sama, tetapi pelanggan sanggup membayar lebih untuk yang berlogo terkenal."
+       "eg": {
+        "en": "The logo on sports shoes: two pairs are almost the same, but customers pay more for the famous logo.",
+        "ms": "Logo pada kasut sukan. Dua kasut hampir sama, tetapi pelanggan sanggup membayar lebih untuk yang berlogo terkenal."
+       }
       }
      ]
     }
@@ -220,20 +244,36 @@
      ],
      "x": [
       {
+       "en": "Advertising may raise sales, but nobody can prove how much and for how long. It is therefore expensed immediately.",
        "ms": "Iklan mungkin menaikkan jualan, tetapi tiada siapa boleh membuktikan berapa lama dan berapa banyak kesannya. Jadi ia dibelanjakan terus.",
-       "eg": "Bayar RM100,000 untuk iklan TV. Jualan naik, tetapi mungkin kerana musim perayaan. Rekod sebagai belanja."
+       "eg": {
+        "en": "RM100,000 is paid for TV advertising. Sales rise, but perhaps because of the festive season. Record it as an expense.",
+        "ms": "Bayar RM100,000 untuk iklan TV. Jualan naik, tetapi mungkin kerana musim perayaan. Rekod sebagai belanja."
+       }
       },
       {
+       "en": "Skills belong to the employees, not to the company. Employees can leave at any time, so the company does not control the future benefits.",
        "ms": "Kemahiran melekat pada pekerja, bukan pada syarikat. Pekerja boleh berhenti bila-bila masa, jadi manfaat masa depan tidak pasti.",
-       "eg": "Hantar jurutera kursus RM8,000, dua bulan kemudian dia berhenti. Syarikat tidak boleh menahan kemahirannya."
+       "eg": {
+        "en": "An engineer attends an RM8,000 course and resigns two months later. The company cannot keep the skills.",
+        "ms": "Hantar jurutera kursus RM8,000, dua bulan kemudian dia berhenti. Syarikat tidak boleh menahan kemahirannya."
+       }
       },
       {
+       "en": "An internal brand is built together with the whole business: good service, advertising and products. Its cost cannot be separated from the cost of developing the business.",
        "ms": "Jenama sendiri dibina serentak dengan perniagaan: servis baik, iklan, produk. Tidak boleh diasingkan kos mana yang membina jenama sahaja.",
-       "eg": "Kedai kopi menjadi terkenal selepas 10 tahun. Berapa kos jenamanya? Gaji barista? Iklan? Tidak boleh dipisahkan."
+       "eg": {
+        "en": "A coffee shop becomes famous after 10 years. Was the cost of the brand the baristas' wages or the advertising? It cannot be separated.",
+        "ms": "Kedai kopi menjadi terkenal selepas 10 tahun. Berapa kos jenamanya? Gaji barista? Iklan? Tidak boleh dipisahkan."
+       }
       },
       {
+       "en": "Customers are free to buy elsewhere. Without a contract or legal right, the company does not control the benefits from the list.",
        "ms": "Pelanggan bebas membeli di tempat lain. Tanpa kontrak atau hak undang-undang, syarikat tidak mengawal manfaat daripada senarai itu.",
-       "eg": "Kedai ada 5,000 nombor telefon pelanggan. Esok mereka semua boleh beralih kepada pesaing, dan kedai tidak boleh menghalang."
+       "eg": {
+        "en": "A shop has 5,000 customer phone numbers. All of them could move to a competitor tomorrow and the shop could not stop them.",
+        "ms": "Kedai ada 5,000 nombor telefon pelanggan. Esok mereka semua boleh beralih kepada pesaing, dan kedai tidak boleh menghalang."
+       }
       }
      ]
     },
@@ -309,20 +349,36 @@
      ],
      "x": [
       {
+       "en": "This is the simplest way: there is a buyer, a seller and a price. Cost is calculated as for PPE: purchase price plus directly attributable costs.",
        "ms": "Cara paling mudah: ada pembeli, penjual dan harga. Kos dikira sama seperti PPE: harga beli campur kos langsung untuk menyediakannya.",
-       "eg": "Beli perisian RM50,000 dan bayar RM6,000 untuk pemasangan khas. Kos = RM56,000."
+       "eg": {
+        "en": "Software is bought for RM50,000 plus RM6,000 for customised installation. Cost = RM56,000.",
+        "ms": "Beli perisian RM50,000 dan bayar RM6,000 untuk pemasangan khas. Kos = RM56,000."
+       }
       },
       {
+       "en": "When a whole company is bought, one price is paid for everything. Each identifiable intangible asset must be given its own value, which is fair value.",
        "ms": "Apabila membeli keseluruhan syarikat, harga dibayar sekali gus untuk semuanya. Setiap intangible di dalamnya perlu diberi nilai sendiri, iaitu fair value.",
-       "eg": "Beli syarikat RM10 juta. Penilai menganggar jenamanya bernilai RM2 juta. Jenama direkod RM2 juta."
+       "eg": {
+        "en": "A company is bought for RM10 million. A valuer estimates its brand at RM2 million. The brand is recorded at RM2 million.",
+        "ms": "Beli syarikat RM10 juta. Penilai menganggar jenamanya bernilai RM2 juta. Jenama direkod RM2 juta."
+       }
       },
       {
+       "en": "The government may give rights free or at a low price. The standard allows a choice: record at fair value or at the nominal amount paid.",
        "ms": "Kerajaan mungkin memberi hak secara percuma atau murah. Standard memberi pilihan: rekod pada nilai sebenarnya, atau pada kos kecil yang dibayar.",
-       "eg": "Lesen bernilai RM1 juta diperoleh dengan bayaran RM110,000. Rekod RM1 juta (fair value) atau RM110,000 (kos)."
+       "eg": {
+        "en": "A licence worth RM1 million is obtained for RM110,000. Record RM1 million (fair value) or RM110,000 (cost).",
+        "ms": "Lesen bernilai RM1 juta diperoleh dengan bayaran RM110,000. Rekod RM1 juta (fair value) atau RM110,000 (kos)."
+       }
       },
       {
+       "en": "Internally generated intangibles usually fail because they are hard to identify and measure. The main exception is development cost that meets the criteria.",
        "ms": "Yang dibina sendiri biasanya gagal kerana sukar dikenal pasti dan diukur. Pengecualian utama ialah kos pembangunan (development) yang memenuhi syarat.",
-       "eg": "Jenama sendiri: tidak direkod. Kos membangunkan aplikasi yang sudah terbukti boleh siap dan dijual: boleh direkod."
+       "eg": {
+        "en": "An internal brand is not recognised. The cost of developing an app that is proven to be feasible and saleable can be recognised.",
+        "ms": "Jenama sendiri: tidak direkod. Kos membangunkan aplikasi yang sudah terbukti boleh siap dan dijual: boleh direkod."
+       }
       }
      ]
     }
@@ -355,24 +411,44 @@
      ],
      "x": [
       {
+       "en": "The buyer cannot put the whole excess price into goodwill. Identifiable assets must be separated first; goodwill is only the residual.",
        "ms": "Pembeli tidak boleh memasukkan semua lebihan harga ke dalam goodwill. Aset yang boleh dikenal pasti mesti diasingkan dahulu; goodwill hanyalah baki.",
-       "eg": "Harga RM10 juta, aset bersih ketara RM6 juta, jenama RM2 juta. Goodwill = 10 − 6 − 2 = RM2 juta."
+       "eg": {
+        "en": "Price RM10 million, net tangible assets RM6 million, brand RM2 million. Goodwill = 10 − 6 − 2 = RM2 million.",
+        "ms": "Harga RM10 juta, aset bersih ketara RM6 juta, jenama RM2 juta. Goodwill = 10 − 6 − 2 = RM2 juta."
+       }
       },
       {
+       "en": "\"Separable\" means it can be sold, licensed or rented on its own. The alternative is that it arises from contractual or legal rights. One of the two is enough.",
        "ms": "\"Separable\" = boleh dijual, dilesenkan atau disewa secara berasingan. Atau ada hak kontrak/undang-undang walaupun tidak boleh dijual berasingan. Satu sahaja sudah cukup.",
-       "eg": "Senarai pelanggan yang boleh dijual kepada syarikat lain = separable. Lesen operasi yang tidak boleh dipindah milik = ada hak undang-undang."
+       "eg": {
+        "en": "A customer list that can be sold to another company is separable. An operating licence that cannot be transferred still arises from legal rights.",
+        "ms": "Senarai pelanggan yang boleh dijual kepada syarikat lain = separable. Lesen operasi yang tidak boleh dipindah milik = ada hak undang-undang."
+       }
       },
       {
+       "en": "The buyer looks at the company with fresh eyes. Even if the seller never recognised its own brand, the buyer recognises it because the buyer has really paid for it.",
        "ms": "Pembeli melihat syarikat dengan mata baru. Walaupun penjual tidak pernah merekod jenamanya sendiri, pembeli tetap merekodnya kerana dia benar-benar membayar untuknya.",
-       "eg": "Buku syarikat A menunjukkan jenama RM0. Syarikat B membeli A dan merekod jenama itu RM2 juta."
+       "eg": {
+        "en": "Company A's books show its brand at RM0. Company B buys A and records the brand at RM2 million.",
+        "ms": "Buku syarikat A menunjukkan jenama RM0. Syarikat B membeli A dan merekod jenama itu RM2 juta."
+       }
       },
       {
+       "en": "For the buyer, the acquisition gives evidence of cost and value that the seller did not have when building the asset internally.",
        "ms": "Sebabnya: bagi pembeli, urus niaga pembelian memberi bukti kos dan nilai yang tidak dimiliki penjual semasa membinanya sendiri.",
-       "eg": "Projek penyelidikan A telah dibelanjakan. Apabila B membeli A, projek itu boleh direkod B pada fair value."
+       "eg": {
+        "en": "A expensed its research project. When B buys A, B can recognise the project at fair value.",
+        "ms": "Projek penyelidikan A telah dibelanjakan. Apabila B membeli A, projek itu boleh direkod B pada fair value."
+       }
       },
       {
+       "en": "The value on the acquisition DATE is used as the buyer's \"cost\". Later changes in value do not change the original figure.",
        "ms": "Nilai pada TARIKH pembelian digunakan sebagai \"kos\" kepada pembeli. Perubahan nilai selepas itu tidak mengubah angka asal.",
-       "eg": "Pembelian pada 1 Julai: guna nilai jenama pada 1 Julai, bukan nilai 31 Disember."
+       "eg": {
+        "en": "Acquisition on 1 July: use the brand's value on 1 July, not on 31 December.",
+        "ms": "Pembelian pada 1 Julai: guna nilai jenama pada 1 Julai, bukan nilai 31 Disember."
+       }
       }
      ]
     }
@@ -403,20 +479,36 @@
      ],
      "x": [
       {
+       "en": "Both give clear legal rights from the government, so the \"identifiable\" condition is met even though there is nothing physical.",
        "ms": "Kedua-duanya memberi hak undang-undang yang jelas daripada kerajaan, jadi syarat \"identifiable\" dipenuhi walaupun tiada benda fizikal.",
-       "eg": "Konsesi balak 20 tahun: yang direkod ialah HAK membalak, bukan pokok itu sendiri."
+       "eg": {
+        "en": "A 20-year timber concession: what is recognised is the RIGHT to log, not the trees.",
+        "ms": "Konsesi balak 20 tahun: yang direkod ialah HAK membalak, bukan pokok itu sendiri."
+       }
       },
       {
+       "en": "MFRS 120 is the standard for government grants. The company chooses to record the full fair value of the right or only the nominal cost.",
        "ms": "MFRS 120 ialah standard khas geran kerajaan. Syarikat memilih sama ada merekod nilai penuh hak itu atau hanya kos nominal.",
-       "eg": "Hak bernilai RM1 juta dibayar RM110,000. Pilihan 1: aset RM1 juta dan deferred revenue RM890,000. Pilihan 2: aset RM110,000 sahaja."
+       "eg": {
+        "en": "A right worth RM1 million is obtained for RM110,000. Option 1: asset RM1 million and deferred income RM890,000. Option 2: asset RM110,000 only.",
+        "ms": "Hak bernilai RM1 juta dibayar RM110,000. Pilihan 1: aset RM1 juta dan deferred revenue RM890,000. Pilihan 2: aset RM110,000 sahaja."
+       }
       },
       {
+       "en": "A price in an active market is the best evidence. If there is none, use another reasonable method such as the present value of cash flows.",
        "ms": "Harga pasaran aktif ialah bukti terbaik. Kalau tiada, guna cara lain yang munasabah seperti nilai kini aliran tunai.",
-       "eg": "Lesen teksi yang kerap dijual beli mungkin ada harga pasaran. Konsesi lebuh raya perlu dinilai melalui jangkaan kutipan tol."
+       "eg": {
+        "en": "A frequently traded taxi licence may have a market price. A highway concession is valued from expected toll collections.",
+        "ms": "Lesen teksi yang kerap dijual beli mungkin ada harga pasaran. Konsesi lebuh raya perlu dinilai melalui jangkaan kutipan tol."
+       }
       },
       {
+       "en": "Under the cost option, only the amount actually spent to get the asset ready for use is recorded.",
        "ms": "Di bawah pilihan kos, hanya jumlah yang benar-benar dibelanjakan untuk menjadikan aset sedia digunakan direkod.",
-       "eg": "Bayar yuran permohonan RM5,000 dan kos guaman RM15,000. Aset direkod RM20,000."
+       "eg": {
+        "en": "Application fee RM5,000 and legal fees RM15,000: the asset is recorded at RM20,000.",
+        "ms": "Bayar yuran permohonan RM5,000 dan kos guaman RM15,000. Aset direkod RM20,000."
+       }
       }
      ]
     },
@@ -693,12 +785,20 @@
      ],
      "x": [
       {
+       "en": "The licence has a life of 15 years, so its value is spread equally over 15 years as amortisation.",
        "ms": "Lesen berhayat 15 tahun, jadi nilainya dibahagi sama rata kepada 15 tahun sebagai belanja amortisation.",
-       "eg": "RM1,000,000 ÷ 15 = RM66,667 setahun. Dr Amortisation 66,667, Cr Accumulated amortisation 66,667."
+       "eg": {
+        "en": "RM1,000,000 ÷ 15 = RM66,667 a year. Dr Amortisation 66,667, Cr Accumulated amortisation 66,667.",
+        "ms": "RM1,000,000 ÷ 15 = RM66,667 setahun. Dr Amortisation 66,667, Cr Accumulated amortisation 66,667."
+       }
       },
       {
+       "en": "The grant portion (RM890,000) is not income all at once. It is recognised gradually over the licence's life to match the amortisation.",
        "ms": "Bahagian geran (RM890,000) belum dianggap hasil sekali gus. Ia diiktiraf sikit demi sikit sepanjang hayat lesen supaya sepadan dengan amortisation.",
-       "eg": "RM890,000 ÷ 15 = RM59,333. Kesan bersih pada untung = 66,667 − 59,333 = RM7,334 belanja, hampir sama dengan 110,000 ÷ 15."
+       "eg": {
+        "en": "RM890,000 ÷ 15 = RM59,333. The net effect on profit is 66,667 − 59,333 = RM7,334 expense, almost equal to 110,000 ÷ 15.",
+        "ms": "RM890,000 ÷ 15 = RM59,333. Kesan bersih pada untung = 66,667 − 59,333 = RM7,334 belanja, hampir sama dengan 110,000 ÷ 15."
+       }
       }
      ]
     },
@@ -755,8 +855,12 @@
      "en": "Almost all internally generated intangibles are **not recognised** because there are uncertainties about **identifiability and control**. Only part of **R&D** may be recognised.",
      "ms": "Hampir semua aset tak ketara yang dijana secara dalaman **tidak diiktiraf** kerana ketidakpastian tentang **boleh dikenal pasti dan kawalan**. Hanya sebahagian **R&D** boleh diiktiraf.",
      "x": {
+      "en": "Internally generated means there is no purchase transaction to prove cost and value. The standard is therefore cautious: almost everything is expensed.",
       "ms": "Bina sendiri bermaksud tiada urus niaga beli yang membuktikan kos dan nilai. Oleh sebab itu standard mengambil sikap berhati-hati: hampir semua dibelanjakan.",
-      "eg": "Syarikat bina reputasi hebat selama 30 tahun. Nilainya mungkin berjuta, tetapi tiada dalam penyata kewangan."
+      "eg": {
+       "en": "A company builds an excellent reputation over 30 years. It may be worth millions, but it does not appear in the financial statements.",
+       "ms": "Syarikat bina reputasi hebat selama 30 tahun. Nilainya mungkin berjuta, tetapi tiada dalam penyata kewangan."
+      }
      }
     },
     {
@@ -782,24 +886,44 @@
      ],
      "x": [
       {
+       "en": "Loyal customers are valuable, but they are not bound to the company. The company does not control their decisions.",
        "ms": "Kumpulan pelanggan setia berharga, tetapi mereka tidak terikat. Syarikat tidak mengawal keputusan mereka.",
-       "eg": "Gerai nasi lemak ada 300 pelanggan tetap. Kalau gerai baru dibuka, mereka bebas berpindah."
+       "eg": {
+        "en": "A nasi lemak stall has 300 regular customers. If a new stall opens, they are free to move.",
+        "ms": "Gerai nasi lemak ada 300 pelanggan tetap. Kalau gerai baru dibuka, mereka bebas berpindah."
+       }
       },
       {
+       "en": "Market share results from competition and can change at any time. It cannot be sold or controlled.",
        "ms": "Bahagian pasaran ialah hasil persaingan dan boleh berubah bila-bila masa. Ia tidak boleh dijual atau dikawal.",
-       "eg": "Syarikat memegang 40% pasaran hari ini; pesaing menurunkan harga dan ia jatuh ke 25%."
+       "eg": {
+        "en": "A company holds 40% of the market today; a competitor cuts prices and the share falls to 25%.",
+        "ms": "Syarikat memegang 40% pasaran hari ini; pesaing menurunkan harga dan ia jatuh ke 25%."
+       }
       },
       {
+       "en": "Having no trade union may make management easier, but it is a condition, not something the company owns. Workers may form a union.",
        "ms": "Tiada kesatuan sekerja mungkin memudahkan pengurusan, tetapi ia hanya keadaan, bukan sesuatu yang dimiliki. Pekerja boleh menubuhkan kesatuan.",
-       "eg": "Kilang tanpa kesatuan tahun ini, tetapi pekerja menubuhkannya tahun depan. Syarikat tidak boleh menganggapnya aset."
+       "eg": {
+        "en": "A factory has no union this year, but the workers form one next year. The company cannot treat it as an asset.",
+        "ms": "Kilang tanpa kesatuan tahun ini, tetapi pekerja menubuhkannya tahun depan. Syarikat tidak boleh menganggapnya aset."
+       }
       },
       {
+       "en": "A good credit rating lowers borrowing costs, but it is an outside agency's opinion that can be withdrawn.",
        "ms": "Penarafan kredit yang baik merendahkan kos pinjaman, tetapi ia pendapat agensi luar yang boleh ditarik balik.",
-       "eg": "Penarafan AAA membolehkan faedah rendah. Jika prestasi merosot, agensi menurunkannya kepada BBB."
+       "eg": {
+        "en": "An AAA rating brings low interest. If performance falls, the agency may downgrade it to BBB.",
+        "ms": "Penarafan AAA membolehkan faedah rendah. Jika prestasi merosot, agensi menurunkannya kepada BBB."
+       }
       },
       {
+       "en": "This is the same as training costs: the benefit belongs to the people, not to the company.",
        "ms": "Sama seperti kos latihan: manfaatnya melekat pada orang, bukan pada syarikat.",
-       "eg": "Program graduan RM500,000 setahun. Peserta boleh menyertai syarikat lain selepas tamat."
+       "eg": {
+        "en": "A graduate programme costs RM500,000 a year. Trainees may join another company after finishing.",
+        "ms": "Program graduan RM500,000 setahun. Peserta boleh menyertai syarikat lain selepas tamat."
+       }
       }
      ]
     },
@@ -824,8 +948,12 @@
      "en": "The company must **separate the research phase from the development phase**.",
      "ms": "Syarikat mesti **mengasingkan fasa penyelidikan daripada fasa pembangunan**.",
      "x": {
+      "en": "The split matters because the treatments are opposite: research is expensed, while development may be an asset. If the two phases cannot be separated, everything is treated as research.",
       "ms": "Pemisahan ini penting kerana rawatan perakaunannya bertentangan: research = belanja, development = mungkin aset. Kalau tidak boleh dipisahkan, semuanya dianggap research.",
-      "eg": "Projek RM300,000 tanpa rekod fasa: seluruh RM300,000 dibelanjakan."
+      "eg": {
+       "en": "A RM300,000 project has no record of its phases: the whole RM300,000 is expensed.",
+       "ms": "Projek RM300,000 tanpa rekod fasa: seluruh RM300,000 dibelanjakan."
+      }
      }
     },
     {
@@ -840,12 +968,20 @@
      ],
      "x": [
       {
+       "en": "Research is the search for new knowledge. It may not lead to any product, so future benefits are not yet probable.",
        "ms": "Research ialah mencari pengetahuan baru. Belum tentu akan menghasilkan apa-apa produk, jadi manfaat belum \"probable\".",
-       "eg": "Saintis menguji 50 tumbuhan untuk mencari bahan anti-kulat. Kos dibelanjakan, walaupun kemudian berjaya."
+       "eg": {
+        "en": "Scientists test 50 plants to find an anti-fungal substance. The cost is expensed, even if they succeed later.",
+        "ms": "Saintis menguji 50 tumbuhan untuk mencari bahan anti-kulat. Kos dibelanjakan, walaupun kemudian berjaya."
+       }
       },
       {
+       "en": "Development uses that knowledge to create a real product. At this stage the product is clearer, so cost is capitalised IF all the criteria are met, from the date they are met.",
        "ms": "Development ialah menggunakan pengetahuan itu untuk membina produk sebenar. Pada tahap ini produk lebih jelas, jadi boleh dimasukkan sebagai aset JIKA semua syarat dipenuhi, bermula dari tarikh syarat dipenuhi.",
-       "eg": "Syarat dipenuhi 1 Julai. Kos Januari hingga Jun RM40,000 = belanja. Kos Julai hingga Disember RM60,000 = aset."
+       "eg": {
+        "en": "The criteria are met on 1 July. Costs from January to June of RM40,000 are expensed. Costs from July to December of RM60,000 are capitalised.",
+        "ms": "Syarat dipenuhi 1 Julai. Kos Januari hingga Jun RM40,000 = belanja. Kos Julai hingga Disember RM60,000 = aset."
+       }
       }
      ]
     },
@@ -868,16 +1004,28 @@
      ],
      "x": [
       {
+       "en": "The company must show that the product is technically feasible, that it intends to complete it, and that it is able to use or sell it.",
        "ms": "Syarikat mesti menunjukkan produk itu boleh disiapkan dari segi teknikal, memang mahu menyiapkannya, dan boleh menggunakan atau menjualnya.",
-       "eg": "Prototaip aplikasi sudah berfungsi dan lembaga pengarah meluluskan pelancaran."
+       "eg": {
+        "en": "A prototype app already works and the board has approved its launch.",
+        "ms": "Prototaip aplikasi sudah berfungsi dan lembaga pengarah meluluskan pelancaran."
+       }
       },
       {
+       "en": "It must be clear how the product will bring in money (a market or internal use), and there must be enough funds, staff and technology to complete it.",
        "ms": "Mesti jelas bagaimana produk akan membawa wang (ada pasaran atau kegunaan dalaman) dan ada dana, pekerja serta teknologi untuk menyiapkannya.",
-       "eg": "Kajian pasaran menunjukkan 10,000 bakal pembeli dan bank sudah meluluskan pembiayaan."
+       "eg": {
+        "en": "A market study shows 10,000 likely buyers and the bank has approved the financing.",
+        "ms": "Kajian pasaran menunjukkan 10,000 bakal pembeli dan bank sudah meluluskan pembiayaan."
+       }
       },
       {
+       "en": "Project costs must be tracked and separated. Without good records, the cost cannot be capitalised.",
        "ms": "Kos projek mesti boleh dijejak dan diasingkan. Tanpa rekod yang baik, kos tidak boleh dijadikan aset.",
-       "eg": "Setiap jurutera mengisi timesheet ikut projek, jadi gaji untuk projek itu diketahui dengan tepat."
+       "eg": {
+        "en": "Every engineer fills in a timesheet by project, so the salary cost of the project is known exactly.",
+        "ms": "Setiap jurutera mengisi timesheet ikut projek, jadi gaji untuk projek itu diketahui dengan tepat."
+       }
       }
      ]
     },
@@ -990,8 +1138,12 @@
      "en": "Subsequent expenditure is capitalised **only** if it increases future economic benefits **beyond the originally assessed standard of performance**. Most is expensed because:",
      "ms": "Perbelanjaan selepas pengiktirafan dikapitalkan **hanya** jika ia menambah manfaat ekonomi masa depan **melebihi tahap prestasi asal**. Kebanyakannya dibelanjakan kerana:",
      "x": {
+      "en": "Spending after recognition is capitalised only if it makes the asset BETTER than before. If it only maintains the asset, it is an expense.",
       "ms": "Belanja selepas aset direkod hanya boleh ditambah kepada kos aset jika ia menjadikan aset LEBIH baik daripada asal. Kalau sekadar mengekalkan, ia belanja.",
-      "eg": "Memperbaharui pendaftaran trademark setiap tahun hanya mengekalkan hak, jadi belanja."
+      "eg": {
+       "en": "Renewing a trademark registration only maintains the right, so it is an expense.",
+       "ms": "Memperbaharui pendaftaran trademark setiap tahun hanya mengekalkan hak, jadi belanja."
+      }
      }
     },
     {
@@ -1008,16 +1160,28 @@
      ],
      "x": [
       {
+       "en": "The purpose is to keep the existing benefits, not to create new ones.",
        "ms": "Tujuannya menjaga supaya manfaat sedia ada tidak hilang, bukan menambah manfaat baru.",
-       "eg": "Bayar yuran tahunan supaya paten kekal sah."
+       "eg": {
+        "en": "An annual fee is paid to keep a patent valid.",
+        "ms": "Bayar yuran tahunan supaya paten kekal sah."
+       }
       },
       {
+       "en": "A machine can have its engine replaced or parts added. An intangible asset has no physical parts to replace.",
        "ms": "Mesin boleh diganti enjin atau ditambah komponen. Intangible tiada bahagian fizikal untuk diganti.",
-       "eg": "Tiada \"alat ganti\" untuk hak cipta sebuah buku."
+       "eg": {
+        "en": "There is no \"spare part\" for the copyright of a book.",
+        "ms": "Tiada \"alat ganti\" untuk hak cipta sebuah buku."
+       }
       },
       {
+       "en": "Spending such as marketing usually helps the whole business, not one particular intangible asset.",
        "ms": "Belanja seperti pemasaran biasanya membantu keseluruhan perniagaan, bukan satu intangible tertentu sahaja.",
-       "eg": "Iklan RM50,000 menaikkan jenama, menambah pelanggan dan mengiklankan produk baru serentak."
+       "eg": {
+        "en": "Advertising of RM50,000 improves the brand, attracts customers and promotes a new product at the same time.",
+        "ms": "Iklan RM50,000 menaikkan jenama, menambah pelanggan dan mengiklankan produk baru serentak."
+       }
       }
      ]
     },
@@ -1055,24 +1219,44 @@
      ],
      "x": [
       {
+       "en": "Amortisation is \"depreciation\" for intangible assets. \"Finite\" means the period of benefits has a foreseeable end.",
        "ms": "Amortisation ialah \"susut nilai\" untuk intangible. \"Finite\" bermaksud ada tarikh tamat manfaat yang boleh dijangka.",
-       "eg": "Paten RM80,000 berhayat 8 tahun: amortisation RM10,000 setahun."
+       "eg": {
+        "en": "A patent of RM80,000 with a life of 8 years: amortisation is RM10,000 a year.",
+        "ms": "Paten RM80,000 berhayat 8 tahun: amortisation RM10,000 setahun."
+       }
       },
       {
+       "en": "The amendment explains when revenue may be used as the basis for amortisation. It is generally NOT appropriate, because revenue is affected by prices and marketing, not only by use of the asset.",
        "ms": "Pindaan ini menjelaskan bila hasil jualan boleh dijadikan asas amortisation. Secara umumnya kaedah ini dianggap TIDAK sesuai, kerana hasil dipengaruhi harga dan pemasaran, bukan penggunaan aset sahaja.",
-       "eg": "Boleh dalam kes khas: konsesi tol yang tamat apabila jumlah kutipan mencecah RM500 juta, kerana hak itu sendiri diukur dengan hasil."
+       "eg": {
+        "en": "It is allowed in special cases: a toll concession that ends when collections reach RM500 million, because the right itself is measured by revenue.",
+        "ms": "Boleh dalam kes khas: konsesi tol yang tamat apabila jumlah kutipan mencecah RM500 juta, kerana hak itu sendiri diukur dengan hasil."
+       }
       },
       {
+       "en": "The standard sets no limit on the number of years. However, technology becomes outdated quickly, so companies choose a short period in practice.",
        "ms": "Standard tidak memberi had tahun. Tetapi teknologi cepat lapuk, jadi dalam amalan syarikat memilih tempoh pendek.",
-       "eg": "Kos membangunkan perisian RM500,000 diamortisasi 5 tahun = RM100,000 setahun."
+       "eg": {
+        "en": "Software development cost of RM500,000 amortised over 5 years = RM100,000 a year.",
+        "ms": "Kos membangunkan perisian RM500,000 diamortisasi 5 tahun = RM100,000 setahun."
+       }
       },
       {
+       "en": "Expectations may change because of competitors or new technology, so the useful life must be reviewed every reporting period.",
        "ms": "Jangkaan boleh berubah kerana pesaing atau teknologi baru, jadi hayat mesti disemak setiap tempoh pelaporan.",
-       "eg": "Paten dijangka berguna 10 tahun, tetapi teknologi baru muncul. Hayat disemak menjadi 4 tahun lagi."
+       "eg": {
+        "en": "A patent was expected to be useful for 10 years, but new technology appears. The remaining life is revised to 4 years.",
+        "ms": "Paten dijangka berguna 10 tahun, tetapi teknologi baru muncul. Hayat disemak menjadi 4 tahun lagi."
+       }
       },
       {
+       "en": "This is a change in accounting estimate, not an error. Past years are not restated; only the current and future years change.",
        "ms": "Ia perubahan anggaran, bukan kesilapan. Jadi tahun lepas tidak diubah; hanya tahun ini dan akan datang yang berubah.",
-       "eg": "Baki RM60,000, hayat disemak kepada 3 tahun: RM20,000 setahun mulai sekarang."
+       "eg": {
+        "en": "Carrying amount RM60,000, remaining life revised to 3 years: RM20,000 a year from now on.",
+        "ms": "Baki RM60,000, hayat disemak kepada 3 tahun: RM20,000 setahun mulai sekarang."
+       }
       }
      ]
     },
@@ -1331,16 +1515,28 @@
      ],
      "x": [
       {
+       "en": "This asset is amortised every year, so its carrying amount falls anyway. An impairment test is needed only when there is an indication.",
        "ms": "Aset ini sudah diamortisasi setiap tahun, jadi nilainya memang menurun. Ujian impairment hanya dibuat jika ada tanda masalah.",
-       "eg": "Paten dengan hayat 10 tahun: pesaing melancarkan produk lebih baik. Itu tanda, jadi uji."
+       "eg": {
+        "en": "A patent with a 10-year life: a competitor launches a better product. That is an indication, so test it.",
+        "ms": "Paten dengan hayat 10 tahun: pesaing melancarkan produk lebih baik. Itu tanda, jadi uji."
+       }
       },
       {
+       "en": "\"Indefinite\" means no foreseeable limit, not forever. The asset is not amortised, so it must be tested every year to avoid overstatement.",
        "ms": "\"Indefinite\" bermaksud tiada had yang dapat dijangka, bukan kekal selamanya. Ia tidak diamortisasi, jadi perlu diuji setiap tahun supaya nilainya tidak terlebih nyata.",
-       "eg": "Trademark terkenal yang boleh diperbaharui tanpa had: tiada amortisation, tetapi uji setiap tahun."
+       "eg": {
+        "en": "A famous trademark that can be renewed without limit: no amortisation, but an annual test.",
+        "ms": "Trademark terkenal yang boleh diperbaharui tanpa had: tiada amortisation, tetapi uji setiap tahun."
+       }
       },
       {
+       "en": "Goodwill does not generate cash on its own. It is tested with the group of assets (CGU) that benefits from it.",
        "ms": "Goodwill tidak menjana tunai sendirian. Ia diuji bersama kumpulan aset (CGU) yang mendapat manfaat daripadanya.",
-       "eg": "Goodwill daripada membeli rangkaian farmasi diuji bersama cawangan farmasi itu."
+       "eg": {
+        "en": "Goodwill from buying a pharmacy chain is tested together with those pharmacy branches.",
+        "ms": "Goodwill daripada membeli rangkaian farmasi diuji bersama cawangan farmasi itu."
+       }
       }
      ]
     },
@@ -1376,20 +1572,36 @@
      ],
      "x": [
       {
+       "en": "The choice is the same as for PPE. Once chosen, the model must be applied consistently to the same class of intangible assets.",
        "ms": "Pilihan ini sama seperti PPE. Setelah memilih, guna secara konsisten untuk kelas intangible yang sama.",
-       "eg": "Semua lesen perisian menggunakan cost model."
+       "eg": {
+        "en": "All software licences use the cost model.",
+        "ms": "Semua lesen perisian menggunakan cost model."
+       }
       },
       {
+       "en": "Original cost less accumulated amortisation and accumulated impairment losses. Increases in market value are ignored.",
        "ms": "Kos asal ditolak semua amortisation dan impairment yang terkumpul. Kenaikan nilai pasaran diabaikan.",
-       "eg": "RM100,000 − RM30,000 − RM5,000 = RM65,000."
+       "eg": {
+        "en": "RM100,000 − RM30,000 − RM5,000 = RM65,000.",
+        "ms": "RM100,000 − RM30,000 − RM5,000 = RM65,000."
+       }
       },
       {
+       "en": "The asset is carried at its latest fair value and then amortised from that new amount.",
        "ms": "Aset dibawa pada nilai pasaran terkini, kemudian diamortisasi dari jumlah baru itu.",
-       "eg": "Kuota dinilai semula RM120,000 pada akhir tahun; carrying amount lama RM100,000; surplus RM20,000 ke OCI."
+       "eg": {
+        "en": "A quota is revalued to RM120,000 at year end; its carrying amount was RM100,000; the surplus of RM20,000 goes to OCI.",
+        "ms": "Kuota dinilai semula RM120,000 pada akhir tahun; carrying amount lama RM100,000; surplus RM20,000 ke OCI."
+       }
       },
       {
+       "en": "An active market needs similar items, willing buyers and sellers at any time, and publicly known prices. Intangible assets rarely meet all three.",
        "ms": "Active market memerlukan barang yang serupa, pembeli dan penjual sentiasa ada, dan harga diketahui umum. Intangible jarang memenuhi ketiga-tiganya.",
-       "eg": "Kuota pengeluaran yang didagangkan setiap hari mungkin layak. Satu-satunya paten ubat di dunia tidak."
+       "eg": {
+        "en": "A production quota traded every day may qualify. The only drug patent of its kind in the world does not.",
+        "ms": "Kuota pengeluaran yang didagangkan setiap hari mungkin layak. Satu-satunya paten ubat di dunia tidak."
+       }
       }
      ]
     },
@@ -1423,16 +1635,28 @@
      ],
      "x": [
       {
+       "en": "The same as PPE: remove it from the accounts when it is sold or no longer useful.",
        "ms": "Sama seperti PPE: keluarkan daripada akaun apabila dijual atau tidak lagi berguna.",
-       "eg": "Perisian lama yang tidak lagi digunakan selepas sistem baru dipasang dikeluarkan daripada akaun."
+       "eg": {
+        "en": "Old software that is no longer used after a new system is installed is derecognised.",
+        "ms": "Perisian lama yang tidak lagi digunakan selepas sistem baru dipasang dikeluarkan daripada akaun."
+       }
       },
       {
+       "en": "The first example is disposal by sale; the second is because the benefits have ended.",
        "ms": "Contoh pertama ialah pelupusan melalui jualan; contoh kedua ialah kerana manfaat sudah habis.",
-       "eg": "Copyright dijual kepada penerbit lain. Paten pita kaset dilupuskan kerana tiada siapa menggunakannya."
+       "eg": {
+        "en": "A copyright is sold to another publisher. A cassette tape patent is written off because nobody uses it.",
+        "ms": "Copyright dijual kepada penerbit lain. Paten pita kaset dilupuskan kerana tiada siapa menggunakannya."
+       }
       },
       {
+       "en": "Compare the net proceeds with the carrying amount. Higher means a gain, lower means a loss, and it goes to profit or loss.",
        "ms": "Banding apa yang diterima dengan nilai dalam buku. Lebih = untung, kurang = rugi, dan ia masuk profit or loss.",
-       "eg": "Terima RM70,000, carrying amount RM65,000: untung RM5,000."
+       "eg": {
+        "en": "Proceeds RM70,000, carrying amount RM65,000: a gain of RM5,000.",
+        "ms": "Terima RM70,000, carrying amount RM65,000: untung RM5,000."
+       }
       }
      ]
     },
@@ -1468,20 +1692,36 @@
      ],
      "x": [
       {
+       "en": "The useful life and method are management's choices that affect profit, so users need to know them.",
        "ms": "Hayat dan kaedah ialah pilihan pengurusan yang mempengaruhi untung, jadi pembaca perlu mengetahuinya.",
-       "eg": "\"Perisian: straight-line, 5 tahun\" membolehkan perbandingan dengan syarikat lain yang guna 3 tahun."
+       "eg": {
+        "en": "\"Software: straight-line, 5 years\" allows comparison with another company that uses 3 years.",
+        "ms": "\"Perisian: straight-line, 5 tahun\" membolehkan perbandingan dengan syarikat lain yang guna 3 tahun."
+       }
       },
       {
+       "en": "An asset with an indefinite life is not amortised, so profit is higher. The company must justify this.",
        "ms": "Aset indefinite tidak diamortisasi, jadi untung lebih tinggi. Syarikat mesti mewajarkannya.",
-       "eg": "\"Lesen boleh diperbaharui tanpa kos besar dan tiada had bilangan pembaharuan.\""
+       "eg": {
+        "en": "\"The licence can be renewed without significant cost and there is no limit on the number of renewals.\"",
+        "ms": "\"Lesen boleh diperbaharui tanpa kos besar dan tiada had bilangan pembaharuan.\""
+       }
       },
       {
+       "en": "The fair value of an intangible depends heavily on the estimation method, so the method must be explained.",
        "ms": "Nilai saksama intangible sangat bergantung pada kaedah anggaran, jadi kaedahnya mesti diterangkan.",
-       "eg": "\"Dinilai berdasarkan harga urus niaga di pasaran aktif pada 31 Disember.\""
+       "eg": {
+        "en": "\"Valued using transaction prices in an active market on 31 December.\"",
+        "ms": "\"Dinilai berdasarkan harga urus niaga di pasaran aktif pada 31 Disember.\""
+       }
       },
       {
+       "en": "This lets users see the original cost, the accumulated reductions and the changes during the year.",
        "ms": "Membolehkan pembaca melihat kos asal, pengurangan yang terkumpul dan perubahan sepanjang tahun.",
-       "eg": "Kos RM1 juta; amortisation terkumpul awal RM200,000, akhir RM300,000."
+       "eg": {
+        "en": "Cost RM1 million; accumulated amortisation: opening RM200,000, closing RM300,000.",
+        "ms": "Kos RM1 juta; amortisation terkumpul awal RM200,000, akhir RM300,000."
+       }
       }
      ]
     }
@@ -1517,20 +1757,36 @@
      ],
      "x": [
       {
+       "en": "In practice, research and development often overlap. The boundary depends on judgement, so it can be manipulated.",
        "ms": "Dalam amalan, penyelidikan dan pembangunan sering bertindih. Sempadannya bergantung pada pertimbangan, jadi boleh dimanipulasi.",
-       "eg": "Pasukan menguji formula sambil membina prototaip. Gaji minggu itu: research atau development?"
+       "eg": {
+        "en": "A team tests a formula while building a prototype. Are that week's salaries research or development?",
+        "ms": "Pasukan menguji formula sambil membina prototaip. Gaji minggu itu: research atau development?"
+       }
       },
       {
+       "en": "A research-intensive company looks less profitable because all its research cost is expensed, even though it may lead to valuable products.",
        "ms": "Syarikat yang banyak menyelidik nampak kurang untung kerana semua kos dibelanjakan, walaupun mungkin akan menghasilkan produk bernilai.",
-       "eg": "Syarikat farmasi membelanjakan RM50 juta untuk research. Untung tahun ini jatuh, walaupun ubat baru mungkin berjaya kemudian."
+       "eg": {
+        "en": "A pharmaceutical company spends RM50 million on research. This year's profit falls, although a new drug may succeed later.",
+        "ms": "Syarikat farmasi membelanjakan RM50 juta untuk research. Untung tahun ini jatuh, walaupun ubat baru mungkin berjaya kemudian."
+       }
       },
       {
+       "en": "Each project is at a different stage, so its costs and treatment must be tracked separately.",
        "ms": "Setiap projek ada tahap sendiri, jadi kos dan rawatannya perlu dijejak satu per satu.",
-       "eg": "Projek A masih research (belanja), projek B development (aset), projek C sudah dijual (amortisasi). Semua dalam tahun yang sama."
+       "eg": {
+        "en": "Project A is still research (expense), project B is development (asset), project C is already on sale (amortised), all in the same year.",
+        "ms": "Projek A masih research (belanja), projek B development (aset), projek C sudah dijual (amortisasi). Semua dalam tahun yang sama."
+       }
       },
       {
+       "en": "Detailed disclosure helps investors, but competitors read it too.",
        "ms": "Pendedahan yang terperinci membantu pelabur tetapi pesaing juga membacanya.",
-       "eg": "Melaporkan \"RM20 juta untuk bateri baru\" memberi isyarat kepada pesaing tentang produk seterusnya."
+       "eg": {
+        "en": "Reporting \"RM20 million on new batteries\" tells competitors about the next product.",
+        "ms": "Melaporkan \"RM20 juta untuk bateri baru\" memberi isyarat kepada pesaing tentang produk seterusnya."
+       }
       }
      ]
     },
@@ -1555,20 +1811,36 @@
      ],
      "x": [
       {
+       "en": "The greatest value of some companies is not recognised, so their book value is far below their market value.",
        "ms": "Nilai terbesar sesetengah syarikat ialah perkara yang tidak direkod. Jadi angka dalam buku jauh lebih rendah daripada nilai pasarannya.",
-       "eg": "Rangkaian hotel: aset bersih RM100 juta, nilai pasaran RM400 juta. Bezanya ialah reputasi dan servis."
+       "eg": {
+        "en": "A hotel chain: net assets RM100 million, market value RM400 million. The difference is its reputation and service.",
+        "ms": "Rangkaian hotel: aset bersih RM100 juta, nilai pasaran RM400 juta. Bezanya ialah reputasi dan servis."
+       }
       },
       {
+       "en": "A purchased brand is recognised, but the same brand built internally is not. This makes companies hard to compare.",
        "ms": "Jenama yang dibeli direkod, jenama yang sama kalau dibina sendiri tidak. Ini menyukarkan perbandingan antara syarikat.",
-       "eg": "Syarikat X membeli jenama RM5 juta (ada aset). Syarikat Y membina jenama setaraf (tiada aset). X nampak lebih besar."
+       "eg": {
+        "en": "Company X buys a brand for RM5 million (asset). Company Y builds an equal brand (no asset). X looks bigger.",
+        "ms": "Syarikat X membeli jenama RM5 juta (ada aset). Syarikat Y membina jenama setaraf (tiada aset). X nampak lebih besar."
+       }
       },
       {
+       "en": "An asset requires control. A good way of working can be copied, so its benefits are not exclusive to the company.",
        "ms": "Aset memerlukan kawalan. Cara kerja yang baik boleh ditiru, jadi manfaatnya tidak eksklusif kepada syarikat.",
-       "eg": "Restoran mencipta sistem pesanan pantas. Tidak lama kemudian restoran lain meniru sistem yang sama."
+       "eg": {
+        "en": "A restaurant creates a fast ordering system. Soon other restaurants copy it.",
+        "ms": "Restoran mencipta sistem pesanan pantas. Tidak lama kemudian restoran lain meniru sistem yang sama."
+       }
       },
       {
+       "en": "Intangible assets are usually unique, so there is no comparable price. Their value depends on estimates that can differ widely.",
        "ms": "Intangible biasanya unik, jadi tiada harga perbandingan. Nilainya bergantung pada anggaran yang boleh berbeza jauh.",
-       "eg": "Tiga penilai menilai jenama yang sama: RM2 juta, RM3.5 juta dan RM5 juta."
+       "eg": {
+        "en": "Three valuers value the same brand at RM2 million, RM3.5 million and RM5 million.",
+        "ms": "Tiga penilai menilai jenama yang sama: RM2 juta, RM3.5 juta dan RM5 juta."
+       }
       }
      ]
     }

@@ -61,20 +61,36 @@
      ],
      "x": [
       {
+       "en": "Reports must also be written from the reader's point of view.",
        "ms": "Laporan pun perlu dilihat dari sudut pembaca.",
-       "eg": "\"Anda akan menjimatkan 3 hari\" berbanding \"Kaedah kami lebih pantas\"."
+       "eg": {
+        "en": "\"You will save 3 days\" compared with \"Our method is faster\".",
+        "ms": "\"Anda akan menjimatkan 3 hari\" berbanding \"Kaedah kami lebih pantas\"."
+       }
       },
       {
+       "en": "Stay polite even when reporting weaknesses.",
        "ms": "Sopan walaupun melaporkan kelemahan.",
-       "eg": "\"Proses ini boleh diperkemas\" berbanding \"Jabatan ini gagal\"."
+       "eg": {
+        "en": "\"This process can be improved\" compared with \"This department failed\".",
+        "ms": "\"Proses ini boleh diperkemas\" berbanding \"Jabatan ini gagal\"."
+       }
       },
       {
+       "en": "Emphasise opportunities without hiding problems.",
        "ms": "Tonjolkan peluang tanpa menyembunyikan masalah.",
-       "eg": "\"Dengan dua perubahan, aduan boleh dikurangkan separuh.\""
+       "eg": {
+        "en": "\"With two changes, complaints can be cut by half.\"",
+        "ms": "\"Dengan dua perubahan, aduan boleh dikurangkan separuh.\""
+       }
       },
       {
+       "en": "Avoid assumptions based on gender, age or race.",
        "ms": "Elakkan andaian berdasarkan jantina, umur atau bangsa.",
-       "eg": "\"Pengurus dan pasukannya\", bukan \"pengurus lelaki dan kerani perempuannya\"."
+       "eg": {
+        "en": "\"The manager and the team\", not \"the male manager and his female clerk\".",
+        "ms": "\"Pengurus dan pasukannya\", bukan \"pengurus lelaki dan kerani perempuannya\"."
+       }
       }
      ]
     },
@@ -99,20 +115,36 @@
      ],
      "x": [
       {
+       "en": "Headings let readers jump to the section they need.",
        "ms": "Tajuk membolehkan pembaca melompat ke bahagian yang perlu.",
-       "eg": "\"Kos pemasangan\" di muka 6."
+       "eg": {
+        "en": "\"Installation cost\" on page 6.",
+        "ms": "\"Kos pemasangan\" di muka 6."
+       }
       },
       {
+       "en": "Transitions explain how sections are connected.",
        "ms": "Ayat penghubung menerangkan kaitan antara bahagian.",
-       "eg": "\"Selepas melihat kos, kita lihat pula faedahnya.\""
+       "eg": {
+        "en": "\"Having looked at costs, we now look at the benefits.\"",
+        "ms": "\"Selepas melihat kos, kita lihat pula faedahnya.\""
+       }
       },
       {
+       "en": "A preview tells readers what is coming.",
        "ms": "Preview memberitahu apa yang akan datang.",
-       "eg": "\"Bahagian ini membandingkan tiga pembekal.\""
+       "eg": {
+        "en": "\"This section compares three suppliers.\"",
+        "ms": "\"Bahagian ini membandingkan tiga pembekal.\""
+       }
       },
       {
+       "en": "A review sums up what has just been read.",
        "ms": "Review merumuskan apa yang baru dibaca.",
-       "eg": "\"Ringkasnya, Pembekal B paling murah dan paling dekat.\""
+       "eg": {
+        "en": "\"In short, Supplier B is the cheapest and nearest.\"",
+        "ms": "\"Ringkasnya, Pembekal B paling murah dan paling dekat.\""
+       }
       }
      ]
     },
@@ -147,8 +179,12 @@
      ],
      "x": [
       {
+       "en": "Informal: use \"I\" and \"you\" when you know the reader. Formal: avoid \"I\" to sound more objective.",
        "ms": "Informal: guna \"saya\" dan \"anda\" apabila pembaca dikenali. Formal: tanpa \"saya\", lebih objektif.",
-       "eg": "Informal: \"Saya cadangkan…\" Formal: \"Kajian ini mendapati…\""
+       "eg": {
+        "en": "Informal: \"I suggest…\" Formal: \"This study found that…\"",
+        "ms": "Informal: \"Saya cadangkan…\" Formal: \"Kajian ini mendapati…\""
+       }
       }
      ]
     },
@@ -173,8 +209,12 @@
      "en": "Formal reports have **three main sections**: the **introduction**, the **body** and the **close**.",
      "ms": "Laporan formal ada **tiga bahagian utama**: **pengenalan**, **isi** dan **penutup**.",
      "x": {
+      "en": "The introduction prepares readers, the body proves the case, and the close ties it together.",
       "ms": "Pembuka menyediakan pembaca, badan membuktikan, penutup mengikat.",
-      "eg": "Seperti kes mahkamah: pembukaan, bukti, penggulungan."
+      "eg": {
+       "en": "Like a court case: opening, evidence, summing up.",
+       "ms": "Seperti kes mahkamah: pembukaan, bukti, penggulungan."
+      }
      }
     },
     {
@@ -223,16 +263,28 @@
      ],
      "x": [
       {
+       "en": "Give the context, why the study matters and what will be discussed.",
        "ms": "Beritahu konteks, sebab kajian penting dan apa yang akan dibincangkan.",
-       "eg": "\"Aduan naik 30% sejak Januari. Laporan ini mencari puncanya.\""
+       "eg": {
+        "en": "\"Complaints have risen 30% since January. This report looks for the cause.\"",
+        "ms": "\"Aduan naik 30% sejak Januari. Laporan ini mencari puncanya.\""
+       }
       },
       {
+       "en": "The body holds the main content with data, analysis and interpretation.",
        "ms": "Isi utama dengan data, analisis dan tafsiran.",
-       "eg": "Jadual aduan, carta, dan penerangan setiap punca."
+       "eg": {
+        "en": "A table of complaints, charts and an explanation of each cause.",
+        "ms": "Jadual aduan, carta, dan penerangan setiap punca."
+       }
       },
       {
+       "en": "The close gathers the key points and all actions in one place. Do not add new information.",
        "ms": "Kumpulkan isi penting dan semua tindakan di satu tempat. Jangan tambah maklumat baru.",
-       "eg": "\"Tindakan: 1. Raj, 5 Jun. 2. Hana, 12 Jun.\""
+       "eg": {
+        "en": "\"Actions: 1. Raj, 5 June. 2. Hana, 12 June.\"",
+        "ms": "\"Tindakan: 1. Raj, 5 Jun. 2. Hana, 12 Jun.\""
+       }
       }
      ]
     },
@@ -259,24 +311,44 @@
      ],
      "x": [
       {
+       "en": "Accurate: facts and figures are checked.",
        "ms": "Fakta dan angka disemak.",
-       "eg": "Jumlah dalam teks sama dengan jumlah dalam jadual."
+       "eg": {
+        "en": "The total in the text matches the total in the table.",
+        "ms": "Jumlah dalam teks sama dengan jumlah dalam jadual."
+       }
       },
       {
+       "en": "Complete: everything needed for a decision is there, and nothing more.",
        "ms": "Semua yang diperlukan untuk membuat keputusan ada, tidak lebih.",
-       "eg": "Kos termasuk penyelenggaraan, bukan harga beli sahaja."
+       "eg": {
+        "en": "Cost includes maintenance, not only the purchase price.",
+        "ms": "Kos termasuk penyelenggaraan, bukan harga beli sahaja."
+       }
       },
       {
+       "en": "Balanced: present all sides fairly.",
        "ms": "Bentang semua sudut secara adil.",
-       "eg": "Kelemahan cadangan anda turut disebut."
+       "eg": {
+        "en": "The weaknesses of your own proposal are mentioned too.",
+        "ms": "Kelemahan cadangan anda turut disebut."
+       }
       },
       {
+       "en": "Clear and logical: an order that is easy to follow.",
        "ms": "Susunan yang mudah diikuti.",
-       "eg": "Masalah → bukti → kesimpulan."
+       "eg": {
+        "en": "Problem → evidence → conclusion.",
+        "ms": "Masalah → bukti → kesimpulan."
+       }
       },
       {
+       "en": "Documented: sources are cited correctly.",
        "ms": "Sumber disebut dengan betul.",
-       "eg": "Senarai rujukan dan nota kaki."
+       "eg": {
+        "en": "A reference list and footnotes.",
+        "ms": "Senarai rujukan dan nota kaki."
+       }
       }
      ]
     }
@@ -316,28 +388,52 @@
      ],
      "x": [
       {
+       "en": "Show that you understand the client's problem.",
        "ms": "Tunjukkan anda faham masalah klien.",
-       "eg": "\"Klinik anda menerima 120 pesakit sehari dengan dua kaunter.\""
+       "eg": {
+        "en": "\"Your clinic receives 120 patients a day at two counters.\"",
+        "ms": "\"Klinik anda menerima 120 pesakit sehari dengan dua kaunter.\""
+       }
       },
       {
+       "en": "Give figures and examples, not promises.",
        "ms": "Angka dan contoh, bukan janji.",
-       "eg": "\"Mengurangkan masa menunggu 40% di Klinik Mawar.\""
+       "eg": {
+        "en": "\"Reduced waiting time by 40% at Klinik Mawar.\"",
+        "ms": "\"Mengurangkan masa menunggu 40% di Klinik Mawar.\""
+       }
       },
       {
+       "en": "Research competitors' offers so that you can stand out.",
        "ms": "Ketahui tawaran pesaing supaya anda boleh menonjol.",
-       "eg": "Pesaing tidak menawarkan sokongan hujung minggu."
+       "eg": {
+        "en": "The competitor does not offer weekend support.",
+        "ms": "Pesaing tidak menawarkan sokongan hujung minggu."
+       }
       },
       {
+       "en": "Prove that it can be carried out with the time and people available.",
        "ms": "Tunjukkan ia boleh dilaksanakan dengan masa dan orang yang ada.",
-       "eg": "Jadual 6 minggu dan nama jurutera."
+       "eg": {
+        "en": "A 6-week schedule and the engineers' names.",
+        "ms": "Jadual 6 minggu dan nama jurutera."
+       }
       },
       {
+       "en": "Link each feature to the reader's needs.",
        "ms": "Kaitkan setiap ciri dengan keperluan pembaca.",
-       "eg": "\"Pesakit anda boleh mendaftar dari rumah.\""
+       "eg": {
+        "en": "\"Your patients can register from home.\"",
+        "ms": "\"Pesakit anda boleh mendaftar dari rumah.\""
+       }
       },
       {
+       "en": "A neat appearance suggests the quality of your work.",
        "ms": "Rupa kemas memberi gambaran mutu kerja anda.",
-       "eg": "Kulit, isi kandungan, tiada salah eja."
+       "eg": {
+        "en": "A cover, a table of contents and no spelling errors.",
+        "ms": "Kulit, isi kandungan, tiada salah eja."
+       }
       }
      ]
     },
@@ -387,16 +483,28 @@
      ],
      "x": [
       {
+       "en": "Introduction: mention the RFP if there is one, then summarise the problem and solution.",
        "ms": "Sebut RFP jika ada, ringkaskan masalah dan penyelesaian.",
-       "eg": "\"Merujuk RFP 12/2026, kami menawarkan sistem giliran digital.\""
+       "eg": {
+        "en": "\"With reference to RFP 12/2026, we offer a digital queue system.\"",
+        "ms": "\"Merujuk RFP 12/2026, kami menawarkan sistem giliran digital.\""
+       }
       },
       {
+       "en": "Body: explain what, how, when and how much, without exaggeration.",
        "ms": "Terangkan apa, bagaimana, bila dan berapa, tanpa melebih-lebih.",
-       "eg": "Skop kerja, jadual, kos, kelayakan pasukan."
+       "eg": {
+        "en": "Scope of work, schedule, cost, team qualifications.",
+        "ms": "Skop kerja, jadual, kos, kelayakan pasukan."
+       }
       },
       {
+       "en": "Close: the last chance to persuade. Ask for a decision.",
        "ms": "Peluang terakhir memujuk. Minta keputusan.",
-       "eg": "\"Kami sedia bermula 1 Julai. Mohon keputusan sebelum 15 Jun.\""
+       "eg": {
+        "en": "\"We are ready to start on 1 July. We hope for your decision by 15 June.\"",
+        "ms": "\"Kami sedia bermula 1 Julai. Mohon keputusan sebelum 15 Jun.\""
+       }
       }
      ]
     },
@@ -437,20 +545,36 @@
      ],
      "x": [
       {
+       "en": "Revise: improve the content, organisation and style.",
        "ms": "Perbaiki isi, susunan dan gaya.",
-       "eg": "Pindahkan cadangan ke muka pertama."
+       "eg": {
+        "en": "Move the recommendation to the first page.",
+        "ms": "Pindahkan cadangan ke muka pertama."
+       }
       },
       {
+       "en": "Produce: create the final form with a layout and extra parts.",
        "ms": "Hasilkan bentuk akhir dengan reka letak dan bahagian tambahan.",
-       "eg": "Tambah kulit dan isi kandungan."
+       "eg": {
+        "en": "Add a cover and a table of contents.",
+        "ms": "Tambah kulit dan isi kandungan."
+       }
       },
       {
+       "en": "Proofread: look for the last errors.",
        "ms": "Cari ralat terakhir.",
-       "eg": "Semak nombor muka dalam isi kandungan."
+       "eg": {
+        "en": "Check the page numbers in the table of contents.",
+        "ms": "Semak nombor muka dalam isi kandungan."
+       }
       },
       {
+       "en": "Distribute: send it through a suitable channel.",
        "ms": "Hantar melalui saluran yang sesuai.",
-       "eg": "PDF kepada klien, salinan cetak untuk mesyuarat."
+       "eg": {
+        "en": "A PDF to the client and printed copies for the meeting.",
+        "ms": "PDF kepada klien, salinan cetak untuk mesyuarat."
+       }
       }
      ]
     },
@@ -480,20 +604,36 @@
      ],
      "x": [
       {
+       "en": "Start with the big picture.",
        "ms": "Mulakan dengan gambaran besar.",
-       "eg": "Adakah tajuk bahagian mengikut urutan logik?"
+       "eg": {
+        "en": "Are the section headings in a logical order?",
+        "ms": "Adakah tajuk bahagian mengikut urutan logik?"
+       }
       },
       {
+       "en": "Read as if you were a new reader.",
        "ms": "Baca seolah-olah anda pembaca yang baru.",
-       "eg": "Istilah \"MTTR\" belum diterangkan: terangkan."
+       "eg": {
+        "en": "The term \"MTTR\" has not been explained: explain it.",
+        "ms": "Istilah \"MTTR\" belum diterangkan: terangkan."
+       }
       },
       {
+       "en": "Break up long sentences and paragraphs.",
        "ms": "Pecahkan ayat dan perenggan yang panjang.",
-       "eg": "Tukar perenggan padat kepada senarai."
+       "eg": {
+        "en": "Turn a dense paragraph into a list.",
+        "ms": "Tukar perenggan padat kepada senarai."
+       }
       },
       {
+       "en": "Test links and the display on a phone.",
        "ms": "Uji pautan dan paparan di telefon.",
-       "eg": "Jadual terpotong di skrin kecil: tukar format."
+       "eg": {
+        "en": "A table is cut off on a small screen: change the format.",
+        "ms": "Jadual terpotong di skrin kecil: tukar format."
+       }
       }
      ]
     },
@@ -528,8 +668,12 @@
      ],
      "x": [
       {
+       "en": "Prefatory = parts before the text. Supplementary = parts after the text. An executive summary is a mini version of the report that can be read on its own.",
        "ms": "Prefatory = bahagian sebelum isi. Supplementary = bahagian selepas isi. Executive summary ialah versi mini laporan yang boleh dibaca sendirian.",
-       "eg": "Depan: kulit, isi kandungan, ringkasan. Belakang: lampiran tinjauan, bibliografi."
+       "eg": {
+        "en": "Front: cover, table of contents, summary. Back: survey appendix, bibliography.",
+        "ms": "Depan: kulit, isi kandungan, ringkasan. Belakang: lampiran tinjauan, bibliografi."
+       }
       }
      ]
     },
@@ -552,16 +696,28 @@
      ],
      "x": [
       {
+       "en": "For important documents, physical delivery makes an impression and gives proof of receipt.",
        "ms": "Untuk dokumen penting, penghantaran fizikal memberi kesan dan bukti terima.",
-       "eg": "Tender dihantar sendiri sebelum jam 12 dan dicop terima."
+       "eg": {
+        "en": "A tender is delivered by hand before 12 noon and stamped as received.",
+        "ms": "Tender dihantar sendiri sebelum jam 12 dan dicop terima."
+       }
       },
       {
+       "en": "A PDF keeps the same look on all devices.",
        "ms": "PDF mengekalkan rupa pada semua peranti.",
-       "eg": "Font tidak berubah apabila klien membukanya."
+       "eg": {
+        "en": "The font does not change when the client opens it.",
+        "ms": "Font tidak berubah apabila klien membukanya."
+       }
       },
       {
+       "en": "A shared workspace is suitable when many people need access or the document changes.",
        "ms": "Ruang kongsi sesuai apabila ramai perlu akses atau dokumen berubah.",
-       "eg": "Folder SharePoint untuk jawatankuasa."
+       "eg": {
+        "en": "A SharePoint folder for a committee.",
+        "ms": "Folder SharePoint untuk jawatankuasa."
+       }
       }
      ]
     },
@@ -606,28 +762,52 @@
      ],
      "x": [
       {
+       "en": "Tell bidders who you are.",
        "ms": "Beritahu pembida siapa anda.",
-       "eg": "\"Kolej dengan 3,000 pelajar di Kuantan.\""
+       "eg": {
+        "en": "\"A college with 3,000 students in Kuantan.\"",
+        "ms": "\"Kolej dengan 3,000 pelajar di Kuantan.\""
+       }
       },
       {
+       "en": "State what the project is and the problem to be solved.",
        "ms": "Apa projek ini dan masalah yang mahu diselesaikan.",
-       "eg": "\"Sistem pendaftaran kursus dalam talian.\""
+       "eg": {
+        "en": "\"An online course registration system.\"",
+        "ms": "\"Sistem pendaftaran kursus dalam talian.\""
+       }
       },
       {
+       "en": "State what is required.",
        "ms": "Apa yang mesti ada.",
-       "eg": "\"Menampung 500 pengguna serentak.\""
+       "eg": {
+        "en": "\"It must support 500 users at the same time.\"",
+        "ms": "\"Menampung 500 pengguna serentak.\""
+       }
       },
       {
+       "en": "State how bidders will be assessed.",
        "ms": "Bagaimana pembida akan dinilai.",
-       "eg": "\"Harga 40%, teknikal 40%, pengalaman 20%.\""
+       "eg": {
+        "en": "\"Price 40%, technical 40%, experience 20%.\"",
+        "ms": "\"Harga 40%, teknikal 40%, pengalaman 20%.\""
+       }
       },
       {
+       "en": "State what their proposals must contain.",
        "ms": "Apa yang mesti ada dalam cadangan mereka.",
-       "eg": "\"Maksimum 20 muka, termasuk jadual kos.\""
+       "eg": {
+        "en": "\"At most 20 pages, including a cost table.\"",
+        "ms": "\"Maksimum 20 muka, termasuk jadual kos.\""
+       }
       },
       {
+       "en": "State when, where and who to contact.",
        "ms": "Bila, ke mana dan siapa untuk dihubungi.",
-       "eg": "\"Sebelum 30 Jun, jam 12, kepada Puan Lim.\""
+       "eg": {
+        "en": "\"By 30 June, 12 noon, to Puan Lim.\"",
+        "ms": "\"Sebelum 30 Jun, jam 12, kepada Puan Lim.\""
+       }
       }
      ]
     },
@@ -650,16 +830,28 @@
      ],
      "x": [
       {
+       "en": "Set the criteria before reading the bids so that the process is fair.",
        "ms": "Tetapkan ukuran sebelum membaca bida supaya adil.",
-       "eg": "Borang markah dibuat dahulu."
+       "eg": {
+        "en": "The scoring form is made first.",
+        "ms": "Borang markah dibuat dahulu."
+       }
       },
       {
+       "en": "A short deadline produces weak bids or few bids.",
        "ms": "Masa singkat menghasilkan bida yang lemah atau sedikit.",
-       "eg": "Beri 4 minggu, bukan 4 hari."
+       "eg": {
+        "en": "Give 4 weeks, not 4 days.",
+        "ms": "Beri 4 minggu, bukan 4 hari."
+       }
       },
       {
+       "en": "Track questions, receipts and dates in one place.",
        "ms": "Jejak soalan, penerimaan dan tarikh di satu tempat.",
-       "eg": "Hamparan kongsi dengan status setiap pembida."
+       "eg": {
+        "en": "A shared spreadsheet with the status of each bidder.",
+        "ms": "Hamparan kongsi dengan status setiap pembida."
+       }
       }
      ]
     }

@@ -58,20 +58,36 @@
      ],
      "x": [
       {
+       "en": "MFRS 16 replaced the old MFRS 117. Its content is the same as the international standard IFRS 16.",
        "ms": "MFRS 16 menggantikan peraturan lama MFRS 117. Kandungannya sama dengan standard antarabangsa IFRS 16.",
-       "eg": "Soalan bertarikh 2019 ke atas mesti dijawab dengan MFRS 16. Jangan guna peraturan lama untuk lessee."
+       "eg": {
+        "en": "Questions dated 2019 onwards must be answered with MFRS 16. Do not use the old rules for a lessee.",
+        "ms": "Soalan bertarikh 2019 ke atas mesti dijawab dengan MFRS 16. Jangan guna peraturan lama untuk lessee."
+       }
       },
       {
+       "en": "The standard looks at a lease from both sides and covers four matters: recognition, measurement, presentation and disclosure.",
        "ms": "Standard ini melihat sewaan dari dua pihak dan merangkumi empat perkara: bila direkod, berapa nilainya, di mana ditunjukkan, dan apa nota yang perlu.",
-       "eg": "Satu kontrak sewa lori: syarikat pemilik lori ialah lessor, syarikat pengguna lori ialah lessee."
+       "eg": {
+        "en": "One lorry lease: the company that owns the lorry is the lessor and the company that uses it is the lessee.",
+        "ms": "Satu kontrak sewa lori: syarikat pemilik lori ialah lessor, syarikat pengguna lori ialah lessee."
+       }
       },
       {
+       "en": "In the past many leases did not appear in the balance sheet. Now the lessee recognises the RIGHT to use the asset (ROU asset) and the OBLIGATION to pay (lease liability).",
        "ms": "Dulu banyak sewaan tidak nampak dalam balance sheet. Kini penyewa merekod HAK menggunakan aset (ROU asset) dan HUTANG sewa (lease liability).",
-       "eg": "Sewa bangunan 5 tahun: walaupun bukan pemilik, syarikat merekod aset hak guna dan hutang sewa untuk 5 tahun itu."
+       "eg": {
+        "en": "A 5-year building lease: although it is not the owner, the company records a right-of-use asset and a lease liability for the 5 years.",
+        "ms": "Sewa bangunan 5 tahun: walaupun bukan pemilik, syarikat merekod aset hak guna dan hutang sewa untuk 5 tahun itu."
+       }
       },
       {
+       "en": "For the lessor the rules are almost unchanged: first decide whether it is a finance lease or an operating lease.",
        "ms": "Bagi pemilik, peraturan hampir sama seperti dulu: tentukan dahulu sama ada finance lease atau operating lease.",
-       "eg": "Sewa kereta seminggu = operating. Sewa mesin sepanjang hayatnya = finance."
+       "eg": {
+        "en": "Renting a car for a week = operating. Leasing a machine for its whole life = finance.",
+        "ms": "Sewa kereta seminggu = operating. Sewa mesin sepanjang hayatnya = finance."
+       }
       }
      ]
     },
@@ -127,12 +143,20 @@
      ],
      "x": [
       {
+       "en": "The lessor earns continuous income and keeps ownership of the asset. Leasing also helps to sell to customers who cannot pay cash.",
        "ms": "Lessor mendapat pendapatan berterusan dan masih memiliki aset. Sewaan juga membantu menjual barang kepada pelanggan yang tidak mampu bayar tunai.",
-       "eg": "Syarikat mesin fotostat menyewakan mesin RM300 sebulan kepada pejabat yang tidak mahu membeli RM12,000."
+       "eg": {
+        "en": "A photocopier company leases a machine for RM300 a month to an office that does not want to pay RM12,000.",
+        "ms": "Syarikat mesin fotostat menyewakan mesin RM300 sebulan kepada pejabat yang tidak mahu membeli RM12,000."
+       }
       },
       {
+       "en": "The lessee avoids a large upfront payment and can change assets when its needs change.",
        "ms": "Lessee tidak perlu membayar jumlah besar sekali gus dan boleh menukar aset apabila keperluan berubah.",
-       "eg": "Syarikat baru menyewa 10 laptop, lalu menggunakan tunainya untuk stok."
+       "eg": {
+        "en": "A new company rents 10 laptops and uses its cash for stock.",
+        "ms": "Syarikat baru menyewa 10 laptop, lalu menggunakan tunainya untuk stok."
+       }
       }
      ]
     },
@@ -150,16 +174,28 @@
      ],
      "x": [
       {
+       "en": "Technology becomes obsolete quickly. Leasing lets a company move to a newer model without being stuck with an old asset.",
        "ms": "Teknologi cepat lapuk. Menyewa membolehkan syarikat bertukar kepada model baru tanpa terperangkap dengan aset lama.",
-       "eg": "Sewa server 3 tahun, kemudian tukar kepada model terkini."
+       "eg": {
+        "en": "Lease a server for 3 years, then change to the latest model.",
+        "ms": "Sewa server 3 tahun, kemudian tukar kepada model terkini."
+       }
       },
       {
+       "en": "Aircraft and ships are too expensive to buy with cash, so leasing is a form of financing.",
        "ms": "Kapal terbang dan kapal terlalu mahal untuk dibeli tunai, jadi sewaan menjadi cara pembiayaan.",
-       "eg": "Syarikat penerbangan menyewa pesawat dan membayar setiap bulan."
+       "eg": {
+        "en": "An airline leases an aircraft and pays monthly.",
+        "ms": "Syarikat penerbangan menyewa pesawat dan membayar setiap bulan."
+       }
       },
       {
+       "en": "Machinery is needed by project or season. Leasing avoids idle machines.",
        "ms": "Jentera digunakan ikut projek atau musim. Menyewa mengelakkan jentera menganggur.",
-       "eg": "Kontraktor menyewa kren 4 bulan sahaja. Petani menyewa jentera tuai pada musim menuai."
+       "eg": {
+        "en": "A contractor leases a crane for 4 months only. A farmer leases a harvester in the harvest season.",
+        "ms": "Kontraktor menyewa kren 4 bulan sahaja. Petani menyewa jentera tuai pada musim menuai."
+       }
       }
      ]
     }
@@ -179,8 +215,12 @@
      "en": "A contract is (or contains) a **lease** if it conveys the **right to control the use of an identified asset** for a period of time in exchange for consideration.",
      "ms": "Satu kontrak ialah (atau mengandungi) **pajakan** jika ia memberi **hak mengawal penggunaan aset yang dikenal pasti** untuk suatu tempoh sebagai balasan.",
      "x": {
+      "en": "Not every \"rental\" contract is a lease. The key is CONTROL: the customer controls the use of an identified asset for a period in exchange for payment.",
       "ms": "Tidak semua kontrak \"sewa\" ialah lease. Kuncinya KAWALAN: anda mengawal satu aset tertentu untuk satu tempoh dan membayar untuknya.",
-      "eg": "Menyewa lori nombor plat tertentu untuk 3 tahun = lease. Membayar syarikat kurier menghantar barang = perkhidmatan."
+      "eg": {
+       "en": "Renting a lorry with a specific plate number for 3 years is a lease. Paying a courier to deliver goods is a service.",
+       "ms": "Menyewa lori nombor plat tertentu untuk 3 tahun = lease. Membayar syarikat kurier menghantar barang = perkhidmatan."
+      }
      }
     },
     {
@@ -197,16 +237,28 @@
      ],
      "x": [
       {
+       "en": "The asset must be specified. If the supplier can substitute it freely and benefits from doing so, there is no identified asset.",
        "ms": "Aset mesti khusus. Kalau pembekal boleh menukarnya sesuka hati dan mendapat faedah daripada pertukaran itu, tiada aset yang dikenal pasti.",
-       "eg": "\"Lori ABC 1234\" = khusus. \"Mana-mana lori yang ada\" = tidak khusus."
+       "eg": {
+        "en": "\"Lorry ABC 1234\" is specified. \"Any lorry available\" is not.",
+        "ms": "\"Lori ABC 1234\" = khusus. \"Mana-mana lori yang ada\" = tidak khusus."
+       }
       },
       {
+       "en": "The customer receives substantially all the economic benefits from using the asset during the period.",
        "ms": "Pelanggan mendapat hampir semua manfaat daripada aset itu sepanjang tempoh.",
-       "eg": "Lori itu hanya membawa barang syarikat anda, tidak dikongsi dengan pelanggan lain."
+       "eg": {
+        "en": "The lorry carries only your company's goods and is not shared with other customers.",
+        "ms": "Lori itu hanya membawa barang syarikat anda, tidak dikongsi dengan pelanggan lain."
+       }
       },
       {
+       "en": "The customer, not the supplier, decides how and for what purpose the asset is used.",
        "ms": "Pelanggan yang menentukan bagaimana dan untuk apa aset digunakan, bukan pembekal.",
-       "eg": "Anda memutuskan bila lori bergerak, ke mana dan membawa apa."
+       "eg": {
+        "en": "You decide when the lorry moves, where it goes and what it carries.",
+        "ms": "Anda memutuskan bila lori bergerak, ke mana dan membawa apa."
+       }
       }
      ]
     },
@@ -231,8 +283,12 @@
      "en": "There is **no finance/operating split for the lessee**. At the **commencement date** the lessee recognises:",
      "ms": "**Tiada pembahagian kewangan/operasi untuk lessee**. Pada **tarikh permulaan** lessee mengiktiraf:",
      "x": {
+      "en": "A lessee no longer asks \"finance or operating?\". Almost all leases are recorded in the same way on the day the asset is available for use.",
       "ms": "Lessee tidak perlu lagi bertanya \"finance atau operating?\". Hampir semua sewaan direkod dengan cara yang sama pada hari aset boleh mula digunakan.",
-      "eg": "Kontrak ditandatangani 1 Mac, kunci diserahkan 1 April. Commencement date = 1 April."
+      "eg": {
+       "en": "The contract is signed on 1 March and the keys are handed over on 1 April. The commencement date is 1 April.",
+       "ms": "Kontrak ditandatangani 1 Mac, kunci diserahkan 1 April. Commencement date = 1 April."
+      }
      }
     },
     {
@@ -247,12 +303,20 @@
      ],
      "x": [
       {
+       "en": "This asset is the RIGHT to use, not ownership of the item.",
        "ms": "Aset ini ialah HAK menggunakan, bukan pemilikan benda itu.",
-       "eg": "Menyewa kedai 5 tahun: aset anda ialah \"hak guna kedai 5 tahun\"."
+       "eg": {
+        "en": "Leasing a shop for 5 years: the asset is \"the right to use the shop for 5 years\".",
+        "ms": "Menyewa kedai 5 tahun: aset anda ialah \"hak guna kedai 5 tahun\"."
+       }
       },
       {
+       "en": "This liability is all the lease payments still to be made, at today's value.",
        "ms": "Hutang ini ialah semua bayaran sewa yang masih perlu dibayar, pada nilai hari ini.",
-       "eg": "Sewa RM10,000 setahun untuk 5 tahun = hutang, tetapi direkod pada present value, bukan RM50,000."
+       "eg": {
+        "en": "Rent of RM10,000 a year for 5 years is a liability, but it is recorded at present value, not RM50,000.",
+        "ms": "Sewa RM10,000 setahun untuk 5 tahun = hutang, tetapi direkod pada present value, bukan RM50,000."
+       }
       }
      ]
     },
@@ -273,12 +337,20 @@
      ],
      "x": [
       {
+       "en": "Future payments are converted to today's value. Use the rate implicit in the lease first; if it is not known, use the lessee's incremental borrowing rate.",
        "ms": "Bayaran masa depan ditukar kepada nilai hari ini. Guna kadar dalam sewaan dahulu; jika tidak diketahui, guna kadar pinjaman syarikat sendiri.",
-       "eg": "RM10,000 setahun, 3 tahun, 8%: PV = 10,000 × 2.5771 = RM25,771."
+       "eg": {
+        "en": "RM10,000 a year, 3 years, 8%: PV = 10,000 × 2.5771 = RM25,771.",
+        "ms": "RM10,000 setahun, 3 tahun, 8%: PV = 10,000 × 2.5771 = RM25,771."
+       }
       },
       {
+       "en": "Start with the lease liability, add all other costs of obtaining the right of use, and deduct incentives received from the lessor.",
        "ms": "Bermula dengan hutang sewa, kemudian tambah semua kos lain untuk mendapatkan hak guna, dan tolak insentif daripada tuan punya.",
-       "eg": "25,771 + bayaran awal 2,000 + kos guaman 500 − insentif 1,000 = RM27,271."
+       "eg": {
+        "en": "25,771 + prepayment 2,000 + legal costs 500 − incentive 1,000 = RM27,271.",
+        "ms": "25,771 + bayaran awal 2,000 + kos guaman 500 − insentif 1,000 = RM27,271."
+       }
       }
      ]
     },
@@ -305,24 +377,44 @@
      ],
      "x": [
       {
+       "en": "These are payments of a fixed amount. Incentives receivable are deducted.",
        "ms": "Bayaran yang pasti jumlahnya. Insentif yang akan diterima ditolak.",
-       "eg": "Sewa RM10,000 setahun tetap."
+       "eg": {
+        "en": "A fixed rent of RM10,000 a year.",
+        "ms": "Sewa RM10,000 setahun tetap."
+       }
       },
       {
+       "en": "Payments that vary with an index or rate are included. Payments that vary with sales or usage are NOT included; they are expensed.",
        "ms": "Bayaran yang berubah ikut indeks atau kadar masuk. Bayaran yang berubah ikut jualan atau penggunaan TIDAK masuk; ia belanja.",
-       "eg": "Sewa naik ikut CPI = masuk. Sewa 5% daripada jualan = belanja semasa berlaku."
+       "eg": {
+        "en": "Rent linked to the CPI is included. Rent of 5% of sales is expensed when it occurs.",
+        "ms": "Sewa naik ikut CPI = masuk. Sewa 5% daripada jualan = belanja semasa berlaku."
+       }
       },
       {
+       "en": "The lessee guarantees the asset's value at the end of the lease. Only the amount EXPECTED to be payable is included.",
        "ms": "Penyewa menjamin nilai aset pada akhir sewaan. Hanya jumlah yang DIJANGKA perlu dibayar dimasukkan.",
-       "eg": "Dijamin RM5,000, dijangka bernilai RM4,000. Masukkan RM1,000."
+       "eg": {
+        "en": "Guaranteed RM5,000, expected value RM4,000. Include RM1,000.",
+        "ms": "Dijamin RM5,000, dijangka bernilai RM4,000. Masukkan RM1,000."
+       }
       },
       {
+       "en": "If the lessee is reasonably certain to buy, the purchase price is part of the lease payments.",
        "ms": "Kalau hampir pasti penyewa akan membeli, harga beli itu ialah sebahagian daripada bayaran.",
-       "eg": "Pilihan membeli pada RM100 sedangkan aset bernilai RM8,000: hampir pasti digunakan."
+       "eg": {
+        "en": "An option to buy at RM100 when the asset is worth RM8,000 will almost certainly be used.",
+        "ms": "Pilihan membeli pada RM100 sedangkan aset bernilai RM8,000: hampir pasti digunakan."
+       }
       },
       {
+       "en": "If the lease term reflects early termination, the penalty must be included.",
        "ms": "Kalau tempoh sewaan mengambil kira penamatan awal, penaltinya mesti dimasukkan.",
-       "eg": "Dijangka tamat pada tahun ke-3 dengan penalti RM3,000: masukkan RM3,000."
+       "eg": {
+        "en": "Termination is expected in year 3 with a penalty of RM3,000: include RM3,000.",
+        "ms": "Dijangka tamat pada tahun ke-3 dengan penalti RM3,000: masukkan RM3,000."
+       }
       }
      ]
     },
@@ -345,16 +437,28 @@
      ],
      "x": [
       {
+       "en": "The ROU asset is depreciated like PPE. Use the shorter period, unless the asset will belong to the lessee.",
        "ms": "ROU asset disusutnilaikan seperti PPE. Pilih tempoh yang lebih pendek, kecuali aset akan jadi milik penyewa.",
-       "eg": "Hayat mesin 8 tahun, sewaan 5 tahun: susut nilai 5 tahun. Kalau milik berpindah: 8 tahun."
+       "eg": {
+        "en": "Machine life 8 years, lease 5 years: depreciate over 5 years. If ownership transfers: 8 years.",
+        "ms": "Hayat mesin 8 tahun, sewaan 5 tahun: susut nilai 5 tahun. Kalau milik berpindah: 8 tahun."
+       }
       },
       {
+       "en": "It works like a bank loan: interest increases the liability and payments reduce it.",
        "ms": "Berfungsi seperti pinjaman bank: faedah menambah hutang, bayaran mengurangkannya.",
-       "eg": "Baki 25,771 + faedah 8% 2,062 − bayaran 10,000 = RM17,833."
+       "eg": {
+        "en": "Balance 25,771 + 8% interest 2,062 − payment 10,000 = RM17,833.",
+        "ms": "Baki 25,771 + faedah 8% 2,062 − bayaran 10,000 = RM17,833."
+       }
       },
       {
+       "en": "A single rental expense is replaced by two lines: depreciation and interest. The total is higher in the early years because interest is higher.",
        "ms": "Belanja sewa tunggal digantikan dengan dua baris: susut nilai dan faedah. Jumlahnya lebih tinggi pada tahun awal kerana faedah lebih besar.",
-       "eg": "Tahun 1: susut nilai 8,590 + faedah 2,062 = RM10,652, berbanding bayaran RM10,000."
+       "eg": {
+        "en": "Year 1: depreciation 8,590 + interest 2,062 = RM10,652, compared with a payment of RM10,000.",
+        "ms": "Tahun 1: susut nilai 8,590 + faedah 2,062 = RM10,652, berbanding bayaran RM10,000."
+       }
       }
      ]
     },
@@ -375,12 +479,20 @@
      ],
      "x": [
       {
+       "en": "For simplicity, short-term leases may be expensed directly. A lease with a purchase option does not qualify.",
        "ms": "Untuk memudahkan syarikat, sewaan pendek boleh terus dibelanjakan. Kalau ada pilihan membeli, tidak layak.",
-       "eg": "Sewa khemah 6 bulan RM600 sebulan: terus Dr Rental expense."
+       "eg": {
+        "en": "Renting a tent for 6 months at RM600 a month: Dr Rental expense directly.",
+        "ms": "Sewa khemah 6 bulan RM600 sebulan: terus Dr Rental expense."
+       }
       },
       {
+       "en": "It is judged by the value of the asset when NEW, not its present value.",
        "ms": "Dinilai berdasarkan harga aset semasa BARU, bukan nilainya sekarang.",
-       "eg": "Sewa tablet dan telefon pejabat. Kereta terpakai tidak layak kerana kereta baru mahal."
+       "eg": {
+        "en": "Office tablets and phones qualify. A used car does not, because a new car is expensive.",
+        "ms": "Sewa tablet dan telefon pejabat. Kereta terpakai tidak layak kerana kereta baru mahal."
+       }
       }
      ]
     },
@@ -971,8 +1083,12 @@
      "en": "The **lessor** classifies each lease at **inception**. The classification depends on **substance**, not legal form.",
      "ms": "**Lessor** mengelaskan setiap pajakan pada **permulaan**. Pengelasan bergantung pada **substansi**, bukan bentuk undang-undang.",
      "x": {
+      "en": "Substance over form: look at what really happens, not the name of the contract. \"Inception\" is the date of the agreement, earlier than commencement.",
       "ms": "\"Substance over form\": lihat apa yang sebenarnya berlaku, bukan nama kontrak. \"Inception\" ialah tarikh perjanjian, lebih awal daripada commencement.",
-      "eg": "Kontrak bertajuk \"Rental Agreement\" tetapi aset dipindahkan kepada penyewa pada akhir tempoh: ia finance lease."
+      "eg": {
+       "en": "A contract is titled \"Rental Agreement\" but the asset transfers to the lessee at the end: it is a finance lease.",
+       "ms": "Kontrak bertajuk \"Rental Agreement\" tetapi aset dipindahkan kepada penyewa pada akhir tempoh: ia finance lease."
+      }
      }
     },
     {
@@ -1017,12 +1133,20 @@
      ],
      "x": [
       {
+       "en": "Risks include breakdown, obsolescence and idle capacity. Rewards include profits and gains in value. If substantially all pass to the lessee, it is a finance lease.",
        "ms": "Risiko = rosak, lapuk, menganggur. Ganjaran = keuntungan dan kenaikan nilai. Kalau hampir semuanya berpindah kepada penyewa, ia finance lease.",
-       "eg": "Penyewa menggunakan mesin 9 daripada 10 tahun hayatnya dan menanggung semua kerosakan."
+       "eg": {
+        "en": "The lessee uses the machine for 9 of its 10 years and bears all breakdowns.",
+        "ms": "Penyewa menggunakan mesin 9 daripada 10 tahun hayatnya dan menanggung semua kerosakan."
+       }
       },
       {
+       "en": "In a finance lease the legal owner and the party that really enjoys the asset are different. In an operating lease the lessor is both.",
        "ms": "Dalam finance lease, pemilik di atas kertas dan penikmat sebenar ialah dua pihak berbeza. Dalam operating lease, lessor ialah kedua-duanya.",
-       "eg": "Sewa kereta di lapangan terbang: syarikat kereta kekal pemilik sepenuhnya."
+       "eg": {
+        "en": "Airport car rental: the car company remains the full owner.",
+        "ms": "Sewa kereta di lapangan terbang: syarikat kereta kekal pemilik sepenuhnya."
+       }
       }
      ]
     },
@@ -1044,24 +1168,44 @@
      ],
      "x": [
       {
+       "en": "If the asset finally belongs to the lessee, the rewards of ownership have clearly been transferred.",
        "ms": "Kalau aset akhirnya menjadi milik penyewa, jelas ganjaran pemilikan berpindah.",
-       "eg": "Selepas 5 tahun bayaran, lori dipindah milik tanpa bayaran tambahan."
+       "eg": {
+        "en": "After 5 years of payments, the lorry is transferred without further payment.",
+        "ms": "Selepas 5 tahun bayaran, lori dipindah milik tanpa bayaran tambahan."
+       }
       },
       {
+       "en": "A very low option price makes it almost certain that the lessee will buy.",
        "ms": "Harga pilihan yang sangat murah hampir memastikan penyewa akan membeli.",
-       "eg": "Boleh beli pada RM1,000 sedangkan nilai pasaran RM20,000."
+       "eg": {
+        "en": "It can be bought for RM1,000 when the market value is RM20,000.",
+        "ms": "Boleh beli pada RM1,000 sedangkan nilai pasaran RM20,000."
+       }
       },
       {
+       "en": "The lessee uses the major part of the asset's economic life, so little benefit is left for the lessor. MFRS 16 gives no fixed percentage.",
        "ms": "Penyewa menggunakan sebahagian besar hayat aset, jadi hampir tiada manfaat tinggal untuk lessor. MFRS 16 tidak menetapkan peratus.",
-       "eg": "Hayat 10 tahun, sewaan 9 tahun."
+       "eg": {
+        "en": "Economic life 10 years, lease 9 years.",
+        "ms": "Hayat 10 tahun, sewaan 9 tahun."
+       }
       },
       {
+       "en": "The present value of the payments is almost equal to the asset's fair value. It is as if the lessee bought it by instalments.",
        "ms": "Nilai hari ini bagi semua sewa hampir sama dengan harga aset. Seolah-olah penyewa membelinya secara ansuran.",
-       "eg": "PV sewa RM95,000, fair value aset RM100,000."
+       "eg": {
+        "en": "PV of payments RM95,000, fair value RM100,000.",
+        "ms": "PV sewa RM95,000, fair value aset RM100,000."
+       }
       },
       {
+       "en": "If only that lessee can use the asset, the lessor cannot lease it to others.",
        "ms": "Kalau hanya penyewa itu boleh menggunakannya, lessor tidak boleh menyewakannya kepada orang lain.",
-       "eg": "Mesin acuan khas untuk bentuk botol satu jenama minuman."
+       "eg": {
+        "en": "A special mould for the bottle shape of one drinks brand.",
+        "ms": "Mesin acuan khas untuk bentuk botol satu jenama minuman."
+       }
       }
      ]
     },
@@ -1098,12 +1242,20 @@
      ],
      "x": [
       {
+       "en": "The lessor has in effect \"sold\" the asset and given a loan. The asset goes out and a lease receivable comes in.",
        "ms": "Lessor seolah-olah telah \"menjual\" aset dan memberi pinjaman. Aset keluar, penghutang sewa masuk.",
-       "eg": "Dr Lease receivable 25,771, Cr Equipment 25,771 (jika tiada untung jualan)."
+       "eg": {
+        "en": "Dr Lease receivable 25,771, Cr Equipment 25,771 (if there is no selling profit).",
+        "ms": "Dr Lease receivable 25,771, Cr Equipment 25,771 (jika tiada untung jualan)."
+       }
       },
       {
+       "en": "Each receipt is split in two: part repays the principal and part is interest. The rate of return on the balance is constant.",
        "ms": "Setiap bayaran dipecah dua: sebahagian bayaran balik pokok, sebahagian faedah. Kadar pulangan tetap atas baki.",
-       "eg": "Terima RM10,000: finance income 2,062 (8% × 25,771) dan pokok 7,938."
+       "eg": {
+        "en": "RM10,000 is received: finance income 2,062 (8% × 25,771) and principal 7,938.",
+        "ms": "Terima RM10,000: finance income 2,062 (8% × 25,771) dan pokok 7,938."
+       }
       }
      ]
     },
@@ -1126,16 +1278,28 @@
      ],
      "x": [
       {
+       "en": "The asset still belongs to the lessor, so the lessor continues to depreciate it like other PPE.",
        "ms": "Aset masih milik lessor, jadi dia terus menyusutnilaikannya seperti PPE lain.",
-       "eg": "Syarikat kereta sewa menyusutnilaikan keretanya setiap tahun."
+       "eg": {
+        "en": "A car rental company depreciates its cars every year.",
+        "ms": "Syarikat kereta sewa menyusutnilaikan keretanya setiap tahun."
+       }
       },
       {
+       "en": "Income is spread evenly even if the receipts differ from year to year.",
        "ms": "Pendapatan disebar sama rata walaupun bayaran tidak sama setiap tahun.",
-       "eg": "3 tahun: RM0, RM15,000, RM15,000. Jumlah 30,000 ÷ 3 = RM10,000 setahun."
+       "eg": {
+        "en": "3 years: RM0, RM15,000, RM15,000. Total 30,000 ÷ 3 = RM10,000 a year.",
+        "ms": "3 tahun: RM0, RM15,000, RM15,000. Jumlah 30,000 ÷ 3 = RM10,000 setahun."
+       }
       },
       {
+       "en": "Costs are matched with rental income. Initial direct costs are added to the asset and expensed over the lease term.",
        "ms": "Kos dipadankan dengan pendapatan sewa. Initial direct costs ditambah pada aset dan dibelanjakan sepanjang tempoh sewaan.",
-       "eg": "Komisen ejen RM3,000 untuk sewaan 3 tahun: RM1,000 setahun."
+       "eg": {
+        "en": "Agent's commission of RM3,000 on a 3-year lease: RM1,000 a year.",
+        "ms": "Komisen ejen RM3,000 untuk sewaan 3 tahun: RM1,000 setahun."
+       }
       }
      ]
     },
@@ -1193,16 +1357,28 @@
      ],
      "x": [
       {
+       "en": "Finance: the asset becomes a receivable. Operating: the asset stays.",
        "ms": "Finance: aset bertukar menjadi penghutang. Operating: aset kekal.",
-       "eg": "Tengok balance sheet lessor: \"lease receivable\" bermaksud finance lease."
+       "eg": {
+        "en": "Look at the lessor's balance sheet: \"lease receivable\" means a finance lease.",
+        "ms": "Tengok balance sheet lessor: \"lease receivable\" bermaksud finance lease."
+       }
       },
       {
+       "en": "Finance income falls every year because the balance falls. Rental income is the same every year.",
        "ms": "Finance income mengecil setiap tahun kerana baki pinjaman berkurang. Rental income sama setiap tahun.",
-       "eg": "Finance: 2,062 → 1,427 → 741. Operating: RM10,000 setiap tahun."
+       "eg": {
+        "en": "Finance: 2,062 → 1,427 → 741. Operating: RM10,000 every year.",
+        "ms": "Finance: 2,062 → 1,427 → 741. Operating: RM10,000 setiap tahun."
+       }
       },
       {
+       "en": "An asset that has been derecognised cannot be depreciated.",
        "ms": "Tidak boleh menyusutnilaikan aset yang sudah dikeluarkan daripada akaun.",
-       "eg": "Perangkap exam: jangan kira depreciation untuk lessor dalam finance lease."
+       "eg": {
+        "en": "Exam trap: do not calculate depreciation for the lessor in a finance lease.",
+        "ms": "Perangkap exam: jangan kira depreciation untuk lessor dalam finance lease."
+       }
       }
      ]
     },
@@ -1247,28 +1423,52 @@
      ],
      "x": [
       {
+       "en": "Users need to separate owned assets from leased assets.",
        "ms": "Pembaca perlu membezakan aset yang dimiliki dengan aset yang hanya disewa.",
-       "eg": "\"Right-of-use assets RM500,000\" pada baris sendiri; \"Lease liabilities: current RM80,000, non-current RM350,000\"."
+       "eg": {
+        "en": "\"Right-of-use assets RM500,000\" on its own line; \"Lease liabilities: current RM80,000, non-current RM350,000\".",
+        "ms": "\"Right-of-use assets RM500,000\" pada baris sendiri; \"Lease liabilities: current RM80,000, non-current RM350,000\"."
+       }
       },
       {
+       "en": "The two effects of a lease on profit are shown separately.",
        "ms": "Dua kesan sewaan kepada untung ditunjukkan berasingan.",
-       "eg": "Susut nilai ROU: bangunan RM60,000, kenderaan RM20,000. Faedah sewa RM15,000."
+       "eg": {
+        "en": "ROU depreciation: buildings RM60,000, vehicles RM20,000. Lease interest RM15,000.",
+        "ms": "Susut nilai ROU: bangunan RM60,000, kenderaan RM20,000. Faedah sewa RM15,000."
+       }
       },
       {
+       "en": "Leases exempted from the balance sheet are still disclosed so that nothing is hidden.",
        "ms": "Sewaan yang dikecualikan daripada balance sheet tetap didedahkan supaya tiada yang tersembunyi.",
-       "eg": "\"Sewaan jangka pendek RM7,200; sewaan mengikut jualan RM12,000.\""
+       "eg": {
+        "en": "\"Short-term leases RM7,200; leases based on sales RM12,000.\"",
+        "ms": "\"Sewaan jangka pendek RM7,200; sewaan mengikut jualan RM12,000.\""
+       }
       },
       {
+       "en": "This shows the actual cash paid and the additions to right-of-use assets during the year.",
        "ms": "Menunjukkan jumlah tunai sebenar yang dibayar dan pertambahan hak guna tahun itu.",
-       "eg": "\"Jumlah tunai keluar untuk sewaan: RM110,000.\""
+       "eg": {
+        "en": "\"Total cash outflow for leases: RM110,000.\"",
+        "ms": "\"Jumlah tunai keluar untuk sewaan: RM110,000.\""
+       }
       },
       {
+       "en": "This shows when the lease liabilities must be paid, so users can assess liquidity.",
        "ms": "Menunjukkan bila hutang sewa perlu dibayar, supaya pembaca menilai keupayaan tunai.",
-       "eg": "Kurang 1 tahun RM80,000; 1 hingga 5 tahun RM250,000; lebih 5 tahun RM100,000."
+       "eg": {
+        "en": "Under 1 year RM80,000; 1 to 5 years RM250,000; over 5 years RM100,000.",
+        "ms": "Kurang 1 tahun RM80,000; 1 hingga 5 tahun RM250,000; lebih 5 tahun RM100,000."
+       }
       },
       {
+       "en": "This explains important terms that could affect future payments.",
        "ms": "Penerangan syarat penting yang boleh mempengaruhi bayaran masa depan.",
-       "eg": "\"Sewaan kedai boleh dilanjutkan 3 tahun lagi atas pilihan syarikat.\""
+       "eg": {
+        "en": "\"The shop lease can be extended for another 3 years at the company's option.\"",
+        "ms": "\"Sewaan kedai boleh dilanjutkan 3 tahun lagi atas pilihan syarikat.\""
+       }
       }
      ]
     },
@@ -1289,12 +1489,20 @@
      ],
      "x": [
       {
+       "en": "A finance lessor shows selling profit, finance income and a schedule of future receipts.",
        "ms": "Lessor finance lease menunjukkan untung jualan, faedah dan jadual kutipan akan datang.",
-       "eg": "\"Bayaran sewa akan diterima: tahun 1 RM10,000, tahun 2 RM10,000.\""
+       "eg": {
+        "en": "\"Lease payments receivable: year 1 RM10,000, year 2 RM10,000.\"",
+        "ms": "\"Bayaran sewa akan diterima: tahun 1 RM10,000, tahun 2 RM10,000.\""
+       }
       },
       {
+       "en": "An operating lessor shows future rentals and the assets leased out.",
        "ms": "Lessor operating lease menunjukkan sewa yang akan diterima dan aset yang sedang disewakan.",
-       "eg": "\"Bangunan disewakan kepada pihak lain: RM4 juta.\""
+       "eg": {
+        "en": "\"Buildings leased to others: RM4 million.\"",
+        "ms": "\"Bangunan disewakan kepada pihak lain: RM4 juta.\""
+       }
       }
      ]
     },
@@ -1330,20 +1538,36 @@
      ],
      "x": [
       {
+       "en": "For the lessee, land and buildings are both recorded as ROU assets. They may be separated by their relative prices.",
        "ms": "Bagi penyewa, tanah dan bangunan sama-sama direkod sebagai ROU asset. Boleh diasingkan mengikut harga masing-masing.",
-       "eg": "Sewa kilang dengan tanahnya: ROU tanah RM200,000, ROU bangunan RM600,000."
+       "eg": {
+        "en": "A factory leased with its land: ROU land RM200,000, ROU building RM600,000.",
+        "ms": "Sewa kilang dengan tanahnya: ROU tanah RM200,000, ROU bangunan RM600,000."
+       }
       },
       {
+       "en": "The lessor assesses the two elements separately because their lives are different.",
        "ms": "Lessor menilai dua bahagian itu sendiri-sendiri kerana sifat hayatnya berbeza.",
-       "eg": "Bangunan mungkin finance lease, tanahnya operating lease."
+       "eg": {
+        "en": "The building may be a finance lease and the land an operating lease.",
+        "ms": "Bangunan mungkin finance lease, tanahnya operating lease."
+       }
       },
       {
+       "en": "Land has an indefinite life, so a lease rarely covers the major part of it, unless ownership will transfer.",
        "ms": "Tanah tidak habis hayat, jadi sewaan jarang meliputi \"sebahagian besar\" hayatnya, kecuali miliknya akan berpindah.",
-       "eg": "Sewa tanah 30 tahun tanpa pindah milik: biasanya operating lease."
+       "eg": {
+        "en": "A 30-year land lease without transfer of title is usually an operating lease.",
+        "ms": "Sewa tanah 30 tahun tanpa pindah milik: biasanya operating lease."
+       }
       },
       {
+       "en": "If the value of the land is immaterial, separating it is not worthwhile.",
        "ms": "Kalau nilai tanah terlalu kecil, tidak berbaloi mengasingkannya.",
-       "eg": "Tanah 2% daripada jumlah nilai: anggap semuanya bangunan."
+       "eg": {
+        "en": "Land is 2% of the total value: treat it all as building.",
+        "ms": "Tanah 2% daripada jumlah nilai: anggap semuanya bangunan."
+       }
       }
      ]
     }
@@ -1363,8 +1587,12 @@
      "en": "A manufacturer or dealer lessor that grants a **finance lease** recognises **selling profit** at commencement, plus finance income over the term:",
      "ms": "Lessor pengilang atau peniaga yang memberi **pajakan kewangan** mengiktiraf **untung jualan** pada permulaan, serta pendapatan kewangan sepanjang tempoh:",
      "x": {
+      "en": "A manufacturer or dealer earns TWO kinds of income: selling profit (now) and finance income (over the term).",
       "ms": "Pengilang atau pengedar mendapat DUA jenis pendapatan: untung menjual barang (sekarang) dan faedah memberi pembiayaan (sepanjang tempoh).",
-      "eg": "Pengedar traktor menyewakan traktor selama hayatnya: untung jualan hari pertama, faedah setiap tahun."
+      "eg": {
+       "en": "A tractor dealer leases a tractor for its whole life: selling profit on day one, interest every year.",
+       "ms": "Pengedar traktor menyewakan traktor selama hayatnya: untung jualan hari pertama, faedah setiap tahun."
+      }
      }
     },
     {
@@ -1423,20 +1651,36 @@
      ],
      "x": [
       {
+       "en": "Take the LOWER amount so that revenue is not overstated.",
        "ms": "Ambil yang LEBIH RENDAH supaya hasil tidak terlebih nyata.",
-       "eg": "Fair value RM100,000, PV bayaran RM97,000. Revenue = RM97,000."
+       "eg": {
+        "en": "Fair value RM100,000, PV of payments RM97,000. Revenue = RM97,000.",
+        "ms": "Fair value RM100,000, PV bayaran RM97,000. Revenue = RM97,000."
+       }
       },
       {
+       "en": "The part of the asset that will return to the lessor (unguaranteed residual) has not been sold, so it is deducted from cost.",
        "ms": "Bahagian aset yang akan kembali kepada lessor (unguaranteed residual) belum dijual, jadi ditolak daripada kos.",
-       "eg": "Kos RM70,000 − PV residual RM3,000 = RM67,000."
+       "eg": {
+        "en": "Cost RM70,000 − PV of residual RM3,000 = RM67,000.",
+        "ms": "Kos RM70,000 − PV residual RM3,000 = RM67,000."
+       }
       },
       {
+       "en": "This is the normal gross profit.",
        "ms": "Untung kasar biasa.",
-       "eg": "97,000 − 67,000 = RM30,000."
+       "eg": {
+        "en": "97,000 − 67,000 = RM30,000.",
+        "ms": "97,000 − 67,000 = RM30,000."
+       }
       },
       {
+       "en": "The receivable covers the lease payments and the value of the asset expected to return.",
        "ms": "Penghutang meliputi bayaran sewa dan nilai aset yang dijangka kembali.",
-       "eg": "97,000 + 3,000 = RM100,000."
+       "eg": {
+        "en": "97,000 + 3,000 = RM100,000.",
+        "ms": "97,000 + 3,000 = RM100,000."
+       }
       }
      ]
     },
@@ -1710,8 +1954,12 @@
      "en": "The seller-lessee first asks: **does the transfer satisfy MFRS 15 as a sale?**",
      "ms": "Penjual-lessee mula-mula bertanya: **adakah pemindahan memenuhi MFRS 15 sebagai jualan?**",
      "x": {
+      "en": "A company sells its asset and then leases it back. First ask: has control really passed (a true sale), or is it only a disguised loan?",
       "ms": "Syarikat menjual asetnya, kemudian menyewanya balik. Tanya dahulu: adakah kawalan benar-benar berpindah (jualan sebenar), atau ini hanya pinjaman yang disamarkan?",
-      "eg": "Syarikat menjual pejabatnya RM5 juta untuk mendapatkan tunai dan terus menggunakannya dengan menyewa 10 tahun."
+      "eg": {
+       "en": "A company sells its office for RM5 million to raise cash and continues to use it under a 10-year lease.",
+       "ms": "Syarikat menjual pejabatnya RM5 juta untuk mendapatkan tunai dan terus menggunakannya dengan menyewa 10 tahun."
+      }
      }
     },
     {
@@ -1756,12 +2004,20 @@
      ],
      "x": [
       {
+       "en": "If it is a true sale, a gain is recognised only on the rights transferred, because part of the rights is retained. If it is not a sale, treat it as a loan.",
        "ms": "Kalau jualan sebenar, untung hanya diiktiraf bagi bahagian hak yang benar-benar diserahkan, kerana sebahagian hak masih dipegang. Kalau bukan jualan, anggap sebagai pinjaman.",
-       "eg": "CA RM800,000, fair value RM1,000,000, PV sewa RM600,000. Hak dikekalkan 60%: ROU = RM480,000; untung = 200,000 × 40% = RM80,000."
+       "eg": {
+        "en": "CA RM800,000, fair value RM1,000,000, PV of rent RM600,000. Rights retained 60%: ROU = RM480,000; gain = 200,000 × 40% = RM80,000.",
+        "ms": "CA RM800,000, fair value RM1,000,000, PV sewa RM600,000. Hak dikekalkan 60%: ROU = RM480,000; untung = 200,000 × 40% = RM80,000."
+       }
       },
       {
+       "en": "The buyer records the asset bought and becomes the lessor. If it is not a sale, the buyer has really given a loan.",
        "ms": "Pembeli merekod aset yang dibeli dan menjadi lessor. Kalau bukan jualan, dia sebenarnya memberi pinjaman.",
-       "eg": "Bukan jualan: pembeli merekod Dr Financial asset RM1,000,000, bukan Dr Building."
+       "eg": {
+        "en": "Not a sale: the buyer records Dr Financial asset RM1,000,000, not Dr Building.",
+        "ms": "Bukan jualan: pembeli merekod Dr Financial asset RM1,000,000, bukan Dr Building."
+       }
       }
      ]
     },
@@ -2054,8 +2310,12 @@
      "en": "Lease accounting applies **substance over form**: what matters is who has the **risks and rewards** and **control of use**, not who holds legal title.",
      "ms": "Perakaunan pajakan guna **substansi mengatasi bentuk**: yang penting ialah siapa ada **risiko dan ganjaran** dan **kawalan penggunaan**, bukan siapa pegang hak milik sah.",
      "x": {
+      "en": "Legal ownership does not decide the accounting. What matters is who really enjoys and controls the asset.",
       "ms": "Hak milik di atas kertas tidak menentukan perakaunan. Yang dilihat ialah siapa yang benar-benar menikmati dan mengawal aset.",
-      "eg": "Geran atas nama bank, tetapi syarikat menggunakan mesin itu sepanjang hayatnya. Mesin nampak dalam buku syarikat."
+      "eg": {
+       "en": "The title is in the bank's name, but the company uses the machine for its whole life. The machine appears in the company's books.",
+       "ms": "Geran atas nama bank, tetapi syarikat menggunakan mesin itu sepanjang hayatnya. Mesin nampak dalam buku syarikat."
+      }
      }
     },
     {
@@ -2083,28 +2343,52 @@
      ],
      "x": [
       {
+       "en": "\"Off-balance-sheet\" means a debt exists but is not shown. Investors may be misled because the company looks less indebted.",
        "ms": "\"Off-balance-sheet\" bermaksud hutang yang wujud tetapi tidak ditunjukkan. Pelabur tertipu kerana syarikat nampak kurang berhutang.",
-       "eg": "Syarikat penerbangan dengan 100 pesawat sewa dahulu boleh menunjukkan hampir tiada hutang sewa."
+       "eg": {
+        "en": "An airline with 100 leased aircraft could once show almost no lease liability.",
+        "ms": "Syarikat penerbangan dengan 100 pesawat sewa dahulu boleh menunjukkan hampir tiada hutang sewa."
+       }
       },
       {
+       "en": "One method for all leases removes the chance to choose a favourable classification.",
        "ms": "Satu kaedah untuk semua sewaan menghapuskan ruang memilih kelas yang \"cantik\".",
-       "eg": "Dulu kontrak direka supaya menjadi operating lease. Kini caranya tidak memberi kesan."
+       "eg": {
+        "en": "Contracts used to be designed to be operating leases. Now this makes no difference.",
+        "ms": "Dulu kontrak direka supaya menjadi operating lease. Kini caranya tidak memberi kesan."
+       }
       },
       {
+       "en": "Almost all leases now appear in the statements, except for two small exemptions.",
        "ms": "Hampir semua sewaan kini nampak dalam penyata, kecuali dua pengecualian kecil.",
-       "eg": "Sewa 40 cawangan kedai kini semuanya masuk balance sheet."
+       "eg": {
+        "en": "Leases of 40 shop branches are now all in the balance sheet.",
+        "ms": "Sewa 40 cawangan kedai kini semuanya masuk balance sheet."
+       }
       },
       {
+       "en": "The important line is now lease or service, because a service stays outside the balance sheet.",
        "ms": "Sekarang garisan penting ialah lease atau service, kerana service kekal di luar balance sheet.",
-       "eg": "Sewa ruang gudang tertentu = lease. Bayar syarikat menyimpan barang di mana-mana ruang = service."
+       "eg": {
+        "en": "Renting a specific warehouse space = lease. Paying a company to store goods in any space = service.",
+        "ms": "Sewa ruang gudang tertentu = lease. Bayar syarikat menyimpan barang di mana-mana ruang = service."
+       }
       },
       {
+       "en": "A sublease means leasing out an asset that you yourself lease. The same rules apply.",
        "ms": "Sublease ialah menyewakan semula aset yang anda sendiri sewa. Peraturan yang sama digunakan.",
-       "eg": "Anda menyewa 3 tingkat dan menyewakan 1 tingkat kepada syarikat lain."
+       "eg": {
+        "en": "You lease 3 floors and sublet 1 floor to another company.",
+        "ms": "Anda menyewa 3 tingkat dan menyewakan 1 tingkat kepada syarikat lain."
+       }
       },
       {
+       "en": "This stops a company from recording a \"selling profit\" when the asset has not really been sold.",
        "ms": "Ini menghalang syarikat merekod \"untung jualan\" apabila aset sebenarnya tidak dijual.",
-       "eg": "Kalau penjual masih ada hak membeli balik aset, biasanya ia bukan jualan."
+       "eg": {
+        "en": "If the seller still has the right to buy the asset back, it is usually not a sale.",
+        "ms": "Kalau penjual masih ada hak membeli balik aset, biasanya ia bukan jualan."
+       }
       }
      ]
     },

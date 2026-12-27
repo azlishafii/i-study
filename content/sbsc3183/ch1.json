@@ -45,8 +45,12 @@
      "en": "The basis period is the period whose income is taxed in a given Year of Assessment (YA). Getting it right affects three areas of tax management.",
      "ms": "Tempoh asas ialah tempoh yang pendapatannya dicukai dalam sesuatu Tahun Taksiran (YA). Ketepatannya memberi kesan kepada tiga bidang pengurusan cukai.",
      "x": {
+      "en": "YA is the tax year. The basis period is the business period whose profit is taxed for that year. The two are not always the same.",
       "ms": "YA ialah tahun cukai. Basis period ialah tempoh perniagaan yang untungnya dikenakan cukai bagi tahun itu. Kedua-duanya tidak semestinya sama.",
-      "eg": "Syarikat tutup akaun 30 Jun. Untung 1.7.2025 hingga 30.6.2026 dicukai dalam YA2026."
+      "eg": {
+       "en": "A company closes its accounts on 30 June. Profit from 1.7.2025 to 30.6.2026 is taxed in YA2026.",
+       "ms": "Syarikat tutup akaun 30 Jun. Untung 1.7.2025 hingga 30.6.2026 dicukai dalam YA2026."
+      }
      }
     },
     {
@@ -95,16 +99,28 @@
      ],
      "x": [
       {
+       "en": "Until the basis period is certain, you do not know when the forms must be filed.",
        "ms": "Selagi basis period belum pasti, anda tidak tahu bila borang perlu dihantar.",
-       "eg": "Tutup akaun 30.6.2026: semua tarikh akhir YA2026 dikira daripada tarikh itu."
+       "eg": {
+        "en": "Accounts close on 30.6.2026: all YA2026 deadlines are counted from that date.",
+        "ms": "Tutup akaun 30.6.2026: semua tarikh akhir YA2026 dikira daripada tarikh itu."
+       }
       },
       {
+       "en": "The estimate of tax (CP204) is made for one basis period.",
        "ms": "Anggaran cukai (CP204) dibuat untuk satu basis period.",
-       "eg": "Basis period Januari hingga Disember 2026: anggarkan untung bagi 12 bulan itu."
+       "eg": {
+        "en": "Basis period January to December 2026: estimate the profit for those 12 months.",
+        "ms": "Basis period Januari hingga Disember 2026: anggarkan untung bagi 12 bulan itu."
+       }
       },
       {
+       "en": "If the period is wrong, profit and capital allowances go into the wrong year.",
        "ms": "Jika tempohnya salah, untung dan capital allowance masuk ke tahun yang salah.",
-       "eg": "Lori dibeli 5.1.2026 dituntut dalam YA2026, bukan YA2025, bagi syarikat yang tutup akaun 31 Disember."
+       "eg": {
+        "en": "A lorry bought on 5.1.2026 is claimed in YA2026, not YA2025, by a company that closes on 31 December.",
+        "ms": "Lori dibeli 5.1.2026 dituntut dalam YA2026, bukan YA2025, bagi syarikat yang tutup akaun 31 Disember."
+       }
       }
      ]
     },
@@ -129,8 +145,12 @@
      "en": "Commencement is the date the core or integral activity of the business begins [s21A(8)].",
      "ms": "Permulaan ialah tarikh aktiviti teras atau penting perniagaan bermula [s21A(8)].",
      "x": {
+      "en": "A business commences when its CORE activity starts, not on the date the company is registered with SSM.",
       "ms": "Perniagaan bermula apabila kerja TERASNYA bermula, bukan pada tarikh syarikat didaftarkan dengan SSM.",
-      "eg": "Kedai roti didaftarkan 2 Januari, dibuka 15 Mac. Tarikh mula ialah 15 Mac."
+      "eg": {
+       "en": "A bakery is registered on 2 January and opens on 15 March. The commencement date is 15 March.",
+       "ms": "Kedai roti didaftarkan 2 Januari, dibuka 15 Mac. Tarikh mula ialah 15 Mac."
+      }
      }
     },
     {
@@ -189,20 +209,36 @@
      ],
      "x": [
       {
+       "en": "A factory commences when it is ready to produce: the machines are there AND the raw materials have arrived.",
        "ms": "Kilang dianggap bermula apabila sudah bersedia mengeluar: mesin ada DAN bahan mentah sudah sampai.",
-       "eg": "Mesin siap dipasang 1 Mei, bahan mentah tiba 20 Mei. Mula 20 Mei."
+       "eg": {
+        "en": "Machines are installed on 1 May and raw materials arrive on 20 May. It commences on 20 May.",
+        "ms": "Mesin siap dipasang 1 Mei, bahan mentah tiba 20 Mei. Mula 20 Mei."
+       }
       },
       {
+       "en": "A shop commences on the day it opens to the public with goods for sale.",
        "ms": "Kedai bermula pada hari pintu dibuka kepada orang ramai dengan barang untuk dijual.",
-       "eg": "Ubah suai pada April, buka kepada pelanggan 1 Jun. Mula 1 Jun."
+       "eg": {
+        "en": "Renovation in April, open to customers on 1 June. It commences on 1 June.",
+        "ms": "Ubah suai pada April, buka kepada pelanggan 1 Jun. Mula 1 Jun."
+       }
       },
       {
+       "en": "A hotel commences when guests can stay and dine.",
        "ms": "Hotel bermula apabila tetamu boleh menginap dan makan.",
-       "eg": "Lobi siap pada Mac, tetapi bilik dan dapur siap 1 Julai. Mula 1 Julai."
+       "eg": {
+        "en": "The lobby is ready in March, but the rooms and kitchen are ready on 1 July. It commences on 1 July.",
+        "ms": "Lobi siap pada Mac, tetapi bilik dan dapur siap 1 Julai. Mula 1 Julai."
+       }
       },
       {
+       "en": "An investment company commences when it makes its first investment.",
        "ms": "Syarikat pelaburan bermula apabila ia membuat pelaburan pertama.",
-       "eg": "Membeli saham pertama pada 10 Februari. Mula 10 Februari."
+       "eg": {
+        "en": "It buys its first shares on 10 February. It commences on 10 February.",
+        "ms": "Membeli saham pertama pada 10 Februari. Mula 10 Februari."
+       }
       }
      ]
     },
@@ -227,20 +263,36 @@
      ],
      "x": [
       {
+       "en": "New company: the first period is often shorter or longer than 12 months.",
        "ms": "Syarikat baru: tempoh pertama sering lebih pendek atau lebih panjang daripada 12 bulan.",
-       "eg": "Mula 1.5.2025, akaun pertama tutup 31.12.2025 (8 bulan)."
+       "eg": {
+        "en": "Starts 1.5.2025, first accounts close 31.12.2025 (8 months).",
+        "ms": "Mula 1.5.2025, akaun pertama tutup 31.12.2025 (8 bulan)."
+       }
       },
       {
+       "en": "An existing company changes its accounting date, so one period has an unusual length.",
        "ms": "Syarikat lama menukar tarikh tutup akaun, jadi ada satu tempoh yang ganjil.",
-       "eg": "Tukar 31 Disember kepada 31 Mac supaya sama dengan syarikat induk."
+       "eg": {
+        "en": "It changes from 31 December to 31 March to match its parent company.",
+        "ms": "Tukar 31 Disember kepada 31 Mac supaya sama dengan syarikat induk."
+       }
       },
       {
+       "en": "An existing company starts a new type of business. The new business follows the existing period.",
        "ms": "Syarikat lama membuka perniagaan jenis baru. Perniagaan baru mengikut tempoh yang sedia ada.",
-       "eg": "Kilang roti membuka hotel."
+       "eg": {
+        "en": "A bread factory opens a hotel.",
+        "ms": "Kilang roti membuka hotel."
+       }
       },
       {
+       "en": "A company becomes a partner. Its share in the partnership is treated as a new operation.",
        "ms": "Syarikat menjadi rakan kongsi. Bahagiannya dalam perkongsian dianggap operasi baru.",
-       "eg": "ABC Sdn Bhd bergabung dengan XYZ dalam perkongsian perundingan."
+       "eg": {
+        "en": "ABC Sdn Bhd joins XYZ in a consulting partnership.",
+        "ms": "ABC Sdn Bhd bergabung dengan XYZ dalam perkongsian perundingan."
+       }
       }
      ]
     }
@@ -260,8 +312,12 @@
      "en": "Look at the calendar year in which the first accounts end (a company’s YA follows the calendar year). My reading of slide 7:",
      "ms": "Lihat tahun kalendar akaun pertama berakhir (YA syarikat mengikut tahun kalendar). Bacaan saya bagi slaid 7:",
      "x": {
+      "en": "A quick method: ask only one question, \"In which calendar year do the first accounts close?\" That is the first YA with a basis period.",
       "ms": "Cara cepat: tanya satu soalan sahaja, \"Akaun pertama tutup dalam tahun kalendar yang mana?\" Itulah YA pertama yang ada basis period.",
-      "eg": "Akaun pertama tutup 31.3.2026, jadi YA2026."
+      "eg": {
+       "en": "The first accounts close on 31.3.2026, so it is YA2026.",
+       "ms": "Akaun pertama tutup 31.3.2026, jadi YA2026."
+      }
      }
     },
     {
@@ -310,16 +366,28 @@
      ],
      "x": [
       {
+       "en": "Starts and closes in the same year: that YA takes the whole period.",
        "ms": "Mula dan tutup dalam tahun yang sama: YA itu mengambil keseluruhan tempoh.",
-       "eg": "1.4.2026 hingga 31.12.2026: YA2026, 9 bulan."
+       "eg": {
+        "en": "1.4.2026 to 31.12.2026: YA2026, 9 months.",
+        "ms": "1.4.2026 hingga 31.12.2026: YA2026, 9 bulan."
+       }
       },
       {
+       "en": "Closes in the second year: the first year has no basis period and the second year takes everything.",
        "ms": "Tutup pada tahun kedua: tahun pertama kosong, dan tahun kedua mengambil semuanya.",
-       "eg": "1.9.2025 hingga 31.8.2026: YA2025 tiada, YA2026 = 12 bulan."
+       "eg": {
+        "en": "1.9.2025 to 31.8.2026: YA2025 none, YA2026 = 12 months.",
+        "ms": "1.9.2025 hingga 31.8.2026: YA2025 tiada, YA2026 = 12 bulan."
+       }
       },
       {
+       "en": "Closes in the third year: the first two years have no basis period.",
        "ms": "Tutup pada tahun ketiga: dua tahun pertama kosong.",
-       "eg": "1.12.2024 hingga 31.3.2026: YA2024 dan YA2025 tiada, YA2026 = 16 bulan."
+       "eg": {
+        "en": "1.12.2024 to 31.3.2026: YA2024 and YA2025 none, YA2026 = 16 months.",
+        "ms": "1.12.2024 hingga 31.3.2026: YA2024 dan YA2025 tiada, YA2026 = 16 bulan."
+       }
       }
      ]
     },
@@ -384,20 +452,36 @@
      ],
      "x": [
       {
+       "en": "It starts and closes in 2025, so YA2025 takes 8 months. After that it returns to the normal 12 months.",
        "ms": "Mula dan tutup dalam 2025, jadi YA2025 mengambil 8 bulan. Selepas itu kembali kepada 12 bulan biasa.",
-       "eg": "YA2026 bermula sehari selepas akaun pertama tutup, iaitu 1.10.2025."
+       "eg": {
+        "en": "YA2026 starts the day after the first accounts close, which is 1.10.2025.",
+        "ms": "YA2026 bermula sehari selepas akaun pertama tutup, iaitu 1.10.2025."
+       }
       },
       {
+       "en": "It closes in 2025 (the second year), so YA2024 has no basis period.",
        "ms": "Tutup dalam 2025 (tahun kedua), jadi YA2024 tidak ada basis period.",
-       "eg": "Untung Mei hingga Disember 2024 tidak hilang; ia masuk ke YA2025."
+       "eg": {
+        "en": "Profit from May to December 2024 is not lost; it goes into YA2025.",
+        "ms": "Untung Mei hingga Disember 2024 tidak hilang; ia masuk ke YA2025."
+       }
       },
       {
+       "en": "15 months, but it still closes in the second year. The length of the period does not change the answer.",
        "ms": "15 bulan, tetapi masih tutup pada tahun kedua. Panjang tempoh tidak mengubah jawapan.",
-       "eg": "Jangan pecahkan 15 bulan itu; YA2025 mengambil semuanya."
+       "eg": {
+        "en": "Do not split the 15 months; YA2025 takes everything.",
+        "ms": "Jangan pecahkan 15 bulan itu; YA2025 mengambil semuanya."
+       }
       },
       {
+       "en": "It starts in 2024 and closes in 2026 (the third year). YA2024 and YA2025 have no basis period.",
        "ms": "Mula 2024, tutup 2026 (tahun ketiga). YA2024 dan YA2025 tiada basis period.",
-       "eg": "Cukai bagi 18 bulan untung dikira sekali gus dalam YA2026."
+       "eg": {
+        "en": "Tax on 18 months of profit is computed all at once in YA2026.",
+        "ms": "Cukai bagi 18 bulan untung dikira sekali gus dalam YA2026."
+       }
       }
      ]
     },
@@ -488,24 +572,44 @@
      ],
      "x": [
       {
+       "en": "A new company with a period of more than 6 months has 3 months to submit its estimate.",
        "ms": "Syarikat baru dengan tempoh melebihi 6 bulan ada 3 bulan untuk menghantar anggaran.",
-       "eg": "Mula 1.3.2026: hantar e-CP204 sebelum akhir Mei 2026."
+       "eg": {
+        "en": "Starts 1.3.2026: submit e-CP204 by the end of May 2026.",
+        "ms": "Mula 1.3.2026: hantar e-CP204 sebelum akhir Mei 2026."
+       }
       },
       {
+       "en": "The period is too short, so no estimate is needed for that YA.",
        "ms": "Tempoh terlalu pendek, jadi tidak perlu anggaran untuk YA itu.",
-       "eg": "Mula 1.9.2026, tutup 31.12.2026 (4 bulan): tiada CP204 bagi YA2026."
+       "eg": {
+        "en": "Starts 1.9.2026, closes 31.12.2026 (4 months): no CP204 for YA2026.",
+        "ms": "Mula 1.9.2026, tutup 31.12.2026 (4 bulan): tiada CP204 bagi YA2026."
+       }
       },
       {
+       "en": "A new small company is exempt from CP204 for two YAs. Tax must still be paid; only the estimate and instalments are not needed.",
        "ms": "Syarikat kecil yang baru diberi rehat dua YA daripada CP204. Cukai tetap perlu dibayar, cuma tidak perlu anggaran dan ansuran.",
-       "eg": "Modal RM500,000, mula 1.2.2025 dan tutup 31.12.2025: tiada CP204 bagi YA2025 dan YA2026."
+       "eg": {
+        "en": "Capital RM500,000, starts 1.2.2025 and closes 31.12.2025: no CP204 for YA2025 and YA2026.",
+        "ms": "Modal RM500,000, mula 1.2.2025 dan tutup 31.12.2025: tiada CP204 bagi YA2025 dan YA2026."
+       }
       },
       {
+       "en": "A company with large capital has no exemption even if it is new.",
        "ms": "Syarikat bermodal besar tidak mendapat pengecualian walaupun baru.",
-       "eg": "Modal RM3 juta: hantar CP204 dalam 3 bulan pertama."
+       "eg": {
+        "en": "Capital RM3 million: submit CP204 within the first 3 months.",
+        "ms": "Modal RM3 juta: hantar CP204 dalam 3 bulan pertama."
+       }
       },
       {
+       "en": "An existing company must estimate BEFORE its year begins.",
        "ms": "Syarikat lama mesti menganggar SEBELUM tahunnya bermula.",
-       "eg": "Basis period bermula 1.1.2027: hantar selewat-lewatnya 1.12.2026 (30 hari sebelum)."
+       "eg": {
+        "en": "Basis period starts 1.1.2027: submit by 1.12.2026 at the latest (30 days before).",
+        "ms": "Basis period bermula 1.1.2027: hantar selewat-lewatnya 1.12.2026 (30 hari sebelum)."
+       }
       }
      ]
     },
@@ -531,12 +635,20 @@
      ],
      "x": [
       {
+       "en": "There are no past records in the first year, so use a profit forecast.",
        "ms": "Tahun pertama tiada rekod lama, jadi guna unjuran untung.",
-       "eg": "Jangka untung RM200,000. Kadar 15% bagi RM150,000 (22,500) + 17% bagi RM50,000 (8,500) = anggaran RM31,000."
+       "eg": {
+        "en": "Expected profit RM200,000. 15% on RM150,000 (22,500) + 17% on RM50,000 (8,500) = estimate RM31,000.",
+        "ms": "Jangka untung RM200,000. Kadar 15% bagi RM150,000 (22,500) + 17% bagi RM50,000 (8,500) = anggaran RM31,000."
+       }
       },
       {
+       "en": "From the second year, the estimate cannot be too low. The base is last year's LATEST estimate.",
        "ms": "Tahun kedua dan seterusnya: tidak boleh menganggar terlalu rendah. Asasnya anggaran TERAKHIR tahun lepas.",
-       "eg": "Anggaran lepas RM100,000, dipinda ke RM120,000. Minimum sekarang 85% × 120,000 = RM102,000."
+       "eg": {
+        "en": "Last estimate RM100,000, revised to RM120,000. The minimum now is 85% × 120,000 = RM102,000.",
+        "ms": "Anggaran lepas RM100,000, dipinda ke RM120,000. Minimum sekarang 85% × 120,000 = RM102,000."
+       }
       }
      ]
     },
@@ -562,12 +674,20 @@
      ],
      "x": [
       {
+       "en": "The estimate is divided equally and paid by the 15th of each month.",
        "ms": "Anggaran dibahagi sama rata dan dibayar setiap bulan sebelum atau pada 15 hari bulan.",
-       "eg": "Anggaran RM120,000 ÷ 12 = RM10,000 sebulan."
+       "eg": {
+        "en": "Estimate RM120,000 ÷ 12 = RM10,000 a month.",
+        "ms": "Anggaran RM120,000 ÷ 12 = RM10,000 sebulan."
+       }
       },
       {
+       "en": "An existing company starts paying in the 2nd month of its period; a new company in the 6th month.",
        "ms": "Syarikat lama mula membayar pada bulan ke-2 tempohnya; syarikat baru pada bulan ke-6.",
-       "eg": "Lama, tempoh mula Januari: ansuran pertama 15 Februari. Baru, mula Januari: 15 Jun."
+       "eg": {
+        "en": "Existing, period starts in January: first instalment 15 February. New, starts in January: 15 June.",
+        "ms": "Lama, tempoh mula Januari: ansuran pertama 15 Februari. Baru, mula Januari: 15 Jun."
+       }
       }
      ]
     },
@@ -627,16 +747,28 @@
      ],
      "x": [
       {
+       "en": "The first revision is made in the 6th month of the period, after half a year of results.",
        "ms": "Pindaan pertama dibuat dalam bulan ke-6 tempoh, selepas nampak prestasi separuh tahun.",
-       "eg": "Tempoh mula Januari: pinda pada Jun jika jualan jauh lebih baik."
+       "eg": {
+        "en": "Period starts in January: revise in June if sales are much better.",
+        "ms": "Tempoh mula Januari: pinda pada Jun jika jualan jauh lebih baik."
+       }
       },
       {
+       "en": "The second chance, in the 9th month.",
        "ms": "Peluang kedua, dalam bulan ke-9.",
-       "eg": "Tempoh mula Januari: pinda pada September selepas kontrak besar dibatalkan."
+       "eg": {
+        "en": "Period starts in January: revise in September after a big contract is cancelled.",
+        "ms": "Tempoh mula Januari: pinda pada September selepas kontrak besar dibatalkan."
+       }
       },
       {
+       "en": "The last chance before the period ends.",
        "ms": "Peluang terakhir sebelum tempoh tamat.",
-       "eg": "Tempoh mula Januari: pinda pada November supaya terelak penalti 30%."
+       "eg": {
+        "en": "Period starts in January: revise in November to avoid the 30% penalty.",
+        "ms": "Tempoh mula Januari: pinda pada November supaya terelak penalti 30%."
+       }
       }
      ]
     },
@@ -650,8 +782,12 @@
      "en": "If actual tax payable (AT) exceeds the estimate (ET) by more than 30% of AT, a 10% increase applies to the excess.",
      "ms": "Jika cukai sebenar (AT) melebihi anggaran (ET) lebih 30% daripada AT, kenaan 10% dikenakan ke atas lebihan itu.",
      "x": {
+      "en": "You may underestimate by up to 30% of the actual tax. The penalty applies only to the part above that limit.",
       "ms": "Anda dibenarkan tersilap anggar sehingga 30% daripada cukai sebenar. Penalti hanya atas bahagian yang melebihi had itu.",
-      "eg": "Cukai sebenar RM100,000: anggaran RM70,000 ke atas masih selamat."
+      "eg": {
+       "en": "Actual tax RM100,000: an estimate of RM70,000 or more is still safe.",
+       "ms": "Cukai sebenar RM100,000: anggaran RM70,000 ke atas masih selamat."
+      }
      }
     },
     {
@@ -668,16 +804,28 @@
      ],
      "x": [
       {
+       "en": "Step 1: how much is the shortfall?",
        "ms": "Langkah 1: berapa kurangnya anggaran?",
-       "eg": "AT 100,000 − ET 60,000 = 40,000."
+       "eg": {
+        "en": "AT 100,000 − ET 60,000 = 40,000.",
+        "ms": "AT 100,000 − ET 60,000 = 40,000."
+       }
       },
       {
+       "en": "Step 2: the safe limit is based on AT, not ET. This is a common mistake.",
        "ms": "Langkah 2: had selamat dikira atas AT, bukan ET. Ini kesilapan biasa.",
-       "eg": "30% × 100,000 = 30,000."
+       "eg": {
+        "en": "30% × 100,000 = 30,000.",
+        "ms": "30% × 100,000 = 30,000."
+       }
       },
       {
+       "en": "Step 3: the penalty is 10% of the excess only.",
        "ms": "Langkah 3: penalti 10% atas lebihan sahaja.",
-       "eg": "(40,000 − 30,000) × 10% = RM1,000."
+       "eg": {
+        "en": "(40,000 − 30,000) × 10% = RM1,000.",
+        "ms": "(40,000 − 30,000) × 10% = RM1,000."
+       }
       }
      ]
     },
@@ -695,16 +843,28 @@
      ],
      "x": [
       {
+       "en": "Another penalty is for late payment of an instalment. It applies automatically without notice.",
        "ms": "Penalti lain: bayar ansuran lewat. Ia terus dikenakan tanpa notis.",
-       "eg": "Ansuran RM10,000 lewat: tambahan RM1,000."
+       "eg": {
+        "en": "An instalment of RM10,000 is late: an increase of RM1,000.",
+        "ms": "Ansuran RM10,000 lewat: tambahan RM1,000."
+       }
       },
       {
+       "en": "If the company does not submit CP204, LHDN sets the amount itself, and that is the ET.",
        "ms": "Jika syarikat tidak menghantar CP204, LHDN menetapkan jumlahnya sendiri, dan itulah ET.",
-       "eg": "CP205 mengarahkan RM50,000: ET = RM50,000 bagi ujian 30%."
+       "eg": {
+        "en": "CP205 directs RM50,000: ET = RM50,000 for the 30% test.",
+        "ms": "CP205 mengarahkan RM50,000: ET = RM50,000 bagi ujian 30%."
+       }
       },
       {
+       "en": "Use the latest figure.",
        "ms": "Guna angka paling akhir.",
-       "eg": "Asal 50,000, dipinda 70,000, kemudian 65,000: ET = 65,000."
+       "eg": {
+        "en": "Original 50,000, revised to 70,000, then 65,000: ET = 65,000.",
+        "ms": "Asal 50,000, dipinda 70,000, kemudian 65,000: ET = 65,000."
+       }
       }
      ]
     },
@@ -729,8 +889,12 @@
      "en": "The first year a company fails to close its accounts on the normal date is the ‘failure year’. The Director General (DG) sets the basis periods for the failure year and the year after, under two rules: (a) no YA is missing; (b) no two accounts close in the same YA.",
      "ms": "Tahun pertama syarikat gagal menutup akaun pada tarikh biasa ialah ‘tahun kegagalan’. Ketua Pengarah (DG) menetapkan tempoh asas bagi tahun kegagalan dan tahun selepasnya, di bawah dua peraturan: (a) tiada YA tertinggal; (b) tiada dua akaun ditutup dalam YA yang sama.",
      "x": {
+      "en": "The failure year is the year in which the accounts are not closed on the usual date. Two conditions: no YA may be left empty, and no YA may have two sets of accounts.",
       "ms": "Failure year = tahun apabila akaun tidak ditutup pada tarikh biasa. Dua syarat: jangan ada YA yang kosong, dan jangan ada dua akaun dalam satu YA.",
-      "eg": "Biasanya tutup 31 Disember 2025, tetapi kali ini ditutup 31 Mac 2026. Maka 2025 ialah failure year."
+      "eg": {
+       "en": "The usual closing date is 31 December 2025, but this time the accounts close on 31 March 2026. So 2025 is the failure year.",
+       "ms": "Biasanya tutup 31 Disember 2025, tetapi kali ini ditutup 31 Mac 2026. Maka 2025 ialah failure year."
+      }
      }
     },
     {
@@ -799,20 +963,36 @@
      ],
      "x": [
       {
+       "en": "Two sets of accounts closing in the same year break rule (b), so they are combined.",
        "ms": "Dua akaun ditutup dalam tahun yang sama melanggar peraturan (b), jadi digabungkan.",
-       "eg": "Hidup Keras tutup 28.2.2025 dan 31.12.2025. Kedua-duanya 2025, jadi gabung: 12 + 10 = 22 bulan."
+       "eg": {
+        "en": "Hidup Keras closes on 28.2.2025 and 31.12.2025. Both are in 2025, so combine them: 12 + 10 = 22 months.",
+        "ms": "Hidup Keras tutup 28.2.2025 dan 31.12.2025. Kedua-duanya 2025, jadi gabung: 12 + 10 = 22 bulan."
+       }
       },
       {
+       "en": "Short accounts that close in the following year are accepted as they are, because each YA has one set of accounts.",
        "ms": "Akaun pendek yang tutup pada tahun berikutnya terus diterima, kerana setiap YA ada satu akaun.",
-       "eg": "Ahmad Albab: 31.12.2024 (YA2024) dan 30.4.2025 (YA2025). Tiada yang bertindih."
+       "eg": {
+        "en": "Ahmad Albab: 31.12.2024 (YA2024) and 30.4.2025 (YA2025). Nothing overlaps.",
+        "ms": "Ahmad Albab: 31.12.2024 (YA2024) dan 30.4.2025 (YA2025). Tiada yang bertindih."
+       }
       },
       {
+       "en": "Long accounts that close in the following year are also accepted as they are.",
        "ms": "Akaun panjang yang tutup pada tahun berikutnya juga diterima terus.",
-       "eg": "Aizah Wahab: 31.7.2024 (YA2024) dan 31.10.2025 (YA2025). YA2025 = 15 bulan."
+       "eg": {
+        "en": "Aizah Wahab: 31.7.2024 (YA2024) and 31.10.2025 (YA2025). YA2025 = 15 months.",
+        "ms": "Aizah Wahab: 31.7.2024 (YA2024) dan 31.10.2025 (YA2025). YA2025 = 15 bulan."
+       }
       },
       {
+       "en": "Long accounts skip a year, so one YA is empty. Split them into two to fill it.",
        "ms": "Akaun panjang melangkau satu tahun, jadi ada YA yang kosong. Pecahkan kepada dua untuk mengisinya.",
-       "eg": "Koperasi Rania Emas: tutup 31.12.2023 kemudian 31.1.2025. Tiada akaun tutup dalam 2024, jadi 13 bulan dipecah 7 + 6."
+       "eg": {
+        "en": "Koperasi Rania Emas: closes on 31.12.2023, then on 31.1.2025. No accounts close in 2024, so the 13 months are split 7 + 6.",
+        "ms": "Koperasi Rania Emas: tutup 31.12.2023 kemudian 31.1.2025. Tiada akaun tutup dalam 2024, jadi 13 bulan dipecah 7 + 6."
+       }
       }
      ]
     },
@@ -854,12 +1034,20 @@
      ],
      "x": [
       {
+       "en": "CP204B is the form that notifies LHDN of a change of accounting period.",
        "ms": "CP204B ialah borang memberitahu LHDN tentang pertukaran tempoh akaun.",
-       "eg": "Tukar 31 Disember kepada 31 Mac: hantar CP204B."
+       "eg": {
+        "en": "Change from 31 December to 31 March: submit CP204B.",
+        "ms": "Tukar 31 Disember kepada 31 Mac: hantar CP204B."
+       }
       },
       {
+       "en": "LHDN may set the instalments itself through CP205.",
        "ms": "LHDN boleh menetapkan ansuran sendiri melalui CP205.",
-       "eg": "Tempoh berubah daripada 12 kepada 15 bulan: LHDN menyusun semula jadual ansuran."
+       "eg": {
+        "en": "The period changes from 12 to 15 months: LHDN rearranges the instalment schedule.",
+        "ms": "Tempoh berubah daripada 12 kepada 15 bulan: LHDN menyusun semula jadual ansuran."
+       }
       }
      ]
     },
@@ -899,12 +1087,20 @@
      ],
      "x": [
       {
+       "en": "Shortened period: count back 30 days from the NEW closing date, because that date comes first.",
        "ms": "Dipendekkan: kira 30 hari ke belakang daripada tarikh tutup BARU, kerana tarikh itu sampai dahulu.",
-       "eg": "Asal 31.12.2026, baru 30.9.2026: maklum sebelum kira-kira 31.8.2026."
+       "eg": {
+        "en": "Original 31.12.2026, new 30.9.2026: notify by about 31.8.2026.",
+        "ms": "Asal 31.12.2026, baru 30.9.2026: maklum sebelum kira-kira 31.8.2026."
+       }
       },
       {
+       "en": "Lengthened period: count back 30 days from the ORIGINAL closing date.",
        "ms": "Dipanjangkan: kira 30 hari ke belakang daripada tarikh tutup ASAL.",
-       "eg": "Asal 31.12.2026, baru 31.3.2027: maklum sebelum kira-kira 1.12.2026. Ingat: guna tarikh yang lebih AWAL."
+       "eg": {
+        "en": "Original 31.12.2026, new 31.3.2027: notify by about 1.12.2026. Remember: use the EARLIER date.",
+        "ms": "Asal 31.12.2026, baru 31.3.2027: maklum sebelum kira-kira 1.12.2026. Ingat: guna tarikh yang lebih AWAL."
+       }
       }
      ]
     },
@@ -929,20 +1125,36 @@
      ],
      "x": [
       {
+       "en": "An unpaid instalment is increased by 10%.",
        "ms": "Ansuran yang tidak dibayar ditambah 10%.",
-       "eg": "Tertunggak RM20,000: tambah RM2,000."
+       "eg": {
+        "en": "RM20,000 is outstanding: add RM2,000.",
+        "ms": "Tertunggak RM20,000: tambah RM2,000."
+       }
       },
       {
+       "en": "The same 30% test as in the section on tax estimates.",
        "ms": "Ujian 30% yang sama seperti dalam bahagian anggaran cukai.",
-       "eg": "Lebihan selepas had 30% ialah RM15,000: tambah RM1,500."
+       "eg": {
+        "en": "The excess over the 30% limit is RM15,000: add RM1,500.",
+        "ms": "Lebihan selepas had 30% ialah RM15,000: tambah RM1,500."
+       }
       },
       {
+       "en": "If LHDN has to estimate your tax, an additional penalty may be imposed.",
        "ms": "Jika LHDN terpaksa menganggar cukai anda, penalti tambahan boleh dikenakan.",
-       "eg": "Tiada borang dihantar, jadi LHDN mengeluarkan taksiran anggaran."
+       "eg": {
+        "en": "No return is filed, so LHDN issues an estimated assessment.",
+        "ms": "Tiada borang dihantar, jadi LHDN mengeluarkan taksiran anggaran."
+       }
       },
       {
+       "en": "Serious cases can be taken to court.",
        "ms": "Kes serius boleh dibawa ke mahkamah.",
-       "eg": "Syarikat berulang kali mengabaikan notis: denda RM200 hingga RM20,000, penjara, atau kedua-duanya."
+       "eg": {
+        "en": "A company repeatedly ignores notices: a fine of RM200 to RM20,000, imprisonment, or both.",
+        "ms": "Syarikat berulang kali mengabaikan notis: denda RM200 hingga RM20,000, penjara, atau kedua-duanya."
+       }
       }
      ]
     },
@@ -965,16 +1177,28 @@
      ],
      "x": [
       {
+       "en": "Liquidation = the company is closed and its assets are sold. Its accounting date changes, so the failure year rules apply.",
        "ms": "Liquidation = syarikat ditutup dan asetnya dijual. Tarikh akaunnya berubah, jadi peraturan failure year terpakai.",
-       "eg": "Pelikuidasi dilantik 1.5.2026 bagi syarikat yang biasanya tutup 31 Disember."
+       "eg": {
+        "en": "A liquidator is appointed on 1.5.2026 for a company that usually closes on 31 December.",
+        "ms": "Pelikuidasi dilantik 1.5.2026 bagi syarikat yang biasanya tutup 31 Disember."
+       }
       },
       {
+       "en": "The principle is the same: no empty YA and no two sets of accounts in one YA.",
        "ms": "Prinsipnya sama: tiada YA kosong dan tiada dua akaun dalam satu YA.",
-       "eg": "Jika dua akaun tutup dalam 2026, ia digabungkan."
+       "eg": {
+        "en": "If two sets of accounts close in 2026, they are combined.",
+        "ms": "Jika dua akaun tutup dalam 2026, ia digabungkan."
+       }
       },
       {
+       "en": "The liquidator prepares accounts every 6 months from the date of appointment.",
        "ms": "Pelikuidasi membuat akaun setiap 6 bulan dari tarikh pelantikan.",
-       "eg": "Dilantik 1.5.2026: akaun ke 31.10.2026, kemudian 30.4.2027."
+       "eg": {
+        "en": "Appointed on 1.5.2026: accounts to 31.10.2026, then 30.4.2027.",
+        "ms": "Dilantik 1.5.2026: akaun ke 31.10.2026, kemudian 30.4.2027."
+       }
       }
      ]
     },
@@ -995,12 +1219,20 @@
      ],
      "x": [
       {
+       "en": "A new operation does not set its own accounting year. It follows the existing company, so its first period is short.",
        "ms": "Operasi baru tidak membuat tahun akaun sendiri. Ia mengikut syarikat sedia ada, jadi tempoh pertamanya pendek.",
-       "eg": "Tutup 31 Disember, hotel dibuka 1.10.2026: tempoh hotel YA2026 = 1.10 hingga 31.12.2026."
+       "eg": {
+        "en": "Closing date 31 December, hotel opens 1.10.2026: the hotel's period for YA2026 = 1.10 to 31.12.2026.",
+        "ms": "Tutup 31 Disember, hotel dibuka 1.10.2026: tempoh hotel YA2026 = 1.10 hingga 31.12.2026."
+       }
       },
       {
+       "en": "Follow the COMPANY's accounting year, not the partnership's.",
        "ms": "Ikut tahun akaun SYARIKAT, bukan tahun akaun perkongsian.",
-       "eg": "Syarikat tutup 30 Jun, perkongsian tutup 31 Disember: guna 30 Jun."
+       "eg": {
+        "en": "The company closes on 30 June and the partnership on 31 December: use 30 June.",
+        "ms": "Syarikat tutup 30 Jun, perkongsian tutup 31 Disember: guna 30 Jun."
+       }
       }
      ]
     }

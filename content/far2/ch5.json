@@ -61,12 +61,20 @@
      ],
      "x": [
       {
+       "en": "\"Living\" is the key word. While the animal or plant is alive and part of agricultural activity, it is under MFRS 141.",
        "ms": "\"Living\" ialah kata kunci. Selagi haiwan atau tumbuhan itu hidup dan terlibat dalam aktiviti pertanian, ia di bawah MFRS 141.",
-       "eg": "Lembu, ayam, ikan ternakan dan pokok balak yang masih tumbuh."
+       "eg": {
+        "en": "Cattle, chickens, farmed fish and growing timber trees.",
+        "ms": "Lembu, ayam, ikan ternakan dan pokok balak yang masih tumbuh."
+       }
       },
       {
+       "en": "MFRS 141 covers produce only at the POINT of harvest. After that another standard takes over.",
        "ms": "Hasil hanya disentuh MFRS 141 pada SAAT ia dituai atau dipetik. Selepas itu standard lain mengambil alih.",
-       "eg": "Susu pada saat diperah = MFRS 141. Susu dalam tangki kilang keju = MFRS 102."
+       "eg": {
+        "en": "Milk at the moment of milking = MFRS 141. Milk in a cheese factory's tank = MFRS 102.",
+        "ms": "Susu pada saat diperah = MFRS 141. Susu dalam tangki kilang keju = MFRS 102."
+       }
       }
      ]
     },
@@ -131,20 +139,36 @@
      ],
      "x": [
       {
+       "en": "A bearer plant works like a machine: it bears produce for many years and the plant itself is not sold.",
        "ms": "Bearer plant berfungsi seperti mesin: ia menghasilkan buah bertahun-tahun dan pokoknya sendiri tidak dijual.",
-       "eg": "Pokok sawit = PPE. Buah sawit yang tumbuh padanya = MFRS 141."
+       "eg": {
+        "en": "Oil palm tree = PPE. The fruit growing on it = MFRS 141.",
+        "ms": "Pokok sawit = PPE. Buah sawit yang tumbuh padanya = MFRS 141."
+       }
       },
       {
+       "en": "After harvest, produce becomes stock for sale or processing, like other trading goods.",
        "ms": "Selepas dituai, hasil menjadi stok untuk dijual atau diproses, sama seperti barang niaga lain.",
-       "eg": "Bulu biri-biri dalam gudang menunggu dijadikan benang = inventory."
+       "eg": {
+        "en": "Wool in a store waiting to be made into yarn = inventory.",
+        "ms": "Bulu biri-biri dalam gudang menunggu dijadikan benang = inventory."
+       }
       },
       {
+       "en": "Land is not living, so it follows the normal land standards even when used for farming.",
        "ms": "Tanah tidak hidup, jadi ia ikut standard tanah biasa walaupun digunakan untuk ladang.",
-       "eg": "Tanah ladang sendiri = MFRS 116. Tanah ladang yang disewakan kepada orang lain = MFRS 140."
+       "eg": {
+        "en": "Own farm land = MFRS 116. Farm land rented to others = MFRS 140.",
+        "ms": "Tanah ladang sendiri = MFRS 116. Tanah ladang yang disewakan kepada orang lain = MFRS 140."
+       }
       },
       {
+       "en": "Rights and licences have no physical form, so they follow the intangible asset standard.",
        "ms": "Hak dan lesen tiada bentuk fizikal, jadi ikut standard intangible.",
-       "eg": "Lesen menggunakan baka benih berpaten = MFRS 138."
+       "eg": {
+        "en": "A licence to use a patented seed variety = MFRS 138.",
+        "ms": "Lesen menggunakan baka benih berpaten = MFRS 138."
+       }
       }
      ]
     },
@@ -185,20 +209,36 @@
      ],
      "x": [
       {
+       "en": "There must be human MANAGEMENT of the transformation of living things, for sale or for produce.",
        "ms": "Mesti ada PENGURUSAN oleh manusia ke atas perubahan benda hidup, untuk tujuan jualan atau hasil.",
-       "eg": "Menternak ikan dalam sangkar = ya. Menangkap ikan liar di laut = tidak, kerana tiada siapa menguruskan pembesarannya."
+       "eg": {
+        "en": "Rearing fish in cages is agricultural activity. Catching wild fish at sea is not, because nobody manages their growth.",
+        "ms": "Menternak ikan dalam sangkar = ya. Menangkap ikan liar di laut = tidak, kerana tiada siapa menguruskan pembesarannya."
+       }
       },
       {
+       "en": "There are four kinds of change: growth, degeneration, production and procreation. They change the value of the asset.",
        "ms": "Empat jenis perubahan: membesar, merosot, mengeluarkan hasil dan membiak. Perubahan ini mengubah nilai aset.",
-       "eg": "Anak lembu membesar (growth), lembu tua lemah (degeneration), memberi susu (production), beranak (procreation)."
+       "eg": {
+        "en": "A calf grows (growth), an old cow weakens (degeneration), gives milk (production) and gives birth (procreation).",
+        "ms": "Anak lembu membesar (growth), lembu tua lemah (degeneration), memberi susu (production), beranak (procreation)."
+       }
       },
       {
+       "en": "Produce is the harvested product that has been separated from the living asset.",
        "ms": "Produce ialah hasil yang sudah dipisahkan daripada aset hidup.",
-       "eg": "Telur, susu, bulu, buah yang sudah dipetik."
+       "eg": {
+        "en": "Eggs, milk, wool and picked fruit.",
+        "ms": "Telur, susu, bulu, buah yang sudah dipetik."
+       }
       },
       {
+       "en": "Harvest happens in two ways: the produce is detached from the plant or animal, or its life processes end.",
        "ms": "Harvest berlaku dalam dua cara: hasil dipisahkan daripada tumbuhan atau haiwan, atau nyawanya ditamatkan.",
-       "eg": "Memetik buah (dipisahkan). Menyembelih lembu (hayat tamat)."
+       "eg": {
+        "en": "Picking fruit (detached). Slaughtering cattle (life ends).",
+        "ms": "Memetik buah (dipisahkan). Menyembelih lembu (hayat tamat)."
+       }
       }
      ]
     },
@@ -280,24 +320,44 @@
      ],
      "x": [
       {
+       "en": "Read from left to right: living asset → produce at harvest → processed product.",
        "ms": "Baca dari kiri ke kanan: hidup → hasil semasa dituai → barang diproses.",
-       "eg": "Biri-biri hidup dan bulu yang baru dicukur = 141. Benang dan permaidani = 102."
+       "eg": {
+        "en": "Live sheep and newly shorn wool = 141. Yarn and carpet = 102.",
+        "ms": "Biri-biri hidup dan bulu yang baru dicukur = 141. Benang dan permaidani = 102."
+       }
       },
       {
+       "en": "Dairy cattle stay alive and give produce again and again.",
        "ms": "Lembu tenusu kekal hidup dan memberi hasil berulang kali.",
-       "eg": "Susu semasa diperah = 141; keju = 102."
+       "eg": {
+        "en": "Milk at milking = 141; cheese = 102.",
+        "ms": "Susu semasa diperah = 141; keju = 102."
+       }
       },
       {
+       "en": "Animals kept for meat give produce when they are slaughtered.",
        "ms": "Haiwan daging menghasilkan produce apabila disembelih.",
-       "eg": "Carcass sejurus selepas sembelih = 141; sosej = 102."
+       "eg": {
+        "en": "Carcass at the point of slaughter = 141; sausages = 102.",
+        "ms": "Carcass sejurus selepas sembelih = 141; sosej = 102."
+       }
       },
       {
+       "en": "Sugar cane is harvested by cutting the plant.",
        "ms": "Tebu dituai dengan memotong tanamannya.",
-       "eg": "Tebu yang baru dipotong = 141; gula = 102."
+       "eg": {
+        "en": "Freshly cut cane = 141; sugar = 102.",
+        "ms": "Tebu yang baru dipotong = 141; gula = 102."
+       }
       },
       {
+       "en": "Note: the item listed is the FRUIT growing on the tree, not the oil palm tree itself (the tree is PPE).",
        "ms": "Perhatikan: yang disenaraikan ialah BUAH yang tumbuh, bukan pokok sawit (pokok ialah PPE).",
-       "eg": "Buah di pokok dan FFB semasa dituai = 141; minyak sawit = 102; pokok = 116."
+       "eg": {
+        "en": "Fruit on the tree and FFB at harvest = 141; palm oil = 102; the tree = 116.",
+        "ms": "Buah di pokok dan FFB semasa dituai = 141; minyak sawit = 102; pokok = 116."
+       }
       }
      ]
     },
@@ -375,16 +435,28 @@
      ],
      "x": [
       {
+       "en": "Only living things can undergo biological transformation. This separates agriculture from manufacturing.",
        "ms": "Hanya benda hidup boleh berubah secara biologi. Ini yang membezakan pertanian daripada pembuatan.",
-       "eg": "Anak ayam menjadi ayam dewasa. Papan kayu tidak membesar."
+       "eg": {
+        "en": "A chick becomes an adult chicken. A wooden plank does not grow.",
+        "ms": "Anak ayam menjadi ayam dewasa. Papan kayu tidak membesar."
+       }
       },
       {
+       "en": "Management must take part so that the natural process goes well. Without it, there is no agricultural activity.",
        "ms": "Pengurusan mesti campur tangan supaya proses hidup itu berjalan baik. Tanpa campur tangan, ia bukan aktiviti pertanian.",
-       "eg": "Beri makanan, vaksin dan kandang. Memburu rusa liar di hutan tidak dikira."
+       "eg": {
+        "en": "Providing feed, vaccines and shelter counts. Hunting wild deer in the forest does not.",
+        "ms": "Beri makanan, vaksin dan kandang. Memburu rusa liar di hutan tidak dikira."
+       }
       },
       {
+       "en": "The change in quality or quantity must be measurable and monitored as a routine task.",
        "ms": "Perubahan mesti boleh diukur, sama ada mutu atau jumlah, dan memang dipantau sebagai kerja biasa.",
-       "eg": "Timbang lembu setiap bulan; semak tahap masak buah sebelum dituai."
+       "eg": {
+        "en": "Weighing cattle every month; checking the ripeness of fruit before harvest.",
+        "ms": "Timbang lembu setiap bulan; semak tahap masak buah sebelum dituai."
+       }
       }
      ]
     },
@@ -513,8 +585,12 @@
      "en": "Recognise a biological asset or agricultural produce when ALL three conditions are met:",
      "ms": "Iktiraf aset biologi atau hasil pertanian apabila KETIGA-TIGA syarat dipenuhi:",
      "x": {
+      "en": "All three conditions are required. Compared with PPE, control is stated specifically and measurement may be based on fair value.",
       "ms": "Ketiga-tiga syarat wajib. Bandingkan dengan PPE: di sini ada syarat kawalan yang disebut khas dan ukuran boleh berdasarkan fair value.",
-      "eg": "Ladang membeli 100 kambing: dimiliki, boleh dijual, harga pasaran diketahui. Direkod."
+      "eg": {
+       "en": "A farm buys 100 goats: it owns them, can sell them and knows the market price. They are recognised.",
+       "ms": "Ladang membeli 100 kambing: dimiliki, boleh dijual, harga pasaran diketahui. Direkod."
+      }
      }
     },
     {
@@ -531,16 +607,28 @@
      ],
      "x": [
       {
+       "en": "Control arises from a past event such as purchase, receipt or birth on the farm.",
        "ms": "Kawalan datang daripada peristiwa yang sudah berlaku seperti beli, terima atau lahir di ladang.",
-       "eg": "Anak lembu yang lahir daripada lembu milik ladang dikawal oleh ladang."
+       "eg": {
+        "en": "A calf born to the farm's own cow is controlled by the farm.",
+        "ms": "Anak lembu yang lahir daripada lembu milik ladang dikawal oleh ladang."
+       }
       },
       {
+       "en": "The animal or produce is expected to bring in money through sale or production.",
        "ms": "Haiwan atau hasil itu dijangka membawa wang melalui jualan atau pengeluaran.",
-       "eg": "Lembu sihat dijangka memberi susu. Lembu yang dijangkiti dan mesti dimusnahkan tidak memberi manfaat."
+       "eg": {
+        "en": "A healthy cow is expected to give milk. An infected cow that must be destroyed brings no benefit.",
+        "ms": "Lembu sihat dijangka memberi susu. Lembu yang dijangkiti dan mesti dimusnahkan tidak memberi manfaat."
+       }
       },
       {
+       "en": "One is enough: a reliable fair value OR a reliable cost.",
        "ms": "Salah satu sudah mencukupi: nilai pasaran ATAU kos yang boleh dipercayai.",
-       "eg": "Kambing ada harga pasar borong, jadi fair value boleh diukur."
+       "eg": {
+        "en": "Goats have a wholesale market price, so fair value can be measured.",
+        "ms": "Kambing ada harga pasar borong, jadi fair value boleh diukur."
+       }
       }
      ]
     },
@@ -563,16 +651,28 @@
      ],
      "x": [
       {
+       "en": "A legal owner may sell or pledge the asset.",
        "ms": "Pemilik sah boleh menjual atau mencagar aset itu.",
-       "eg": "Resit pembelian dan daftar ternakan atas nama syarikat."
+       "eg": {
+        "en": "A purchase receipt and livestock register in the company's name.",
+        "ms": "Resit pembelian dan daftar ternakan atas nama syarikat."
+       }
       },
       {
+       "en": "Even without legal title, a company that bears the gains and losses of the asset shows control.",
        "ms": "Walaupun bukan pemilik sah, jika syarikat menanggung untung dan rugi aset itu, ia menunjukkan kawalan.",
-       "eg": "Syarikat memajak kawanan lembu, menanggung kematian dan menyimpan semua hasil susu."
+       "eg": {
+        "en": "A company leases a herd, bears any deaths and keeps all the milk income.",
+        "ms": "Syarikat memajak kawanan lembu, menanggung kematian dan menyimpan semua hasil susu."
+       }
       },
       {
+       "en": "A mark on the animal is physical evidence of ownership.",
        "ms": "Tanda pada haiwan ialah bukti fizikal pemilikan.",
-       "eg": "Lembu dicap dengan logo ladang; anak kambing dipasang tag telinga semasa lahir."
+       "eg": {
+        "en": "Cattle are branded with the farm's logo; kids are ear-tagged at birth.",
+        "ms": "Lembu dicap dengan logo ladang; anak kambing dipasang tag telinga semasa lahir."
+       }
       }
      ]
     },
@@ -650,16 +750,28 @@
      ],
      "x": [
       {
+       "en": "Biological assets are remeasured at every reporting date because animals and plants change constantly. Costs to sell are deducted because the net amount is what will be received.",
        "ms": "Diukur semula setiap tarikh laporan kerana haiwan dan tanaman sentiasa berubah. Costs to sell ditolak kerana itulah wang bersih yang akan diterima.",
-       "eg": "Harga pasaran kambing RM800, komisen RM20. Direkod RM780."
+       "eg": {
+        "en": "A goat's market price is RM800 and the commission is RM20. Record RM780.",
+        "ms": "Harga pasaran kambing RM800, komisen RM20. Direkod RM780."
+       }
       },
       {
+       "en": "Produce is measured only ONCE, at the point of harvest.",
        "ms": "Hasil diukur SEKALI sahaja, iaitu pada saat dituai.",
-       "eg": "1,000 kg buah dituai, harga RM3 sekilogram, kos jual RM100. Nilai = RM2,900."
+       "eg": {
+        "en": "1,000 kg of fruit is harvested at RM3 a kg, costs to sell RM100. Value = RM2,900.",
+        "ms": "1,000 kg buah dituai, harga RM3 sekilogram, kos jual RM100. Nilai = RM2,900."
+       }
       },
       {
+       "en": "The value at harvest becomes the \"cost\" of inventory. After that MFRS 102 applies.",
        "ms": "Nilai semasa dituai dianggap \"kos\" inventory. Selepas itu ikut peraturan MFRS 102.",
-       "eg": "Buah RM2,900 tadi masuk inventory pada kos RM2,900."
+       "eg": {
+        "en": "The fruit of RM2,900 enters inventory at a cost of RM2,900.",
+        "ms": "Buah RM2,900 tadi masuk inventory pada kos RM2,900."
+       }
       }
      ]
     },
@@ -687,16 +799,28 @@
      ],
      "x": [
       {
+       "en": "All changes in fair value go to that year's profit or loss, even if the animal has not been sold.",
        "ms": "Semua perubahan nilai masuk untung atau rugi tahun itu, walaupun haiwan belum dijual.",
-       "eg": "Lembu daripada RM3,000 menjadi RM3,600. Untung RM600 dalam P/L."
+       "eg": {
+        "en": "A cow rises from RM3,000 to RM3,600. A gain of RM600 goes to P/L.",
+        "ms": "Lembu daripada RM3,000 menjadi RM3,600. Untung RM600 dalam P/L."
+       }
       },
       {
+       "en": "Produce is given a value as soon as it appears, so a gain arises at the point of harvest.",
        "ms": "Apabila hasil muncul, ia terus diberi nilai, jadi timbul untung pada saat tuaian.",
-       "eg": "Susu bernilai bersih RM500 diperah. Dr Inventory 500, Cr Gain (P/L) 500."
+       "eg": {
+        "en": "Milk with a net value of RM500 is collected. Dr Inventory 500, Cr Gain (P/L) 500.",
+        "ms": "Susu bernilai bersih RM500 diperah. Dr Inventory 500, Cr Gain (P/L) 500."
+       }
       },
       {
+       "en": "The full market price is paid, but the asset is recorded at that price less costs to sell. The difference is an immediate loss.",
        "ms": "Anda membayar harga pasaran penuh, tetapi merekod pada harga tolak kos jual. Bezanya terus jadi rugi.",
-       "eg": "Beli lembu RM3,000, kos jual RM100. Direkod RM2,900, rugi RM100 pada hari pertama."
+       "eg": {
+        "en": "A cow is bought for RM3,000 with costs to sell of RM100. It is recorded at RM2,900, a loss of RM100 on day one.",
+        "ms": "Beli lembu RM3,000, kos jual RM100. Direkod RM2,900, rugi RM100 pada hari pertama."
+       }
       }
      ]
     },
@@ -730,16 +854,28 @@
      ],
      "x": [
       {
+       "en": "Fair value is a price between knowledgeable, willing parties who are independent. It is not a forced sale or a family price.",
        "ms": "Harga yang adil antara dua pihak yang faham, rela dan tiada hubungan istimewa. Bukan jualan terdesak dan bukan harga adik-beradik.",
-       "eg": "Menjual lembu kepada abang pada separuh harga bukan fair value."
+       "eg": {
+        "en": "Selling a cow to your brother at half price is not fair value.",
+        "ms": "Menjual lembu kepada abang pada separuh harga bukan fair value."
+       }
       },
       {
+       "en": "Value the asset as it is, where it is now. The cost of taking it to market must be considered.",
        "ms": "Nilaikan aset seadanya, di tempatnya sekarang. Kos membawa ke pasar perlu diambil kira.",
-       "eg": "Lembu di ladang pedalaman: harga pasar RM3,000 tolak pengangkutan RM150 = RM2,850."
+       "eg": {
+        "en": "A cow on a remote farm: market price RM3,000 less transport RM150 = RM2,850.",
+        "ms": "Lembu di ladang pedalaman: harga pasar RM3,000 tolak pengangkutan RM150 = RM2,850."
+       }
       },
       {
+       "en": "Grouping similar items makes valuation easier because the market also sets prices by group.",
        "ms": "Mengumpulkan yang serupa memudahkan penilaian kerana pasaran juga menetapkan harga ikut kumpulan.",
-       "eg": "50 kambing gred A umur 1 tahun dan 30 ekor gred B dinilai sebagai dua kumpulan."
+       "eg": {
+        "en": "50 grade A one-year-old goats and 30 grade B goats are valued as two groups.",
+        "ms": "50 kambing gred A umur 1 tahun dan 30 ekor gred B dinilai sebagai dua kumpulan."
+       }
       }
      ]
     },
@@ -804,20 +940,36 @@
      ],
      "x": [
       {
+       "en": "This is the simplest case: there is only one market, so use its price.",
        "ms": "Paling mudah: hanya satu pasaran, jadi guna harganya.",
-       "eg": "Hanya ada satu pasar ternakan di daerah itu: guna harga pasar itu."
+       "eg": {
+        "en": "There is only one livestock market in the district: use its price.",
+        "ms": "Hanya ada satu pasar ternakan di daerah itu: guna harga pasar itu."
+       }
       },
       {
+       "en": "Choose the most relevant market, the one the company will actually use.",
        "ms": "Pilih pasaran yang paling relevan, iaitu yang memang akan digunakan oleh syarikat.",
-       "eg": "Pasar A RM800, pasar B RM850. Kalau ladang selalu menjual di A, guna RM800."
+       "eg": {
+        "en": "Market A RM800, market B RM850. If the farm always sells at A, use RM800.",
+        "ms": "Pasar A RM800, pasar B RM850. Kalau ladang selalu menjual di A, guna RM800."
+       }
       },
       {
+       "en": "Having no active market is no excuse to stop. Use the next best evidence.",
        "ms": "Tiada pasaran aktif bukan alasan untuk berhenti. Guna bukti lain yang terbaik.",
-       "eg": "Jualan terakhir bulan lepas, harga baka yang serupa, atau nilai kini aliran tunai daripada hasil tuaian."
+       "eg": {
+        "en": "Last month's transaction price, prices of similar breeds, or the present value of cash flows from the produce.",
+        "ms": "Jualan terakhir bulan lepas, harga baka yang serupa, atau nilai kini aliran tunai daripada hasil tuaian."
+       }
       },
       {
+       "en": "This is the last resort only. Use cost, as for PPE, until fair value can be measured reliably.",
        "ms": "Jalan terakhir sahaja. Guna kos seperti PPE sehingga fair value boleh diukur.",
-       "eg": "Baka ikan hiasan jarang yang tiada pasaran dan tiada anggaran munasabah."
+       "eg": {
+        "en": "A rare ornamental fish breed with no market and no reasonable estimate.",
+        "ms": "Baka ikan hiasan jarang yang tiada pasaran dan tiada anggaran munasabah."
+       }
       }
      ]
     },
@@ -1277,8 +1429,12 @@
      "en": "A **bearer plant** is a **living plant** that (a) is used in the production or supply of agricultural produce, (b) is expected to bear produce for **more than one period**, and (c) has a **remote likelihood of being sold** as agricultural produce (except incidental scrap sales).",
      "ms": "**Bearer plant** ialah **tumbuhan hidup** yang (a) digunakan untuk pengeluaran atau bekalan hasil pertanian, (b) dijangka menghasilkan buah **lebih daripada satu tempoh**, dan (c) **kecil kemungkinan dijual** sebagai hasil pertanian (kecuali jualan sisa sampingan).",
      "x": {
+      "en": "A bearer plant meets three conditions: it bears produce, it does so for more than one period, and it is very unlikely to be sold as produce. All must be met.",
       "ms": "Tiga syarat bearer plant: menghasilkan produce, berbuah lebih satu tempoh, dan pokoknya hampir tidak mungkin dijual sebagai hasil. Semua mesti dipenuhi.",
-      "eg": "Pokok getah: memberi lateks 25 tahun. Pokok tua dijual sebagai kayu buangan masih dibenarkan (scrap)."
+      "eg": {
+       "en": "A rubber tree gives latex for 25 years. Selling the old tree as scrap timber is still allowed.",
+       "ms": "Pokok getah: memberi lateks 25 tahun. Pokok tua dijual sebagai kayu buangan masih dibenarkan (scrap)."
+      }
      }
     },
     {
@@ -1335,16 +1491,28 @@
      ],
      "x": [
       {
+       "en": "The tree and the fruit on the same tree follow two different standards.",
        "ms": "Pokok dan buah pada pokok yang sama menggunakan dua standard berbeza.",
-       "eg": "Ladang sawit: pokok dalam PPE, buah yang tumbuh dalam biological assets."
+       "eg": {
+        "en": "An oil palm estate: the trees are in PPE, the growing fruit is in biological assets.",
+        "ms": "Ladang sawit: pokok dalam PPE, buah yang tumbuh dalam biological assets."
+       }
       },
       {
+       "en": "The tree wears out like a machine, so it is depreciated. The fruit changes with the market, so fair value is used.",
        "ms": "Pokok haus seperti mesin, jadi disusutnilaikan. Buah berubah ikut pasaran, jadi guna fair value.",
-       "eg": "Pokok RM500,000 dengan hayat 25 tahun = RM20,000 setahun. Buah dinilai pada harga FFB semasa."
+       "eg": {
+        "en": "Trees of RM500,000 with a 25-year life = RM20,000 a year. The fruit is valued at the current FFB price.",
+        "ms": "Pokok RM500,000 dengan hayat 25 tahun = RM20,000 setahun. Buah dinilai pada harga FFB semasa."
+       }
       },
       {
+       "en": "Gains from the fruit are more volatile because market prices change.",
        "ms": "Untung daripada buah lebih kerap turun naik kerana harga pasaran berubah.",
-       "eg": "Harga FFB naik: untung buah naik. Nilai pokok dalam buku tidak berubah."
+       "eg": {
+        "en": "FFB prices rise: the gain on fruit rises. The carrying amount of the trees does not change.",
+        "ms": "Harga FFB naik: untung buah naik. Nilai pokok dalam buku tidak berubah."
+       }
       }
      ]
     },
@@ -1397,44 +1565,84 @@
      ],
      "x": [
       {
+       "en": "This shows how much of the profit comes from changes in value, not actual sales.",
        "ms": "Menunjukkan berapa banyak untung datang daripada perubahan nilai, bukan jualan sebenar.",
-       "eg": "Untung RM5 juta, tetapi RM3 juta daripadanya hanya kenaikan nilai ternakan."
+       "eg": {
+        "en": "Profit is RM5 million, but RM3 million of it is only a rise in livestock value.",
+        "ms": "Untung RM5 juta, tetapi RM3 juta daripadanya hanya kenaikan nilai ternakan."
+       }
       },
       {
+       "en": "Users need to know the types of living assets held.",
        "ms": "Pembaca perlu tahu jenis aset hidup yang dimiliki.",
-       "eg": "\"Lembu tenusu matang, lembu tenusu muda, kambing pedaging.\""
+       "eg": {
+        "en": "\"Mature dairy cattle, immature dairy cattle, goats for meat.\"",
+        "ms": "\"Lembu tenusu matang, lembu tenusu muda, kambing pedaging.\""
+       }
       },
       {
+       "en": "This explains what each group is used for.",
        "ms": "Menerangkan apa yang dibuat dengan setiap kumpulan.",
-       "eg": "\"Lembu tenusu dipelihara untuk pengeluaran susu segar.\""
+       "eg": {
+        "en": "\"Dairy cattle are held to produce fresh milk.\"",
+        "ms": "\"Lembu tenusu dipelihara untuk pengeluaran susu segar.\""
+       }
       },
       {
+       "en": "Quantities help users to check whether the value in RM is reasonable.",
        "ms": "Bilangan dan berat membantu pembaca memeriksa sama ada nilai ringgit itu munasabah.",
-       "eg": "\"1,200 ekor lembu; 3 juta liter susu dikeluarkan tahun ini.\""
+       "eg": {
+        "en": "\"1,200 cattle; 3 million litres of milk produced this year.\"",
+        "ms": "\"1,200 ekor lembu; 3 juta liter susu dikeluarkan tahun ini.\""
+       }
       },
       {
+       "en": "As with investment property, the value depends on methods and assumptions.",
        "ms": "Sama seperti IP: nilai bergantung pada kaedah dan andaian.",
-       "eg": "\"Berdasarkan harga lelong ternakan pada 31 Disember, ikut umur dan berat.\""
+       "eg": {
+        "en": "\"Based on livestock auction prices on 31 December, by age and weight.\"",
+        "ms": "\"Berdasarkan harga lelong ternakan pada 31 Disember, ikut umur dan berat.\""
+       }
       },
       {
+       "en": "This shows the value of the produce harvested during the year, before processing.",
        "ms": "Menunjukkan nilai hasil yang dituai tahun itu sebelum diproses.",
-       "eg": "\"FFB dituai tahun ini: RM12 juta pada saat tuaian.\""
+       "eg": {
+        "en": "\"FFB harvested this year: RM12 million at the point of harvest.\"",
+        "ms": "\"FFB dituai tahun ini: RM12 juta pada saat tuaian.\""
+       }
       },
       {
+       "en": "Some livestock may not be freely sold because it is pledged as security.",
        "ms": "Sebahagian ternakan mungkin tidak bebas dijual kerana dicagar.",
-       "eg": "\"Lembu bernilai RM800,000 dicagar kepada bank.\""
+       "eg": {
+        "en": "\"Cattle worth RM800,000 are pledged to a bank.\"",
+        "ms": "\"Lembu bernilai RM800,000 dicagar kepada bank.\""
+       }
       },
       {
+       "en": "These are promised future payments that users should know about.",
        "ms": "Janji belanja masa depan yang perlu diketahui pembaca.",
-       "eg": "Kontrak membeli 200 baka lembu dari Australia tahun depan."
+       "eg": {
+        "en": "A contract to buy 200 breeding cattle from Australia next year.",
+        "ms": "Kontrak membeli 200 baka lembu dari Australia tahun depan."
+       }
       },
       {
+       "en": "Agriculture is exposed to prices, weather and disease. Users want to know how the company manages these risks.",
        "ms": "Pertanian terdedah kepada harga, cuaca dan penyakit. Pembaca ingin tahu cara syarikat mengurusnya.",
-       "eg": "Insurans ternakan dan kontrak jualan harga tetap."
+       "eg": {
+        "en": "Livestock insurance and fixed-price sales contracts.",
+        "ms": "Insurans ternakan dan kontrak jualan harga tetap."
+       }
       },
       {
+       "en": "This explains how the opening balance becomes the closing balance.",
        "ms": "Menerangkan bagaimana baki awal menjadi baki akhir.",
-       "eg": "Awal RM1,000 + beli RM200 + untung nilai RM150 − jual RM300 = akhir RM1,050 (ribu)."
+       "eg": {
+        "en": "Opening RM1,000 + purchases RM200 + fair value gain RM150 − sales RM300 = closing RM1,050 (thousand).",
+        "ms": "Awal RM1,000 + beli RM200 + untung nilai RM150 − jual RM300 = akhir RM1,050 (ribu)."
+       }
       }
      ]
     },
@@ -1463,28 +1671,52 @@
      ],
      "x": [
       {
+       "en": "Even if the fair value is unknown, users still need to know what the asset is.",
        "ms": "Walaupun nilainya tidak diketahui, pembaca masih perlu tahu apa asetnya.",
-       "eg": "\"Baka ikan arowana eksperimen.\""
+       "eg": {
+        "en": "\"Experimental arowana breeding stock.\"",
+        "ms": "\"Baka ikan arowana eksperimen.\""
+       }
       },
       {
+       "en": "Using cost is an exception, so a reason must be given.",
        "ms": "Menggunakan kos ialah pengecualian, jadi mesti diberi sebab.",
-       "eg": "\"Tiada pasaran dan aliran tunai masa depan tidak dapat dianggar.\""
+       "eg": {
+        "en": "\"There is no market and future cash flows cannot be estimated.\"",
+        "ms": "\"Tiada pasaran dan aliran tunai masa depan tidak dapat dianggar.\""
+       }
       },
       {
+       "en": "If a single figure is not possible, a range still helps.",
        "ms": "Kalau tidak boleh memberi satu angka, julat pun membantu.",
-       "eg": "\"Dianggarkan antara RM50,000 hingga RM120,000.\""
+       "eg": {
+        "en": "\"Estimated between RM50,000 and RM120,000.\"",
+        "ms": "\"Dianggarkan antara RM50,000 hingga RM120,000.\""
+       }
       },
       {
+       "en": "Using cost means there is depreciation, so the method must be stated.",
        "ms": "Guna kos bermakna ada susut nilai, jadi kaedahnya mesti dinyatakan.",
-       "eg": "\"Straight-line.\""
+       "eg": {
+        "en": "\"Straight-line.\"",
+        "ms": "\"Straight-line.\""
+       }
       },
       {
+       "en": "This lets users judge whether the depreciation charge is reasonable.",
        "ms": "Membolehkan pembaca menilai sama ada belanja susut nilai munasabah.",
-       "eg": "\"Hayat 8 tahun\" atau \"kadar 12.5%\"."
+       "eg": {
+        "en": "\"Useful life 8 years\" or \"a rate of 12.5%\".",
+        "ms": "\"Hayat 8 tahun\" atau \"kadar 12.5%\"."
+       }
       },
       {
+       "en": "The format is the same as for PPE: cost and accumulated reductions at the beginning and end of the year.",
        "ms": "Format sama seperti PPE: kos dan pengurangan terkumpul, awal dan akhir tahun.",
-       "eg": "Kos RM80,000; susut nilai terkumpul awal RM20,000, akhir RM30,000."
+       "eg": {
+        "en": "Cost RM80,000; accumulated depreciation: opening RM20,000, closing RM30,000.",
+        "ms": "Kos RM80,000; susut nilai terkumpul awal RM20,000, akhir RM30,000."
+       }
       }
      ]
     },

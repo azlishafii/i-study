@@ -69,32 +69,60 @@
      ],
      "x": [
       {
+       "en": "Social media is a two-way conversation, not a loudspeaker.",
        "ms": "Media sosial ialah perbualan dua hala, bukan pembesar suara.",
-       "eg": "Balas komen dan bertanya balik, bukan hanya memuat naik poster."
+       "eg": {
+        "en": "Reply to comments and ask questions back instead of only uploading posters.",
+        "ms": "Balas komen dan bertanya balik, bukan hanya memuat naik poster."
+       }
       },
       {
+       "en": "Casual does not mean careless. Spelling and facts still matter.",
        "ms": "Santai tidak bermaksud cuai. Ejaan dan fakta tetap penting.",
-       "eg": "\"Kami buka esok jam 9, jumpa nanti!\" mesra dan betul."
+       "eg": {
+        "en": "\"We open tomorrow at 9, see you!\" is friendly and correct.",
+        "ms": "\"Kami buka esok jam 9, jumpa nanti!\" mesra dan betul."
+       }
       },
       {
+       "en": "A headline must state the benefit precisely.",
        "ms": "Tajuk mesti memberitahu faedah dengan tepat.",
-       "eg": "\"Cara menuntut waranti dalam 5 minit\" berbanding \"Berita terkini!\""
+       "eg": {
+        "en": "\"How to claim your warranty in 5 minutes\" compared with \"Latest news!\"",
+        "ms": "\"Cara menuntut waranti dalam 5 minit\" berbanding \"Berita terkini!\""
+       }
       },
       {
+       "en": "An abandoned account suggests that you do not care. Stay involved.",
        "ms": "Akaun yang ditinggalkan memberi gambaran tidak peduli. Teruskan melibatkan diri.",
-       "eg": "Menjawab soalan pelanggan setiap hari, bukan sebulan sekali."
+       "eg": {
+        "en": "Answer customers' questions every day, not once a month.",
+        "ms": "Menjawab soalan pelanggan setiap hari, bukan sebulan sekali."
+       }
       },
       {
+       "en": "Give value first; sales come later.",
        "ms": "Beri nilai dahulu; jualan datang kemudian.",
-       "eg": "Kedai cat berkongsi petua mengecat dinding lembap."
+       "eg": {
+        "en": "A paint shop shares tips on painting damp walls.",
+        "ms": "Kedai cat berkongsi petua mengecat dinding lembap."
+       }
       },
       {
+       "en": "Be transparent about who you are and whether you are paid.",
        "ms": "Dedahkan siapa anda dan jika anda dibayar.",
-       "eg": "\"Saya bekerja dengan ABC\" sebelum memuji produk ABC."
+       "eg": {
+        "en": "Say \"I work for ABC\" before praising ABC's product.",
+        "ms": "\"Saya bekerja dengan ABC\" sebelum memuji produk ABC."
+       }
       },
       {
+       "en": "What you post may stay online forever.",
        "ms": "Apa yang dimuat naik boleh kekal selama-lamanya.",
-       "eg": "Tunggu 10 minit sebelum memuat naik komen semasa marah."
+       "eg": {
+        "en": "Wait 10 minutes before posting a comment when you are angry.",
+        "ms": "Tunggu 10 minit sebelum memuat naik komen semasa marah."
+       }
       }
      ]
     },
@@ -160,16 +188,28 @@
      ],
      "x": [
       {
+       "en": "Public, general-purpose networks: open to everyone and all topics.",
        "ms": "Terbuka untuk semua orang dan semua topik.",
-       "eg": "Facebook untuk mencapai pelanggan umum."
+       "eg": {
+        "en": "Facebook, to reach general customers.",
+        "ms": "Facebook untuk mencapai pelanggan umum."
+       }
       },
       {
+       "en": "Public, specialised networks: open, but for a particular group or purpose.",
        "ms": "Terbuka, tetapi untuk kumpulan atau tujuan tertentu.",
-       "eg": "LinkedIn untuk profesional."
+       "eg": {
+        "en": "LinkedIn, for professionals.",
+        "ms": "LinkedIn untuk profesional."
+       }
       },
       {
+       "en": "Private networks: only for authorised members, usually employees.",
        "ms": "Hanya untuk ahli yang dibenarkan, biasanya pekerja.",
-       "eg": "Yammer atau Workplace dalam syarikat."
+       "eg": {
+        "en": "Yammer or Workplace inside a company.",
+        "ms": "Yammer atau Workplace dalam syarikat."
+       }
       }
      ]
     },
@@ -211,44 +251,84 @@
      ],
      "x": [
       {
+       "en": "It helps employees in different places to feel part of one company.",
        "ms": "Membantu pekerja di tempat berbeza rasa sebagai satu syarikat.",
-       "eg": "Pekerja Johor dan Kedah saling mengenali dalam ruang yang sama."
+       "eg": {
+        "en": "Employees in Johor and Kedah get to know each other in the same space.",
+        "ms": "Pekerja Johor dan Kedah saling mengenali dalam ruang yang sama."
+       }
       },
       {
+       "en": "It makes it easy to find people with the right skills.",
        "ms": "Memudahkan mencari orang yang ada kemahiran.",
-       "eg": "\"Siapa pandai Power BI?\" dijawab dalam sejam."
+       "eg": {
+        "en": "\"Who is good at Power BI?\" is answered within an hour.",
+        "ms": "\"Siapa pandai Power BI?\" dijawab dalam sejam."
+       }
       },
       {
+       "en": "It brings together people with the same interest.",
        "ms": "Mengumpulkan orang dengan minat yang sama.",
-       "eg": "Kumpulan pemilik motosikal jenama tertentu."
+       "eg": {
+        "en": "A group for owners of a certain motorcycle brand.",
+        "ms": "Kumpulan pemilik motosikal jenama tertentu."
+       }
       },
       {
+       "en": "It gives the brand a human personality that can talk.",
        "ms": "Memberi jenama personaliti manusia yang boleh berbual.",
-       "eg": "Jenama biskut yang membalas komen dengan jenaka ringan."
+       "eg": {
+        "en": "A biscuit brand that replies to comments with light humour.",
+        "ms": "Jenama biskut yang membalas komen dengan jenaka ringan."
+       }
       },
       {
+       "en": "Learn from customers' conversations without a formal survey.",
        "ms": "Belajar daripada perbualan pelanggan tanpa kaji selidik formal.",
-       "eg": "Menyedari ramai bertanya tentang saiz XL."
+       "eg": {
+        "en": "You notice that many people ask for size XL.",
+        "ms": "Menyedari ramai bertanya tentang saiz XL."
+       }
       },
       {
+       "en": "Find employees and business partners through networks.",
        "ms": "Mencari pekerja dan rakan niaga melalui rangkaian.",
-       "eg": "Iklan jawatan yang dikongsi oleh pekerja sendiri."
+       "eg": {
+        "en": "A job advertisement shared by the employees themselves.",
+        "ms": "Iklan jawatan yang dikongsi oleh pekerja sendiri."
+       }
       },
       {
+       "en": "Get to know potential customers before selling.",
        "ms": "Mengenali bakal pelanggan sebelum menjual.",
-       "eg": "Berhubung di LinkedIn selepas berjumpa di pameran."
+       "eg": {
+        "en": "Connect on LinkedIn after meeting at an exhibition.",
+        "ms": "Berhubung di LinkedIn selepas berjumpa di pameran."
+       }
       },
       {
+       "en": "Customers ask and get help where they already are.",
        "ms": "Pelanggan bertanya dan dibantu di tempat yang mereka sedia ada.",
-       "eg": "Aduan di Facebook dijawab dalam 30 minit."
+       "eg": {
+        "en": "A complaint on Facebook is answered within 30 minutes.",
+        "ms": "Aduan di Facebook dijawab dalam 30 minit."
+       }
       },
       {
+       "en": "Reach experts, suppliers and communities outside the company.",
        "ms": "Menjangkau pakar, pembekal dan komuniti di luar syarikat.",
-       "eg": "Bekerjasama dengan universiti melalui satu kumpulan dalam talian."
+       "eg": {
+        "en": "Work with a university through an online group.",
+        "ms": "Bekerjasama dengan universiti melalui satu kumpulan dalam talian."
+       }
       },
       {
+       "en": "Many people spread the same message at the same time (crowdspeaking).",
        "ms": "Ramai orang menyebarkan mesej yang sama serentak.",
-       "eg": "Seribu penyokong memuat naik mesej kempen derma pada jam 12 tengah hari."
+       "eg": {
+        "en": "A thousand supporters post a donation campaign message at 12 noon.",
+        "ms": "Seribu penyokong memuat naik mesej kempen derma pada jam 12 tengah hari."
+       }
       }
      ]
     },
@@ -279,32 +359,60 @@
      ],
      "x": [
       {
+       "en": "Choose a suitable content style: questions and answers, tutorial, status update and so on.",
        "ms": "Pilih gaya kandungan yang sesuai: soal jawab, tutorial, status dan lain-lain.",
-       "eg": "Produk rumit: tutorial video, bukan status satu baris."
+       "eg": {
+        "en": "A complex product: a video tutorial, not a one-line status.",
+        "ms": "Produk rumit: tutorial video, bukan status satu baris."
+       }
       },
       {
+       "en": "Offer something useful so that people want to follow you.",
        "ms": "Beri sesuatu yang berguna supaya orang mahu mengikuti anda.",
-       "eg": "Senarai semak percuma untuk pembeli rumah pertama."
+       "eg": {
+        "en": "A free checklist for first-time home buyers.",
+        "ms": "Senarai semak percuma untuk pembeli rumah pertama."
+       }
       },
       {
+       "en": "Find where people are already talking and join politely.",
        "ms": "Cari di mana orang sudah berbual dan sertai dengan sopan.",
-       "eg": "Menjawab soalan dalam kumpulan \"Peniaga Kecil\"."
+       "eg": {
+        "en": "Answer questions in a \"Small Traders\" group.",
+        "ms": "Menjawab soalan dalam kumpulan \"Peniaga Kecil\"."
+       }
       },
       {
+       "en": "Hub = the main place you own (a website or blog). All accounts lead there.",
        "ms": "Hub = tempat utama milik anda (laman web atau blog). Semua akaun menghala ke situ.",
-       "eg": "Hantaran Instagram menghala ke laman web untuk tempahan."
+       "eg": {
+        "en": "Instagram posts lead to the website for bookings.",
+        "ms": "Hantaran Instagram menghala ke laman web untuk tempahan."
+       }
       },
       {
+       "en": "Help members to connect with one another, not only with you.",
        "ms": "Bantu ahli saling berhubung, bukan hanya dengan anda.",
-       "eg": "Meminta pengguna berkongsi gambar hasil projek mereka."
+       "eg": {
+        "en": "Ask users to share pictures of their finished projects.",
+        "ms": "Meminta pengguna berkongsi gambar hasil projek mereka."
+       }
       },
       {
+       "en": "Do not sell in every post.",
        "ms": "Jangan menjual di setiap hantaran.",
-       "eg": "Empat hantaran berguna, kemudian satu promosi."
+       "eg": {
+        "en": "Four useful posts, then one promotion.",
+        "ms": "Empat hantaran berguna, kemudian satu promosi."
+       }
       },
       {
+       "en": "The brand voice must be the same on every channel.",
        "ms": "Suara jenama mesti sama di semua saluran.",
-       "eg": "Jangan sangat formal di Facebook tetapi kasar di Twitter."
+       "eg": {
+        "en": "Do not be very formal on Facebook but rude on Twitter.",
+        "ms": "Jangan sangat formal di Facebook tetapi kasar di Twitter."
+       }
       }
      ]
     }
@@ -365,16 +473,28 @@
      ],
      "x": [
       {
+       "en": "User-generated content: users create content such as videos and reviews, which influences other buyers.",
        "ms": "Pengguna sendiri mencipta kandungan seperti video dan ulasan. Kandungan mereka mempengaruhi pembeli lain.",
-       "eg": "Ulasan pelanggan di TripAdvisor menentukan pilihan hotel."
+       "eg": {
+        "en": "Customer reviews on TripAdvisor decide which hotel people choose.",
+        "ms": "Ulasan pelanggan di TripAdvisor menentukan pilihan hotel."
+       }
       },
       {
+       "en": "Curation = choosing and organising the best of other people's content. Give credit and make sure you truly understand the topic.",
        "ms": "Curation = memilih dan menyusun kandungan orang lain yang terbaik. Beri kredit dan pastikan anda benar-benar faham topiknya.",
-       "eg": "Setiap Jumaat, akauntan berkongsi 5 artikel cukai dengan ulasan ringkas."
+       "eg": {
+        "en": "Every Friday, an accountant shares 5 tax articles with short comments.",
+        "ms": "Setiap Jumaat, akauntan berkongsi 5 artikel cukai dengan ulasan ringkas."
+       }
       },
       {
+       "en": "Community Q&A sites: answering public questions shows expertise and corrects wrong information.",
        "ms": "Menjawab soalan orang ramai menunjukkan kepakaran dan membetulkan maklumat salah.",
-       "eg": "Juruteknik menjawab soalan di Quora tentang penghawa dingin."
+       "eg": {
+        "en": "A technician answers questions about air conditioners on Quora.",
+        "ms": "Juruteknik menjawab soalan di Quora tentang penghawa dingin."
+       }
       }
      ]
     }
@@ -410,20 +530,36 @@
      ],
      "x": [
       {
+       "en": "Write like a human, not like an official statement.",
        "ms": "Tulis seperti manusia, bukan kenyataan rasmi.",
-       "eg": "\"Kami tersilap minggu lepas. Ini yang kami belajar.\""
+       "eg": {
+        "en": "\"We made a mistake last week. Here is what we learned.\"",
+        "ms": "\"Kami tersilap minggu lepas. Ini yang kami belajar.\""
+       }
       },
       {
+       "en": "A blog can be published immediately.",
        "ms": "Blog boleh diterbitkan serta-merta.",
-       "eg": "Mengumumkan perubahan jadual dalam masa sejam."
+       "eg": {
+        "en": "Announce a schedule change within an hour.",
+        "ms": "Mengumumkan perubahan jadual dalam masa sejam."
+       }
       },
       {
+       "en": "Choose topics that readers are searching for.",
        "ms": "Pilih topik yang sedang dicari pembaca.",
-       "eg": "\"Cara mengisi borang cukai\" pada bulan Mac dan April."
+       "eg": {
+        "en": "\"How to fill in your tax form\" in March and April.",
+        "ms": "\"Cara mengisi borang cukai\" pada bulan Mac dan April."
+       }
       },
       {
+       "en": "End with a question and reply to comments.",
        "ms": "Akhiri dengan soalan dan balas komen.",
-       "eg": "\"Apa cabaran terbesar anda? Kongsikan di bawah.\""
+       "eg": {
+        "en": "\"What is your biggest challenge? Share it below.\"",
+        "ms": "\"Apa cabaran terbesar anda? Kongsikan di bawah.\""
+       }
       }
      ]
     },
@@ -471,56 +607,108 @@
      ],
      "x": [
       {
+       "en": "A blog becomes the hub that all social accounts refer to.",
        "ms": "Blog menjadi pusat yang dirujuk oleh semua akaun sosial.",
-       "eg": "Twitter dan Facebook membawa orang ke artikel penuh di blog."
+       "eg": {
+        "en": "Twitter and Facebook lead people to the full article on the blog.",
+        "ms": "Twitter dan Facebook membawa orang ke artikel penuh di blog."
+       }
       },
       {
+       "en": "All members see progress in one place.",
        "ms": "Semua ahli melihat perkembangan di satu tempat.",
-       "eg": "Blog projek dengan kemas kini setiap Isnin."
+       "eg": {
+        "en": "A project blog updated every Monday.",
+        "ms": "Blog projek dengan kemas kini setiap Isnin."
+       }
       },
       {
+       "en": "Internal news without emailing everyone.",
        "ms": "Berita dalaman tanpa menghantar e-mel kepada semua.",
-       "eg": "Pengumuman pekerja terbaik bulan ini."
+       "eg": {
+        "en": "The employee of the month announcement.",
+        "ms": "Pengumuman pekerja terbaik bulan ini."
+       }
       },
       {
+       "en": "It answers common problems so that customers can help themselves.",
        "ms": "Menjawab masalah biasa supaya pelanggan boleh membantu diri sendiri.",
-       "eg": "\"Cara menetapkan semula penghala anda.\""
+       "eg": {
+        "en": "\"How to reset your router.\"",
+        "ms": "\"Cara menetapkan semula penghala anda.\""
+       }
       },
       {
+       "en": "It speaks directly to the public and the media.",
        "ms": "Berhubung terus dengan orang awam dan wartawan.",
-       "eg": "Penjelasan rasmi tentang produk baru."
+       "eg": {
+        "en": "An official explanation of a new product.",
+        "ms": "Penjelasan rasmi tentang produk baru."
+       }
       },
       {
+       "en": "It shows the work culture to candidates.",
        "ms": "Menunjukkan budaya kerja kepada calon.",
-       "eg": "Cerita pelatih tentang pengalamannya."
+       "eg": {
+        "en": "A trainee's story about the experience.",
+        "ms": "Cerita pelatih tentang pengalamannya."
+       }
       },
       {
+       "en": "A place to discuss policies or industry issues.",
        "ms": "Tempat membincangkan dasar atau isu industri.",
-       "eg": "Pandangan syarikat tentang larangan plastik."
+       "eg": {
+        "en": "The company's view on the plastic ban.",
+        "ms": "Pandangan syarikat tentang larangan plastik."
+       }
       },
       {
+       "en": "It delivers the latest facts during a crisis.",
        "ms": "Menyampaikan fakta terkini semasa krisis.",
-       "eg": "Kemas kini setiap 2 jam semasa sistem terganggu."
+       "eg": {
+        "en": "An update every 2 hours while a system is down.",
+        "ms": "Kemas kini setiap 2 jam semasa sistem terganggu."
+       }
       },
       {
+       "en": "Readers' comments give ideas and feedback.",
        "ms": "Komen pembaca memberi idea dan maklum balas.",
-       "eg": "\"Warna mana yang anda pilih?\" mendapat 400 jawapan."
+       "eg": {
+        "en": "\"Which colour would you choose?\" gets 400 answers.",
+        "ms": "\"Warna mana yang anda pilih?\" mendapat 400 jawapan."
+       }
       },
       {
+       "en": "It collects ideas from many people.",
        "ms": "Mengumpul idea daripada ramai orang.",
-       "eg": "Meminta nama untuk perisa ais krim baru."
+       "eg": {
+        "en": "Ask for a name for a new ice cream flavour.",
+        "ms": "Meminta nama untuk perisa ais krim baru."
+       }
       },
       {
+       "en": "Employees feel heard when they can contribute.",
        "ms": "Pekerja rasa didengar apabila boleh menyumbang.",
-       "eg": "Pengarah menulis dan menjawab komen pekerja."
+       "eg": {
+        "en": "A director writes and answers employees' comments.",
+        "ms": "Pengarah menulis dan menjawab komen pekerja."
+       }
       },
       {
+       "en": "It teaches customers to use the product well.",
        "ms": "Mengajar pelanggan menggunakan produk dengan baik.",
-       "eg": "\"Lima cara menjimatkan bateri.\""
+       "eg": {
+        "en": "\"Five ways to save battery.\"",
+        "ms": "\"Lima cara menjimatkan bateri.\""
+       }
       },
       {
+       "en": "Readers share the article, the media quotes it, and a community forms.",
        "ms": "Pembaca berkongsi artikel, media memetiknya, komuniti terbentuk.",
-       "eg": "Artikel tentang harga rumah dipetik oleh akhbar."
+       "eg": {
+        "en": "An article on house prices is quoted by a newspaper.",
+        "ms": "Artikel tentang harga rumah dipetik oleh akhbar."
+       }
       }
      ]
     },
@@ -554,8 +742,12 @@
      ],
      "x": [
       {
+       "en": "Plan: decide the audience, purpose and scope. Write: use a personal style with links. Complete: check before publishing because the public will read it.",
        "ms": "Plan: tentukan pembaca, tujuan dan skop. Write: gaya peribadi dengan pautan. Complete: semak sebelum terbit kerana orang ramai akan membacanya.",
-       "eg": "Blog \"Cukai untuk peniaga kecil\" lebih fokus daripada blog \"Kewangan\"."
+       "eg": {
+        "en": "A blog on \"Tax for small traders\" is more focused than a blog on \"Finance\".",
+        "ms": "Blog \"Cukai untuk peniaga kecil\" lebih fokus daripada blog \"Kewangan\"."
+       }
       }
      ]
     }
@@ -587,12 +779,20 @@
      ],
      "x": [
       {
+       "en": "The character limit forces you to use one idea only, with a link for details.",
        "ms": "Had aksara memaksa satu idea sahaja, dengan pautan untuk butiran.",
-       "eg": "\"Waktu buka baru mulai 1 Jun. Butiran: [pautan]\""
+       "eg": {
+        "en": "\"New opening hours from 1 June. Details: [link]\"",
+        "ms": "\"Waktu buka baru mulai 1 Jun. Butiran: [pautan]\""
+       }
       },
       {
+       "en": "Suitable for short promotions and conversations.",
        "ms": "Sesuai untuk promosi ringkas dan perbualan.",
-       "eg": "\"Teka perisa baru kami. Petunjuk: tropika.\""
+       "eg": {
+        "en": "\"Guess our new flavour. Hint: tropical.\"",
+        "ms": "\"Teka perisa baru kami. Petunjuk: tropika.\""
+       }
       }
      ]
     },
@@ -619,24 +819,44 @@
      ],
      "x": [
       {
+       "en": "Customers get a quick public answer.",
        "ms": "Pelanggan mendapat jawapan awam yang cepat.",
-       "eg": "\"Maaf atas gangguan. Dijangka pulih jam 4.\""
+       "eg": {
+        "en": "\"Sorry for the disruption. We expect to recover by 4 pm.\"",
+        "ms": "\"Maaf atas gangguan. Dijangka pulih jam 4.\""
+       }
       },
       {
+       "en": "Ask the public for ideas or help (crowdsourcing).",
        "ms": "Meminta idea atau bantuan daripada orang ramai (crowdsourcing).",
-       "eg": "\"Cadangkan nama maskot kami!\""
+       "eg": {
+        "en": "\"Suggest a name for our mascot!\"",
+        "ms": "\"Cadangkan nama maskot kami!\""
+       }
       },
       {
+       "en": "It leads readers to other channels.",
        "ms": "Menghubungkan pembaca ke saluran lain.",
-       "eg": "Tweet dengan pautan ke video YouTube."
+       "eg": {
+        "en": "A tweet with a link to a YouTube video.",
+        "ms": "Tweet dengan pautan ke video YouTube."
+       }
       },
       {
+       "en": "Spontaneous updates while something is happening.",
        "ms": "Kemas kini spontan semasa sesuatu berlaku.",
-       "eg": "Laporan langsung dari majlis pelancaran."
+       "eg": {
+        "en": "A live report from a launch event.",
+        "ms": "Laporan langsung dari majlis pelancaran."
+       }
       },
       {
+       "en": "It must fit the overall communication plan, not stand alone.",
        "ms": "Ia mesti selari dengan pelan komunikasi keseluruhan, bukan berdiri sendiri.",
-       "eg": "Tema bulan \"Keselamatan\" di blog, poster dan Twitter serentak."
+       "eg": {
+        "en": "The monthly theme \"Safety\" appears on the blog, posters and Twitter at the same time.",
+        "ms": "Tema bulan \"Keselamatan\" di blog, poster dan Twitter serentak."
+       }
       }
      ]
     },
@@ -663,24 +883,44 @@
      ],
      "x": [
       {
+       "en": "A wiki has no single owner. Let go of the author's ego.",
        "ms": "Dalam wiki, tiada pemilik tunggal. Lepaskan ego penulis.",
-       "eg": "Artikel anda diubah oleh lima orang lain, dan itu normal."
+       "eg": {
+        "en": "Your article is changed by five other people, and that is normal.",
+        "ms": "Artikel anda diubah oleh lima orang lain, dan itu normal."
+       }
       },
       {
+       "en": "Everyone improves everyone else's work.",
        "ms": "Setiap orang memperbaiki kerja orang lain.",
-       "eg": "Membetulkan langkah lama dalam manual rakan."
+       "eg": {
+        "en": "Correct an outdated step in a colleague's manual.",
+        "ms": "Membetulkan langkah lama dalam manual rakan."
+       }
       },
       {
+       "en": "Templates keep pages uniform.",
        "ms": "Templat menjaga keseragaman.",
-       "eg": "Setiap halaman prosedur: Tujuan, Langkah, Orang dihubungi."
+       "eg": {
+        "en": "Every procedure page: Purpose, Steps, Contact person.",
+        "ms": "Setiap halaman prosedur: Tujuan, Langkah, Orang dihubungi."
+       }
       },
       {
+       "en": "Use comments to discuss and edits to change.",
        "ms": "Guna komen untuk berbincang dan suntingan untuk mengubah.",
-       "eg": "Tulis di ruang perbincangan sebelum memadam satu bahagian."
+       "eg": {
+        "en": "Write in the discussion area before deleting a section.",
+        "ms": "Tulis di ruang perbincangan sebelum memadam satu bahagian."
+       }
       },
       {
+       "en": "Sandbox = a practice area that does not affect real pages.",
        "ms": "Sandbox = ruang latihan yang tidak menjejaskan halaman sebenar.",
-       "eg": "Cuba membuat jadual di sandbox dahulu."
+       "eg": {
+        "en": "Try making a table in the sandbox first.",
+        "ms": "Cuba membuat jadual di sandbox dahulu."
+       }
       }
      ]
     },
@@ -703,16 +943,28 @@
      ],
      "x": [
       {
+       "en": "Decide the purpose, users and structure from the start.",
        "ms": "Tentukan tujuan, pengguna dan struktur sejak awal.",
-       "eg": "Wiki SOP untuk 3 jabatan dengan 5 kategori."
+       "eg": {
+        "en": "An SOP wiki for 3 departments with 5 categories.",
+        "ms": "Wiki SOP untuk 3 jabatan dengan 5 kategori."
+       }
       },
       {
+       "en": "New content must fit the existing structure and style.",
        "ms": "Kandungan baru mesti sesuai dengan susunan dan gaya sedia ada.",
-       "eg": "Semak sama ada halaman serupa sudah wujud."
+       "eg": {
+        "en": "Check whether a similar page already exists.",
+        "ms": "Semak sama ada halaman serupa sudah wujud."
+       }
       },
       {
+       "en": "Before changing anything, understand why it was written that way.",
        "ms": "Sebelum mengubah, fahami mengapa ia ditulis begitu.",
-       "eg": "Semak sejarah suntingan sebelum memadam langkah."
+       "eg": {
+        "en": "Check the edit history before deleting a step.",
+        "ms": "Semak sejarah suntingan sebelum memadam langkah."
+       }
       }
      ]
     }

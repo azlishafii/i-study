@@ -101,12 +101,20 @@
      ],
      "x": [
       {
+       "en": "Visuals help people to understand and remember. (The figures of 400% and 60,000 times are claims in the slides; write \"according to the slides\".)",
        "ms": "Visual membantu orang faham dan ingat. (Angka 400% dan 60,000 kali ganda ialah dakwaan dalam slaid; sebut sebagai \"menurut slaid\".)",
-       "eg": "Gambar rajah aliran kerja lebih cepat difahami daripada satu muka arahan."
+       "eg": {
+        "en": "A workflow diagram is understood faster than a page of instructions.",
+        "ms": "Gambar rajah aliran kerja lebih cepat difahami daripada satu muka arahan."
+       }
       },
       {
+       "en": "The audience comes to hear you, not to read slides.",
        "ms": "Penonton datang mendengar anda, bukan membaca slaid.",
-       "eg": "Slaid: \"Jualan +15%\". Anda menerangkan sebabnya."
+       "eg": {
+        "en": "Slide: \"Sales +15%\". You explain the reason.",
+        "ms": "Slaid: \"Jualan +15%\". Anda menerangkan sebabnya."
+       }
       }
      ]
     },
@@ -135,28 +143,52 @@
      ],
      "x": [
       {
+       "en": "Prezi: a large canvas that can zoom to any part.",
        "ms": "Kanvas besar yang boleh dizum ke mana-mana bahagian.",
-       "eg": "Mula dengan peta, zum ke satu bandar."
+       "eg": {
+        "en": "Start with a map and zoom into one city.",
+        "ms": "Mula dengan peta, zum ke satu bandar."
+       }
       },
       {
+       "en": "Slides: familiar and easy, but they move one after another.",
        "ms": "Biasa dan mudah, tetapi bergerak satu demi satu.",
-       "eg": "Slaid 1 hingga 12 dalam PowerPoint."
+       "eg": {
+        "en": "Slides 1 to 12 in PowerPoint.",
+        "ms": "Slaid 1 hingga 12 dalam PowerPoint."
+       }
       },
       {
+       "en": "Overhead transparencies: clear sheets on an older projector. No computer is needed.",
        "ms": "Lembaran lut sinar pada projektor lama. Tidak perlu komputer.",
-       "eg": "Sandaran apabila laptop rosak."
+       "eg": {
+        "en": "A backup when the laptop fails.",
+        "ms": "Sandaran apabila laptop rosak."
+       }
       },
       {
+       "en": "Whiteboard: written live, good for small groups.",
        "ms": "Ditulis secara langsung, baik untuk kumpulan kecil.",
-       "eg": "Mengira contoh bersama pelajar."
+       "eg": {
+        "en": "Working through an example with students.",
+        "ms": "Mengira contoh bersama pelajar."
+       }
       },
       {
+       "en": "Flip chart: large paper that keeps all ideas in view.",
        "ms": "Kertas besar yang menyimpan semua idea supaya boleh dilihat.",
-       "eg": "Senarai sumbang saran ditampal di dinding."
+       "eg": {
+        "en": "A brainstorming list posted on the wall.",
+        "ms": "Senarai sumbang saran ditampal di dinding."
+       }
       },
       {
+       "en": "Real objects or videos make a strong impression.",
        "ms": "Objek sebenar atau video memberi kesan kuat.",
-       "eg": "Mengedarkan contoh fabrik kepada pembeli."
+       "eg": {
+        "en": "Passing fabric samples to buyers.",
+        "ms": "Mengedarkan contoh fabrik kepada pembeli."
+       }
       }
      ]
     },
@@ -183,24 +215,44 @@
      ],
      "x": [
       {
+       "en": "Check every visual: does it really help?",
        "ms": "Semak setiap visual: adakah ia benar-benar membantu?",
-       "eg": "Buang slaid gambar pejabat yang tiada kaitan."
+       "eg": {
+        "en": "Remove a slide with an unrelated office photo.",
+        "ms": "Buang slaid gambar pejabat yang tiada kaitan."
+       }
       },
       {
+       "en": "The visual style must suit the topic and the audience.",
        "ms": "Gaya visual mesti sesuai dengan topik dan penonton.",
-       "eg": "Tema kartun tidak sesuai untuk laporan kerugian."
+       "eg": {
+        "en": "A cartoon theme is not suitable for a report on losses.",
+        "ms": "Tema kartun tidak sesuai untuk laporan kerugian."
+       }
       },
       {
+       "en": "Colours and symbols carry different meanings across cultures.",
        "ms": "Warna dan simbol membawa makna berbeza.",
-       "eg": "Putih bermaksud suci di satu tempat, berkabung di tempat lain."
+       "eg": {
+        "en": "White means purity in one place and mourning in another.",
+        "ms": "Putih bermaksud suci di satu tempat, berkabung di tempat lain."
+       }
       },
       {
+       "en": "Simple = quick to make, less distracting and less likely to fail.",
        "ms": "Mudah = cepat dibuat, kurang gangguan, kurang rosak.",
-       "eg": "Satu carta, satu ayat."
+       "eg": {
+        "en": "One chart, one sentence.",
+        "ms": "Satu carta, satu ayat."
+       }
       },
       {
+       "en": "Stop when the design is good enough, and practise speaking.",
        "ms": "Berhenti apabila reka bentuk sudah cukup, dan berlatih bercakap.",
-       "eg": "Jangan habiskan 3 jam memilih fon dan 0 minit berlatih."
+       "eg": {
+        "en": "Do not spend 3 hours choosing fonts and 0 minutes rehearsing.",
+        "ms": "Jangan habiskan 3 jam memilih fon dan 0 minit berlatih."
+       }
       }
      ]
     },
@@ -219,8 +271,12 @@
      ],
      "x": [
       {
+       "en": "Decoration does not hide weak analysis.",
        "ms": "Hiasan tidak menutup analisis yang lemah.",
-       "eg": "Animasi hebat, tetapi tiada bukti: pengarah tetap bertanya \"Mana datanya?\""
+       "eg": {
+        "en": "Great animation but no evidence: the director still asks \"Where is the data?\"",
+        "ms": "Animasi hebat, tetapi tiada bukti: pengarah tetap bertanya \"Mana datanya?\""
+       }
       }
      ]
     }
@@ -274,20 +330,36 @@
      ],
      "x": [
       {
+       "en": "Structured = the same format with many bullets. Free-form = flexible, with pictures and little text.",
        "ms": "Structured = berformat sama, banyak bullet. Free-form = bebas, bergambar, sedikit teks.",
-       "eg": "Structured: templat syarikat. Free-form: satu gambar besar dan 4 perkataan."
+       "eg": {
+        "en": "Structured: the company template. Free-form: one large picture and 4 words.",
+        "ms": "Structured: templat syarikat. Free-form: satu gambar besar dan 4 perkataan."
+       }
       },
       {
+       "en": "Structured slides are quick to prepare, so they suit routine work.",
        "ms": "Pantas disediakan, jadi sesuai untuk kerja rutin.",
-       "eg": "Kemas kini status setiap Isnin."
+       "eg": {
+        "en": "A status update every Monday.",
+        "ms": "Kemas kini status setiap Isnin."
+       }
       },
       {
+       "en": "They can show a lot of related information at once. Put the details in a handout.",
        "ms": "Boleh menunjukkan banyak maklumat berkait serentak. Sertakan butiran dalam handout.",
-       "eg": "Satu jadual membandingkan bajet 8 jabatan."
+       "eg": {
+        "en": "One table comparing the budgets of 8 departments.",
+        "ms": "Satu jadual membandingkan bajet 8 jabatan."
+       }
       },
       {
+       "en": "Slides that are similar and dense make the audience sleepy.",
        "ms": "Slaid serupa dan padat membuat penonton mengantuk.",
-       "eg": "Slaid 14 kelihatan sama seperti slaid 3."
+       "eg": {
+        "en": "Slide 14 looks the same as slide 3.",
+        "ms": "Slaid 14 kelihatan sama seperti slaid 3."
+       }
       }
      ]
     },
@@ -337,16 +409,28 @@
      ],
      "x": [
       {
+       "en": "Bullets are easy to make, but they easily fill the slide with text.",
        "ms": "Mudah dibuat, tetapi mudah juga menjadi penuh teks.",
-       "eg": "Tampal perenggan laporan terus ke slaid."
+       "eg": {
+        "en": "Pasting report paragraphs straight onto a slide.",
+        "ms": "Tampal perenggan laporan terus ke slaid."
+       }
       },
       {
+       "en": "Templates are ready-made, but everything looks the same.",
        "ms": "Ada templat, tetapi semuanya kelihatan sama.",
-       "eg": "Bar biru dan lima bullet di setiap slaid."
+       "eg": {
+        "en": "A blue bar and five bullets on every slide.",
+        "ms": "Bar biru dan lima bullet di setiap slaid."
+       }
       },
       {
+       "en": "Good for complex ideas, but the audience may be less engaged.",
        "ms": "Baik untuk idea rumit, tetapi penonton mungkin kurang tertarik.",
-       "eg": "Carta aliran cukai jelas, tetapi tidak menyentuh perasaan."
+       "eg": {
+        "en": "A tax flowchart is clear, but it does not touch the emotions.",
+        "ms": "Carta aliran cukai jelas, tetapi tidak menyentuh perasaan."
+       }
       }
      ]
     },
@@ -473,8 +557,12 @@
      ],
      "x": [
       {
+       "en": "The problem is how the software is used, not the software itself.",
        "ms": "Masalahnya cara digunakan, bukan perisiannya.",
-       "eg": "Pisau dapur yang sama boleh menghasilkan masakan hebat atau luka."
+       "eg": {
+        "en": "The same kitchen knife can produce a great dish or an injury.",
+        "ms": "Pisau dapur yang sama boleh menghasilkan masakan hebat atau luka."
+       }
       }
      ]
     },
@@ -501,24 +589,44 @@
      ],
      "x": [
       {
+       "en": "Many people do not realise that their slides are poor because everyone makes them that way.",
        "ms": "Ramai tidak sedar slaid mereka lemah kerana semua orang membuatnya begitu.",
-       "eg": "\"Biasalah, 12 bullet satu slaid.\""
+       "eg": {
+        "en": "\"It's normal, 12 bullets on a slide.\"",
+        "ms": "\"Biasalah, 12 bullet satu slaid.\""
+       }
       },
       {
+       "en": "People learn to press buttons but not to design.",
        "ms": "Belajar menekan butang, tetapi tidak belajar mereka bentuk.",
-       "eg": "Tahu menambah animasi, tidak tahu bila patut."
+       "eg": {
+        "en": "They know how to add animation but not when to use it.",
+        "ms": "Tahu menambah animasi, tidak tahu bila patut."
+       }
       },
       {
+       "en": "Lack of time produces pasted slides.",
        "ms": "Kesuntukan masa menghasilkan slaid tampal.",
-       "eg": "Dibuat malam sebelum pembentangan."
+       "eg": {
+        "en": "Made the night before the presentation.",
+        "ms": "Dibuat malam sebelum pembentangan."
+       }
       },
       {
+       "en": "Old habits are repeated without thinking.",
        "ms": "Tabiat lama diulang tanpa berfikir.",
-       "eg": "Sentiasa bermula dengan slaid \"Agenda\" walaupun hanya 3 minit."
+       "eg": {
+        "en": "Always starting with an \"Agenda\" slide, even for 3 minutes.",
+        "ms": "Sentiasa bermula dengan slaid \"Agenda\" walaupun hanya 3 minit."
+       }
       },
       {
+       "en": "A slideument tries to be a slide and a document at once and fails at both. Prepare two separate items.",
        "ms": "Slideument cuba menjadi slaid dan dokumen serentak dan gagal kedua-duanya. Sediakan dua bahan.",
-       "eg": "Slaid ringkas untuk skrin, PDF 4 muka untuk dibaca."
+       "eg": {
+        "en": "Simple slides for the screen and a 4-page PDF for reading.",
+        "ms": "Slaid ringkas untuk skrin, PDF 4 muka untuk dibaca."
+       }
       }
      ]
     },
@@ -541,16 +649,28 @@
      ],
      "x": [
       {
+       "en": "A key visual shows the structure of the idea.",
        "ms": "Key visual menunjukkan struktur idea.",
-       "eg": "Piramid untuk aras pengurusan."
+       "eg": {
+        "en": "A pyramid for levels of management.",
+        "ms": "Piramid untuk aras pengurusan."
+       }
       },
       {
+       "en": "It organises the content so that the links are visible.",
        "ms": "Ia menyusun isi supaya nampak kaitannya.",
-       "eg": "Tiga bulatan bertindih: harga, mutu, masa."
+       "eg": {
+        "en": "Three overlapping circles: price, quality, time.",
+        "ms": "Tiga bulatan bertindih: harga, mutu, masa."
+       }
       },
       {
+       "en": "It explains a process or relationship.",
        "ms": "Ia menerangkan proses atau hubungan.",
-       "eg": "Anak panah bulat untuk kitaran kualiti."
+       "eg": {
+        "en": "Circular arrows for a quality cycle.",
+        "ms": "Anak panah bulat untuk kitaran kualiti."
+       }
       }
      ]
     },
@@ -573,16 +693,28 @@
      ],
      "x": [
       {
+       "en": "Colour sends a message and attracts the eye.",
        "ms": "Warna memberi mesej dan menarik mata.",
-       "eg": "Merah hanya pada angka kerugian."
+       "eg": {
+        "en": "Red only for loss figures.",
+        "ms": "Merah hanya pada angka kerugian."
+       }
       },
       {
+       "en": "Background = the paper; foreground = the content. The background must not disturb the content.",
        "ms": "Latar = kertas; hadapan = isi. Latar tidak boleh mengganggu isi.",
-       "eg": "Gambar pantai terang di belakang teks menyebabkan teks hilang."
+       "eg": {
+        "en": "A bright beach photo behind the text makes the text disappear.",
+        "ms": "Gambar pantai terang di belakang teks menyebabkan teks hilang."
+       }
       },
       {
+       "en": "Use simple, large fonts and only one or two types.",
        "ms": "Fon mudah, besar, satu atau dua jenis sahaja.",
-       "eg": "Arial 28 untuk isi; tiada HURUF BESAR SEMUA."
+       "eg": {
+        "en": "Arial 28 for the body; no ALL CAPITALS.",
+        "ms": "Arial 28 untuk isi; tiada HURUF BESAR SEMUA."
+       }
       }
      ]
     },
@@ -615,36 +747,68 @@
      ],
      "x": [
       {
+       "en": "A slide master sets the look of all slides at once.",
        "ms": "Slide master menetapkan rupa semua slaid sekali gus.",
-       "eg": "Tukar warna di master, 30 slaid berubah serentak."
+       "eg": {
+        "en": "Change a colour in the master and 30 slides change together.",
+        "ms": "Tukar warna di master, 30 slaid berubah serentak."
+       }
       },
       {
+       "en": "Ready layouts place elements in the same position.",
        "ms": "Layout tersedia meletakkan elemen di tempat yang sama.",
-       "eg": "Tajuk sentiasa di kiri atas."
+       "eg": {
+        "en": "The title is always at the top left.",
+        "ms": "Tajuk sentiasa di kiri atas."
+       }
       },
       {
+       "en": "The same colour carries the same meaning.",
        "ms": "Warna yang sama membawa maksud sama.",
-       "eg": "Hijau = sasaran dicapai, di semua slaid."
+       "eg": {
+        "en": "Green = target achieved, on every slide.",
+        "ms": "Hijau = sasaran dicapai, di semua slaid."
+       }
       },
       {
+       "en": "Titles are consistent in position, size and style.",
        "ms": "Tajuk konsisten dari segi tempat, saiz dan gaya.",
-       "eg": "Semua tajuk satu baris, bold."
+       "eg": {
+        "en": "All titles are one line, in bold.",
+        "ms": "Semua tajuk satu baris, bold."
+       }
       },
       {
+       "en": "The font style does not keep changing.",
        "ms": "Gaya fon tidak berubah-ubah.",
-       "eg": "Istilah penting sentiasa bold, bukan kadang-kadang italic."
+       "eg": {
+        "en": "Key terms are always bold, not sometimes italic.",
+        "ms": "Istilah penting sentiasa bold, bukan kadang-kadang italic."
+       }
       },
       {
+       "en": "Icons and pictures share the same style.",
        "ms": "Gaya ikon dan gambar yang seragam.",
-       "eg": "Semua ikon garisan, bukan campur ikon 3D."
+       "eg": {
+        "en": "All line icons, not mixed with 3D icons.",
+        "ms": "Semua ikon garisan, bukan campur ikon 3D."
+       }
       },
       {
+       "en": "The logo, lines and slide numbers stay in the same place.",
        "ms": "Logo, garisan dan nombor slaid di tempat yang sama.",
-       "eg": "Logo di bawah kanan sahaja."
+       "eg": {
+        "en": "The logo is only at the bottom right.",
+        "ms": "Logo di bawah kanan sahaja."
+       }
       },
       {
+       "en": "Bullets use the same style and levels.",
        "ms": "Bullet yang sama gaya dan aras.",
-       "eg": "Tidak bertukar antara titik, anak panah dan bintang."
+       "eg": {
+        "en": "They do not switch between dots, arrows and stars.",
+        "ms": "Tidak bertukar antara titik, anak panah dan bintang."
+       }
       }
      ]
     },
@@ -668,8 +832,12 @@
      ],
      "x": [
       {
+       "en": "The visual shape must match the type of idea.",
        "ms": "Bentuk visual mesti sepadan dengan jenis idea.",
-       "eg": "Hierarki = piramid; proses berulang = bulatan; langkah = anak panah lurus."
+       "eg": {
+        "en": "Hierarchy = pyramid; repeating process = circle; steps = straight arrows.",
+        "ms": "Hierarki = piramid; proses berulang = bulatan; langkah = anak panah lurus."
+       }
       }
      ]
     },
@@ -688,8 +856,12 @@
      ],
      "x": [
       {
+       "en": "The audience learns the \"language\" of your slides from the start. Changing it forces them to interpret again.",
        "ms": "Penonton belajar \"bahasa\" slaid anda dari awal. Mengubahnya memaksa mereka mentafsir semula.",
-       "eg": "Biru = 2025 di slaid 2, tetapi biru = 2024 di slaid 7: mengelirukan."
+       "eg": {
+        "en": "Blue = 2025 on slide 2 but blue = 2024 on slide 7: confusing.",
+        "ms": "Biru = 2025 di slaid 2, tetapi biru = 2024 di slaid 7: mengelirukan."
+       }
       }
      ]
     }
@@ -817,16 +989,28 @@
      ],
      "x": [
       {
+       "en": "The brain has limits. Too much at once makes people stop following (cognitive overload).",
        "ms": "Otak ada had. Terlalu banyak sekali gus menyebabkan orang berhenti mengikuti.",
-       "eg": "Enam carta dalam satu slaid."
+       "eg": {
+        "en": "Six charts on one slide.",
+        "ms": "Enam carta dalam satu slaid."
+       }
       },
       {
+       "en": "A full slide makes people read and stop listening to you.",
        "ms": "Slaid penuh membuat orang membaca dan berhenti mendengar anda.",
-       "eg": "Teks slaid = tajuk; penerangan = suara anda; butiran = handout."
+       "eg": {
+        "en": "Slide text = headline; explanation = your voice; details = handout.",
+        "ms": "Teks slaid = tajuk; penerangan = suara anda; butiran = handout."
+       }
       },
       {
+       "en": "A practical guide: one idea, 4 to 5 lines, 4 to 5 words per line.",
        "ms": "Panduan praktikal: satu idea, 4 hingga 5 baris, 4 hingga 5 perkataan.",
-       "eg": "\"Kos turun 20%\" + satu carta."
+       "eg": {
+        "en": "\"Costs down 20%\" + one chart.",
+        "ms": "\"Kos turun 20%\" + satu carta."
+       }
       }
      ]
     },
@@ -861,40 +1045,76 @@
      ],
      "x": [
       {
+       "en": "One slide, one idea.",
        "ms": "Satu slaid, satu idea.",
-       "eg": "Kos dan jadual dipisahkan kepada dua slaid."
+       "eg": {
+        "en": "Cost and schedule are split into two slides.",
+        "ms": "Kos dan jadual dipisahkan kepada dua slaid."
+       }
       },
       {
+       "en": "A word limit forces you to choose what matters.",
        "ms": "Had perkataan memaksa anda memilih yang penting.",
-       "eg": "Maksimum kira-kira 20 hingga 25 perkataan."
+       "eg": {
+        "en": "At most about 20 to 25 words.",
+        "ms": "Maksimum kira-kira 20 hingga 25 perkataan."
+       }
       },
       {
+       "en": "Alternate text with pictures or charts.",
        "ms": "Selang-seli dengan gambar atau carta.",
-       "eg": "Teks, carta, gambar, teks."
+       "eg": {
+        "en": "Text, chart, picture, text.",
+        "ms": "Teks, carta, gambar, teks."
+       }
       },
       {
+       "en": "Use phrases, not full sentences.",
        "ms": "Frasa, bukan ayat penuh.",
-       "eg": "\"Hantar lebih pantas\" berbanding \"Kami akan berusaha menghantar dengan lebih pantas\"."
+       "eg": {
+        "en": "\"Faster delivery\" compared with \"We will make an effort to deliver more quickly\".",
+        "ms": "\"Hantar lebih pantas\" berbanding \"Kami akan berusaha menghantar dengan lebih pantas\"."
+       }
       },
       {
+       "en": "Use a full sentence only when the exact words matter.",
        "ms": "Ayat penuh hanya apabila kata-kata tepat itu penting.",
-       "eg": "Petikan pelanggan dalam satu slaid."
+       "eg": {
+        "en": "A customer quotation on one slide.",
+        "ms": "Petikan pelanggan dalam satu slaid."
+       }
       },
       {
+       "en": "All bullets start with the same form (parallel).",
        "ms": "Semua bullet bermula dengan bentuk yang sama.",
-       "eg": "\"Kurangkan kos, Tambah staf, Tukar pembekal.\""
+       "eg": {
+        "en": "\"Reduce costs, Add staff, Change supplier.\"",
+        "ms": "\"Kurangkan kos, Tambah staf, Tukar pembekal.\""
+       }
       },
       {
+       "en": "Active voice is shorter and livelier.",
        "ms": "Active voice lebih pendek dan bertenaga.",
-       "eg": "\"Kita menang tender\" berbanding \"Tender telah dimenangi\"."
+       "eg": {
+        "en": "\"We won the tender\" compared with \"The tender has been won\".",
+        "ms": "\"Kita menang tender\" berbanding \"Tender telah dimenangi\"."
+       }
       },
       {
+       "en": "An informative title states the slide's conclusion.",
        "ms": "Tajuk memberitahu kesimpulan slaid.",
-       "eg": "\"Aduan jatuh separuh\" berbanding \"Aduan\"."
+       "eg": {
+        "en": "\"Complaints fell by half\" compared with \"Complaints\".",
+        "ms": "\"Aduan jatuh separuh\" berbanding \"Aduan\"."
+       }
       },
       {
+       "en": "Let the picture carry the content while your voice explains it.",
        "ms": "Biar gambar membawa isi, suara menerangkannya.",
-       "eg": "Foto rak kosong menggantikan 5 bullet tentang masalah stok."
+       "eg": {
+        "en": "A photo of empty shelves replaces 5 bullets about stock problems.",
+        "ms": "Foto rak kosong menggantikan 5 bullet tentang masalah stok."
+       }
       }
      ]
     },
@@ -923,28 +1143,52 @@
      ],
      "x": [
       {
+       "en": "Show only what is needed; put the rest in a handout.",
        "ms": "Tunjuk yang perlu sahaja; selebihnya dalam handout.",
-       "eg": "Jumlah setiap wilayah, bukan setiap kedai."
+       "eg": {
+        "en": "Totals by region, not by shop.",
+        "ms": "Jumlah setiap wilayah, bukan setiap kedai."
+       }
       },
       {
+       "en": "Remove repeated words and lines.",
        "ms": "Buang perkataan dan garisan berulang.",
-       "eg": "\"Minggu: 1, 8, 15\" berbanding \"Minggu 1 Mei, Minggu 8 Mei…\"."
+       "eg": {
+        "en": "\"Week: 1, 8, 15\" compared with \"Week of 1 May, Week of 8 May…\".",
+        "ms": "\"Minggu: 1, 8, 15\" berbanding \"Minggu 1 Mei, Minggu 8 Mei…\"."
+       }
       },
       {
+       "en": "Short numbers are easy to read from a distance.",
        "ms": "Angka pendek mudah dibaca dari jauh.",
-       "eg": "RM12,500.72 → RM12.5 ribu."
+       "eg": {
+        "en": "RM12,500.72 → RM12.5 thousand.",
+        "ms": "RM12,500.72 → RM12.5 ribu."
+       }
       },
       {
+       "en": "Limit the number of lines and bars.",
        "ms": "Hadkan garis dan bar.",
-       "eg": "Tunjuk 3 produk utama, bukan 12."
+       "eg": {
+        "en": "Show the 3 main products, not 12.",
+        "ms": "Tunjuk 3 produk utama, bukan 12."
+       }
       },
       {
+       "en": "Lead the eye straight to the key point.",
        "ms": "Bawa mata terus ke isi penting.",
-       "eg": "Anak panah dan warna oren pada bar bulan Mei."
+       "eg": {
+        "en": "An arrow and orange colour on the bar for May.",
+        "ms": "Anak panah dan warna oren pada bar bulan Mei."
+       }
       },
       {
+       "en": "Enlarge it, give it space and use contrasting colours.",
        "ms": "Besarkan, beri ruang dan guna warna kontras.",
-       "eg": "Label 24 pt, latar putih, teks gelap."
+       "eg": {
+        "en": "24 pt labels, a white background and dark text.",
+        "ms": "Label 24 pt, latar putih, teks gelap."
+       }
       }
      ]
     },
@@ -969,20 +1213,36 @@
      ],
      "x": [
       {
+       "en": "Functional animation has a job, such as showing how something works.",
        "ms": "Animasi yang ada tugas, contohnya menunjukkan cara sesuatu berfungsi.",
-       "eg": "Animasi air mengalir melalui penapis."
+       "eg": {
+        "en": "An animation of water flowing through a filter.",
+        "ms": "Animasi air mengalir melalui penapis."
+       }
       },
       {
+       "en": "Transition = the change between slides. Build = content appears one piece at a time.",
        "ms": "Transition = pertukaran antara slaid. Build = isi muncul satu demi satu.",
-       "eg": "Bullet kedua muncul hanya apabila anda sampai kepadanya."
+       "eg": {
+        "en": "The second bullet appears only when you reach it.",
+        "ms": "Bullet kedua muncul hanya apabila anda sampai kepadanya."
+       }
       },
       {
+       "en": "A hyperlink jumps to another slide or website.",
        "ms": "Pautan melompat ke slaid lain atau laman web.",
-       "eg": "Butang \"Butiran kos\" jika ada yang bertanya."
+       "eg": {
+        "en": "A \"Cost details\" button in case someone asks.",
+        "ms": "Butang \"Butiran kos\" jika ada yang bertanya."
+       }
       },
       {
+       "en": "Short audio and video.",
        "ms": "Audio dan video pendek.",
-       "eg": "Klip 30 saat temu bual pelanggan."
+       "eg": {
+        "en": "A 30-second clip of a customer interview.",
+        "ms": "Klip 30 saat temu bual pelanggan."
+       }
       }
      ]
     },
@@ -1005,16 +1265,28 @@
      ],
      "x": [
       {
+       "en": "Slides can be viewed on personal devices without a projector.",
        "ms": "Slaid boleh dilihat di peranti masing-masing tanpa projektor.",
-       "eg": "Mesyuarat di tapak pembinaan."
+       "eg": {
+        "en": "A meeting at a construction site.",
+        "ms": "Mesyuarat di tapak pembinaan."
+       }
       },
       {
+       "en": "The system sends slides directly to the audience's devices.",
        "ms": "Sistem menghantar slaid terus kepada peranti penonton.",
-       "eg": "Slaid bertukar serentak di tablet semua orang."
+       "eg": {
+        "en": "The slides change on everyone's tablet at the same time.",
+        "ms": "Slaid bertukar serentak di tablet semua orang."
+       }
       },
       {
+       "en": "The audience subscribes and receives the slides automatically.",
        "ms": "Penonton melanggan dan menerima slaid secara automatik.",
-       "eg": "Imbas kod QR untuk mengikuti slaid."
+       "eg": {
+        "en": "Scan a QR code to follow the slides.",
+        "ms": "Imbas kod QR untuk mengikuti slaid."
+       }
       }
      ]
     },
@@ -1033,8 +1305,12 @@
      "en": "Audiences view from across the room, so these must be simpler than print visuals.",
      "ms": "Audiens melihat dari jauh, justeru perlu lebih ringkas.",
      "x": {
+      "en": "Slides are seen from a distance and for a few seconds, so they must be simpler than reports.",
       "ms": "Slaid dilihat dari jauh dan beberapa saat sahaja, jadi mesti lebih ringkas daripada laporan.",
-      "eg": "Uji: berdiri di belakang bilik. Masih boleh dibaca?"
+      "eg": {
+       "en": "Test: stand at the back of the room. Can you still read it?",
+       "ms": "Uji: berdiri di belakang bilik. Masih boleh dibaca?"
+      }
      }
     },
     {
@@ -1054,12 +1330,20 @@
      ],
      "x": [
       {
+       "en": "Every effect must have a reason. Builds are more useful than transitions.",
        "ms": "Setiap kesan mesti ada sebab. Builds lebih berguna daripada transitions.",
-       "eg": "Bina carta satu bar demi satu sambil bercerita."
+       "eg": {
+        "en": "Build a chart one bar at a time while telling the story.",
+        "ms": "Bina carta satu bar demi satu sambil bercerita."
+       }
       },
       {
+       "en": "Even a remote audience sees the same slide at the same time.",
        "ms": "Penonton jauh pun melihat slaid yang sama pada masa yang sama.",
-       "eg": "Peserta di Sabah menerima slaid baru di telefon serentak dengan bilik mesyuarat."
+       "eg": {
+        "en": "Participants in Sabah receive each new slide on their phones together with the meeting room.",
+        "ms": "Peserta di Sabah menerima slaid baru di telefon serentak dengan bilik mesyuarat."
+       }
       }
      ]
     }
@@ -1178,8 +1462,12 @@
      "en": "Apply the same quality control to slides as to any message: content, style, tone, readability, clarity and conciseness.",
      "ms": "Guna kawalan kualiti sama seperti mana-mana mesej.",
      "x": {
+      "en": "Slides are messages too, so they need checking just like a report.",
       "ms": "Slaid ialah mesej juga, jadi ia perlu disemak seperti laporan.",
-      "eg": "Salah eja sebesar skrin lebih memalukan daripada dalam e-mel."
+      "eg": {
+       "en": "A spelling error as big as the screen is more embarrassing than one in an email.",
+       "ms": "Salah eja sebesar skrin lebih memalukan daripada dalam e-mel."
+      }
      }
     },
     {
@@ -1192,8 +1480,12 @@
      ],
      "x": [
       {
+       "en": "The slide sorter shows all slides at once in a small size, so the flow is easy to see.",
        "ms": "Slide sorter memaparkan semua slaid kecil serentak, jadi mudah melihat aliran.",
-       "eg": "Nampak 5 slaid teks berturut-turut: pecahkan dengan gambar."
+       "eg": {
+        "en": "You see 5 text slides in a row: break them up with a picture.",
+        "ms": "Nampak 5 slaid teks berturut-turut: pecahkan dengan gambar."
+       }
       }
      ]
     },
@@ -1226,36 +1518,68 @@
      ],
      "x": [
       {
+       "en": "Readable from the back of the room.",
        "ms": "Boleh dibaca dari belakang bilik.",
-       "eg": "Kelabu muda atas putih: tukar."
+       "eg": {
+        "en": "Light grey on white: change it.",
+        "ms": "Kelabu muda atas putih: tukar."
+       }
       },
       {
+       "en": "Consistent colours and elements.",
        "ms": "Warna dan elemen sama.",
-       "eg": "Semua tajuk biru, kecuali satu: betulkan."
+       "eg": {
+        "en": "All titles are blue except one: fix it.",
+        "ms": "Semua tajuk biru, kecuali satu: betulkan."
+       }
       },
       {
+       "en": "Simple: can this slide be removed?",
        "ms": "Bolehkah slaid ini dibuang?",
-       "eg": "Slaid \"Terima kasih\" boleh diganti dengan ringkasan."
+       "eg": {
+        "en": "A \"Thank you\" slide can be replaced by a summary.",
+        "ms": "Slaid \"Terima kasih\" boleh diganti dengan ringkasan."
+       }
       },
       {
+       "en": "Audience-centred: the message is for the audience, not the designer.",
        "ms": "Mesej untuk penonton, bukan untuk pereka.",
-       "eg": "Buang struktur dalaman yang tidak menarik minat klien."
+       "eg": {
+        "en": "Remove internal structures that do not interest the client.",
+        "ms": "Buang struktur dalaman yang tidak menarik minat klien."
+       }
       },
       {
+       "en": "Clear: the main point is understood in a few seconds.",
        "ms": "Isi utama difahami dalam beberapa saat.",
-       "eg": "Tunjuk kepada rakan 5 saat, tanya apa isinya."
+       "eg": {
+        "en": "Show it to a friend for 5 seconds and ask what it says.",
+        "ms": "Tunjuk kepada rakan 5 saat, tanya apa isinya."
+       }
       },
       {
+       "en": "Concise, correct and parallel.",
        "ms": "Ringkas, betul dan selari.",
-       "eg": "\"Menjimat, Mempercepat, Mengurangkan.\""
+       "eg": {
+        "en": "\"Saving, Speeding up, Reducing.\"",
+        "ms": "\"Menjimat, Mempercepat, Mengurangkan.\""
+       }
       },
       {
+       "en": "Focused: one idea with a marker that draws the eye.",
        "ms": "Satu idea dengan penanda yang menarik mata.",
-       "eg": "Bulatan pada angka penting."
+       "eg": {
+        "en": "A circle around the key figure.",
+        "ms": "Bulatan pada angka penting."
+       }
       },
       {
+       "en": "Fully operational: test all links, videos and animations on the real computer.",
        "ms": "Uji semua pautan, video dan animasi pada komputer sebenar.",
-       "eg": "Video tidak berbunyi: ketahui sebelum, bukan semasa."
+       "eg": {
+        "en": "A video has no sound: find out before, not during, the talk.",
+        "ms": "Video tidak berbunyi: ketahui sebelum, bukan semasa."
+       }
       }
      ]
     },
@@ -1278,16 +1602,28 @@
      ],
      "x": [
       {
+       "en": "The title slide is the first impression, like a report cover.",
        "ms": "Slaid tajuk ialah kesan pertama, seperti kulit laporan.",
-       "eg": "Tajuk, nama, syarikat, tarikh, satu gambar."
+       "eg": {
+        "en": "Title, name, company, date, one picture.",
+        "ms": "Tajuk, nama, syarikat, tarikh, satu gambar."
+       }
       },
       {
+       "en": "Tell people the plan and practical details early.",
        "ms": "Beritahu rancangan dan hal logistik awal-awal.",
-       "eg": "\"Rehat jam 10.30. Wi-Fi: tetamu2026.\""
+       "eg": {
+        "en": "\"Break at 10.30. Wi-Fi: tetamu2026.\"",
+        "ms": "\"Rehat jam 10.30. Wi-Fi: tetamu2026.\""
+       }
       },
       {
+       "en": "A navigation slide shows where we are now.",
        "ms": "Navigation slide menunjukkan kita di mana sekarang.",
-       "eg": "\"Masalah ✓, Kos ← sekarang, Cadangan\"."
+       "eg": {
+        "en": "\"Problem ✓, Cost ← now, Recommendation\".",
+        "ms": "\"Masalah ✓, Kos ← sekarang, Cadangan\"."
+       }
       }
      ]
     },
@@ -1314,24 +1650,44 @@
      ],
      "x": [
       {
+       "en": "A complex chart is better in the hand than on the screen.",
        "ms": "Carta rumit lebih sesuai di tangan daripada di skrin.",
-       "eg": "Jadual kos 20 baris."
+       "eg": {
+        "en": "A cost table with 20 rows.",
+        "ms": "Jadual kos 20 baris."
+       }
       },
       {
+       "en": "Further reading for those who are interested.",
        "ms": "Bacaan lanjut untuk yang berminat.",
-       "eg": "Artikel teknikal tentang bateri."
+       "eg": {
+        "en": "A technical article on batteries.",
+        "ms": "Artikel teknikal tentang bateri."
+       }
       },
       {
+       "en": "The full story that there was no time to tell.",
        "ms": "Kisah penuh yang tidak sempat diceritakan.",
-       "eg": "Kes Klinik Mawar dalam 2 muka."
+       "eg": {
+        "en": "The Klinik Mawar case in 2 pages.",
+        "ms": "Kes Klinik Mawar dalam 2 muka."
+       }
       },
       {
+       "en": "A list of resources with short descriptions.",
        "ms": "Senarai sumber dengan penerangan ringkas.",
-       "eg": "URL + \"panduan percuma bagi pemula\"."
+       "eg": {
+        "en": "URL + \"a free guide for beginners\".",
+        "ms": "URL + \"panduan percuma bagi pemula\"."
+       }
       },
       {
+       "en": "A copy of the slides with space for notes.",
        "ms": "Salinan slaid dengan ruang nota.",
-       "eg": "3 slaid semuka dengan garisan di sebelah."
+       "eg": {
+        "en": "3 slides per page with lines beside them.",
+        "ms": "3 slaid semuka dengan garisan di sebelah."
+       }
       }
      ]
     },
@@ -1354,16 +1710,28 @@
      ],
      "x": [
       {
+       "en": "Give early: people can take notes but may read ahead. Give at the end: attention stays on you.",
        "ms": "Beri awal: boleh mencatat, tetapi boleh membaca dahulu. Beri akhir: tumpuan kekal kepada anda.",
-       "eg": "Pendekatan indirect: beri selepas selesai."
+       "eg": {
+        "en": "Indirect approach: give it after you finish.",
+        "ms": "Pendekatan indirect: beri selepas selesai."
+       }
       },
       {
+       "en": "The content decides the timing. Anything needed during training must be given early.",
        "ms": "Kandungan menentukan masa. Yang diperlukan semasa latihan mesti diberi awal.",
-       "eg": "Lembaran kerja diberi sebelum, artikel diberi selepas."
+       "eg": {
+        "en": "Worksheets are given before, articles are given after.",
+        "ms": "Lembaran kerja diberi sebelum, artikel diberi selepas."
+       }
       },
       {
+       "en": "Choose according to your style and the audience.",
        "ms": "Pilih mengikut gaya anda dan keadaan penonton.",
-       "eg": "Beritahu \"Salinan ada selepas ini, jadi tidak perlu mencatat semua\"."
+       "eg": {
+        "en": "Say \"Copies are available afterwards, so there is no need to write everything down\".",
+        "ms": "Beritahu \"Salinan ada selepas ini, jadi tidak perlu mencatat semua\"."
+       }
       }
      ]
     },
@@ -1384,12 +1752,20 @@
      ],
      "x": [
       {
+       "en": "The presentation gives the big picture and energy; the handout gives the details.",
        "ms": "Pembentangan memberi gambaran besar dan semangat; handout memberi butiran.",
-       "eg": "Skrin: \"Jimat 30%\". Handout: cara mengira 30% itu."
+       "eg": {
+        "en": "Screen: \"Save 30%\". Handout: how the 30% was calculated.",
+        "ms": "Skrin: \"Jimat 30%\". Handout: cara mengira 30% itu."
+       }
       },
       {
+       "en": "A good handout adds value and does not only repeat the slides.",
        "ms": "Handout yang baik menambah nilai, bukan hanya mengulang slaid.",
-       "eg": "Pautan sumber, kajian kes, dan ruang nota."
+       "eg": {
+        "en": "Links to sources, case studies and space for notes.",
+        "ms": "Pautan sumber, kajian kes, dan ruang nota."
+       }
       }
      ]
     }

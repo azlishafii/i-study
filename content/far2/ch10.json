@@ -56,20 +56,36 @@
      ],
      "x": [
       {
+       "en": "The asset has lost part of its ability to give benefits, beyond normal wear (depreciation).",
        "ms": "Aset kehilangan sebahagian kemampuannya untuk memberi manfaat, lebih daripada haus biasa (susut nilai).",
-       "eg": "Mesin rosak akibat banjir dan hanya mampu separuh pengeluaran."
+       "eg": {
+        "en": "A machine is damaged by a flood and can produce only half as much.",
+        "ms": "Mesin rosak akibat banjir dan hanya mampu separuh pengeluaran."
+       }
       },
       {
+       "en": "Compare the carrying amount with the best amount that can be recovered through use or sale.",
        "ms": "Banding nilai dalam buku dengan jumlah terbaik yang boleh diperoleh semula melalui guna atau jual.",
-       "eg": "CA RM100,000, RA RM85,000: impaired RM15,000."
+       "eg": {
+        "en": "CA RM100,000, RA RM85,000: impaired by RM15,000.",
+        "ms": "CA RM100,000, RA RM85,000: impaired RM15,000."
+       }
       },
       {
+       "en": "The purpose is to prevent assets from being overstated.",
        "ms": "Tujuannya menghalang aset ditunjukkan pada nilai yang terlalu tinggi.",
-       "eg": "Macam menjual telefon retak: tidak boleh mendakwa ia masih bernilai harga baru."
+       "eg": {
+        "en": "Like selling a cracked phone: you cannot claim it is still worth the price of a new one.",
+        "ms": "Macam menjual telefon retak: tidak boleh mendakwa ia masih bernilai harga baru."
+       }
       },
       {
+       "en": "The excess is recognised as an impairment loss.",
        "ms": "Lebihan nilai itu dijadikan kerugian.",
-       "eg": "Dr Impairment loss 15,000, Cr Accumulated impairment 15,000."
+       "eg": {
+        "en": "Dr Impairment loss 15,000, Cr Accumulated impairment 15,000.",
+        "ms": "Dr Impairment loss 15,000, Cr Accumulated impairment 15,000."
+       }
       }
      ]
     },
@@ -103,8 +119,12 @@
      "en": "MFRS 136 applies to **all assets** except those covered by other standards:",
      "ms": "MFRS 136 terpakai kepada **semua aset** kecuali yang diliputi piawaian lain:",
      "x": {
+      "en": "MFRS 136 is a general standard. Assets with their own valuation test do not need to be tested twice.",
       "ms": "MFRS 136 ialah standard umum. Aset yang ada ujian nilai sendiri tidak perlu diuji dua kali.",
-      "eg": "PPE, intangible dan goodwill menggunakan MFRS 136."
+      "eg": {
+       "en": "PPE, intangible assets and goodwill use MFRS 136.",
+       "ms": "PPE, intangible dan goodwill menggunakan MFRS 136."
+      }
      }
     },
     {
@@ -233,40 +253,76 @@
      ],
      "x": [
       {
+       "en": "Inventory has its own test: the lower of cost and net realisable value.",
        "ms": "Inventory sudah ada ujian sendiri: lower of cost and net realisable value.",
-       "eg": "Baju kos RM50 hanya boleh dijual RM40: turunkan di bawah MFRS 102."
+       "eg": {
+        "en": "A shirt costing RM50 can be sold for only RM40: write it down under MFRS 102.",
+        "ms": "Baju kos RM50 hanya boleh dijual RM40: turunkan di bawah MFRS 102."
+       }
       },
       {
+       "en": "Rights to receive payment from customer contracts are measured under the revenue standard.",
        "ms": "Hak menerima bayaran daripada kontrak pelanggan diukur dalam standard hasil.",
-       "eg": "Contract asset projek jalan raya RM2 juta: ikut MFRS 15."
+       "eg": {
+        "en": "A contract asset of RM2 million on a road project: follow MFRS 15.",
+        "ms": "Contract asset projek jalan raya RM2 juta: ikut MFRS 15."
+       }
       },
       {
+       "en": "A DTA is tested by asking \"will there be taxable profits?\".",
        "ms": "DTA diuji melalui soalan \"adakah untung bercukai akan ada?\".",
-       "eg": "DTA dikurangkan apabila syarikat dijangka terus rugi (MFRS 112)."
+       "eg": {
+        "en": "A DTA is reduced when the company is expected to keep making losses (MFRS 112).",
+        "ms": "DTA dikurangkan apabila syarikat dijangka terus rugi (MFRS 112)."
+       }
       },
       {
+       "en": "Retirement plan assets are measured by their own actuarial method.",
        "ms": "Aset pelan persaraan diukur dengan kaedah aktuari sendiri.",
-       "eg": "Lebihan dana pencen pekerja: MFRS 119."
+       "eg": {
+        "en": "A surplus in the employees' pension fund: MFRS 119.",
+        "ms": "Lebihan dana pencen pekerja: MFRS 119."
+       }
       },
       {
+       "en": "Receivables and financial investments use the expected credit loss (ECL) method.",
        "ms": "Hutang dan pelaburan kewangan menggunakan kaedah jangkaan kerugian (ECL).",
-       "eg": "Penghutang yang lambat bayar: MFRS 9, bukan MFRS 136."
+       "eg": {
+        "en": "A slow-paying debtor: MFRS 9, not MFRS 136.",
+        "ms": "Penghutang yang lambat bayar: MFRS 9, bukan MFRS 136."
+       }
       },
       {
+       "en": "It is already carried at fair value, so a fall goes straight to P/L. Investment property under the cost model still follows MFRS 136.",
        "ms": "Sudah dibawa pada fair value, jadi penurunan terus ke P/L. IP dengan cost model masih ikut MFRS 136.",
-       "eg": "Perangkap exam: baca sama ada IP itu cost atau fair value model."
+       "eg": {
+        "en": "Exam trap: check whether the investment property uses the cost or fair value model.",
+        "ms": "Perangkap exam: baca sama ada IP itu cost atau fair value model."
+       }
       },
       {
+       "en": "It is already measured at fair value less costs to sell every year.",
        "ms": "Sudah diukur pada fair value tolak kos jual setiap tahun.",
-       "eg": "Lembu yang jatuh nilainya: rugi direkod terus di bawah MFRS 141."
+       "eg": {
+        "en": "Cattle that fall in value: the loss is recorded directly under MFRS 141.",
+        "ms": "Lembu yang jatuh nilainya: rugi direkod terus di bawah MFRS 141."
+       }
       },
       {
+       "en": "Insurance contracts have their own measurement model.",
        "ms": "Kontrak insurans mempunyai model pengukuran sendiri.",
-       "eg": "Syarikat insurans menggunakan MFRS 17."
+       "eg": {
+        "en": "An insurance company uses MFRS 17.",
+        "ms": "Syarikat insurans menggunakan MFRS 17."
+       }
       },
       {
+       "en": "It is already measured at the lower of CA and fair value less costs to sell.",
        "ms": "Sudah diukur pada yang lebih rendah antara CA dan fair value tolak kos jual.",
-       "eg": "Bangunan yang akan dijual: MFRS 5."
+       "eg": {
+        "en": "A building that will be sold: MFRS 5.",
+        "ms": "Bangunan yang akan dijual: MFRS 5."
+       }
       }
      ]
     },
@@ -287,12 +343,20 @@
      ],
      "x": [
       {
+       "en": "Although it is an investment in shares, an investment in a subsidiary in the parent's separate statements is tested under MFRS 136.",
        "ms": "Walaupun pelaburan dalam syer, pelaburan dalam anak syarikat dalam penyata ibu syarikat tetap diuji MFRS 136.",
-       "eg": "Ibu melabur RM5 juta dalam anak syarikat yang terus rugi: uji impairment."
+       "eg": {
+        "en": "A parent invests RM5 million in a subsidiary that keeps making losses: test for impairment.",
+        "ms": "Ibu melabur RM5 juta dalam anak syarikat yang terus rugi: uji impairment."
+       }
       },
       {
+       "en": "Revalued assets can also be impaired, for example if disposal costs are large or the value falls after the valuation.",
        "ms": "Aset yang dinilai semula pun boleh impaired, contohnya jika kos pelupusan besar atau nilainya jatuh selepas penilaian.",
-       "eg": "Bangunan dinilai semula Januari, terbakar separuh pada Oktober: perlu diuji."
+       "eg": {
+        "en": "A building is revalued in January and half burnt in October: it must be tested.",
+        "ms": "Bangunan dinilai semula Januari, terbakar separuh pada Oktober: perlu diuji."
+       }
       }
      ]
     }
@@ -323,20 +387,36 @@
      ],
      "x": [
       {
+       "en": "Every year, first ask \"is there any indication?\". This is a light review, not yet the full test.",
        "ms": "Setiap tahun, tanya dahulu \"ada tanda atau tidak?\". Ini semakan ringan, belum ujian penuh.",
-       "eg": "Akauntan menyemak senarai mesin pada 31 Disember dan bertanya pengurus kilang jika ada masalah."
+       "eg": {
+        "en": "On 31 December the accountant reviews the machine list and asks the factory manager about problems.",
+        "ms": "Akauntan menyemak senarai mesin pada 31 Disember dan bertanya pengurus kilang jika ada masalah."
+       }
       },
       {
+       "en": "The list in the standard is only a set of examples. Other reasonable signs must also be considered.",
        "ms": "Senarai dalam standard hanya contoh. Tanda lain yang munasabah juga perlu dikira.",
-       "eg": "Media sosial memboikot produk syarikat: tidak disenaraikan, tetapi jelas satu tanda."
+       "eg": {
+        "en": "A social media boycott of the company's products: not on the list, but clearly an indication.",
+        "ms": "Media sosial memboikot produk syarikat: tidak disenaraikan, tetapi jelas satu tanda."
+       }
       },
       {
+       "en": "Indication found = go on to calculate RA. No indication = stop (except for assets that must be tested every year).",
        "ms": "Ada tanda = teruskan ke pengiraan RA. Tiada tanda = berhenti (kecuali aset yang wajib diuji setiap tahun).",
-       "eg": "Mesin rosak: kira FVLCD dan VIU."
+       "eg": {
+        "en": "A machine breaks down: calculate FVLCD and VIU.",
+        "ms": "Mesin rosak: kira FVLCD dan VIU."
+       }
       },
       {
+       "en": "Start with the individual asset. If it does not generate cash on its own, look at its group (CGU).",
        "ms": "Mulakan dengan satu aset. Kalau aset itu tidak menjana tunai sendiri, baru lihat kumpulannya (CGU).",
-       "eg": "Teksi menjana tunai sendiri: uji satu teksi. Oven dalam restoran: uji restoran."
+       "eg": {
+        "en": "A taxi generates its own cash: test one taxi. An oven in a restaurant: test the restaurant.",
+        "ms": "Teksi menjana tunai sendiri: uji satu teksi. Oven dalam restoran: uji restoran."
+       }
       }
      ]
     },
@@ -396,20 +476,36 @@
      ],
      "x": [
       {
+       "en": "External: the market price falls more than normal. Internal: the asset is damaged or obsolete.",
        "ms": "Luar: harga pasaran jatuh lebih daripada haus biasa. Dalam: aset rosak atau ketinggalan zaman.",
-       "eg": "Harga kereta diesel terpakai jatuh mendadak; mesin ditenggelami banjir."
+       "eg": {
+        "en": "Prices of used diesel cars drop sharply; a machine is submerged in a flood.",
+        "ms": "Harga kereta diesel terpakai jatuh mendadak; mesin ditenggelami banjir."
+       }
       },
       {
+       "en": "External: the environment changes and harms the company. Internal: the way the asset is used changes for the worse.",
        "ms": "Luar: persekitaran berubah dan menjejaskan syarikat. Dalam: cara aset digunakan berubah ke arah buruk.",
-       "eg": "Undang-undang mengharamkan plastik sekali guna; akibatnya mesin dibiarkan menganggur."
+       "eg": {
+        "en": "A law bans single-use plastic, so the machine is left idle.",
+        "ms": "Undang-undang mengharamkan plastik sekali guna; akibatnya mesin dibiarkan menganggur."
+       }
       },
       {
+       "en": "Higher interest rates raise the discount rate, so VIU falls. Internal: the asset performs worse than budgeted.",
        "ms": "Kadar faedah naik menaikkan discount rate, jadi VIU turun. Dalam: prestasi aset lebih teruk daripada bajet.",
-       "eg": "Aliran RM10,000 setahun 3 tahun: PV pada 5% = 27,232; pada 10% = 24,869."
+       "eg": {
+        "en": "A cash flow of RM10,000 a year for 3 years: PV at 5% = 27,232; at 10% = 24,869.",
+        "ms": "Aliran RM10,000 setahun 3 tahun: PV pada 5% = 27,232; pada 10% = 24,869."
+       }
       },
       {
+       "en": "The market values the whole company below its book net assets, a sign that some assets are overstated.",
        "ms": "Pasaran menilai seluruh syarikat lebih rendah daripada aset bersih dalam buku, tanda ada aset yang terlebih nilai.",
-       "eg": "Aset bersih RM50 juta, nilai syer di bursa RM35 juta."
+       "eg": {
+        "en": "Net assets RM50 million, market capitalisation RM35 million.",
+        "ms": "Aset bersih RM50 juta, nilai syer di bursa RM35 juta."
+       }
       }
      ]
     },
@@ -434,8 +530,12 @@
      "en": "Normally an impairment test is done **only when there is an indication**. But these must be tested **every year, even without an indication**:",
      "ms": "Biasanya ujian rosot nilai dibuat **hanya bila ada petunjuk**. Tetapi ini mesti diuji **setiap tahun, walaupun tiada petunjuk**:",
      "x": {
+      "en": "These assets are more likely to be overstated because they are not amortised, so the test cannot wait for an indication.",
       "ms": "Aset ini lebih berisiko terlebih nilai kerana tidak diamortisasi, jadi tidak boleh menunggu tanda.",
-      "eg": "Goodwill RM1 juta kekal RM1 juta selama-lamanya kalau tidak diuji."
+      "eg": {
+       "en": "Goodwill of RM1 million would stay at RM1 million forever if it were never tested.",
+       "ms": "Goodwill RM1 juta kekal RM1 juta selama-lamanya kalau tidak diuji."
+      }
      }
     },
     {
@@ -452,16 +552,28 @@
      ],
      "x": [
       {
+       "en": "No amortisation reduces its value, so the annual test acts as a control.",
        "ms": "Tiada amortisation yang mengurangkan nilainya, jadi ujian tahunan menjadi kawalan.",
-       "eg": "Trademark yang diperbaharui tanpa had."
+       "eg": {
+        "en": "A trademark that can be renewed without limit.",
+        "ms": "Trademark yang diperbaharui tanpa had."
+       }
       },
       {
+       "en": "It has not given benefits yet and its future is unproven.",
        "ms": "Belum memberi manfaat dan masa depannya belum terbukti.",
-       "eg": "Perisian dalam pembangunan, belum dilancarkan."
+       "eg": {
+        "en": "Software under development that has not been launched.",
+        "ms": "Perisian dalam pembangunan, belum dilancarkan."
+       }
       },
       {
+       "en": "Goodwill is not amortised, and its value depends on the success of the acquisition.",
        "ms": "Goodwill tidak diamortisasi dan nilainya bergantung pada kejayaan pembelian.",
-       "eg": "Membeli syarikat pesaing dengan goodwill RM3 juta: uji setiap tahun."
+       "eg": {
+        "en": "A competitor is bought with goodwill of RM3 million: test it every year.",
+        "ms": "Membeli syarikat pesaing dengan goodwill RM3 juta: uji setiap tahun."
+       }
       }
      ]
     },
@@ -479,16 +591,28 @@
      ],
      "x": [
       {
+       "en": "The test need not be at year end, but it must be at the same time every year so that the company cannot choose a favourable month.",
        "ms": "Tidak wajib pada akhir tahun, tetapi mesti konsisten supaya syarikat tidak memilih bulan yang \"cantik\".",
-       "eg": "Uji setiap 30 September setiap tahun."
+       "eg": {
+        "en": "Test on 30 September every year.",
+        "ms": "Uji setiap 30 September setiap tahun."
+       }
       },
       {
+       "en": "Each intangible may have its own test date. One acquired during the year must be tested before the year ends.",
        "ms": "Setiap intangible boleh ada tarikh ujian sendiri. Yang baru dibeli mesti diuji sebelum tahun itu tamat.",
-       "eg": "Trademark A diuji Jun, B diuji Oktober. C dibeli November: uji sebelum 31 Disember."
+       "eg": {
+        "en": "Trademark A is tested in June, B in October. C is bought in November: test it before 31 December.",
+        "ms": "Trademark A diuji Jun, B diuji Oktober. C dibeli November: uji sebelum 31 Disember."
+       }
       },
       {
+       "en": "An indication of impairment may also mean a shorter useful life, even if there is no loss in the end.",
        "ms": "Tanda impairment mungkin bermaksud hayat aset juga lebih pendek, walaupun akhirnya tiada kerugian.",
-       "eg": "Mesin ketinggalan zaman: hayat tinggal 6 tahun disemak menjadi 3 tahun."
+       "eg": {
+        "en": "An outdated machine: the remaining life is revised from 6 years to 3.",
+        "ms": "Mesin ketinggalan zaman: hayat tinggal 6 tahun disemak menjadi 3 tahun."
+       }
       }
      ]
     },
@@ -522,16 +646,28 @@
      ],
      "x": [
       {
+       "en": "RA is the higher of FVLCD and VIU.",
        "ms": "RA ialah yang lebih tinggi antara FVLCD dan VIU.",
-       "eg": "FVLCD RM80,000, VIU RM85,000: RA RM85,000."
+       "eg": {
+        "en": "FVLCD RM80,000, VIU RM85,000: RA RM85,000.",
+        "ms": "FVLCD RM80,000, VIU RM85,000: RA RM85,000."
+       }
       },
       {
+       "en": "Write the asset down until it equals RA.",
        "ms": "Turunkan sehingga sama dengan RA.",
-       "eg": "CA 100,000, RA 85,000: rugi RM15,000, CA baru RM85,000."
+       "eg": {
+        "en": "CA 100,000, RA 85,000: loss RM15,000, new CA RM85,000.",
+        "ms": "CA 100,000, RA 85,000: rugi RM15,000, CA baru RM85,000."
+       }
       },
       {
+       "en": "The carrying amount can still be recovered, so nothing is done. Do not raise CA to RA.",
        "ms": "Nilai dalam buku masih boleh diperoleh semula, jadi tiada tindakan. Jangan naikkan CA kepada RA.",
-       "eg": "CA RM70,000, RA RM85,000: kekal RM70,000."
+       "eg": {
+        "en": "CA RM70,000, RA RM85,000: it stays at RM70,000.",
+        "ms": "CA RM70,000, RA RM85,000: kekal RM70,000."
+       }
       }
      ]
     },
@@ -557,12 +693,20 @@
      ],
      "x": [
       {
+       "en": "This is the net cash if the asset were sold today to an independent party.",
        "ms": "Wang bersih kalau aset dijual hari ini kepada pihak bebas.",
-       "eg": "Harga jual RM84,000 − guaman dan pengangkutan RM4,000 = RM80,000."
+       "eg": {
+        "en": "Selling price RM84,000 − legal and transport costs RM4,000 = RM80,000.",
+        "ms": "Harga jual RM84,000 − guaman dan pengangkutan RM4,000 = RM80,000."
+       }
       },
       {
+       "en": "The old and new terms mean almost the same. In the exam use the new term, FVLCD.",
        "ms": "Istilah lama dan baru membawa maksud hampir sama. Dalam exam guna istilah baru FVLCD.",
-       "eg": "Buku lama menulis \"fair value less costs to sell\": baca sebagai FVLCD."
+       "eg": {
+        "en": "An old book says \"fair value less costs to sell\": read it as FVLCD.",
+        "ms": "Buku lama menulis \"fair value less costs to sell\": baca sebagai FVLCD."
+       }
       }
      ]
     },
@@ -585,16 +729,28 @@
      ],
      "x": [
       {
+       "en": "This is the value to the company if the asset CONTINUES to be used, converted to today's value.",
        "ms": "Nilai kepada syarikat kalau aset TERUS digunakan, ditukar kepada nilai hari ini.",
-       "eg": "RM30,000 setahun 3 tahun pada 10%: 30,000 × 2.4869 = RM74,607."
+       "eg": {
+        "en": "RM30,000 a year for 3 years at 10%: 30,000 × 2.4869 = RM74,607.",
+        "ms": "RM30,000 setahun 3 tahun pada 10%: 30,000 × 2.4869 = RM74,607."
+       }
       },
       {
+       "en": "A CGU is the smallest group of assets that generates largely independent cash inflows.",
        "ms": "Kumpulan aset terkecil yang boleh \"cari makan sendiri\".",
-       "eg": "Satu cawangan restoran: dapur, meja dan oven bersama-sama menjana jualan."
+       "eg": {
+        "en": "One restaurant branch: the kitchen, tables and oven generate sales together.",
+        "ms": "Satu cawangan restoran: dapur, meja dan oven bersama-sama menjana jualan."
+       }
       },
       {
+       "en": "Two things are needed: the amount and timing of cash flows, and a rate that reflects time and risk.",
        "ms": "Dua perkara diperlukan: berapa tunai dan bila, serta kadar yang menggambarkan masa dan risiko.",
-       "eg": "Tunai: 30,000 setahun. Kadar 10%. Kadar lebih tinggi = VIU lebih rendah."
+       "eg": {
+        "en": "Cash flow 30,000 a year at 10%. A higher rate = a lower VIU.",
+        "ms": "Tunai: 30,000 setahun. Kadar 10%. Kadar lebih tinggi = VIU lebih rendah."
+       }
       }
      ]
     },
@@ -1263,24 +1419,44 @@
      ],
      "x": [
       {
+       "en": "Goodwill is a payment for benefits that cannot be separated, such as synergy. It generates no cash of its own, so it is tested through CGUs.",
        "ms": "Goodwill ialah bayaran lebih untuk manfaat yang tidak boleh diasingkan, seperti sinergi. Ia tidak menjana tunai sendiri, jadi diuji melalui CGU.",
-       "eg": "Goodwill membeli rangkaian 5 klinik diuji bersama klinik-klinik itu."
+       "eg": {
+        "en": "Goodwill from buying a chain of 5 clinics is tested together with the clinics.",
+        "ms": "Goodwill membeli rangkaian 5 klinik diuji bersama klinik-klinik itu."
+       }
       },
       {
+       "en": "Allocate goodwill to the units that will benefit from the acquisition, including the buyer's existing units.",
        "ms": "Agihkan goodwill kepada unit yang akan mendapat manfaat daripada pembelian, termasuk unit lama pembeli.",
-       "eg": "Goodwill RM500,000: Unit A RM300,000, Unit B RM200,000."
+       "eg": {
+        "en": "Goodwill RM500,000: Unit A RM300,000, Unit B RM200,000.",
+        "ms": "Goodwill RM500,000: Unit A RM300,000, Unit B RM200,000."
+       }
       },
       {
+       "en": "Goodwill must not be spread over too large a group, because the loss of one unit could be hidden by the profit of another.",
        "ms": "Jangan sebarkan goodwill pada kumpulan terlalu besar, kerana kerugian satu unit boleh disembunyikan oleh untung unit lain.",
-       "eg": "Pengurusan memantau ikut negeri, jadi uji ikut negeri dan bukan seluruh syarikat."
+       "eg": {
+        "en": "Management monitors by state, so test by state and not for the whole company.",
+        "ms": "Pengurusan memantau ikut negeri, jadi uji ikut negeri dan bukan seluruh syarikat."
+       }
       },
       {
+       "en": "This is the same as a normal test, but CA includes goodwill.",
        "ms": "Sama seperti ujian biasa, tetapi CA termasuk goodwill.",
-       "eg": "Aset bersih RM400,000 + goodwill RM100,000 = 500,000; RA 450,000: rugi RM50,000."
+       "eg": {
+        "en": "Net assets RM400,000 + goodwill RM100,000 = 500,000; RA 450,000: loss RM50,000.",
+        "ms": "Aset bersih RM400,000 + goodwill RM100,000 = 500,000; RA 450,000: rugi RM50,000."
+       }
       },
       {
+       "en": "This is a shortcut to save work, but only if all three conditions are met.",
        "ms": "Jalan pintas untuk menjimatkan kerja, tetapi hanya jika ketiga-tiga syarat dipenuhi.",
-       "eg": "Tahun lepas RA RM10 juta, CA RM4 juta, tiada perubahan besar: boleh guna semula."
+       "eg": {
+        "en": "Last year RA was RM10 million and CA RM4 million with no major change: it can be used again.",
+        "ms": "Tahun lepas RA RM10 juta, CA RM4 juta, tiada perubahan besar: boleh guna semula."
+       }
       }
      ]
     },
@@ -1305,8 +1481,12 @@
      "en": "If the **unit's RA is below its carrying amount**, allocate the loss in this order:",
      "ms": "Jika **RA unit di bawah amaun dibawanya**, peruntukkan kerugian mengikut susunan ini:",
      "x": {
+      "en": "A CGU's loss is not allocated freely. Goodwill comes first, then the other assets.",
       "ms": "Kerugian CGU tidak dibahagi sesuka hati. Goodwill dahulu, kemudian aset lain.",
-      "eg": "Kerugian RM150,000, goodwill RM100,000: goodwill habis, baki RM50,000 ke aset lain."
+      "eg": {
+       "en": "Loss RM150,000, goodwill RM100,000: goodwill is fully written off and the other RM50,000 goes to other assets.",
+       "ms": "Kerugian RM150,000, goodwill RM100,000: goodwill habis, baki RM50,000 ke aset lain."
+      }
      }
     },
     {
@@ -1323,16 +1503,28 @@
      ],
      "x": [
       {
+       "en": "The value of goodwill is the most uncertain, so it absorbs the loss first.",
        "ms": "Goodwill paling tidak pasti nilainya, jadi ia menyerap kerugian dahulu.",
-       "eg": "Goodwill RM100,000 menjadi RM0."
+       "eg": {
+        "en": "Goodwill of RM100,000 becomes RM0.",
+        "ms": "Goodwill RM100,000 menjadi RM0."
+       }
       },
       {
+       "en": "\"Pro rata\" means in proportion to each asset's carrying amount.",
        "ms": "\"Pro rata\" bermaksud ikut nisbah carrying amount masing-masing.",
-       "eg": "Baki rugi 50,000: Bangunan 300,000 (75%) = 37,500; Mesin 100,000 (25%) = 12,500."
+       "eg": {
+        "en": "Remaining loss 50,000: Building 300,000 (75%) = 37,500; Machine 100,000 (25%) = 12,500.",
+        "ms": "Baki rugi 50,000: Bangunan 300,000 (75%) = 37,500; Mesin 100,000 (25%) = 12,500."
+       }
       },
       {
+       "en": "Each reduction is recorded like a normal impairment loss in P/L.",
        "ms": "Setiap pengurangan direkod seperti impairment biasa dalam P/L.",
-       "eg": "Dr Impairment loss 150,000; Cr Goodwill 100,000; Cr Building 37,500; Cr Machine 12,500."
+       "eg": {
+        "en": "Dr Impairment loss 150,000; Cr Goodwill 100,000; Cr Building 37,500; Cr Machine 12,500.",
+        "ms": "Dr Impairment loss 150,000; Cr Goodwill 100,000; Cr Building 37,500; Cr Machine 12,500."
+       }
       }
      ]
     },
@@ -1859,20 +2051,36 @@
      ],
      "x": [
       {
+       "en": "Conditions may recover. Every year, check whether the reason for the earlier loss has disappeared.",
        "ms": "Keadaan boleh pulih. Setiap tahun, semak sama ada sebab kerugian dulu sudah hilang.",
-       "eg": "Harga kelapa sawit pulih, jadi kilang yang dulu impaired mungkin bernilai semula."
+       "eg": {
+        "en": "Palm oil prices recover, so a mill that was impaired may be worth more again.",
+        "ms": "Harga kelapa sawit pulih, jadi kilang yang dulu impaired mungkin bernilai semula."
+       }
       },
       {
+       "en": "The earlier loss went to P/L, so its reversal also goes to P/L. For a revalued asset, it is treated as a revaluation increase.",
        "ms": "Kerugian dulu ke P/L, jadi pembalikannya juga ke P/L. Bagi aset revalued, ia dilayan sebagai kenaikan penilaian semula.",
-       "eg": "Dr Accumulated impairment 6,000, Cr Reversal of impairment (P/L) 6,000."
+       "eg": {
+        "en": "Dr Accumulated impairment 6,000, Cr Reversal of impairment (P/L) 6,000.",
+        "ms": "Dr Accumulated impairment 6,000, Cr Reversal of impairment (P/L) 6,000."
+       }
       },
       {
+       "en": "The limit is the carrying amount as if no impairment had ever happened. This stops a reversal from becoming a hidden revaluation.",
        "ms": "Hadnya: nilai seolah-olah impairment tidak pernah berlaku. Tujuannya supaya pembalikan tidak menjadi penilaian semula secara tersembunyi.",
-       "eg": "Tanpa impairment CA sepatutnya RM60,000. Sekarang CA 50,000, RA 70,000. Naikkan hanya ke RM60,000: reversal RM10,000."
+       "eg": {
+        "en": "Without impairment CA would be RM60,000. Now CA is 50,000 and RA 70,000. Increase only to RM60,000: reversal RM10,000.",
+        "ms": "Tanpa impairment CA sepatutnya RM60,000. Sekarang CA 50,000, RA 70,000. Naikkan hanya ke RM60,000: reversal RM10,000."
+       }
       },
       {
+       "en": "A later increase in goodwill is regarded as new internally generated goodwill, which cannot be recognised.",
        "ms": "Kenaikan goodwill selepas itu dianggap goodwill baru yang dibina sendiri, dan itu dilarang direkod.",
-       "eg": "RA cawangan naik semula: bangunan boleh dibalikkan, goodwill kekal sifar."
+       "eg": {
+        "en": "A branch's RA recovers: the building can be reversed, but goodwill stays at zero.",
+        "ms": "RA cawangan naik semula: bangunan boleh dibalikkan, goodwill kekal sifar."
+       }
       }
      ]
     },
@@ -2359,16 +2567,28 @@
      ],
      "x": [
       {
+       "en": "Users need to know the amount of the loss and which line of P/L includes it.",
        "ms": "Pembaca perlu tahu jumlah kerugian dan di baris mana ia disembunyikan dalam P/L.",
-       "eg": "\"Impairment loss RM15,000, termasuk dalam other expenses.\""
+       "eg": {
+        "en": "\"Impairment loss RM15,000, included in other expenses.\"",
+        "ms": "\"Impairment loss RM15,000, termasuk dalam other expenses.\""
+       }
       },
       {
+       "en": "A reversal increases profit, so it must be shown separately so that it is not mistaken for trading profit.",
        "ms": "Pembalikan menaikkan untung, jadi mesti ditunjukkan berasingan supaya tidak disangka untung jualan.",
-       "eg": "\"Reversal RM10,000, termasuk dalam other income.\""
+       "eg": {
+        "en": "\"Reversal RM10,000, included in other income.\"",
+        "ms": "\"Reversal RM10,000, termasuk dalam other income.\""
+       }
       },
       {
+       "en": "Revalued assets use the surplus in OCI first, so that amount is disclosed in OCI.",
        "ms": "Aset revalued menggunakan surplus dalam OCI dahulu, jadi jumlahnya didedahkan di OCI.",
-       "eg": "\"Impairment tanah RM40,000 ditolak daripada revaluation surplus.\""
+       "eg": {
+        "en": "\"Impairment of land of RM40,000 was charged against the revaluation surplus.\"",
+        "ms": "\"Impairment tanah RM40,000 ditolak daripada revaluation surplus.\""
+       }
       }
      ]
     },
@@ -2387,8 +2607,12 @@
      ],
      "x": [
       {
+       "en": "This shows which part of the business has problems.",
        "ms": "Menunjukkan bahagian perniagaan mana yang bermasalah.",
-       "eg": "Segmen runcit rugi impairment RM2 juta; segmen dalam talian tiada."
+       "eg": {
+        "en": "The retail segment has an impairment loss of RM2 million; the online segment has none.",
+        "ms": "Segmen runcit rugi impairment RM2 juta; segmen dalam talian tiada."
+       }
       }
      ]
     },
@@ -2409,12 +2633,20 @@
      ],
      "x": [
       {
+       "en": "A figure alone is not enough; users need to know the REASON.",
        "ms": "Angka sahaja tidak cukup; pembaca perlu tahu SEBABNYA.",
-       "eg": "\"Kilang Pahang ditutup sementara akibat banjir pada Disember.\""
+       "eg": {
+        "en": "\"The Pahang factory was closed temporarily because of a flood in December.\"",
+        "ms": "\"Kilang Pahang ditutup sementara akibat banjir pada Disember.\""
+       }
       },
       {
+       "en": "Each material loss is shown one by one.",
        "ms": "Jumlah setiap kerugian besar ditunjukkan satu per satu.",
-       "eg": "\"Kerugian kilang Pahang: RM3.2 juta.\""
+       "eg": {
+        "en": "\"Loss on the Pahang factory: RM3.2 million.\"",
+        "ms": "\"Kerugian kilang Pahang: RM3.2 juta.\""
+       }
       }
      ]
     }

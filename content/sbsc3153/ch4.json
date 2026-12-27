@@ -86,16 +86,28 @@
      ],
      "x": [
       {
+       "en": "Think before you type: what is the situation, who is the audience, what information is needed, which channel, and how to organise it.",
        "ms": "Fikir sebelum menaip: apa keadaannya, siapa pembaca, maklumat apa yang perlu, saluran mana, dan susunan isi.",
-       "eg": "Mahu meminta tambahan bajet: kumpul angka, tahu bos suka ringkas, pilih e-mel, letak permintaan di atas."
+       "eg": {
+        "en": "Asking for more budget: gather the figures, know that your boss likes short messages, choose email and put the request first.",
+        "ms": "Mahu meminta tambahan bajet: kumpul angka, tahu bos suka ringkas, pilih e-mel, letak permintaan di atas."
+       }
       },
       {
+       "en": "Adapt your tone to the audience, then build the message from words, sentences and paragraphs.",
        "ms": "Sesuaikan nada dengan pembaca, kemudian bina mesej daripada perkataan, ayat dan perenggan.",
-       "eg": "Tukar \"Anda gagal menghantar borang\" kepada \"Kami masih memerlukan borang anda\"."
+       "eg": {
+        "en": "Change \"You failed to submit the form\" to \"We still need your form\".",
+        "ms": "Tukar \"Anda gagal menghantar borang\" kepada \"Kami masih memerlukan borang anda\"."
+       }
       },
       {
+       "en": "Check the content, improve the appearance, correct errors, then send.",
        "ms": "Semak isi, kemaskan rupa, betulkan ralat, kemudian hantar.",
-       "eg": "Baca semula, betulkan ejaan nama klien, tukar kepada PDF, barulah tekan Send."
+       "eg": {
+        "en": "Reread it, correct the client's name, convert it to PDF, and only then press Send.",
+        "ms": "Baca semula, betulkan ejaan nama klien, tukar kepada PDF, barulah tekan Send."
+       }
       }
      ]
     },
@@ -150,16 +162,28 @@
      ],
      "x": [
       {
+       "en": "Use half of the time for planning. A good plan makes writing fast and reduces corrections.",
        "ms": "Separuh masa untuk merancang. Rancangan yang baik menjadikan penulisan cepat dan kurang pembetulan.",
-       "eg": "Ada 2 jam: gunakan 1 jam untuk merancang."
+       "eg": {
+        "en": "If you have 2 hours, spend 1 hour planning.",
+        "ms": "Ada 2 jam: gunakan 1 jam untuk merancang."
+       }
       },
       {
+       "en": "Writing takes only a quarter of the time because the content and order are already clear.",
        "ms": "Menulis hanya suku masa kerana isi dan susunannya sudah jelas.",
-       "eg": "30 minit menaip draf tanpa berhenti membetulkan setiap ayat."
+       "eg": {
+        "en": "Type the draft for 30 minutes without stopping to fix every sentence.",
+        "ms": "30 minit menaip draf tanpa berhenti membetulkan setiap ayat."
+       }
       },
       {
+       "en": "Use the last quarter for revising and distributing. Do not spend all your time writing.",
        "ms": "Suku lagi untuk menyemak dan menghantar. Jangan habiskan semua masa menulis.",
-       "eg": "30 minit terakhir untuk menyunting dan proofread."
+       "eg": {
+        "en": "The final 30 minutes are for editing and proofreading.",
+        "ms": "30 minit terakhir untuk menyunting dan proofread."
+       }
       }
      ]
     },
@@ -184,20 +208,36 @@
      ],
      "x": [
       {
+       "en": "Planning forces you to ask who really needs to know what.",
        "ms": "Merancang memaksa anda bertanya siapa yang benar-benar perlu tahu apa.",
-       "eg": "Pengarah perlu jumlah kos sahaja; pasukan teknikal perlu butiran mesin."
+       "eg": {
+        "en": "The director needs only the total cost; the technical team needs the machine details.",
+        "ms": "Pengarah perlu jumlah kos sahaja; pasukan teknikal perlu butiran mesin."
+       }
       },
       {
+       "en": "When the purpose is clear, it is easy to remove unnecessary content.",
        "ms": "Bila tujuan jelas, isi yang tidak perlu mudah dibuang.",
-       "eg": "E-mel 3 perenggan menjadi 5 baris."
+       "eg": {
+        "en": "A 3-paragraph email becomes 5 lines.",
+        "ms": "E-mel 3 perenggan menjadi 5 baris."
+       }
       },
       {
+       "en": "You do not need to stop and restart because the direction is already set.",
        "ms": "Tidak perlu berhenti dan bermula semula kerana arah sudah ada.",
-       "eg": "Dengan rangka, laporan siap dalam sehari, bukan tiga hari."
+       "eg": {
+        "en": "With an outline, a report is finished in a day instead of three days.",
+        "ms": "Dengan rangka, laporan siap dalam sehari, bukan tiga hari."
+       }
       },
       {
+       "en": "Time to think prevents embarrassing mistakes.",
        "ms": "Masa berfikir mengelakkan kesilapan yang memalukan.",
-       "eg": "Menyedari anda hampir menghantar senarai gaji kepada semua staf."
+       "eg": {
+        "en": "You notice that you almost sent the salary list to all staff.",
+        "ms": "Menyedari anda hampir menghantar senarai gaji kepada semua staf."
+       }
       }
      ]
     },
@@ -268,16 +308,28 @@
      ],
      "x": [
       {
+       "en": "The general purpose is the broad aim; the specific purpose is the exact result you want. To inform means to give information.",
        "ms": "General purpose ialah tujuan umum; specific purpose ialah hasil tertentu yang anda mahu. Inform bermaksud memberi maklumat.",
-       "eg": "Umum: memaklumkan. Khusus: semua staf tahu waktu pejabat baru sebelum 1 Jun."
+       "eg": {
+        "en": "General: to inform. Specific: all staff know the new office hours by 1 June.",
+        "ms": "Umum: memaklumkan. Khusus: semua staf tahu waktu pejabat baru sebelum 1 Jun."
+       }
       },
       {
+       "en": "To persuade means to make people agree or act.",
        "ms": "Persuade bermaksud membuat orang bersetuju atau bertindak.",
-       "eg": "Umum: memujuk. Khusus: pengurus meluluskan RM5,000 untuk latihan minggu ini."
+       "eg": {
+        "en": "General: to persuade. Specific: the manager approves RM5,000 for training this week.",
+        "ms": "Umum: memujuk. Khusus: pengurus meluluskan RM5,000 untuk latihan minggu ini."
+       }
       },
       {
+       "en": "To collaborate means to work together towards an answer or decision.",
        "ms": "Collaborate bermaksud bekerjasama mencari jawapan atau keputusan.",
-       "eg": "Umum: bekerjasama. Khusus: pasukan memilih satu daripada tiga reka bentuk."
+       "eg": {
+        "en": "General: to collaborate. Specific: the team chooses one of three designs.",
+        "ms": "Umum: bekerjasama. Khusus: pasukan memilih satu daripada tiga reka bentuk."
+       }
       }
      ]
     },
@@ -307,20 +359,36 @@
      ],
      "x": [
       {
+       "en": "If nothing will change, the message may not need to be sent.",
        "ms": "Kalau tiada apa berubah, mesej itu mungkin tidak perlu dihantar.",
-       "eg": "E-mel \"sekadar peringatan\" yang ketiga dalam sehari tidak mengubah apa-apa."
+       "eg": {
+        "en": "The third \"just a reminder\" email in one day changes nothing.",
+        "ms": "E-mel \"sekadar peringatan\" yang ketiga dalam sehari tidak mengubah apa-apa."
+       }
       },
       {
+       "en": "A purpose that is too big will fail. Reduce it to an achievable step.",
        "ms": "Tujuan terlalu besar akan gagal. Kecilkan kepada langkah yang boleh dicapai.",
-       "eg": "Minta satu cawangan percubaan, bukan terus 40 cawangan."
+       "eg": {
+        "en": "Ask for one trial branch, not 40 branches at once.",
+        "ms": "Minta satu cawangan percubaan, bukan terus 40 cawangan."
+       }
       },
       {
+       "en": "A good message at a bad time will still be rejected.",
        "ms": "Mesej baik pada masa buruk tetap ditolak.",
-       "eg": "Jangan minta kenaikan gaji pada hari syarikat mengumumkan kerugian."
+       "eg": {
+        "en": "Do not ask for a raise on the day the company announces a loss.",
+        "ms": "Jangan minta kenaikan gaji pada hari syarikat mengumumkan kerugian."
+       }
       },
       {
+       "en": "Make sure the message agrees with the company's policies and goals.",
        "ms": "Pastikan mesej selari dengan polisi dan matlamat syarikat.",
-       "eg": "Menawarkan diskaun 50% kepada pelanggan tanpa kelulusan boleh menimbulkan masalah."
+       "eg": {
+        "en": "Offering customers a 50% discount without approval may cause problems.",
+        "ms": "Menawarkan diskaun 50% kepada pelanggan tanpa kelulusan boleh menimbulkan masalah."
+       }
       }
      ]
     },
@@ -349,28 +417,52 @@
      ],
      "x": [
       {
+       "en": "The primary audience is the people who decide or are most affected. Put them first.",
        "ms": "Primary audience ialah orang yang membuat keputusan atau paling terkesan. Utamakan mereka.",
-       "eg": "Dibaca oleh 10 orang, tetapi hanya pengurus kewangan yang meluluskan. Tulis untuknya."
+       "eg": {
+        "en": "10 people read it, but only the finance manager approves. Write for that manager.",
+        "ms": "Dibaca oleh 10 orang, tetapi hanya pengurus kewangan yang meluluskan. Tulis untuknya."
+       }
       },
       {
+       "en": "Size and location affect the format and timing.",
        "ms": "Bilangan dan lokasi mempengaruhi format dan masa.",
-       "eg": "Seorang: telefon. 500 orang di 5 negara: laporan bertulis atau webinar dengan dua waktu."
+       "eg": {
+        "en": "One person: a phone call. 500 people in 5 countries: a written report or a webinar at two times.",
+        "ms": "Seorang: telefon. 500 orang di 5 negara: laporan bertulis atau webinar dengan dua waktu."
+       }
       },
       {
+       "en": "Look at the mix of ages, cultures, jobs and attitudes.",
        "ms": "Lihat campuran umur, budaya, jawatan dan sikap mereka.",
-       "eg": "Kumpulan bercampur antara jurutera dan akauntan: terangkan istilah kedua-dua bidang."
+       "eg": {
+        "en": "A mixed group of engineers and accountants: explain the terms of both fields.",
+        "ms": "Kumpulan bercampur antara jurutera dan akauntan: terangkan istilah kedua-dua bidang."
+       }
       },
       {
+       "en": "Judge what they already know so that the message is not too basic or too difficult.",
        "ms": "Nilai apa yang mereka sudah tahu supaya tidak terlalu asas atau terlalu susah.",
-       "eg": "Kepada pelajar tahun 1, terangkan \"accrual\" dahulu."
+       "eg": {
+        "en": "For first-year students, explain \"accrual\" first.",
+        "ms": "Kepada pelajar tahun 1, terangkan \"accrual\" dahulu."
+       }
       },
       {
+       "en": "Find out the format, length and style they prefer.",
        "ms": "Ketahui format, panjang dan gaya yang mereka suka.",
-       "eg": "Bos suka satu muka dengan carta, bukan 12 muka teks."
+       "eg": {
+        "en": "The boss likes one page with a chart, not 12 pages of text.",
+        "ms": "Bos suka satu muka dengan carta, bukan 12 muka teks."
+       }
       },
       {
+       "en": "The expected reaction decides the order: positive = be direct; negative = give reasons first.",
        "ms": "Reaksi menentukan susunan: positif = terus terang; negatif = sediakan sebab dahulu.",
-       "eg": "Berita potongan bonus: terangkan keadaan dahulu sebelum keputusan."
+       "eg": {
+        "en": "News of a bonus cut: explain the situation before the decision.",
+        "ms": "Berita potongan bonus: terangkan keadaan dahulu sebelum keputusan."
+       }
       }
      ]
     }
@@ -408,24 +500,44 @@
      ],
      "x": [
       {
+       "en": "Put yourself in the audience's place and imagine their questions.",
        "ms": "Letakkan diri di tempat pembaca dan bayangkan soalan mereka.",
-       "eg": "\"Kalau saya pelanggan, saya mahu tahu: bila wang saya dipulangkan?\""
+       "eg": {
+        "en": "\"If I were the customer, I would want to know when my money will be refunded.\"",
+        "ms": "\"Kalau saya pelanggan, saya mahu tahu: bila wang saya dipulangkan?\""
+       }
       },
       {
+       "en": "Listen to users and the community, including on social media.",
        "ms": "Dengar perbualan pengguna dan masyarakat, termasuk di media sosial.",
-       "eg": "Membaca ulasan Google untuk mengetahui rungutan sebenar."
+       "eg": {
+        "en": "Read Google reviews to find out the real complaints.",
+        "ms": "Membaca ulasan Google untuk mengetahui rungutan sebenar."
+       }
       },
       {
+       "en": "The answer is often already in company documents.",
        "ms": "Jawapan sering sudah ada dalam dokumen syarikat.",
-       "eg": "Laporan tahun lepas sudah mengandungi kos penyelenggaraan."
+       "eg": {
+        "en": "Last year's report already contains the maintenance cost.",
+        "ms": "Laporan tahun lepas sudah mengandungi kos penyelenggaraan."
+       }
       },
       {
+       "en": "Asking someone who knows is faster than guessing.",
        "ms": "Bertanya kepada orang yang tahu lebih cepat daripada meneka.",
-       "eg": "Tanya juruwang soalan apa yang paling kerap diterima."
+       "eg": {
+        "en": "Ask the cashiers which question they receive most often.",
+        "ms": "Tanya juruwang soalan apa yang paling kerap diterima."
+       }
       },
       {
+       "en": "If you are unsure what they need, ask the audience directly.",
        "ms": "Kalau tidak pasti keperluan mereka, tanya terus.",
-       "eg": "\"Untuk laporan ini, tuan mahu fokus kos atau masa?\""
+       "eg": {
+        "en": "\"For this report, would you like me to focus on cost or time?\"",
+        "ms": "\"Untuk laporan ini, tuan mahu fokus kos atau masa?\""
+       }
       }
      ]
     },
@@ -446,12 +558,20 @@
      ],
      "x": [
       {
+       "en": "Apparent needs = what is clearly stated. Listen carefully.",
        "ms": "Apparent needs = apa yang disebut dengan jelas. Dengar betul-betul.",
-       "eg": "\"Saya mahu senarai jualan bulan Mei.\""
+       "eg": {
+        "en": "\"I want the list of May sales.\"",
+        "ms": "\"Saya mahu senarai jualan bulan Mei.\""
+       }
       },
       {
+       "en": "Hidden needs = what is really wanted but not stated. Ask questions to find them.",
        "ms": "Hidden needs = apa yang sebenarnya dikehendaki tetapi tidak disebut. Bertanya untuk menemuinya.",
-       "eg": "Bos meminta jualan Mei kerana mahu tahu mengapa untung jatuh. Sertakan sebabnya."
+       "eg": {
+        "en": "The boss asks for May sales to find out why profit fell. Include the reason.",
+        "ms": "Bos meminta jualan Mei kerana mahu tahu mengapa untung jatuh. Sertakan sebabnya."
+       }
       }
      ]
     },
@@ -472,12 +592,20 @@
      ],
      "x": [
       {
+       "en": "Free writing: write without stopping or judging, then look for interesting ideas.",
        "ms": "Tulis tanpa berhenti dan tanpa menilai, kemudian cari idea yang menarik.",
-       "eg": "Taip 10 minit tentang topik, lalu gariskan dua ayat terbaik."
+       "eg": {
+        "en": "Type for 10 minutes on the topic, then underline the two best sentences.",
+        "ms": "Taip 10 minit tentang topik, lalu gariskan dua ayat terbaik."
+       }
       },
       {
+       "en": "Sketching boxes and arrows helps you to see how ideas are linked.",
        "ms": "Melukis kotak dan anak panah membantu melihat hubungan idea.",
-       "eg": "Lukis aliran pesanan pelanggan di atas kertas untuk mencari di mana ia tersangkut."
+       "eg": {
+        "en": "Draw the customer order flow on paper to find where it gets stuck.",
+        "ms": "Lukis aliran pesanan pelanggan di atas kertas untuk mencari di mana ia tersangkut."
+       }
       }
      ]
     },
@@ -506,28 +634,52 @@
      ],
      "x": [
       {
+       "en": "Who is involved or affected?",
        "ms": "Siapa yang terlibat atau terkesan?",
-       "eg": "\"Semua staf syif malam.\""
+       "eg": {
+        "en": "\"All night shift staff.\"",
+        "ms": "\"Semua staf syif malam.\""
+       }
       },
       {
+       "en": "What is happening or needs to be done?",
        "ms": "Apa yang berlaku atau perlu dibuat?",
-       "eg": "\"Kad akses akan ditukar.\""
+       "eg": {
+        "en": "\"Access cards will be replaced.\"",
+        "ms": "\"Kad akses akan ditukar.\""
+       }
       },
       {
+       "en": "When?",
        "ms": "Bila?",
-       "eg": "\"Isnin, 3 Ogos, jam 8 pagi.\""
+       "eg": {
+        "en": "\"Monday, 3 August, 8 am.\"",
+        "ms": "\"Isnin, 3 Ogos, jam 8 pagi.\""
+       }
       },
       {
+       "en": "Where?",
        "ms": "Di mana?",
-       "eg": "\"Kaunter keselamatan, tingkat bawah.\""
+       "eg": {
+        "en": "\"Security counter, ground floor.\"",
+        "ms": "\"Kaunter keselamatan, tingkat bawah.\""
+       }
       },
       {
+       "en": "Why? A reason helps people to accept the message.",
        "ms": "Mengapa? Sebab membantu orang menerima.",
-       "eg": "\"Kad lama mudah disalin.\""
+       "eg": {
+        "en": "\"Old cards are easy to copy.\"",
+        "ms": "\"Kad lama mudah disalin.\""
+       }
       },
       {
+       "en": "How? The steps to be taken.",
        "ms": "Bagaimana? Langkah yang perlu diambil.",
-       "eg": "\"Bawa kad lama dan kad pengenalan.\""
+       "eg": {
+        "en": "\"Bring your old card and identity card.\"",
+        "ms": "\"Bawa kad lama dan kad pengenalan.\""
+       }
       }
      ]
     },
@@ -550,16 +702,28 @@
      ],
      "x": [
       {
+       "en": "Accurate: check facts, figures and names. One error destroys trust.",
        "ms": "Semak fakta, angka dan nama. Satu ralat merosakkan kepercayaan.",
-       "eg": "Menulis tarikh mesyuarat yang salah menyebabkan 20 orang datang pada hari yang salah."
+       "eg": {
+        "en": "A wrong meeting date makes 20 people come on the wrong day.",
+        "ms": "Menulis tarikh mesyuarat yang salah menyebabkan 20 orang datang pada hari yang salah."
+       }
       },
       {
+       "en": "Ethical: do not hide important matters.",
        "ms": "Jangan sembunyikan perkara penting.",
-       "eg": "Memberitahu produk itu perlu bateri yang dijual berasingan."
+       "eg": {
+        "en": "Tell buyers that the product needs a battery sold separately.",
+        "ms": "Memberitahu produk itu perlu bateri yang dijual berasingan."
+       }
       },
       {
+       "en": "Pertinent = relevant and important to the reader. Remove everything else.",
        "ms": "Pertinent = berkaitan dan penting kepada pembaca. Buang yang lain.",
-       "eg": "Untuk tempahan hotel, pembaca perlu harga dan tarikh, bukan sejarah hotel."
+       "eg": {
+        "en": "For a hotel booking, readers need the price and date, not the hotel's history.",
+        "ms": "Untuk tempahan hotel, pembaca perlu harga dan tarikh, bukan sejarah hotel."
+       }
       }
      ]
     }
@@ -628,16 +792,28 @@
      ],
      "x": [
       {
+       "en": "Oral media suit immediate feedback, emotion and discussion.",
        "ms": "Lisan sesuai untuk maklum balas segera, emosi dan perbincangan.",
-       "eg": "Selesaikan salah faham melalui panggilan, bukan 12 e-mel."
+       "eg": {
+        "en": "Settle a misunderstanding by a call, not by 12 emails.",
+        "ms": "Selesaikan salah faham melalui panggilan, bukan 12 e-mel."
+       }
       },
       {
+       "en": "Written media suit detailed information and records.",
        "ms": "Bertulis sesuai untuk maklumat terperinci dan rekod.",
-       "eg": "Terma kontrak dihantar secara bertulis supaya boleh dirujuk semula."
+       "eg": {
+        "en": "Contract terms are sent in writing so that they can be referred to again.",
+        "ms": "Terma kontrak dihantar secara bertulis supaya boleh dirujuk semula."
+       }
       },
       {
+       "en": "Visual media show trends, relationships and processes quickly.",
        "ms": "Visual sesuai untuk menunjukkan trend, hubungan dan proses dengan cepat.",
-       "eg": "Carta garis jualan 12 bulan lebih jelas daripada satu perenggan angka."
+       "eg": {
+        "en": "A line chart of 12 months of sales is clearer than a paragraph of figures.",
+        "ms": "Carta garis jualan 12 bulan lebih jelas daripada satu perenggan angka."
+       }
       }
      ]
     },
@@ -662,20 +838,36 @@
      ],
      "x": [
       {
+       "en": "A small screen shows little text at a time.",
        "ms": "Skrin kecil memaparkan sedikit teks pada satu masa.",
-       "eg": "Jadual 10 lajur tidak boleh dibaca di telefon; tukar kepada senarai."
+       "eg": {
+        "en": "A 10-column table cannot be read on a phone; turn it into a list.",
+        "ms": "Jadual 10 lajur tidak boleh dibaca di telefon; tukar kepada senarai."
+       }
       },
       {
+       "en": "Typing on a phone is slow, so do not ask readers to write long replies.",
        "ms": "Menaip di telefon perlahan, jadi jangan minta pembaca menulis panjang.",
-       "eg": "Sediakan butang \"Setuju / Tidak\" menggantikan kotak jawapan."
+       "eg": {
+        "en": "Provide \"Agree / Disagree\" buttons instead of an answer box.",
+        "ms": "Sediakan butang \"Setuju / Tidak\" menggantikan kotak jawapan."
+       }
       },
       {
+       "en": "A weak connection prevents large files from opening.",
        "ms": "Talian lemah menyebabkan fail besar gagal dibuka.",
-       "eg": "Kecilkan gambar sebelum dihantar kepada pekerja di ladang."
+       "eg": {
+        "en": "Reduce the image size before sending it to workers on a plantation.",
+        "ms": "Kecilkan gambar sebelum dihantar kepada pekerja di ladang."
+       }
       },
       {
+       "en": "Data costs money. A long video may be a burden to the receiver.",
        "ms": "Data berbayar. Video panjang boleh membebankan penerima.",
-       "eg": "Hantar pautan video dan ringkasan teks sebagai pilihan."
+       "eg": {
+        "en": "Send a video link with a text summary as an option.",
+        "ms": "Hantar pautan video dan ringkasan teks sebagai pilihan."
+       }
       }
      ]
     },
@@ -706,32 +898,60 @@
      ],
      "x": [
       {
+       "en": "Richness = how many signals a medium carries (voice, face, immediate feedback). Complex or sensitive messages need a rich medium.",
        "ms": "Richness = sebanyak mana medium membawa isyarat (suara, muka, maklum balas segera). Mesej rumit atau sensitif perlu medium kaya.",
-       "eg": "Bersemuka paling kaya; notis bercetak paling kurang."
+       "eg": {
+        "en": "Face to face is the richest; a printed notice is the leanest.",
+        "ms": "Bersemuka paling kaya; notis bercetak paling kurang."
+       }
       },
       {
+       "en": "The formality of a medium signals how important the matter is.",
        "ms": "Formaliti medium menghantar mesej tentang kepentingan perkara itu.",
-       "eg": "Surat lantikan berkepala surat, bukan SMS."
+       "eg": {
+        "en": "An appointment letter on letterhead, not an SMS.",
+        "ms": "Surat lantikan berkepala surat, bukan SMS."
+       }
       },
       {
+       "en": "Every medium has limitations.",
        "ms": "Setiap medium ada had.",
-       "eg": "IM tidak sesuai untuk menerangkan bajet 5 muka."
+       "eg": {
+        "en": "IM is not suitable for explaining a 5-page budget.",
+        "ms": "IM tidak sesuai untuk menerangkan bajet 5 muka."
+       }
       },
       {
+       "en": "Urgent messages need a fast channel.",
        "ms": "Segera perlukan saluran pantas.",
-       "eg": "Kebocoran gas: telefon atau penggera, bukan e-mel."
+       "eg": {
+        "en": "A gas leak: use the phone or an alarm, not email.",
+        "ms": "Kebocoran gas: telefon atau penggera, bukan e-mel."
+       }
       },
       {
+       "en": "Consider the actual cost and also the impression it gives.",
        "ms": "Pertimbangkan kos sebenar dan juga kesan imej.",
-       "eg": "Brosur berkilat untuk notis dalaman nampak membazir."
+       "eg": {
+        "en": "A glossy brochure for an internal notice looks wasteful.",
+        "ms": "Brosur berkilat untuk notis dalaman nampak membazir."
+       }
       },
       {
+       "en": "Use the channel that the receiver likes and checks.",
        "ms": "Guna saluran yang penerima suka dan periksa.",
-       "eg": "Pelanggan warga emas mungkin lebih selesa dengan panggilan telefon."
+       "eg": {
+        "en": "Elderly customers may be more comfortable with a phone call.",
+        "ms": "Pelanggan warga emas mungkin lebih selesa dengan panggilan telefon."
+       }
       },
       {
+       "en": "Confidential messages need a secure channel.",
        "ms": "Mesej sulit perlukan saluran yang terkawal.",
-       "eg": "Hantar slip gaji melalui portal berkata laluan, bukan kumpulan WhatsApp."
+       "eg": {
+        "en": "Send payslips through a password-protected portal, not a WhatsApp group.",
+        "ms": "Hantar slip gaji melalui portal berkata laluan, bukan kumpulan WhatsApp."
+       }
       }
      ]
     },
@@ -797,16 +1017,28 @@
      ],
      "x": [
       {
+       "en": "Logical organisation helps readers to understand and helps the writer to think clearly.",
        "ms": "Susunan logik membantu pembaca faham dan membantu penulis berfikir jelas.",
-       "eg": "Masalah → sebab → penyelesaian mudah diikuti."
+       "eg": {
+        "en": "Problem → cause → solution is easy to follow.",
+        "ms": "Masalah → sebab → penyelesaian mudah diikuti."
+       }
       },
       {
+       "en": "Readers accept an organised argument more readily, and the writer can be more concise.",
        "ms": "Pembaca lebih menerima hujah yang tersusun; penulis pula menulis lebih ringkas.",
-       "eg": "Permintaan diikuti tiga sebab lebih meyakinkan daripada cerita berpusing-pusing."
+       "eg": {
+        "en": "A request followed by three reasons is more convincing than a rambling story.",
+        "ms": "Permintaan diikuti tiga sebab lebih meyakinkan daripada cerita berpusing-pusing."
+       }
       },
       {
+       "en": "Readers save time and the writer gains a good reputation.",
        "ms": "Pembaca jimat masa; penulis mendapat reputasi baik.",
-       "eg": "Orang membuka e-mel anda dahulu kerana selalu jelas."
+       "eg": {
+        "en": "People open your emails first because they are always clear.",
+        "ms": "Orang membuka e-mel anda dahulu kerana selalu jelas."
+       }
       }
      ]
     },
@@ -874,16 +1106,28 @@
      ],
      "x": [
       {
+       "en": "Topic = the general subject. Main idea = what you WANT TO SAY about that subject in one complete sentence.",
        "ms": "Topic = subjek umum. Main idea = apa yang anda MAHU KATA tentang subjek itu, dalam satu ayat lengkap.",
-       "eg": "Topik: wiki sokongan. Idea utama: suntingan teliti pada wiki membantu kita melayan pelanggan lebih baik."
+       "eg": {
+        "en": "Topic: support wiki. Main idea: careful editing of the wiki helps us to serve customers better.",
+        "ms": "Topik: wiki sokongan. Idea utama: suntingan teliti pada wiki membantu kita melayan pelanggan lebih baik."
+       }
       },
       {
+       "en": "To persuade, the main idea must give a reason that motivates action.",
        "ms": "Untuk memujuk, main idea mesti memberi sebab yang mendorong tindakan.",
-       "eg": "Topik: dana R&D. Idea utama: pesaing membelanjakan lebih, jadi kita ketinggalan."
+       "eg": {
+        "en": "Topic: R&D funding. Main idea: competitors spend more, so we are falling behind.",
+        "ms": "Topik: dana R&D. Idea utama: pesaing membelanjakan lebih, jadi kita ketinggalan."
+       }
       },
       {
+       "en": "To collaborate, the main idea opens a proposal for discussion.",
        "ms": "Untuk bekerjasama, main idea membuka cadangan untuk dibincangkan.",
-       "eg": "Topik: bayaran insentif. Idea utama: gaji dikaitkan dengan untung memotivasi pekerja dan menjimatkan kos."
+       "eg": {
+        "en": "Topic: incentive pay. Main idea: linking pay to profit motivates employees and saves costs.",
+        "ms": "Topik: bayaran insentif. Idea utama: gaji dikaitkan dengan untung memotivasi pekerja dan menjimatkan kos."
+       }
       }
      ]
     },
@@ -910,24 +1154,44 @@
      ],
      "x": [
       {
+       "en": "Brainstorming: collect as many ideas as possible without criticising at first.",
        "ms": "Kumpulkan sebanyak mungkin idea tanpa mengkritik dahulu.",
-       "eg": "Sepuluh minit menulis semua idea nama produk di papan putih."
+       "eg": {
+        "en": "Spend ten minutes writing every product name idea on a whiteboard.",
+        "ms": "Sepuluh minit menulis semua idea nama produk di papan putih."
+       }
       },
       {
+       "en": "Journalistic approach: use the six questions who, what, when, where, why and how.",
        "ms": "Guna enam soalan who, what, when, where, why, how.",
-       "eg": "Untuk notis acara, jawab keenam-enamnya dan isi sudah lengkap."
+       "eg": {
+        "en": "For an event notice, answer all six and the content is complete.",
+        "ms": "Untuk notis acara, jawab keenam-enamnya dan isi sudah lengkap."
+       }
       },
       {
+       "en": "Question-and-answer chain: start with the reader's main question, answer it, then think of the next question.",
        "ms": "Mula dengan satu soalan utama pembaca, jawab, kemudian fikir soalan seterusnya.",
-       "eg": "\"Berapa harganya?\" → RM200 → \"Kenapa lebih mahal?\" → tahan 5 tahun."
+       "eg": {
+        "en": "\"How much is it?\" → RM200 → \"Why is it more expensive?\" → it lasts 5 years.",
+        "ms": "\"Berapa harganya?\" → RM200 → \"Kenapa lebih mahal?\" → tahan 5 tahun."
+       }
       },
       {
+       "en": "Storyteller's tour: record yourself explaining the message aloud, then pick out the key points.",
        "ms": "Rakam diri menceritakan mesej itu secara lisan, kemudian ambil isi pentingnya.",
-       "eg": "Ceritakan projek kepada telefon seperti kepada rakan, lalu dengar semula."
+       "eg": {
+        "en": "Tell your phone about the project as you would tell a friend, then listen again.",
+        "ms": "Ceritakan projek kepada telefon seperti kepada rakan, lalu dengar semula."
+       }
       },
       {
+       "en": "Mind mapping: put the main idea in the centre and branch out to related ideas.",
        "ms": "Letak idea utama di tengah dan cabangkan idea berkaitan.",
-       "eg": "Tengah: \"Pelancaran\". Cabang: tarikh, bajet, tempat, jemputan. (Sama seperti paparan Brainstorm app ini.)"
+       "eg": {
+        "en": "Centre: \"Launch\". Branches: date, budget, venue, invitations. (Just like the Brainstorm view in this app.)",
+        "ms": "Tengah: \"Pelancaran\". Cabang: tarikh, bajet, tempat, jemputan. (Sama seperti paparan Brainstorm app ini.)"
+       }
       }
      ]
     },
@@ -950,16 +1214,28 @@
      ],
      "x": [
       {
+       "en": "Choose only information that supports the main idea.",
        "ms": "Pilih maklumat yang menyokong idea utama sahaja.",
-       "eg": "Untuk cadangan mesin fotostat, tinggalkan sejarah syarikat pembekal."
+       "eg": {
+        "en": "For a photocopier proposal, leave out the supplier's company history.",
+        "ms": "Untuk cadangan mesin fotostat, tinggalkan sejarah syarikat pembekal."
+       }
       },
       {
+       "en": "Length must suit the topic and the time the audience has.",
        "ms": "Panjang mesti sesuai dengan topik dan masa pembaca.",
-       "eg": "Taklimat 5 minit: maksimum 3 isi."
+       "eg": {
+        "en": "A 5-minute briefing: 3 points at most.",
+        "ms": "Taklimat 5 minit: maksimum 3 isi."
+       }
       },
       {
+       "en": "Give senior management a summary; give those who do the work the details.",
        "ms": "Kepada pengurusan atasan, ringkas; kepada pelaksana, terperinci.",
-       "eg": "Pengarah: \"Jimat RM20,000\". Juruteknik: spesifikasi dan langkah pemasangan."
+       "eg": {
+        "en": "Director: \"Save RM20,000\". Technician: specifications and installation steps.",
+        "ms": "Pengarah: \"Jimat RM20,000\". Juruteknik: spesifikasi dan langkah pemasangan."
+       }
       }
      ]
     },
@@ -980,12 +1256,20 @@
      ],
      "x": [
       {
+       "en": "An outline is a framework that shows main points and supporting points before you write.",
        "ms": "Outline ialah rangka yang menunjukkan isi besar dan isi kecil sebelum menulis.",
-       "eg": "I. Kos (a. mesin, b. latihan) II. Faedah (a. masa, b. mutu)."
+       "eg": {
+        "en": "I. Cost (a. machine, b. training) II. Benefits (a. time, b. quality).",
+        "ms": "I. Kos (a. mesin, b. latihan) II. Faedah (a. masa, b. mutu)."
+       }
       },
       {
+       "en": "There are three levels: one main idea, several major points, and evidence for each point.",
        "ms": "Tiga aras: satu idea utama, beberapa isi besar, dan bukti bagi setiap isi.",
-       "eg": "Idea: tukar pembekal. Isi: harga. Bukti: sebut harga 12% lebih rendah."
+       "eg": {
+        "en": "Idea: change supplier. Point: price. Evidence: the quotation is 12% lower.",
+        "ms": "Idea: tukar pembekal. Isi: harga. Bukti: sebut harga 12% lebih rendah."
+       }
       }
      ]
     },
@@ -1008,16 +1292,28 @@
      ],
      "x": [
       {
+       "en": "Beginning: introduce a character similar to the audience so that they can relate.",
        "ms": "Kenalkan watak yang serupa dengan pembaca supaya mereka rasa berkaitan.",
-       "eg": "\"Aminah, pemilik kedai kek, menjawab 50 mesej setiap malam.\""
+       "eg": {
+        "en": "\"Aminah, a cake shop owner, answers 50 messages every night.\"",
+        "ms": "\"Aminah, pemilik kedai kek, menjawab 50 mesej setiap malam.\""
+       }
       },
       {
+       "en": "Middle: show the challenge and the effort to solve it.",
        "ms": "Tunjukkan cabaran dan usaha menyelesaikannya.",
-       "eg": "\"Dia mencuba aplikasi tempahan, walaupun mula-mula kekok.\""
+       "eg": {
+        "en": "\"She tried a booking app, although it felt awkward at first.\"",
+        "ms": "\"Dia mencuba aplikasi tempahan, walaupun mula-mula kekok.\""
+       }
       },
       {
+       "en": "End: close with the result or the lesson.",
        "ms": "Tutup dengan hasil atau pengajaran.",
-       "eg": "\"Kini dia tidur awal, dan tempahan naik 30%. Anda pun boleh.\""
+       "eg": {
+        "en": "\"Now she sleeps early and orders are up 30%. You can do it too.\"",
+        "ms": "\"Kini dia tidur awal, dan tempahan naik 30%. Anda pun boleh.\""
+       }
       }
      ]
     },

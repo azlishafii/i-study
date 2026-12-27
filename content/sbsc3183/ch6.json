@@ -48,8 +48,12 @@
      "ms": "**Cukai tidak langsung** ditanggung oleh orang yang **menggunakan** barang atau perkhidmatan, tetapi sampai kepada kerajaan **melalui orang lain** (perniagaan). Ia ditadbir oleh **Jabatan Kastam Diraja Malaysia (JKDM)**, bukan LHDN.",
      "s": "2",
      "x": {
+      "en": "\"Indirect\" means that the person who bears the tax is not the person who pays it to the government.",
       "ms": "\"Indirect\" bermaksud orang yang menanggung bukan orang yang membayar kepada kerajaan.",
-      "eg": "Anda makan di restoran: anda menanggung 6%, restoran yang menghantarnya kepada Kastam."
+      "eg": {
+       "en": "You eat at a restaurant: you bear the 6% and the restaurant sends it to Customs.",
+       "ms": "Anda makan di restoran: anda menanggung 6%, restoran yang menghantarnya kepada Kastam."
+      }
      }
     },
     {
@@ -185,20 +189,36 @@
      ],
      "x": [
       {
+       "en": "Incidence: whose money is reduced?",
        "ms": "Siapa yang wangnya berkurang?",
-       "eg": "Pekerja membayar cukai pendapatan sendiri; pembeli menanggung SST dalam harga."
+       "eg": {
+        "en": "An employee pays their own income tax; a buyer bears SST in the price.",
+        "ms": "Pekerja membayar cukai pendapatan sendiri; pembeli menanggung SST dalam harga."
+       }
       },
       {
+       "en": "Who sends the money to the government?",
        "ms": "Siapa yang menghantar wang kepada kerajaan?",
-       "eg": "Hotel mengutip daripada tetamu dan membayar RMCD."
+       "eg": {
+        "en": "A hotel collects it from guests and pays RMCD.",
+        "ms": "Hotel mengutip daripada tetamu dan membayar RMCD."
+       }
       },
       {
+       "en": "There are two different agencies. Do not confuse them in your answer.",
        "ms": "Dua agensi berbeza. Jangan tertukar dalam jawapan.",
-       "eg": "Lewat borang SST-02: Kastam. Lewat Form C: LHDN."
+       "eg": {
+        "en": "Late SST-02 return: Customs. Late Form C: LHDN.",
+        "ms": "Lewat borang SST-02: Kastam. Lewat Form C: LHDN."
+       }
       },
       {
+       "en": "Examples to memorise for each type.",
        "ms": "Contoh untuk dihafal bagi setiap jenis.",
-       "eg": "Direct: RPGT. Indirect: excise duty atas rokok."
+       "eg": {
+        "en": "Direct: RPGT. Indirect: excise duty on cigarettes.",
+        "ms": "Direct: RPGT. Indirect: excise duty atas rokok."
+       }
       }
      ]
     },
@@ -299,28 +319,52 @@
      "s": "25",
      "x": [
       {
+       "en": "The largest source is income tax.",
        "ms": "Sumber terbesar ialah cukai pendapatan.",
-       "eg": "Daripada setiap RM1, kira-kira 44 sen."
+       "eg": {
+        "en": "About 44 sen of every RM1.",
+        "ms": "Daripada setiap RM1, kira-kira 44 sen."
+       }
       },
       {
+       "en": "About one fifth comes from borrowing, which is money that must be repaid.",
        "ms": "Kira-kira satu perlima datang daripada pinjaman, iaitu wang yang perlu dibayar semula.",
-       "eg": "Sebab itu kerajaan mahu menambah hasil cukai."
+       "eg": {
+        "en": "That is why the government wants to increase tax revenue.",
+        "ms": "Sebab itu kerajaan mahu menambah hasil cukai."
+       }
       },
       {
+       "en": "Non-tax revenue: dividends, licences, fines.",
        "ms": "Hasil bukan cukai: dividen, lesen, denda.",
-       "eg": "Dividen Petronas."
+       "eg": {
+        "en": "Petronas dividends.",
+        "ms": "Dividen Petronas."
+       }
       },
       {
+       "en": "Indirect taxes make up only about 15%.",
        "ms": "Cukai tidak langsung hanya kira-kira 15%.",
-       "eg": "SST, duti eksais, duti import bersama-sama."
+       "eg": {
+        "en": "SST, excise duty and import duty together.",
+        "ms": "SST, duti eksais, duti import bersama-sama."
+       }
       },
       {
+       "en": "Direct taxes other than income tax.",
        "ms": "Cukai langsung selain cukai pendapatan.",
-       "eg": "RPGT dan duti setem termasuk dalam kumpulan ini secara umum."
+       "eg": {
+        "en": "RPGT and stamp duty generally fall in this group.",
+        "ms": "RPGT dan duti setem termasuk dalam kumpulan ini secara umum."
+       }
       },
       {
+       "en": "Check the total.",
        "ms": "Semak jumlah.",
-       "eg": "44.4 + 21.9 + 16.2 + 14.9 + 2.6 = 100."
+       "eg": {
+        "en": "44.4 + 21.9 + 16.2 + 14.9 + 2.6 = 100.",
+        "ms": "44.4 + 21.9 + 16.2 + 14.9 + 2.6 = 100."
+       }
       }
      ]
     },
@@ -415,28 +459,52 @@
      "s": "25",
      "x": [
       {
+       "en": "Company tax is the largest single source of revenue.",
        "ms": "Cukai syarikat ialah hasil tunggal terbesar.",
-       "eg": "Lebih satu pertiga daripada hasil."
+       "eg": {
+        "en": "More than one third of revenue.",
+        "ms": "Lebih satu pertiga daripada hasil."
+       }
       },
       {
+       "en": "Tax paid by individuals.",
        "ms": "Cukai yang dibayar individu.",
-       "eg": "Potongan PCB daripada gaji."
+       "eg": {
+        "en": "PCB deductions from salaries.",
+        "ms": "Potongan PCB daripada gaji."
+       }
       },
       {
+       "en": "SST is the largest indirect tax.",
        "ms": "SST ialah cukai tidak langsung terbesar.",
-       "eg": "11.6%, kira-kira tiga kali duti eksais."
+       "eg": {
+        "en": "11.6%, about three times excise duty.",
+        "ms": "11.6%, kira-kira tiga kali duti eksais."
+       }
       },
       {
+       "en": "This is not a tax but a return on the government's ownership of Petronas.",
        "ms": "Bukan cukai, tetapi pulangan pemilikan kerajaan dalam Petronas.",
-       "eg": "Seperti pemegang saham menerima dividen."
+       "eg": {
+        "en": "Like a shareholder receiving dividends.",
+        "ms": "Seperti pemegang saham menerima dividen."
+       }
       },
       {
+       "en": "Tax on oil companies.",
        "ms": "Cukai atas syarikat minyak.",
-       "eg": "Hasil jatuh apabila harga minyak jatuh."
+       "eg": {
+        "en": "Revenue falls when the oil price falls.",
+        "ms": "Hasil jatuh apabila harga minyak jatuh."
+       }
       },
       {
+       "en": "Duty on cars, alcohol, cigarettes and sugary drinks.",
        "ms": "Duti atas kereta, arak, rokok dan minuman manis.",
-       "eg": "Dibincangkan dalam bahagian Excise Duty."
+       "eg": {
+        "en": "Discussed in the Excise Duty section.",
+        "ms": "Dibincangkan dalam bahagian Excise Duty."
+       }
       }
      ]
     },
@@ -462,8 +530,12 @@
      "en": "Several slides are out of date. This table shows what the slide says and what is right **as at December 2026**.",
      "ms": "Beberapa slaid sudah lama. Jadual ini tunjuk apa kata slaid dan apa yang betul **setakat Disember 2026**.",
      "x": {
+      "en": "Tax rates change faster than slides. Use the \"Correct now\" column.",
       "ms": "Kadar cukai berubah lebih cepat daripada slaid. Gunakan lajur \"Correct now\".",
-      "eg": "Slaid kata 50 sen; sekarang 90 sen."
+      "eg": {
+       "en": "The slide says 50 sen; it is now 90 sen.",
+       "ms": "Slaid kata 50 sen; sekarang 90 sen."
+      }
      }
     },
     {
@@ -604,44 +676,84 @@
      ],
      "x": [
       {
+       "en": "Two outdated facts: the exporter ranking and the duty rate.",
        "ms": "Dua fakta lama: kedudukan pengeksport dan kadar duti.",
-       "eg": "Tulis \"3% hingga 10%, pengeksport kedua terbesar\"."
+       "eg": {
+        "en": "Write \"3% to 10%, second largest exporter\".",
+        "ms": "Tulis \"3% hingga 10%, pengeksport kedua terbesar\"."
+       }
       },
       {
+       "en": "SST is two taxes under two Acts.",
        "ms": "SST ialah dua cukai di bawah dua Akta.",
-       "eg": "Kilang: Sales Tax Act. Hotel: Service Tax Act."
+       "eg": {
+        "en": "Factory: Sales Tax Act. Hotel: Service Tax Act.",
+        "ms": "Kilang: Sales Tax Act. Hotel: Service Tax Act."
+       }
       },
       {
+       "en": "The list of exempted goods has been replaced.",
        "ms": "Senarai barang yang dikecualikan telah diganti.",
-       "eg": "Sebut Perintah 2025, bukan 2022."
+       "eg": {
+        "en": "Cite the 2025 Order, not 2022.",
+        "ms": "Sebut Perintah 2025, bukan 2022."
+       }
       },
       {
+       "en": "The 6% list has become longer.",
        "ms": "Senarai 6% bertambah panjang.",
-       "eg": "Pembinaan mula 6% pada 1.7.2025."
+       "eg": {
+        "en": "Construction started at 6% on 1.7.2025.",
+        "ms": "Pembinaan mula 6% pada 1.7.2025."
+       }
       },
       {
+       "en": "The old order has been revoked.",
        "ms": "Perintah lama dibatalkan.",
-       "eg": "Sebut 2017, bukan 2013."
+       "eg": {
+        "en": "Cite 2017, not 2013.",
+        "ms": "Sebut 2017, bukan 2013."
+       }
       },
       {
+       "en": "Cars do not have a single rate; it depends on the type and engine.",
        "ms": "Kereta tidak satu kadar; ia bergantung pada jenis dan enjin.",
-       "eg": "Enjin besar dikenakan kadar lebih tinggi."
+       "eg": {
+        "en": "Larger engines are charged a higher rate.",
+        "ms": "Enjin besar dikenakan kadar lebih tinggi."
+       }
       },
       {
+       "en": "The sugary drink duty has gone up.",
        "ms": "Duti minuman manis naik.",
-       "eg": "Botol 1.5 liter: 1.5 × 90 sen = RM1.35."
+       "eg": {
+        "en": "A 1.5 litre bottle: 1.5 × 90 sen = RM1.35.",
+        "ms": "Botol 1.5 liter: 1.5 × 90 sen = RM1.35."
+       }
       },
       {
+       "en": "Permanent residents hold foreign passports but are exempt.",
        "ms": "Pemastautin tetap memegang pasport asing tetapi dikecualikan.",
-       "eg": "Warga Indonesia dengan MyPR: tidak bayar."
+       "eg": {
+        "en": "An Indonesian with MyPR: does not pay.",
+        "ms": "Warga Indonesia dengan MyPR: tidak bayar."
+       }
       },
       {
+       "en": "This tax was never implemented.",
        "ms": "Cukai ini tidak pernah dilaksanakan.",
-       "eg": "Jam mewah kini dicukai melalui sales tax."
+       "eg": {
+        "en": "Luxury watches are now taxed through sales tax.",
+        "ms": "Jam mewah kini dicukai melalui sales tax."
+       }
       },
       {
+       "en": "The carbon tax has been postponed.",
        "ms": "Cukai karbon ditangguhkan.",
-       "eg": "Tulis \"dirancang, ditangguhkan sejak April 2026\"."
+       "eg": {
+        "en": "Write \"planned, postponed since April 2026\".",
+        "ms": "Tulis \"dirancang, ditangguhkan sejak April 2026\"."
+       }
       }
      ]
     },
@@ -689,20 +801,36 @@
      "s": "4",
      "x": [
       {
+       "en": "Import duty is a tax on goods entering Malaysia.",
        "ms": "Cukai atas barang yang masuk ke Malaysia.",
-       "eg": "Membawa masuk mesin dari Jerman."
+       "eg": {
+        "en": "Bringing in a machine from Germany.",
+        "ms": "Membawa masuk mesin dari Jerman."
+       }
       },
       {
+       "en": "Ad valorem = a percentage of the value. The more expensive the goods, the higher the duty.",
        "ms": "Ad valorem = peratus daripada nilai. Barang lebih mahal, duti lebih tinggi.",
-       "eg": "Nilai RM10,000 × 20% = RM2,000."
+       "eg": {
+        "en": "Value RM10,000 × 20% = RM2,000.",
+        "ms": "Nilai RM10,000 × 20% = RM2,000."
+       }
       },
       {
+       "en": "Specific = a fixed amount per unit, whatever the price.",
        "ms": "Specific = jumlah tetap bagi setiap unit, tidak kira harga.",
-       "eg": "RM5 sekilogram × 100 kg = RM500."
+       "eg": {
+        "en": "RM5 per kilogram × 100 kg = RM500.",
+        "ms": "RM5 sekilogram × 100 kg = RM500."
+       }
       },
       {
+       "en": "Certain goods are exempt from duty.",
        "ms": "Barang tertentu tidak dikenakan duti.",
-       "eg": "Semak Perintah 2017 sebelum mengira."
+       "eg": {
+        "en": "Check the 2017 Order before calculating.",
+        "ms": "Semak Perintah 2017 sebelum mengira."
+       }
       }
      ]
     },
@@ -750,16 +878,28 @@
      "s": "5",
      "x": [
       {
+       "en": "Export duty is charged on raw materials that are exported.",
        "ms": "Dikenakan ke atas bahan mentah yang dieksport.",
-       "eg": "Minyak sawit mentah, getah, kayu."
+       "eg": {
+        "en": "Crude palm oil, rubber, timber.",
+        "ms": "Minyak sawit mentah, getah, kayu."
+       }
       },
       {
+       "en": "The duty makes raw exports less attractive, so processing is done within the country.",
        "ms": "Duti menjadikan eksport mentah kurang menarik, jadi pemprosesan dibuat di dalam negara.",
-       "eg": "Lebih untung menapis minyak sawit di Johor dahulu, dan pekerjaan pun bertambah."
+       "eg": {
+        "en": "It is more profitable to refine palm oil in Johor first, and this also creates jobs.",
+        "ms": "Lebih untung menapis minyak sawit di Johor dahulu, dan pekerjaan pun bertambah."
+       }
       },
       {
+       "en": "High palm oil price, high duty rate.",
        "ms": "Harga sawit tinggi, kadar duti tinggi.",
-       "eg": "Harga rujukan melebihi RM4,050 satu tan: 10%."
+       "eg": {
+        "en": "A reference price above RM4,050 a tonne: 10%.",
+        "ms": "Harga rujukan melebihi RM4,050 satu tan: 10%."
+       }
       }
      ]
     },
@@ -791,8 +931,12 @@
      "ms": "**SST** ialah **cukai penggunaan**: pengguna menanggungnya dalam harga, dan perniagaan memungut serta membayarnya kepada JKDM. Ia **satu peringkat**: dikenakan sekali sahaja, oleh pengilang atau pengimport (cukai jualan) atau pemberi perkhidmatan (cukai perkhidmatan).",
      "s": "6",
      "x": {
+      "en": "Single-stage = charged only once in the supply chain, not at every level.",
       "ms": "Single-stage = dikenakan sekali sahaja dalam rantaian, bukan pada setiap peringkat.",
-      "eg": "Kilang mengenakan 10%; pemborong dan kedai tidak mengenakannya lagi."
+      "eg": {
+       "en": "The factory charges 10%; the wholesaler and shop do not charge it again.",
+       "ms": "Kilang mengenakan 10%; pemborong dan kedai tidak mengenakannya lagi."
+      }
      }
     },
     {
@@ -856,16 +1000,28 @@
      "s": "7",
      "x": [
       {
+       "en": "LVG are low value goods from overseas bought online.",
        "ms": "LVG ialah barang murah dari luar negara yang dibeli dalam talian.",
-       "eg": "Sarung telefon RM30 dari China = LVG. Baju buatan Malaysia = taxable goods."
+       "eg": {
+        "en": "A RM30 phone case from China = LVG. A shirt made in Malaysia = taxable goods.",
+        "ms": "Sarung telefon RM30 dari China = LVG. Baju buatan Malaysia = taxable goods."
+       }
       },
       {
+       "en": "LVG has only one rate.",
        "ms": "LVG hanya satu kadar.",
-       "eg": "RM30 × 10% = RM3."
+       "eg": {
+        "en": "RM30 × 10% = RM3.",
+        "ms": "RM30 × 10% = RM3."
+       }
       },
       {
+       "en": "LVG tax started later.",
        "ms": "LVG bermula lebih lewat.",
-       "eg": "Belian luar negara pada 2023: tiada cukai LVG."
+       "eg": {
+        "en": "An overseas purchase in 2023: no LVG tax.",
+        "ms": "Belian luar negara pada 2023: tiada cukai LVG."
+       }
       }
      ]
     },
@@ -922,16 +1078,28 @@
      "s": "9",
      "x": [
       {
+       "en": "Basic goods are exempt to keep the cost of living under control.",
        "ms": "Barang asas dikecualikan supaya kos hidup terkawal.",
-       "eg": "Beras dan sayur."
+       "eg": {
+        "en": "Rice and vegetables.",
+        "ms": "Beras dan sayur."
+       }
       },
       {
+       "en": "A lower rate for certain groups of goods.",
        "ms": "Kadar rendah untuk kumpulan barang tertentu.",
-       "eg": "Bahan binaan RM1,000: cukai RM50."
+       "eg": {
+        "en": "Building materials of RM1,000: tax RM50.",
+        "ms": "Bahan binaan RM1,000: cukai RM50."
+       }
       },
       {
+       "en": "The normal rate. If goods are not in another list, use 10%.",
        "ms": "Kadar biasa. Jika tiada dalam senarai lain, guna 10%.",
-       "eg": "Barang bercukai RM1,000: cukai RM100."
+       "eg": {
+        "en": "Taxable goods of RM1,000: tax RM100.",
+        "ms": "Barang bercukai RM1,000: cukai RM100."
+       }
       }
      ]
     },
@@ -958,8 +1126,12 @@
      "ms": "Cukai perkhidmatan dikenakan atas **perkhidmatan tertentu (yang ditetapkan)** oleh perniagaan di Malaysia. Perkhidmatan yang tiada dalam senarai tidak dicukai.",
      "s": "8",
      "x": {
+      "en": "Only services on the list are taxed. If a service is not on the list, there is no tax.",
       "ms": "Hanya khidmat dalam senarai dikenakan cukai. Tidak ada dalam senarai, tiada cukai.",
-      "eg": "Bil peguam: ada. Jika sesuatu khidmat tiada dalam senarai: tidak kena."
+      "eg": {
+       "en": "A lawyer's bill: taxed. A service that is not on the list: not taxed.",
+       "ms": "Bil peguam: ada. Jika sesuatu khidmat tiada dalam senarai: tidak kena."
+      }
      }
     },
     {
@@ -1083,36 +1255,68 @@
      "s": "9",
      "x": [
       {
+       "en": "Food and beverages are 6%, but only for outlets with sales above RM1.5 million.",
        "ms": "Makanan dan minuman 6%, tetapi hanya kedai dengan jualan melebihi RM1.5 juta.",
-       "eg": "Bil RM100 di restoran besar: RM106. Gerai kecil: RM100."
+       "eg": {
+        "en": "A RM100 bill at a large restaurant: RM106. At a small stall: RM100.",
+        "ms": "Bil RM100 di restoran besar: RM106. Gerai kecil: RM100."
+       }
       },
       {
+       "en": "Everyday services kept at 6%.",
        "ms": "Khidmat harian yang dikekalkan pada 6%.",
-       "eg": "Bil telefon RM80: cukai RM4.80."
+       "eg": {
+        "en": "A phone bill of RM80: tax RM4.80.",
+        "ms": "Bil telefon RM80: cukai RM4.80."
+       }
       },
       {
+       "en": "Non-residential construction work.",
        "ms": "Kerja pembinaan bukan kediaman.",
-       "eg": "Membina pejabat: kena. Membina rumah kediaman: tidak."
+       "eg": {
+        "en": "Building an office: taxed. Building a home: not taxed.",
+        "ms": "Membina pejabat: kena. Membina rumah kediaman: tidak."
+       }
       },
       {
+       "en": "Private healthcare, for non-citizens only.",
        "ms": "Rawatan swasta untuk bukan warganegara sahaja.",
-       "eg": "Pelancong dirawat di hospital swasta: 6%. Warganegara: tiada."
+       "eg": {
+        "en": "A tourist treated at a private hospital: 6%. A citizen: none.",
+        "ms": "Pelancong dirawat di hospital swasta: 6%. Warganegara: tiada."
+       }
       },
       {
+       "en": "Expensive private education, or higher education for non-citizens.",
        "ms": "Pendidikan swasta yang mahal, atau pengajian tinggi untuk bukan warganegara.",
-       "eg": "Yuran sekolah antarabangsa RM70,000 setahun: kena. RM40,000: tidak."
+       "eg": {
+        "en": "International school fees of RM70,000 a year: taxed. RM40,000: not taxed.",
+        "ms": "Yuran sekolah antarabangsa RM70,000 setahun: kena. RM40,000: tidak."
+       }
       },
       {
+       "en": "Rental and leasing. Note the dates: 8% at the end of 2025, now 6%.",
        "ms": "Sewa dan pajakan. Perhatikan tarikh: 8% pada hujung 2025, kini 6%.",
-       "eg": "Sewa pejabat RM10,000 pada Mac 2026: cukai RM600."
+       "eg": {
+        "en": "Office rent of RM10,000 in March 2026: tax RM600.",
+        "ms": "Sewa pejabat RM10,000 pada Mac 2026: cukai RM600."
+       }
       },
       {
+       "en": "Financial services that charge fees.",
        "ms": "Khidmat kewangan yang mengenakan yuran.",
-       "eg": "Yuran pengurusan RM500: cukai RM40."
+       "eg": {
+        "en": "A management fee of RM500: tax RM40.",
+        "ms": "Yuran pengurusan RM500: cukai RM40."
+       }
       },
       {
+       "en": "Everything else is 8%.",
        "ms": "Semua yang lain 8%.",
-       "eg": "Bilik hotel RM300: cukai RM24."
+       "eg": {
+        "en": "A hotel room at RM300: tax RM24.",
+        "ms": "Bilik hotel RM300: cukai RM24."
+       }
       }
      ]
     },
@@ -1182,12 +1386,20 @@
      "s": "10",
      "x": [
       {
+       "en": "Manufacturers for goods, providers for services.",
        "ms": "Pengilang untuk barang, pembekal untuk khidmat.",
-       "eg": "Kilang sabun: sales tax. Firma audit: service tax."
+       "eg": {
+        "en": "A soap factory: sales tax. An audit firm: service tax.",
+        "ms": "Kilang sabun: sales tax. Firma audit: service tax."
+       }
       },
       {
+       "en": "The threshold is measured over 12 months.",
        "ms": "Hadnya dikira atas 12 bulan.",
-       "eg": "Jualan kilang mencecah RM520,000 dalam 12 bulan: wajib daftar."
+       "eg": {
+        "en": "A factory's sales reach RM520,000 in 12 months: it must register.",
+        "ms": "Jualan kilang mencecah RM520,000 dalam 12 bulan: wajib daftar."
+       }
       }
      ]
     },
@@ -1216,24 +1428,44 @@
      "s": "11",
      "x": [
       {
+       "en": "M = the month in which sales exceed the threshold.",
        "ms": "M = bulan jualan melebihi had.",
-       "eg": "Melebihi had pada Mei 2026: M = Mei."
+       "eg": {
+        "en": "The threshold is exceeded in May 2026: M = May.",
+        "ms": "Melebihi had pada Mei 2026: M = Mei."
+       }
       },
       {
+       "en": "You have until the end of the following month to apply.",
        "ms": "Ada sehingga akhir bulan berikutnya untuk memohon.",
-       "eg": "Akhir Jun 2026."
+       "eg": {
+        "en": "End of June 2026.",
+        "ms": "Akhir Jun 2026."
+       }
       },
       {
+       "en": "Registration takes effect on the 1st of the month after that.",
        "ms": "Berdaftar mulai 1 hari bulan selepas itu.",
-       "eg": "1 Julai 2026."
+       "eg": {
+        "en": "1 July 2026.",
+        "ms": "1 Julai 2026."
+       }
       },
       {
+       "en": "Every two months is one taxable period.",
        "ms": "Setiap dua bulan ialah satu tempoh cukai.",
-       "eg": "Julai dan Ogos 2026."
+       "eg": {
+        "en": "July and August 2026.",
+        "ms": "Julai dan Ogos 2026."
+       }
       },
       {
+       "en": "Submit the return and pay in the following month.",
        "ms": "Hantar borang dan bayar dalam bulan berikutnya.",
-       "eg": "Sebelum atau pada 30 September 2026."
+       "eg": {
+        "en": "By 30 September 2026.",
+        "ms": "Sebelum atau pada 30 September 2026."
+       }
       }
      ]
     },
@@ -1304,24 +1536,44 @@
      "s": "11",
      "x": [
       {
+       "en": "Month M = January. Day 18 does not matter; the month does.",
        "ms": "Bulan M = Januari. Hari ke-18 tidak penting, bulannya yang penting.",
-       "eg": "Mencapai had pada 3 atau 30 Januari memberi jawapan yang sama."
+       "eg": {
+        "en": "Reaching the threshold on 3 or 30 January gives the same answer.",
+        "ms": "Mencapai had pada 3 atau 30 Januari memberi jawapan yang sama."
+       }
       },
       {
+       "en": "End of month M + 1 = end of February.",
        "ms": "Akhir bulan M + 1 = akhir Februari.",
-       "eg": "2024 tahun lompat, jadi 29 hari bulan."
+       "eg": {
+        "en": "2024 is a leap year, so the 29th.",
+        "ms": "2024 tahun lompat, jadi 29 hari bulan."
+       }
       },
       {
+       "en": "First day of M + 2 = 1 March.",
        "ms": "Hari pertama M + 2 = 1 Mac.",
-       "eg": "Mula mengenakan cukai kepada pelanggan pada 1 Mac."
+       "eg": {
+        "en": "Start charging customers tax on 1 March.",
+        "ms": "Mula mengenakan cukai kepada pelanggan pada 1 Mac."
+       }
       },
       {
+       "en": "The first two months.",
        "ms": "Dua bulan pertama.",
-       "eg": "Mac dan April."
+       "eg": {
+        "en": "March and April.",
+        "ms": "Mac dan April."
+       }
       },
       {
+       "en": "The end of the month after the period ends.",
        "ms": "Akhir bulan selepas tempoh tamat.",
-       "eg": "April + 1 = 31 Mei."
+       "eg": {
+        "en": "April + 1 = 31 May.",
+        "ms": "April + 1 = 31 Mei."
+       }
       }
      ]
     },
@@ -1354,8 +1606,12 @@
      "ms": "Duti eksais (**Akta Eksais 1976**) dibayar oleh **pengilang atau pengimport** atas barang terpilih yang dibuat di Malaysia untuk kegunaan tempatan, atau diimport. Kadar berbeza mengikut barang. Pengecualian terdapat dalam Excise Duties (Exemption) Order **2017** (ia membatalkan Perintah 2013 dalam slaid).",
      "s": "12",
      "x": {
+      "en": "Excise duty is charged on certain goods that the government wants to control or that are luxuries.",
       "ms": "Excise duty dikenakan pada barang tertentu yang kerajaan mahu kawal atau yang mewah.",
-      "eg": "Rokok lebih mahal supaya orang kurang merokok."
+      "eg": {
+       "en": "Cigarettes cost more so that people smoke less.",
+       "ms": "Rokok lebih mahal supaya orang kurang merokok."
+      }
      }
     },
     {
@@ -1467,32 +1723,60 @@
      "s": "13",
      "x": [
       {
+       "en": "The main reason cars are expensive in Malaysia.",
        "ms": "Sebab utama kereta mahal di Malaysia.",
-       "eg": "Kereta lebih besar enjinnya, lebih tinggi peratusnya."
+       "eg": {
+        "en": "The bigger the engine, the higher the percentage.",
+        "ms": "Kereta lebih besar enjinnya, lebih tinggi peratusnya."
+       }
       },
       {
+       "en": "It is based on alcohol content, not price.",
        "ms": "Dikira mengikut kandungan alkohol, bukan harga.",
-       "eg": "Minuman 40% alkohol membayar lebih daripada 5% bagi setiap liter."
+       "eg": {
+        "en": "A drink with 40% alcohol pays more than one with 5% for every litre.",
+        "ms": "Minuman 40% alkohol membayar lebih daripada 5% bagi setiap liter."
+       }
       },
       {
+       "en": "It is counted per stick.",
        "ms": "Dikira setiap batang.",
-       "eg": "Sekotak 20 batang × 40 sen = RM8."
+       "eg": {
+        "en": "A pack of 20 sticks × 40 sen = RM8.",
+        "ms": "Sekotak 20 batang × 40 sen = RM8."
+       }
       },
       {
+       "en": "Goods related to gambling.",
        "ms": "Barang berkaitan perjudian.",
-       "eg": "Set RM200 × 10% = RM20."
+       "eg": {
+        "en": "A set at RM200 × 10% = RM20.",
+        "ms": "Set RM200 × 10% = RM20."
+       }
       },
       {
+       "en": "The same as mahjong tiles.",
        "ms": "Sama seperti jubin mahjong.",
-       "eg": "Daun terup RM10: duti RM1."
+       "eg": {
+        "en": "Playing cards at RM10: duty RM1.",
+        "ms": "Daun terup RM10: duti RM1."
+       }
       },
       {
+       "en": "Sugary drinks above the sugar limit.",
        "ms": "Minuman manis melebihi had gula.",
-       "eg": "Tin 320 ml: 0.32 × 90 sen = kira-kira 29 sen."
+       "eg": {
+        "en": "A 320 ml can: 0.32 × 90 sen = about 29 sen.",
+        "ms": "Tin 320 ml: 0.32 × 90 sen = kira-kira 29 sen."
+       }
       },
       {
+       "en": "Instant premix powder.",
        "ms": "Serbuk campuran segera.",
-       "eg": "Pek 500 g: 5 × 47 sen = RM2.35."
+       "eg": {
+        "en": "A 500 g pack: 5 × 47 sen = RM2.35.",
+        "ms": "Pek 500 g: 5 × 47 sen = RM2.35."
+       }
       }
      ]
     },
@@ -1560,16 +1844,28 @@
      "s": "14",
      "x": [
       {
+       "en": "The original rate when the tax was introduced.",
        "ms": "Kadar asal apabila cukai diperkenalkan.",
-       "eg": "1 liter = 40 sen."
+       "eg": {
+        "en": "1 litre = 40 sen.",
+        "ms": "1 liter = 40 sen."
+       }
       },
       {
+       "en": "The first increase. The slides stop here.",
        "ms": "Kenaikan pertama. Slaid berhenti di sini.",
-       "eg": "1 liter = 50 sen."
+       "eg": {
+        "en": "1 litre = 50 sen.",
+        "ms": "1 liter = 50 sen."
+       }
       },
       {
+       "en": "The current rate.",
        "ms": "Kadar semasa.",
-       "eg": "1 liter = 90 sen, lebih dua kali ganda 2019."
+       "eg": {
+        "en": "1 litre = 90 sen, more than double the 2019 rate.",
+        "ms": "1 liter = 90 sen, lebih dua kali ganda 2019."
+       }
       }
      ]
     },
@@ -1578,8 +1874,12 @@
      "en": "Purpose: to reduce sugar consumption for health reasons, and to push manufacturers to use less sugar.",
      "ms": "Tujuan: mengurangkan pengambilan gula atas sebab kesihatan, dan mendorong pengilang mengurangkan gula.",
      "x": {
+      "en": "This tax aims to change habits, not only to collect money.",
       "ms": "Cukai ini mahu mengubah tabiat, bukan hanya mengutip wang.",
-      "eg": "Pengeluar mengurangkan gula supaya minumannya tidak dikenakan duti."
+      "eg": {
+       "en": "A manufacturer reduces sugar so that its drink is not subject to duty.",
+       "ms": "Pengeluar mengurangkan gula supaya minumannya tidak dikenakan duti."
+      }
      }
     }
    ]
@@ -1660,24 +1960,44 @@
      "s": "15",
      "x": [
       {
+       "en": "Only foreign tourists who stay overnight.",
        "ms": "Hanya pelancong asing yang menginap.",
-       "eg": "Pelancong Jepun di hotel Melaka: kena."
+       "eg": {
+        "en": "A Japanese tourist in a Melaka hotel: charged.",
+        "ms": "Pelancong Jepun di hotel Melaka: kena."
+       }
       },
       {
+       "en": "Citizens and MyPR holders are exempt.",
        "ms": "Warganegara dan pemegang MyPR dikecualikan.",
-       "eg": "Keluarga dari Ipoh menginap di Melaka: tidak kena."
+       "eg": {
+        "en": "A family from Ipoh stays in Melaka: not charged.",
+        "ms": "Keluarga dari Ipoh menginap di Melaka: tidak kena."
+       }
       },
       {
+       "en": "Count ROOMS × NIGHTS; do not multiply by the number of people.",
        "ms": "Kira BILIK × MALAM, jangan darab dengan bilangan orang.",
-       "eg": "2 bilik, 3 malam, 5 orang: 2 × 3 × RM10 = RM60."
+       "eg": {
+        "en": "2 rooms, 3 nights, 5 people: 2 × 3 × RM10 = RM60.",
+        "ms": "2 bilik, 3 malam, 5 orang: 2 × 3 × RM10 = RM60."
+       }
       },
       {
+       "en": "Booking through a platform: the platform collects it.",
        "ms": "Tempah melalui platform: platform yang mengutip.",
-       "eg": "Tempah di Agoda tetapi bayar di hotel: Agoda tetap bertanggungjawab."
+       "eg": {
+        "en": "Book on Agoda but pay at the hotel: Agoda is still responsible.",
+        "ms": "Tempah di Agoda tetapi bayar di hotel: Agoda tetap bertanggungjawab."
+       }
       },
       {
+       "en": "Booking directly with the hotel: the hotel collects it.",
        "ms": "Tempah terus dengan hotel: hotel yang mengutip.",
-       "eg": "Pelancong datang ke kaunter tanpa tempahan."
+       "eg": {
+        "en": "A tourist walks in without a booking.",
+        "ms": "Pelancong datang ke kaunter tanpa tempahan."
+       }
       }
      ]
     },
@@ -1709,8 +2029,12 @@
      "ms": "Slaid menunjukkan **cadangan** dalam Belanjawan 2024: kadar 5% hingga 10%, mulai 1 Mei 2024, untuk meluaskan asas cukai dan menambah hasil.",
      "s": "16",
      "x": {
+      "en": "This is only a proposal. Know its purpose because it may be asked, but state that it was cancelled.",
       "ms": "Ini cadangan sahaja. Ketahui tujuannya kerana mungkin ditanya, tetapi nyatakan ia dibatalkan.",
-      "eg": "\"Dicadangkan dalam Belanjawan 2024, dibatalkan pada Julai 2025.\""
+      "eg": {
+       "en": "\"Proposed in Budget 2024, cancelled in July 2025.\"",
+       "ms": "\"Dicadangkan dalam Belanjawan 2024, dibatalkan pada Julai 2025.\""
+      }
      }
     },
     {
@@ -1770,20 +2094,36 @@
      "s": "16",
      "x": [
       {
+       "en": "A proposed threshold, not law.",
        "ms": "Had yang dicadangkan, bukan undang-undang.",
-       "eg": "Kereta RM250,000 akan dikenakan jika cukai ini berjalan."
+       "eg": {
+        "en": "A RM250,000 car would have been taxed if this tax had gone ahead.",
+        "ms": "Kereta RM250,000 akan dikenakan jika cukai ini berjalan."
+       }
       },
       {
+       "en": "The proposed threshold for watches.",
        "ms": "Had cadangan bagi jam.",
-       "eg": "Jam RM15,000: di bawah had."
+       "eg": {
+        "en": "A RM15,000 watch: below the threshold.",
+        "ms": "Jam RM15,000: di bawah had."
+       }
       },
       {
+       "en": "The proposed threshold for jewellery.",
        "ms": "Had cadangan bagi barang kemas.",
-       "eg": "Rantai RM12,000: melebihi had."
+       "eg": {
+        "en": "A RM12,000 necklace: above the threshold.",
+        "ms": "Rantai RM12,000: melebihi had."
+       }
       },
       {
+       "en": "No threshold is stated in the slides.",
        "ms": "Tiada had dinyatakan pada slaid.",
-       "eg": "Jangan reka angka dalam peperiksaan."
+       "eg": {
+        "en": "Do not invent a figure in the exam.",
+        "ms": "Jangan reka angka dalam peperiksaan."
+       }
       }
      ]
     }
@@ -1819,16 +2159,28 @@
      "s": "17",
      "x": [
       {
+       "en": "GST is charged at every stage, but each business claims back what it has paid.",
        "ms": "GST dikenakan pada setiap peringkat, tetapi setiap perniagaan menuntut balik apa yang sudah dibayar.",
-       "eg": "Kilang → pemborong → kedai: semuanya mengenakan 6%."
+       "eg": {
+        "en": "Factory → wholesaler → shop: all of them charge 6%.",
+        "ms": "Kilang → pemborong → kedai: semuanya mengenakan 6%."
+       }
       },
       {
+       "en": "The GST registration threshold.",
        "ms": "Had daftar GST.",
-       "eg": "Jualan RM600,000 setahun: wajib daftar pada masa itu."
+       "eg": {
+        "en": "Sales of RM600,000 a year: registration was compulsory at that time.",
+        "ms": "Jualan RM600,000 setahun: wajib daftar pada masa itu."
+       }
       },
       {
+       "en": "It is based on the selling price, not on profit.",
        "ms": "Dikira atas harga jualan, bukan atas untung.",
-       "eg": "Jual RM200: GST RM12."
+       "eg": {
+        "en": "Sell for RM200: GST RM12.",
+        "ms": "Jual RM200: GST RM12."
+       }
       }
      ]
     },
@@ -1869,12 +2221,20 @@
      "s": "17",
      "x": [
       {
+       "en": "Output = GST you collect. Input = GST you pay. You pay the difference.",
        "ms": "Output = GST yang anda kutip. Input = GST yang anda bayar. Bayar bezanya.",
-       "eg": "Kutip RM12, sudah bayar RM6: hantar RM6."
+       "eg": {
+        "en": "Collect RM12, already paid RM6: remit RM6.",
+        "ms": "Kutip RM12, sudah bayar RM6: hantar RM6."
+       }
       },
       {
+       "en": "If you paid more than you collected, you get a refund.",
        "ms": "Jika lebih banyak dibayar daripada dikutip, dapat balik.",
-       "eg": "Kutip RM5, bayar RM8: dipulangkan RM3."
+       "eg": {
+        "en": "Collect RM5, paid RM8: RM3 is refunded.",
+        "ms": "Kutip RM5, bayar RM8: dipulangkan RM3."
+       }
       }
      ]
     },
@@ -1946,16 +2306,28 @@
      ],
      "x": [
       {
+       "en": "Standard-rated: customers are charged 6% and the business claims input tax.",
        "ms": "Biasa: pelanggan dikenakan 6%, perniagaan menuntut input tax.",
-       "eg": "Baju RM100: pelanggan membayar RM106."
+       "eg": {
+        "en": "A RM100 shirt: the customer pays RM106.",
+        "ms": "Baju RM100: pelanggan membayar RM106."
+       }
       },
       {
+       "en": "Zero-rated: customers pay 0%, but the business can STILL claim input tax.",
        "ms": "Pelanggan 0%, tetapi perniagaan MASIH boleh menuntut input tax.",
-       "eg": "Penjual beras membayar GST RM60 atas sewa kedai: dapat balik RM60."
+       "eg": {
+        "en": "A rice seller pays RM60 GST on shop rent: gets back RM60.",
+        "ms": "Penjual beras membayar GST RM60 atas sewa kedai: dapat balik RM60."
+       }
       },
       {
+       "en": "Exempt: customers pay no GST, but the business CANNOT claim input tax, so it becomes a cost.",
        "ms": "Pelanggan tiada GST, tetapi perniagaan TIDAK boleh menuntut, jadi menjadi kos.",
-       "eg": "Hospital membayar GST RM60 atas peralatan: tanggung sendiri."
+       "eg": {
+        "en": "A hospital pays RM60 GST on equipment: it bears the cost itself.",
+        "ms": "Hospital membayar GST RM60 atas peralatan: tanggung sendiri."
+       }
       }
      ]
     },
@@ -2048,24 +2420,44 @@
      ],
      "x": [
       {
+       "en": "How many times is the tax collected?",
        "ms": "Berapa kali cukai dikutip?",
-       "eg": "GST: setiap peringkat. SST: sekali."
+       "eg": {
+        "en": "GST: every stage. SST: once.",
+        "ms": "GST: setiap peringkat. SST: sekali."
+       }
       },
       {
+       "en": "SST has no refund claim, so the tax becomes part of the cost.",
        "ms": "SST tiada tuntutan balik, jadi cukai menjadi sebahagian kos.",
-       "eg": "Kedai membeli barang termasuk sales tax: tidak dapat balik."
+       "eg": {
+        "en": "A shop buys goods that include sales tax: it cannot get it back.",
+        "ms": "Kedai membeli barang termasuk sales tax: tidak dapat balik."
+       }
       },
       {
+       "en": "GST has one rate; SST has several.",
        "ms": "GST satu kadar; SST beberapa kadar.",
-       "eg": "Barang 10%, makan di restoran 6%, hotel 8%."
+       "eg": {
+        "en": "Goods 10%, restaurant meals 6%, hotels 8%.",
+        "ms": "Barang 10%, makan di restoran 6%, hotel 8%."
+       }
       },
       {
+       "en": "GST covers almost everything; SST covers only what is listed.",
        "ms": "GST meliputi hampir semua; SST hanya yang disenaraikan.",
-       "eg": "Lebih banyak barang harian kena GST berbanding SST."
+       "eg": {
+        "en": "More everyday goods were subject to GST than to SST.",
+        "ms": "Lebih banyak barang harian kena GST berbanding SST."
+       }
       },
       {
+       "en": "SST is what applies now.",
        "ms": "Yang terpakai sekarang ialah SST.",
-       "eg": "Jangan kira GST bagi urus niaga 2026."
+       "eg": {
+        "en": "Do not calculate GST for transactions in 2026.",
+        "ms": "Jangan kira GST bagi urus niaga 2026."
+       }
       }
      ]
     }
@@ -2086,8 +2478,12 @@
      "ms": "**Cukai karbon** ialah cukai alam sekitar yang menggalakkan pengurangan pelepasan karbon. Ia memberi sebab kepada pengeluar dan pengguna untuk kurangkan tenaga dan beralih kepada bahan api rendah karbon atau tenaga boleh diperbaharui, melalui pelaburan atau tingkah laku.",
      "s": "21",
      "x": {
+      "en": "The basic idea is that the polluter pays. This gives people a reason to reduce emissions.",
       "ms": "Idea asas: siapa mencemar, dia membayar. Jadi orang ada sebab untuk mengurangkan pelepasan.",
-      "eg": "Kilang menukar arang batu kepada solar supaya bil cukainya turun."
+      "eg": {
+       "en": "A factory switches from coal to solar so that its tax bill falls.",
+       "ms": "Kilang menukar arang batu kepada solar supaya bil cukainya turun."
+      }
      }
     },
     {
@@ -2194,16 +2590,28 @@
      "s": "23",
      "x": [
       {
+       "en": "An ETS limits the quantity of emissions; a carbon tax sets the price of emissions.",
        "ms": "ETS mengehadkan jumlah pelepasan; carbon tax menetapkan harga pelepasan.",
-       "eg": "ETS: had 1,000 tan. Carbon tax: contohnya RM15 bagi setiap tan."
+       "eg": {
+        "en": "ETS: a limit of 1,000 tonnes. Carbon tax: for example, RM15 per tonne.",
+        "ms": "ETS: had 1,000 tan. Carbon tax: contohnya RM15 bagi setiap tan."
+       }
       },
       {
+       "en": "An easy question to tell them apart: what is fixed?",
        "ms": "Soalan mudah untuk membezakan: apa yang tetap?",
-       "eg": "ETS: kuantiti tetap, harga berubah. Carbon tax: harga tetap, kuantiti berubah."
+       "eg": {
+        "en": "ETS: the quantity is fixed and the price changes. Carbon tax: the price is fixed and the quantity changes.",
+        "ms": "ETS: kuantiti tetap, harga berubah. Carbon tax: harga tetap, kuantiti berubah."
+       }
       },
       {
+       "en": "Both reward those who are cleaner.",
        "ms": "Kedua-duanya memberi ganjaran kepada yang bersih.",
-       "eg": "Kilang ada elaun 100 tan dan melepaskan 70: menjual 30 tan."
+       "eg": {
+        "en": "A factory has an allowance of 100 tonnes and emits 70: it sells 30 tonnes.",
+        "ms": "Kilang ada elaun 100 tan dan melepaskan 70: menjual 30 tan."
+       }
       }
      ]
     },
@@ -2226,12 +2634,20 @@
      "s": "24",
      "x": [
       {
+       "en": "The original plan: start with the industries that emit the most carbon.",
        "ms": "Rancangan asal: mula dengan industri paling banyak melepaskan karbon.",
-       "eg": "Kilang keluli dan loji tenaga."
+       "eg": {
+        "en": "Steel mills and power plants.",
+        "ms": "Kilang keluli dan loji tenaga."
+       }
       },
       {
+       "en": "The aims are the environment and export competitiveness.",
        "ms": "Tujuannya alam sekitar dan daya saing eksport.",
-       "eg": "Pembeli luar negara semakin meminta keluli rendah karbon."
+       "eg": {
+        "en": "Overseas buyers increasingly ask for low-carbon steel.",
+        "ms": "Pembeli luar negara semakin meminta keluli rendah karbon."
+       }
       }
      ]
     },

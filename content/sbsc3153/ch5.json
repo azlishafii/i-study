@@ -49,8 +49,12 @@
      "en": "Four aspects: the **“you” attitude**, **etiquette**, **emphasising the positive** and **bias-free language**.",
      "ms": "Empat aspek: **sikap “you”**, **etiket**, **menekankan yang positif** dan **bahasa bebas bias**.",
      "x": {
+      "en": "There are four ways to show that you care: write from the reader's side, be polite, emphasise the positive, and avoid biased language.",
       "ms": "Empat cara menunjukkan anda peduli: tulis dari sudut pembaca, bersopan, tekankan yang positif, dan elakkan bahasa berat sebelah.",
-      "eg": "\"Kami tidak buka Ahad\" → \"Anda boleh datang dari Isnin hingga Sabtu.\""
+      "eg": {
+       "en": "\"We are closed on Sunday\" → \"You can visit us from Monday to Saturday.\"",
+       "ms": "\"Kami tidak buka Ahad\" → \"Anda boleh datang dari Isnin hingga Sabtu.\""
+      }
      }
     },
     {
@@ -109,20 +113,36 @@
      ],
      "x": [
       {
+       "en": "Focus on \"you\", not \"we\". But do not use \"you\" to blame.",
        "ms": "Fokus pada \"anda\", bukan \"kami\". Tetapi jangan guna \"anda\" untuk menyalahkan.",
-       "eg": "\"Kami telah menghantar pesanan\" → \"Pesanan anda akan tiba esok.\""
+       "eg": {
+        "en": "\"We have shipped the order\" → \"Your order will arrive tomorrow.\"",
+        "ms": "\"Kami telah menghantar pesanan\" → \"Pesanan anda akan tiba esok.\""
+       }
       },
       {
+       "en": "Be polite and careful so that the reader is not offended.",
        "ms": "Sopan dan berhati-hati supaya pembaca tidak tersinggung.",
-       "eg": "\"Boleh kita semak semula angka ini?\" berbanding \"Angka awak salah.\""
+       "eg": {
+        "en": "\"Could we check this figure again?\" compared with \"Your figure is wrong.\"",
+        "ms": "\"Boleh kita semak semula angka ini?\" berbanding \"Angka awak salah.\""
+       }
       },
       {
+       "en": "Say what can be done, but stay honest. Euphemism = a softer word for a sensitive matter.",
        "ms": "Beritahu apa yang boleh dibuat, tetapi tetap jujur. Euphemism = perkataan lembut bagi perkara sensitif.",
-       "eg": "\"Tidak boleh dihantar sebelum Jumaat\" → \"Kami akan menghantarnya pada Jumaat.\""
+       "eg": {
+        "en": "\"We cannot deliver before Friday\" → \"We will deliver it on Friday.\"",
+        "ms": "\"Tidak boleh dihantar sebelum Jumaat\" → \"Kami akan menghantarnya pada Jumaat.\""
+       }
       },
       {
+       "en": "Avoid words that label people by gender, race, age or ability without reason.",
        "ms": "Elakkan perkataan yang membezakan orang mengikut jantina, bangsa, umur atau keupayaan tanpa sebab.",
-       "eg": "\"Chairman\" → \"chairperson\"; \"OKU itu\" → nama atau jawatannya."
+       "eg": {
+        "en": "\"Chairman\" → \"chairperson\"; \"that disabled man\" → use his name or job title.",
+        "ms": "\"Chairman\" → \"chairperson\"; \"OKU itu\" → nama atau jawatannya."
+       }
       }
      ]
     }
@@ -164,32 +184,60 @@
      ],
      "x": [
       {
+       "en": "Be honest even when it does not benefit you, because one lie destroys trust.",
        "ms": "Jujur walaupun tidak menguntungkan, kerana sekali menipu kepercayaan hilang.",
-       "eg": "\"Penghantaran akan lewat dua hari\" sebelum pelanggan bertanya."
+       "eg": {
+        "en": "\"Delivery will be two days late\", said before the customer asks.",
+        "ms": "\"Penghantaran akan lewat dua hari\" sebelum pelanggan bertanya."
+       }
       },
       {
+       "en": "Be objective: show both sides, not only the one that supports you.",
        "ms": "Tunjukkan kedua-dua belah, bukan yang menyokong anda sahaja.",
-       "eg": "\"Pilihan A lebih murah, tetapi jaminannya lebih pendek.\""
+       "eg": {
+        "en": "\"Option A is cheaper, but its warranty is shorter.\"",
+        "ms": "\"Pilihan A lebih murah, tetapi jaminannya lebih pendek.\""
+       }
       },
       {
+       "en": "Show awareness of what matters to the audience.",
        "ms": "Tunjukkan anda faham apa yang penting kepada pembaca.",
-       "eg": "\"Saya tahu puan perlukan ini sebelum majlis Sabtu.\""
+       "eg": {
+        "en": "\"I know you need this before the event on Saturday.\"",
+        "ms": "\"Saya tahu puan perlukan ini sebelum majlis Sabtu.\""
+       }
       },
       {
+       "en": "Qualifications and experience give people a reason to trust you.",
        "ms": "Kelayakan dan pengalaman memberi sebab untuk mempercayai anda.",
-       "eg": "\"Sebagai juruaudit berdaftar dengan 8 tahun pengalaman…\""
+       "eg": {
+        "en": "\"As a registered auditor with 8 years of experience…\"",
+        "ms": "\"Sebagai juruaudit berdaftar dengan 8 tahun pengalaman…\""
+       }
       },
       {
+       "en": "Endorsements: support from people the audience trusts.",
        "ms": "Sokongan daripada pihak yang dipercayai pembaca.",
-       "eg": "Testimoni daripada pelanggan yang dikenali dalam industri itu."
+       "eg": {
+        "en": "A testimonial from a well-known customer in the industry.",
+        "ms": "Testimoni daripada pelanggan yang dikenali dalam industri itu."
+       }
       },
       {
+       "en": "Past performance is the strongest evidence.",
        "ms": "Rekod kerja lepas ialah bukti paling kuat.",
-       "eg": "\"Kami telah menyiapkan 12 projek serupa tepat pada masanya.\""
+       "eg": {
+        "en": "\"We have completed 12 similar projects on time.\"",
+        "ms": "\"Kami telah menyiapkan 12 projek serupa tepat pada masanya.\""
+       }
       },
       {
+       "en": "Be sincere; exaggerated praise sounds false.",
        "ms": "Ikhlas; pujian berlebihan kedengaran palsu.",
-       "eg": "\"Laporan awak sangat membantu, terutama bahagian kos\" berbanding \"Awak memang luar biasa hebat!!!\""
+       "eg": {
+        "en": "\"Your report was very helpful, especially the cost section\" compared with \"You are super amazing!!!\"",
+        "ms": "\"Laporan awak sangat membantu, terutama bahagian kos\" berbanding \"Awak memang luar biasa hebat!!!\""
+       }
       }
      ]
     },
@@ -210,12 +258,20 @@
      ],
      "x": [
       {
+       "en": "Every employee's style shapes the company's image.",
        "ms": "Gaya setiap pekerja membentuk imej syarikat.",
-       "eg": "Bank bernada tenang dan kemas; jenama belia bernada santai."
+       "eg": {
+        "en": "A bank sounds calm and polished; a youth brand sounds casual.",
+        "ms": "Bank bernada tenang dan kemas; jenama belia bernada santai."
+       }
       },
       {
+       "en": "A style guide makes sure that everyone speaks with the same voice.",
        "ms": "Panduan gaya memastikan semua orang bercakap dengan suara yang sama.",
-       "eg": "Panduan menetapkan ejaan nama produk dan cara menandatangani e-mel."
+       "eg": {
+        "en": "The guide sets the spelling of product names and how to sign emails.",
+        "ms": "Panduan menetapkan ejaan nama produk dan cara menandatangani e-mel."
+       }
       }
      ]
     }
@@ -251,20 +307,36 @@
      ],
      "x": [
       {
+       "en": "Texting language is not suitable for business writing, even when the tone is friendly.",
        "ms": "Bahasa teks ringkas tidak sesuai untuk tulisan perniagaan, walaupun nadanya mesra.",
-       "eg": "\"thx, c u tmr\" → \"Terima kasih. Jumpa esok.\""
+       "eg": {
+        "en": "\"thx, c u tmr\" → \"Thank you. See you tomorrow.\"",
+        "ms": "\"thx, c u tmr\" → \"Terima kasih. Jumpa esok.\""
+       }
       },
       {
+       "en": "Readers do not like to be preached at or to hear you boast.",
        "ms": "Pembaca tidak suka diajar atau mendengar anda memuji diri.",
-       "eg": "\"Semua orang patut tahu…\" kedengaran berkhutbah."
+       "eg": {
+        "en": "\"Everyone should know…\" sounds like a sermon.",
+        "ms": "\"Semua orang patut tahu…\" kedengaran berkhutbah."
+       }
       },
       {
+       "en": "Do not be too intimate with people you do not know.",
        "ms": "Jangan terlalu rapat dengan orang yang tidak dikenali.",
-       "eg": "Memanggil klien baru \"sis\" atau bertanya tentang keluarganya."
+       "eg": {
+        "en": "Calling a new client \"sis\" or asking about her family.",
+        "ms": "Memanggil klien baru \"sis\" atau bertanya tentang keluarganya."
+       }
       },
       {
+       "en": "Humour is easily misunderstood, especially in writing.",
        "ms": "Jenaka mudah disalah faham, terutama secara bertulis.",
-       "eg": "Gurauan tentang pemberhentian kerja menyinggung orang yang risau."
+       "eg": {
+        "en": "A joke about layoffs hurts people who are worried.",
+        "ms": "Gurauan tentang pemberhentian kerja menyinggung orang yang risau."
+       }
       }
      ]
     },
@@ -291,24 +363,44 @@
      ],
      "x": [
       {
+       "en": "Plain language is understood in one reading.",
        "ms": "Bahasa mudah difahami dalam sekali baca.",
-       "eg": "\"Bayar sebelum 5 Mei\" berbanding \"Pelunasan hendaklah disempurnakan tidak lewat daripada…\""
+       "eg": {
+        "en": "\"Pay by 5 May\" compared with \"Settlement shall be effected no later than…\"",
+        "ms": "\"Bayar sebelum 5 Mei\" berbanding \"Pelunasan hendaklah disempurnakan tidak lewat daripada…\""
+       }
       },
       {
+       "en": "Writing simply means putting the reader first.",
        "ms": "Menulis dengan mudah bermakna mengutamakan pembaca.",
-       "eg": "Borang yang boleh diisi tanpa bertanya kaunter."
+       "eg": {
+        "en": "A form that can be filled in without asking at the counter.",
+        "ms": "Borang yang boleh diisi tanpa bertanya kaunter."
+       }
       },
       {
+       "en": "You respect the reader's time and level of knowledge.",
        "ms": "Anda menghormati masa dan tahap pengetahuan mereka.",
-       "eg": "Tidak memaksa pelanggan mencari maksud istilah undang-undang."
+       "eg": {
+        "en": "Do not force customers to look up legal terms.",
+        "ms": "Tidak memaksa pelanggan mencari maksud istilah undang-undang."
+       }
       },
       {
+       "en": "There are fewer questions and mistakes, so work is faster.",
        "ms": "Kurang soalan dan kesilapan, jadi kerja lebih cepat.",
-       "eg": "Arahan jelas mengurangkan panggilan ke meja bantuan."
+       "eg": {
+        "en": "Clear instructions reduce calls to the help desk.",
+        "ms": "Arahan jelas mengurangkan panggilan ke meja bantuan."
+       }
       },
       {
+       "en": "Readers who are not native speakers understand common words more easily.",
        "ms": "Penutur bukan asli lebih mudah faham perkataan biasa.",
-       "eg": "\"Use\" lebih mudah daripada \"utilise\"."
+       "eg": {
+        "en": "\"Use\" is easier than \"utilise\".",
+        "ms": "\"Use\" lebih mudah daripada \"utilise\"."
+       }
       }
      ]
     },
@@ -322,8 +414,12 @@
      "en": "In general, **avoid passive voice** to be lively and direct. Use passive when you need to be **diplomatic** or focus on **problems or solutions rather than people**.",
      "ms": "Secara umum, **elak ayat pasif** supaya lincah dan terus. Guna pasif bila perlu **bijaksana** atau fokus pada **masalah atau penyelesaian, bukan orang**.",
      "x": {
+      "en": "Active voice: the doer comes first and the sentence is lively. Passive voice: the focus is on the action and the doer can be left out. Choose passive to avoid blame.",
       "ms": "Active: pelaku di depan, ayat hidup. Passive: tumpuan pada perbuatan, pelaku boleh disembunyikan. Pilih passive apabila mahu mengelakkan menyalahkan.",
-      "eg": "Active: \"Kerani memadam fail itu.\" Passive: \"Fail itu terpadam.\""
+      "eg": {
+       "en": "Active: \"The clerk deleted the file.\" Passive: \"The file was deleted.\"",
+       "ms": "Active: \"Kerani memadam fail itu.\" Passive: \"Fail itu terpadam.\""
+      }
      }
     },
     {
@@ -362,12 +458,20 @@
      ],
      "x": [
       {
+       "en": "Active voice is shorter and clearly shows who acts.",
        "ms": "Active lebih pendek dan jelas siapa yang bertindak.",
-       "eg": "10 perkataan menjadi 8, dan \"operations team\" terus nampak."
+       "eg": {
+        "en": "10 words become 8, and \"operations team\" is seen at once.",
+        "ms": "10 perkataan menjadi 8, dan \"operations team\" terus nampak."
+       }
       },
       {
+       "en": "Make the cause the subject for a stronger sentence.",
        "ms": "Letak punca sebagai subjek supaya ayat lebih kuat.",
-       "eg": "\"Kontrak ini menimbulkan masalah\" lebih tegas."
+       "eg": {
+        "en": "\"This contract creates problems\" is more forceful.",
+        "ms": "\"Kontrak ini menimbulkan masalah\" lebih tegas."
+       }
       }
      ]
     },
@@ -407,12 +511,20 @@
      ],
      "x": [
       {
+       "en": "\"You lost\" is an accusation. The passive states the problem without pointing a finger.",
        "ms": "\"You lost\" menuduh. Passive memberitahu masalah tanpa menuding jari.",
-       "eg": "\"Penghantaran itu hilang. Mari kita kesan bersama.\""
+       "eg": {
+        "en": "\"The shipment was lost. Let's trace it together.\"",
+        "ms": "\"Penghantaran itu hilang. Mari kita kesan bersama.\""
+       }
       },
       {
+       "en": "Passive also helps when you want to highlight the result, not yourself.",
        "ms": "Passive juga membantu apabila anda mahu menonjolkan hasil, bukan diri sendiri.",
-       "eg": "\"Tujuh jurutera telah diambil\" menekankan pencapaian, bukan \"saya\"."
+       "eg": {
+        "en": "\"Seven engineers were hired\" stresses the achievement, not \"I\".",
+        "ms": "\"Tujuh jurutera telah diambil\" menekankan pencapaian, bukan \"saya\"."
+       }
       }
      ]
     }
@@ -432,8 +544,12 @@
      "en": "Writing has **three levels**: strong **words**, effective **sentences** and coherent **paragraphs**.",
      "ms": "Penulisan ada **tiga tahap**: **perkataan** kuat, **ayat** berkesan dan **perenggan** koheren.",
      "x": {
+      "en": "Start with the right words, build clear sentences, then form connected paragraphs.",
       "ms": "Mulakan dengan perkataan yang tepat, bina ayat yang jelas, kemudian perenggan yang bersambung.",
-      "eg": "Seperti membina rumah: bata (perkataan), dinding (ayat), bilik (perenggan)."
+      "eg": {
+       "en": "Like building a house: bricks (words), walls (sentences), rooms (paragraphs).",
+       "ms": "Seperti membina rumah: bata (perkataan), dinding (ayat), bilik (perenggan)."
+      }
      }
     },
     {
@@ -462,8 +578,12 @@
      ],
      "x": [
       {
+       "en": "Denotation = the dictionary meaning. Connotation = the feeling a word carries.",
        "ms": "Denotation = maksud kamus. Connotation = perasaan yang dibawa oleh perkataan itu.",
-       "eg": "\"Murah\" dan \"berpatutan\" hampir sama maksudnya, tetapi \"murah\" boleh membayangkan mutu rendah."
+       "eg": {
+        "en": "\"Cheap\" and \"affordable\" are close in meaning, but \"cheap\" may suggest low quality.",
+        "ms": "\"Murah\" dan \"berpatutan\" hampir sama maksudnya, tetapi \"murah\" boleh membayangkan mutu rendah."
+       }
       }
      ]
     },
@@ -493,8 +613,12 @@
      ],
      "x": [
       {
+       "en": "Abstract = an idea that cannot be touched. Concrete = something that can be seen or pictured. Mix them, but use more concrete words.",
        "ms": "Abstract = idea yang tidak boleh disentuh. Concrete = boleh dilihat atau dibayangkan. Campurkan, tetapi lebihkan concrete.",
-       "eg": "Abstract: \"servis cemerlang\". Concrete: \"jawapan dalam masa 10 minit\"."
+       "eg": {
+        "en": "Abstract: \"excellent service\". Concrete: \"a reply within 10 minutes\".",
+        "ms": "Abstract: \"servis cemerlang\". Concrete: \"jawapan dalam masa 10 minit\"."
+       }
       }
      ]
     },
@@ -519,20 +643,36 @@
      ],
      "x": [
       {
+       "en": "Choose strong, precise words so that you do not need extra words.",
        "ms": "Pilih perkataan yang tepat supaya tidak perlu banyak kata tambahan.",
-       "eg": "\"Jualan jatuh dengan sangat cepat\" → \"Jualan menjunam\"."
+       "eg": {
+        "en": "\"Sales fell very quickly\" → \"Sales plunged\".",
+        "ms": "\"Jualan jatuh dengan sangat cepat\" → \"Jualan menjunam\"."
+       }
       },
       {
+       "en": "Familiar words are understood faster.",
        "ms": "Perkataan biasa lebih pantas difahami.",
-       "eg": "\"Commence\" → \"start\"; \"ascertain\" → \"find out\"."
+       "eg": {
+        "en": "\"Commence\" → \"start\"; \"ascertain\" → \"find out\".",
+        "ms": "\"Commence\" → \"start\"; \"ascertain\" → \"find out\"."
+       }
       },
       {
+       "en": "Clichés are worn out; buzzwords sound impressive but are empty.",
        "ms": "Clichés sudah basi; buzzwords kedengaran hebat tetapi kosong.",
-       "eg": "\"Think outside the box\" → \"Cari cara yang belum pernah kita cuba\"."
+       "eg": {
+        "en": "\"Think outside the box\" → \"Find a way we have never tried\".",
+        "ms": "\"Think outside the box\" → \"Cari cara yang belum pernah kita cuba\"."
+       }
       },
       {
+       "en": "Jargon is suitable only between specialists.",
        "ms": "Istilah teknikal sesuai antara pakar sahaja.",
-       "eg": "\"ROI\" boleh dengan pengurus kewangan; terangkan kepada orang awam."
+       "eg": {
+        "en": "\"ROI\" is fine with a finance manager; explain it to the public.",
+        "ms": "\"ROI\" boleh dengan pengurus kewangan; terangkan kepada orang awam."
+       }
       }
      ]
     }
@@ -603,20 +743,36 @@
      ],
      "x": [
       {
+       "en": "Simple sentence: one complete idea. It is strong for important messages.",
        "ms": "Satu idea lengkap. Kuat untuk mesej penting.",
-       "eg": "\"Profits rose.\""
+       "eg": {
+        "en": "\"Profits rose.\"",
+        "ms": "\"Profits rose.\""
+       }
       },
       {
+       "en": "Compound sentence: two EQUALLY important ideas joined by and, but or or.",
        "ms": "Dua idea yang SAMA penting, disambung dengan and, but atau or.",
-       "eg": "\"Profits rose, and costs fell.\""
+       "eg": {
+        "en": "\"Profits rose, and costs fell.\"",
+        "ms": "\"Profits rose, and costs fell.\""
+       }
       },
       {
+       "en": "Complex sentence: one main idea and one supporting idea that cannot stand alone.",
        "ms": "Satu idea utama dan satu idea sokongan yang tidak boleh berdiri sendiri.",
-       "eg": "\"Although costs rose, profits increased.\" Utama: profits increased."
+       "eg": {
+        "en": "\"Although costs rose, profits increased.\" Main: profits increased.",
+        "ms": "\"Although costs rose, profits increased.\" Utama: profits increased."
+       }
       },
       {
+       "en": "Compound-complex sentence: two main ideas plus at least one supporting idea.",
        "ms": "Dua idea utama ditambah sekurang-kurangnya satu idea sokongan.",
-       "eg": "\"Although costs rose, profits increased, and we hired staff.\""
+       "eg": {
+        "en": "\"Although costs rose, profits increased, and we hired staff.\"",
+        "ms": "\"Although costs rose, profits increased, and we hired staff.\""
+       }
       }
      ]
     },
@@ -641,20 +797,36 @@
      ],
      "x": [
       {
+       "en": "Giving an idea more words signals that it is important.",
        "ms": "Perkataan yang lebih banyak memberi isyarat bahawa idea itu penting.",
-       "eg": "Satu ayat penuh untuk faedah utama; separuh ayat untuk butiran kecil."
+       "eg": {
+        "en": "A full sentence for the main benefit; half a sentence for a small detail.",
+        "ms": "Satu ayat penuh untuk faedah utama; separuh ayat untuk butiran kecil."
+       }
       },
       {
+       "en": "Readers best remember the beginning and the end of a sentence.",
        "ms": "Pembaca paling ingat permulaan dan penghujung ayat.",
-       "eg": "\"Potongan harga 30% tamat esok\" meletakkan kedua-dua isi di hujung."
+       "eg": {
+        "en": "\"The 30% discount ends tomorrow\" places both key points at the ends.",
+        "ms": "\"Potongan harga 30% tamat esok\" meletakkan kedua-dua isi di hujung."
+       }
       },
       {
+       "en": "The subject of a sentence receives attention first.",
        "ms": "Subjek ayat mendapat perhatian pertama.",
-       "eg": "\"Komputer baru ini menjimatkan masa\" (fokus komputer) berbanding \"Saya boleh menulis lebih cepat dengan komputer baru\"."
+       "eg": {
+        "en": "\"The new computer saves time\" (focus on the computer) compared with \"I can write faster with the new computer\".",
+        "ms": "\"Komputer baru ini menjimatkan masa\" (fokus komputer) berbanding \"Saya boleh menulis lebih cepat dengan komputer baru\"."
+       }
       },
       {
+       "en": "Place a minor idea in a dependent clause so that it does not stand out.",
        "ms": "Idea kecil diletakkan dalam klausa sokongan supaya tidak menonjol.",
-       "eg": "\"Walaupun harganya naik RM2, bateri kini tahan dua kali lebih lama.\""
+       "eg": {
+        "en": "\"Although the price rose by RM2, the battery now lasts twice as long.\"",
+        "ms": "\"Walaupun harganya naik RM2, bateri kini tahan dua kali lebih lama.\""
+       }
       }
      ]
     },
@@ -720,16 +892,28 @@
      ],
      "x": [
       {
+       "en": "The topic sentence tells the reader what the paragraph is about, usually at the start.",
        "ms": "Ayat topik memberitahu perenggan ini tentang apa, biasanya di awal.",
-       "eg": "\"Kos penghantaran kita meningkat kerana tiga sebab.\""
+       "eg": {
+        "en": "\"Our delivery costs rose for three reasons.\"",
+        "ms": "\"Kos penghantaran kita meningkat kerana tiga sebab.\""
+       }
       },
       {
+       "en": "Support sentences give details, reasons and evidence.",
        "ms": "Ayat sokongan memberi butiran, sebab dan bukti.",
-       "eg": "\"Pertama, harga minyak naik 15%…\""
+       "eg": {
+        "en": "\"First, fuel prices rose by 15%…\"",
+        "ms": "\"Pertama, harga minyak naik 15%…\""
+       }
       },
       {
+       "en": "Transitions show how ideas are related.",
        "ms": "Kata penghubung memberitahu hubungan antara idea.",
-       "eg": "\"Oleh itu\", \"sebaliknya\", \"sebagai contoh\", \"selepas itu\"."
+       "eg": {
+        "en": "\"Therefore\", \"on the other hand\", \"for example\", \"after that\".",
+        "ms": "\"Oleh itu\", \"sebaliknya\", \"sebagai contoh\", \"selepas itu\"."
+       }
       }
      ]
     },
@@ -756,24 +940,44 @@
      ],
      "x": [
       {
+       "en": "Illustration: develop the paragraph with examples.",
        "ms": "Kembangkan dengan contoh.",
-       "eg": "\"Pelanggan kita setia. Sebagai contoh, Kedai Lim sudah bersama kita 15 tahun.\""
+       "eg": {
+        "en": "\"Our customers are loyal. For example, Lim's shop has been with us for 15 years.\"",
+        "ms": "\"Pelanggan kita setia. Sebagai contoh, Kedai Lim sudah bersama kita 15 tahun.\""
+       }
       },
       {
+       "en": "Comparison or contrast: show similarities or differences.",
        "ms": "Tunjuk persamaan atau perbezaan.",
-       "eg": "\"Sistem lama mengambil 3 hari; sistem baru 3 jam.\""
+       "eg": {
+        "en": "\"The old system took 3 days; the new one takes 3 hours.\"",
+        "ms": "\"Sistem lama mengambil 3 hari; sistem baru 3 jam.\""
+       }
       },
       {
+       "en": "Cause and effect: explain reasons and results.",
        "ms": "Terangkan sebab dan akibat.",
-       "eg": "\"Jalan ditutup, maka penghantaran lewat dua hari.\""
+       "eg": {
+        "en": "\"The road was closed, so delivery was two days late.\"",
+        "ms": "\"Jalan ditutup, maka penghantaran lewat dua hari.\""
+       }
       },
       {
+       "en": "Classification: divide a big idea into categories.",
        "ms": "Pecahkan idea besar kepada kategori.",
-       "eg": "\"Pelanggan kita ada tiga jenis: runcit, borong dan dalam talian.\""
+       "eg": {
+        "en": "\"We have three types of customers: retail, wholesale and online.\"",
+        "ms": "\"Pelanggan kita ada tiga jenis: runcit, borong dan dalam talian.\""
+       }
       },
       {
+       "en": "Problem and solution: state the problem, then its solution.",
        "ms": "Nyatakan masalah, kemudian penyelesaiannya.",
-       "eg": "\"Barisan terlalu panjang. Kaunter layan diri boleh memendekkannya.\""
+       "eg": {
+        "en": "\"The queue is too long. A self-service counter could shorten it.\"",
+        "ms": "\"Barisan terlalu panjang. Kaunter layan diri boleh memendekkannya.\""
+       }
       }
      ]
     },
@@ -800,24 +1004,44 @@
      ],
      "x": [
       {
+       "en": "Use a linear layout from top to bottom so that readers only need to scroll.",
        "ms": "Susun lurus dari atas ke bawah supaya pembaca hanya perlu menatal.",
-       "eg": "Masalah, tarikh, tindakan. Tanpa kotak tepi atau lampiran bertindan."
+       "eg": {
+        "en": "Problem, date, action. No side boxes or multiple attachments.",
+        "ms": "Masalah, tarikh, tindakan. Tanpa kotak tepi atau lampiran bertindan."
+       }
       },
       {
+       "en": "Put the most important point at the top because many people do not scroll to the end.",
        "ms": "Letak perkara paling penting di atas kerana ramai tidak menatal habis.",
-       "eg": "Baris pertama: \"Mesyuarat dibatalkan.\""
+       "eg": {
+        "en": "First line: \"The meeting is cancelled.\"",
+        "ms": "Baris pertama: \"Mesyuarat dibatalkan.\""
+       }
       },
       {
+       "en": "One message, one purpose.",
        "ms": "Satu mesej, satu tujuan.",
-       "eg": "Hantar dua e-mel pendek untuk dua topik berbeza."
+       "eg": {
+        "en": "Send two short emails for two different topics.",
+        "ms": "Hantar dua e-mel pendek untuk dua topik berbeza."
+       }
       },
       {
+       "en": "A long subject line is cut off on a phone.",
        "ms": "Tajuk panjang akan terpotong di telefon.",
-       "eg": "\"Bajet: jawab sebelum Rabu\" berbanding \"Permohonan maklum balas berkenaan cadangan bajet tahunan\"."
+       "eg": {
+        "en": "\"Budget: reply by Wednesday\" compared with \"Request for feedback on the annual budget proposal\".",
+        "ms": "\"Bajet: jawab sebelum Rabu\" berbanding \"Permohonan maklum balas berkenaan cadangan bajet tahunan\"."
+       }
       },
       {
+       "en": "A paragraph that is short on a computer looks long on a phone.",
        "ms": "Perenggan yang pendek di komputer pun nampak panjang di telefon.",
-       "eg": "Dua hingga tiga ayat setiap perenggan."
+       "eg": {
+        "en": "Two to three sentences per paragraph.",
+        "ms": "Dua hingga tiga ayat setiap perenggan."
+       }
       }
      ]
     },

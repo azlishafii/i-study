@@ -72,9 +72,9 @@ BLOCK TYPES (inside a section's "blocks" array; every text field is {"en": "..."
   {"k":"table","head":{"en":["A","B"],"ms":["A","B"]},
                "rows":[{"en":["x","y"],"ms":["x","y"]}]}                  // every row has the same number of cells as head
 
-EXPLANATIONS ("x"): slides are only summaries, so EVERY point of the notes needs its own explanation, in simple Malay (technical terms stay in English).
-  - On a "p" block add  "x": {"ms": "what it means / why, 1-2 short sentences", "eg": "a concrete situation or numbers"}
-  - On "ul", "flow" and "table" add  "x": [ {"ms": "...", "eg": "..."}, ... ]  with exactly one entry per item or row, in the same order (null for a row that needs none, e.g. a total).
+EXPLANATIONS ("x"): slides are only summaries, so EVERY point of the notes needs its own explanation, in English AND Malay. The student writes the exam in English, so the English must be simple, complete sentences that can be reused in an exam answer (name the term, rule or standard). The Malay is simple, with technical terms in English.
+  - On a "p" block add  "x": {"en": "what it means / why, 1-2 short sentences", "ms": "...", "eg": {"en": "a concrete situation or numbers", "ms": "same example, same numbers"}}
+  - On "ul", "flow" and "table" add  "x": [ {"en": "...", "ms": "...", "eg": {"en": "...", "ms": "..."}}, ... ]  with exactly one entry per item or row, in the same order (null for a row that needs none, e.g. a total).
   - Do not just repeat the point in other words. The example must be everyday and Malaysian where possible, and its numbers must be correct.
 
 Before you answer, silently check: valid JSON; every "t" matches a section id; every quiz "a" is a valid index; all arrays that must match in length do match; all calculations are correct; every slide topic is covered; every "x" array has one entry per item or row.
