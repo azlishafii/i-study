@@ -702,7 +702,7 @@ function essay(v, c, id) {
       pickList();
       $('#nt').ontoggle = () => { // built on first opening only
         const art = $('#art'); if (art.innerHTML) return;
-        art.innerHTML = sec.blocks.map(renderBlock).join('');
+        art.innerHTML = sec.blocks.map(({ x, ...b }) => renderBlock(b)).join(''); // points only: the text of a tapped point is copied to the list
         [...art.querySelectorAll('li, tbody tr, .callout > div:last-child, .jl, div.blk')].filter(x => !x.querySelector('li')).forEach((x, i) => {
           x.classList.add('tap'); x.classList.toggle('picked', picks.has(i));
           x.onclick = () => { if (picks.has(i)) picks.delete(i); else picks.set(i, clip1([...(x.cells || [x])].map(y => y.innerText.trim()).filter(Boolean).join(' · '))); x.classList.toggle('picked', picks.has(i)); mem('pick', JSON.stringify([...picks])); pickList(); };

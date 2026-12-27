@@ -44,7 +44,11 @@
      "k": "p",
      "en": "Real Property Gains Tax (RPGT, CKHT in Malay) is a tax on the **gain from disposing of a chargeable asset**. It is governed by the **Real Property Gains Tax Act 1976** (RPGT Act), not the Income Tax Act.",
      "ms": "Cukai Keuntungan Harta Tanah (CKHT, RPGT dalam Inggeris) ialah cukai ke atas **keuntungan daripada pelupusan aset bercukai**. Ia dikawal oleh **Akta Cukai Keuntungan Harta Tanah 1976** (ACKHT 1976), bukan Akta Cukai Pendapatan.",
-     "s": "2"
+     "s": "2",
+     "x": {
+      "ms": "RPGT ialah cukai atas UNTUNG menjual hartanah, bukan atas harga jualan. Aktanya berasingan daripada Income Tax Act.",
+      "eg": "Beli rumah RM300,000, jual RM400,000: RPGT dikira atas untung, bukan atas RM400,000."
+     }
     },
     {
      "k": "ul",
@@ -62,6 +66,20 @@
       "2",
       "3",
       "4"
+     ],
+     "x": [
+      {
+       "ms": "Dua aset sahaja: hartanah, dan saham syarikat yang asetnya kebanyakannya hartanah.",
+       "eg": "Menjual kereta atau emas: tiada RPGT."
+      },
+      {
+       "ms": "Status mastautin tidak menyelamatkan sesiapa. Yang mengubah kadar ialah kewarganegaraan.",
+       "eg": "Orang Jepun yang tinggal di Tokyo menjual kondo di KL: tetap kena."
+      },
+      {
+       "ms": "Bukan tanah sahaja, tetapi juga hak ke atasnya.",
+       "eg": "Menjual opsyen membeli tanah pun termasuk."
+      }
      ]
     },
     {
@@ -84,6 +102,28 @@
       "Bangunan, dan apa-apa yang tercantum pada tanah atau dipasang kekal pada benda yang tercantum pada tanah",
       "Kayu balak yang masih berdiri, pokok, tanaman dan tumbuhan",
       "Tanah yang diliputi air"
+     ],
+     "x": [
+      {
+       "ms": "Permukaan tanah dan bahan padanya.",
+       "eg": "Lot kosong."
+      },
+      {
+       "ms": "Apa yang ada di bawah tanah.",
+       "eg": "Batu atau mineral di dalam tanah."
+      },
+      {
+       "ms": "Bangunan dan benda yang dipasang tetap.",
+       "eg": "Rumah dan kabinet yang dipasang mati: ya. Sofa: tidak."
+      },
+      {
+       "ms": "Pokok dan tanaman yang masih berdiri.",
+       "eg": "Pokok sawit di atas tanah yang dijual."
+      },
+      {
+       "ms": "Tanah di bawah air.",
+       "eg": "Kolam atau tasik di dalam lot."
+      }
      ]
     },
     {
@@ -106,7 +146,11 @@
      "k": "p",
      "en": "RPGT = (disposal price − acquisition price − exemption − allowable loss) × RPGT rate.",
      "ms": "RPGT = (harga pelupusan − harga pemerolehan − pengecualian − kerugian dibenarkan) × kadar RPGT.",
-     "s": "6"
+     "s": "6",
+     "x": {
+      "ms": "Formula induk. Setiap soalan RPGT hanyalah mengisi kotak ini.",
+      "eg": "(500,000 − 300,000 − 20,000 − 0) × 15% = RM27,000."
+     }
     },
     {
      "k": "flow",
@@ -127,6 +171,36 @@
       "Individu sahaja: tolak pengecualian",
       "Tolak kerugian dibenarkan dibawa ke hadapan",
       "Darab dengan kadar mengikut tahun pegangan dan jenis pelupus"
+     ],
+     "x": [
+      {
+       "ms": "Tarikh menentukan tahun pegangan, dan tahun menentukan kadar.",
+       "eg": "Beli 1.3.2022, jual 5.6.2026: tahun ke-5."
+      },
+      {
+       "ms": "AP = kos sebenar membeli.",
+       "eg": "300,000 + duti setem 5,000 − pampasan 2,000 = 303,000."
+      },
+      {
+       "ms": "DP = apa yang benar-benar tinggal selepas kos jualan.",
+       "eg": "500,000 − kitchen 20,000 − ejen 10,000 = 470,000."
+      },
+      {
+       "ms": "Positif = untung, negatif = rugi.",
+       "eg": "470,000 − 303,000 = 167,000."
+      },
+      {
+       "ms": "Hanya untuk individu.",
+       "eg": "10% × 167,000 = 16,700, lebih tinggi daripada 10,000."
+      },
+      {
+       "ms": "Rugi jualan lama boleh ditolak.",
+       "eg": "Rugi RM30,000 daripada rumah lain pada 2024."
+      },
+      {
+       "ms": "Pilih kadar daripada jadual.",
+       "eg": "(167,000 − 16,700 − 30,000) × 15% = 120,300 × 15% = RM18,045."
+      }
      ]
     },
     {
@@ -213,7 +287,37 @@
        ]
       }
      ],
-     "s": "19"
+     "s": "19",
+     "x": [
+      {
+       "ms": "Baris pertama jawapan.",
+       "eg": "Salin daripada pengiraan DP."
+      },
+      {
+       "ms": "Tolak AP.",
+       "eg": "Tulis dalam kurungan supaya jelas ditolak."
+      },
+      {
+       "ms": "Untung sebelum pengecualian.",
+       "eg": "Dalam contoh di atas, 167,000."
+      },
+      {
+       "ms": "Pilih yang lebih TINGGI. Titik pertukarannya ialah untung RM100,000.",
+       "eg": "Untung 60,000: 10% = 6,000, jadi guna 10,000. Untung 300,000: guna 30,000."
+      },
+      {
+       "ms": "Rugi terdahulu ditolak SELEPAS pengecualian.",
+       "eg": "Ikut susunan ini untuk markah kaedah."
+      },
+      {
+       "ms": "Asas untuk kadar.",
+       "eg": "Untung bersih yang dicukai."
+      },
+      {
+       "ms": "Langkah akhir.",
+       "eg": "Jangan lupa menulis tahun ke berapa di sebelah kadar."
+      }
+     ]
     },
     {
      "k": "h",
@@ -263,6 +367,20 @@
         "DP = AP",
         "Tiada untung, tiada rugi"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Jual lebih tinggi: untung.",
+       "eg": "DP 400,000, AP 350,000: untung 50,000."
+      },
+      {
+       "ms": "Jual lebih rendah: rugi, simpan untuk kemudian.",
+       "eg": "DP 300,000, AP 350,000: rugi 50,000 dibawa ke depan."
+      },
+      {
+       "ms": "Sama: tiada apa-apa.",
+       "eg": "DP = AP = 350,000: RPGT nil."
       }
      ]
     },
@@ -449,7 +567,57 @@
        ]
       }
      ],
-     "s": "10"
+     "s": "10",
+     "x": [
+      {
+       "ms": "Harga dalam perjanjian.",
+       "eg": "RM500,000."
+      },
+      {
+       "ms": "Tajuk kecil sahaja. Kos MEMBELI ditambah kerana ia menaikkan kos sebenar anda.",
+       "eg": "Kos yang membawa rumah itu ke tangan anda."
+      },
+      {
+       "ms": "Hampir tidak pernah digunakan lagi.",
+       "eg": "Faedah pinjaman 2024: abaikan."
+      },
+      {
+       "ms": "Duti setem semasa membeli.",
+       "eg": "Duti setem pindah milik RM9,000: tambah."
+      },
+      {
+       "ms": "Peguam dan penilai semasa membeli.",
+       "eg": "Peguam S&P RM4,000: tambah."
+      },
+      {
+       "ms": "Iklan untuk MENCARI penjual.",
+       "eg": "\"Mencari tanah di Shah Alam\" RM300: tambah."
+      },
+      {
+       "ms": "Komisen yang anda bayar semasa membeli.",
+       "eg": "Bayar ejen RM5,000 kerana mencarikan rumah: tambah."
+      },
+      {
+       "ms": "Tajuk kecil. Wang yang anda terima semasa memiliki mengurangkan kos bersih.",
+       "eg": "Seperti mendapat sebahagian wang anda semula."
+      },
+      {
+       "ms": "Insurans membayar anda.",
+       "eg": "Atap terbakar, insurans membayar RM15,000: tolak."
+      },
+      {
+       "ms": "Pampasan kerosakan daripada orang lain.",
+       "eg": "Jiran merosakkan pagar, membayar RM2,000: tolak."
+      },
+      {
+       "ms": "Bakal pembeli menarik diri dan anda menyimpan depositnya.",
+       "eg": "Deposit RM10,000 hangus: tolak."
+      },
+      {
+       "ms": "Kos bersih anda.",
+       "eg": "500,000 + 18,300 − 27,000 = 491,300."
+      }
+     ]
     },
     {
      "k": "tip",
@@ -473,6 +641,20 @@
       "11",
       "10",
       "12"
+     ],
+     "x": [
+      {
+       "ms": "Tiga jenis: profesional, pindah milik, iklan.",
+       "eg": "Juruukur, duti setem, iklan surat khabar."
+      },
+      {
+       "ms": "Perangkap biasa: soalan memberi faedah pinjaman, tetapi jawapannya Nil.",
+       "eg": "Faedah bank RM40,000 bagi 2022 hingga 2025: tulis Nil."
+      },
+      {
+       "ms": "Tiga penerimaan yang menurunkan AP.",
+       "eg": "Insurans, pampasan, deposit hangus."
+      }
      ]
     },
     {
@@ -595,7 +777,45 @@
        ]
       }
      ],
-     "s": "7"
+     "s": "7",
+     "x": [
+      {
+       "ms": "Harga jualan.",
+       "eg": "RM700,000."
+      },
+      {
+       "ms": "Tajuk kecil: belanja atas rumah SELEPAS membeli.",
+       "eg": "Wang yang menaikkan atau menjaga nilainya."
+      },
+      {
+       "ms": "Naik taraf yang masih ada semasa dijual.",
+       "eg": "Tambah bilik RM40,000."
+      },
+      {
+       "ms": "Kos mempertahankan hak milik.",
+       "eg": "Peguam dalam kes jiran menuntut tanah anda RM8,000."
+      },
+      {
+       "ms": "Tajuk kecil: kos untuk MENJUAL.",
+       "eg": "Kos yang tidak wujud jika anda tidak menjual."
+      },
+      {
+       "ms": "Ejen yang menjual rumah.",
+       "eg": "2% × 700,000 = 14,000."
+      },
+      {
+       "ms": "Peguam untuk jualan.",
+       "eg": "RM5,000."
+      },
+      {
+       "ms": "Iklan mencari pembeli.",
+       "eg": "Iklan di portal hartanah RM500."
+      },
+      {
+       "ms": "Hasil bersih.",
+       "eg": "700,000 − 48,000 − 19,500 = 632,500."
+      }
+     ]
     },
     {
      "k": "table",
@@ -641,7 +861,21 @@
        ]
       }
      ],
-     "s": "8–9"
+     "s": "8–9",
+     "x": [
+      {
+       "ms": "Bezakan melalui MASA dan TUJUAN: semasa memiliki, atau semasa menjual.",
+       "eg": "Cat rumah pada 2023: permitted. Iklan 2026: incidental."
+      },
+      {
+       "ms": "Permitted mesti menaikkan atau mengekalkan nilai, atau mempertahankan hak.",
+       "eg": "Membayar bil elektrik bulanan: bukan kedua-duanya."
+      },
+      {
+       "ms": "Contoh untuk diingat.",
+       "eg": "Dapur baru = rumah; komisen = jualan."
+      }
+     ]
     },
     {
      "k": "tip",
@@ -671,7 +905,21 @@
       "Tiada perjanjian: tarikh pelupusan selesai, iaitu yang **lebih awal** antara (a) pindah hak milik oleh pelupus dan (b) penerimaan balasan penuh",
       "Tarikh pemerolehan pembeli sama dengan tarikh pelupusan penjual"
      ],
-     "s": "13"
+     "s": "13",
+     "x": [
+      {
+       "ms": "Tarikh pada S&P, bukan tarikh wang masuk.",
+       "eg": "S&P 10 Mei, wang penuh 10 Ogos: tarikh pelupusan 10 Mei."
+      },
+      {
+       "ms": "Tiada perjanjian: ambil yang lebih AWAL antara pindah milik dan bayaran penuh.",
+       "eg": "Pindah milik 3 Jun, wang penuh 1 Jun: 1 Jun."
+      },
+      {
+       "ms": "Satu tarikh untuk kedua-dua pihak.",
+       "eg": "Ali menjual kepada Abu 10 Mei: Abu memperoleh pada 10 Mei."
+      }
+     ]
     },
     {
      "k": "h",
@@ -681,7 +929,11 @@
     {
      "k": "p",
      "en": "Count from one anniversary to the next. Land acquired on 18 July 2022: 1st year ends 17 July 2023, 4th year ends 17 July 2026, so a sale on 10 August 2026 is in the **5th year**.",
-     "ms": "Kira dari satu ulang tahun ke ulang tahun berikutnya. Tanah diperoleh pada 18 Julai 2022: tahun ke-1 tamat 17 Julai 2023, tahun ke-4 tamat 17 Julai 2026, jadi jualan pada 10 Ogos 2026 berada dalam **tahun ke-5**."
+     "ms": "Kira dari satu ulang tahun ke ulang tahun berikutnya. Tanah diperoleh pada 18 Julai 2022: tahun ke-1 tamat 17 Julai 2023, tahun ke-4 tamat 17 Julai 2026, jadi jualan pada 10 Ogos 2026 berada dalam **tahun ke-5**.",
+     "x": {
+      "ms": "Setiap tahun tamat SEHARI SEBELUM ulang tahun.",
+      "eg": "Beli 1.3.2023: tahun 1 tamat 29.2.2024. Jual 1.3.2026 = tahun ke-4; jual 28.2.2026 = tahun ke-3. Sehari menukar 20% kepada 30%."
+     }
     },
     {
      "k": "tip",
@@ -702,7 +954,11 @@
     {
      "k": "p",
      "en": "Rates for disposals from 1 January 2022 (Schedule 5):",
-     "ms": "Kadar bagi pelupusan mulai 1 Januari 2022 (Jadual 5):"
+     "ms": "Kadar bagi pelupusan mulai 1 Januari 2022 (Jadual 5):",
+     "x": {
+      "ms": "Kadar turun apabila dipegang lebih lama, untuk mengurangkan spekulasi. Tiga kumpulan penjual ada jadual berbeza.",
+      "eg": "Langkah: siapa penjual? kemudian tahun ke berapa?"
+     }
     },
     {
      "k": "table",
@@ -778,7 +1034,25 @@
        ]
       }
      ],
-     "s": "21"
+     "s": "21",
+     "x": [
+      {
+       "ms": "Tiga tahun pertama sama untuk semua: 30%.",
+       "eg": "Sesiapa sahaja menjual dalam tahun ke-2: 30%."
+      },
+      {
+       "ms": "Mulai tahun ke-4, orang asing tertinggal pada 30%.",
+       "eg": "Untung dicukai 100,000: warganegara 20,000, asing 30,000."
+      },
+      {
+       "ms": "Tahun ke-5.",
+       "eg": "100,000: warganegara 15,000, asing 30,000."
+      },
+      {
+       "ms": "Tahun ke-6: warganegara bebas, yang lain 10%.",
+       "eg": "100,000: warganegara 0, syarikat 10,000, asing 10,000."
+      }
+     ]
     },
     {
      "k": "ul",
@@ -796,6 +1070,20 @@
       "20",
       "22",
       "22"
+     ],
+     "x": [
+      {
+       "ms": "Perubahan 2022 memberi manfaat kepada warganegara dan PR.",
+       "eg": "Jual pada tahun ke-7: dahulu 5%, sekarang 0%."
+      },
+      {
+       "ms": "Pemegang amanah menggunakan kadar syarikat.",
+       "eg": "Tahun ke-8, trust: 10%."
+      },
+      {
+       "ms": "Syarikat yang diperbadankan di luar negara menggunakan kadar orang asing.",
+       "eg": "Syarikat Hong Kong menjual pada tahun ke-4: 30%."
+      }
      ]
     },
     {
@@ -832,6 +1120,24 @@
       "Individu warganegara atau PR: keuntungan atas **satu** kediaman persendirian (s8). Perlu dipilih, melalui Borang CKHT 3",
       "Pelupusan berkaitan pensekuritian aset",
       "Pelupusan kepada amanah pelaburan hartanah (REIT) dan dana amanah hartanah"
+     ],
+     "x": [
+      {
+       "ms": "Pilih yang lebih besar, bukan kedua-duanya.",
+       "eg": "Untung 90,000: 10,000. Untung 250,000: 25,000."
+      },
+      {
+       "ms": "Sekali seumur hidup, satu rumah kediaman, dan mesti DIPILIH dengan borang.",
+       "eg": "Simpan pilihan ini untuk jualan yang untungnya paling besar."
+      },
+      {
+       "ms": "Pengecualian khusus urusan kewangan. Jarang dalam soalan kiraan.",
+       "eg": "Bank mengumpul aset untuk menerbitkan bon."
+      },
+      {
+       "ms": "Menjual kepada REIT dikecualikan.",
+       "eg": "Pemilik pusat beli-belah menjual kepada REIT."
+      }
      ]
     },
     {
@@ -854,6 +1160,28 @@
       "Hadiah kepada kerajaan, kerajaan negeri, pihak berkuasa tempatan atau badan amal diluluskan",
       "Pengambilan paksa di bawah mana-mana undang-undang",
       "Pelupusan di bawah skim pembiayaan syariah yang diluluskan"
+     ],
+     "x": [
+      {
+       "ms": "Harta si mati berpindah kepada waris: tiada RPGT.",
+       "eg": "Rumah ayah turun kepada anak."
+      },
+      {
+       "ms": "Pindah milik suami isteri.",
+       "eg": "Suami warganegara memindahkan rumah kepada isteri."
+      },
+      {
+       "ms": "Memberi kepada kerajaan atau badan amal yang diluluskan.",
+       "eg": "Mewakafkan tanah untuk sekolah kerajaan."
+      },
+      {
+       "ms": "Diambil secara paksa oleh undang-undang.",
+       "eg": "Tanah diambil untuk lebuh raya."
+      },
+      {
+       "ms": "Jualan atas kertas dalam pembiayaan Islam, bukan jualan sebenar.",
+       "eg": "Bank membeli dan menjual semula rumah untuk pembiayaan."
+      }
      ]
     },
     {
@@ -872,6 +1200,20 @@
       "Pindah milik dalam kumpulan syarikat dengan kelulusan awal KPHDN, untuk kecekapan, dengan sekurang-kurangnya 75% balasan dalam bentuk syer",
       "Hadiah antara suami isteri, ibu bapa dan anak, atau datuk nenek dan cucu, jika pemberi ialah warganegara",
       "Pindah milik antara bekas pasangan melalui perintah mahkamah selepas perceraian atau pembatalan, jika pemindah ialah warganegara"
+     ],
+     "x": [
+      {
+       "ms": "Menyusun semula kumpulan syarikat, dengan kelulusan DAHULU.",
+       "eg": "Syarikat induk memindahkan kilang kepada anak syarikat dan dibayar 80% dalam saham."
+      },
+      {
+       "ms": "Hadiah antara tiga hubungan ini sahaja. Adik-beradik TIDAK termasuk.",
+       "eg": "Ibu kepada anak: ya. Abang kepada adik: tidak."
+      },
+      {
+       "ms": "Pembahagian harta selepas cerai mengikut perintah mahkamah.",
+       "eg": "Mahkamah memerintahkan rumah diberi kepada bekas isteri."
+      }
      ]
     },
     {
@@ -931,6 +1273,20 @@
         "Nilai pasaran pada tarikh hadiah"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Dalam 5 tahun: penerima \"mewarisi\" kos penderma, jadi untung lama dicukai kemudian.",
+       "eg": "Ayah beli 400,000, ubah suai 50,000, beri dalam tahun ke-3: AP anak 450,000."
+      },
+      {
+       "ms": "Selepas 5 tahun: penerima bermula semula pada harga pasaran, yang biasanya lebih tinggi dan lebih baik untuknya.",
+       "eg": "Harga pasaran 700,000: AP anak 700,000."
+      },
+      {
+       "ms": "Tidak layak: penderma dianggap menjual pada harga pasaran walaupun tidak menerima wang.",
+       "eg": "Abang memberi rumah bernilai 600,000 kepada adik: abang membayar RPGT."
+      }
      ]
     },
     {
@@ -953,6 +1309,16 @@
      "ms": [
       "Tarikh pemerolehan waris: tarikh hak milik dipindahkan kepada waris, bukan tarikh kematian",
       "Harga pemerolehan: nilai pasaran pada tarikh pindah milik itu, tolak perolehan semula (pampasan kerosakan, insurans, deposit dilucut hak)"
+     ],
+     "x": [
+      {
+       "ms": "Kira dari tarikh PINDAH MILIK kepada waris, bukan tarikh kematian.",
+       "eg": "Meninggal 2022, pindah milik 2024: tahun 1 bermula 2024."
+      },
+      {
+       "ms": "AP ialah harga pasaran pada tarikh pindah milik itu.",
+       "eg": "Nilai 500,000 semasa meninggal, 650,000 semasa pindah: guna 650,000."
+      }
      ]
     }
    ]
@@ -969,7 +1335,11 @@
     {
      "k": "p",
      "en": "From LHDN’s Operational Guidelines (RPGT) No. 2/2026, 17 March 2026, which replace those of 13 January 2025. They apply to the RPGT **self-assessment system** that began on 1 January 2025.",
-     "ms": "Daripada Garis Panduan Operasi CKHT Bil. 2/2026 bertarikh 17 Mac 2026, yang menggantikan garis panduan 13 Januari 2025. Ia terpakai kepada **Sistem Taksir Sendiri CKHT** yang bermula 1 Januari 2025."
+     "ms": "Daripada Garis Panduan Operasi CKHT Bil. 2/2026 bertarikh 17 Mac 2026, yang menggantikan garis panduan 13 Januari 2025. Ia terpakai kepada **Sistem Taksir Sendiri CKHT** yang bermula 1 Januari 2025.",
+     "x": {
+      "ms": "Pembeli juga ada tugas, bukan penjual sahaja. Peraturan ini daripada garis panduan terkini 2026.",
+      "eg": "Anda membeli rumah: anda pun perlu menghantar borang."
+     }
     },
     {
      "k": "ul",
@@ -983,7 +1353,21 @@
       "Wajib melalui **e-CKHT di MyTax**; borang kertas dianggap tidak dihantar",
       "Pegang simpan sebahagian balasan wang dan bayar kepada KPHDN **dalam 60 hari** selepas tarikh pelupusan (s21B)"
      ],
-     "s": "22"
+     "s": "22",
+     "x": [
+      {
+       "ms": "60 hari dari tarikh perolehan, satu borang bagi setiap pembeli.",
+       "eg": "Suami isteri membeli bersama: dua borang."
+      },
+      {
+       "ms": "Mesti dalam talian. Borang kertas dianggap tidak dihantar.",
+       "eg": "Log masuk MyTax, pilih e-CKHT."
+      },
+      {
+       "ms": "Pembeli menahan sebahagian wang supaya cukai penjual terjamin.",
+       "eg": "Harga RM500,000, penjual warganegara: tahan RM15,000 (3%) dan bayar kepada LHDN."
+      }
+     ]
     },
     {
      "k": "h",
@@ -1054,12 +1438,34 @@
         "7%"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Risiko rendah, kadar rendah.",
+       "eg": "RM800,000 × 3% = 24,000."
+      },
+      {
+       "ms": "Syarikat menjual cepat mungkin mempunyai cukai tinggi, jadi ditahan lebih.",
+       "eg": "RM800,000 × 5% = 40,000."
+      },
+      {
+       "ms": "Selepas 3 tahun, kembali 3%.",
+       "eg": "RM800,000: 24,000."
+      },
+      {
+       "ms": "Penjual asing mungkin keluar dari negara, jadi ditahan paling banyak.",
+       "eg": "RM800,000 × 7% = 56,000."
+      }
      ]
     },
     {
      "k": "p",
      "en": "The amount is the **lowest** of: the whole money consideration; the 3% / 5% / 7%; or, **from 1 January 2026**, the disposer’s deemed-assessed tax, but only if the disposer told the acquirer that figure before the payment is made.",
-     "ms": "Jumlahnya ialah yang **paling rendah** antara: keseluruhan balasan wang; 3% / 5% / 7%; atau, **mulai 1 Januari 2026**, cukai taksiran disifatkan pelupus, tetapi hanya jika pelupus memaklumkan angka itu sebelum bayaran dibuat."
+     "ms": "Jumlahnya ialah yang **paling rendah** antara: keseluruhan balasan wang; 3% / 5% / 7%; atau, **mulai 1 Januari 2026**, cukai taksiran disifatkan pelupus, tetapi hanya jika pelupus memaklumkan angka itu sebelum bayaran dibuat.",
+     "x": {
+      "ms": "Bayar yang paling RENDAH antara tiga angka.",
+      "eg": "3% = 15,000, tetapi cukai sebenar penjual 9,000 dan dia memberitahu awal: bayar 9,000."
+     }
     },
     {
      "k": "note",
@@ -1087,6 +1493,20 @@
       "Lewat atau tidak membayar s21B: kenaikan **10%** daripada amaun tidak dibayar (s21B(2)), saman sivil (s23) dan sekatan perjalanan (s22)",
       "Tidak menghantar CKHT 2A: denda sehingga RM5,000, penjara sehingga 12 bulan, atau kedua-duanya (s29(1))",
       "Kes nomini / stok dagangan, atau mengabaikan notis tertentu: penjara sehingga 1 tahun, denda sehingga RM2,000, atau kedua-duanya (s36)"
+     ],
+     "x": [
+      {
+       "ms": "Lewat menahan: tambahan 10%, dan boleh dihalang ke luar negara.",
+       "eg": "RM15,000 lewat: tambah RM1,500."
+      },
+      {
+       "ms": "Tidak menghantar borang ialah kesalahan jenayah.",
+       "eg": "Denda sehingga RM5,000 walaupun tiada cukai perlu dibayar."
+      },
+      {
+       "ms": "Penalti lain untuk kes khusus.",
+       "eg": "Mengabaikan notis LHDN."
+      }
      ]
     }
    ]
@@ -1153,6 +1573,24 @@
         "Pemberitahuan s13(6): tidak kena cukai atau dikecualikan, cth pilihan kediaman persendirian, rugi, tiada untung tiada rugi"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "A untuk hartanah.",
+       "eg": "Menjual rumah: CKHT 1A."
+      },
+      {
+       "ms": "B untuk saham RPC.",
+       "eg": "Menjual saham syarikat pemegang tanah: CKHT 1B."
+      },
+      {
+       "ms": "2A ialah borang PEMBELI.",
+       "eg": "Penjual 1A, pembeli 2A."
+      },
+      {
+       "ms": "3 digunakan apabila tiada cukai.",
+       "eg": "Rugi, hadiah keluarga, atau memilih pengecualian rumah kediaman."
+      }
      ]
     },
     {
@@ -1214,6 +1652,24 @@
         "7 tahun dari akhir tahun taksiran"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "60 hari untuk BORANG.",
+       "eg": "Jual 1 Mac 2026: hantar sebelum 30 April 2026."
+      },
+      {
+       "ms": "90 hari untuk WANG. Jangan tertukar.",
+       "eg": "Jual 1 Mac 2026: bayar sebelum 30 Mei 2026."
+      },
+      {
+       "ms": "Jika LHDN mengeluarkan notis, 30 hari dari notis itu.",
+       "eg": "Notis bertarikh 1 Julai: 31 Julai."
+      },
+      {
+       "ms": "Simpan resit 7 tahun.",
+       "eg": "Jual pada 2026: simpan sehingga akhir 2033."
+      }
      ]
     },
     {
@@ -1229,6 +1685,24 @@
       "Bagi TT 2024 dan sebelumnya, LHDN memproses borang dan mengeluarkan Borang K / KA (kena cukai) atau CKHT 5A (tidak kena cukai)",
       "Mulai 1 Januari 2026, cukai taksiran disifatkan boleh dibayar secara ansuran yang ditetapkan KPHDN",
       "Rayuan tidak menangguhkan bayaran"
+     ],
+     "x": [
+      {
+       "ms": "Self-assessment: borang anda sendiri menjadi notis cukai.",
+       "eg": "Hantar pada 20 April: dianggap menerima notis pada 20 April."
+      },
+      {
+       "ms": "Sistem lama, masih mungkin ditanya untuk tahun lama.",
+       "eg": "Jualan 2024: tunggu Form K daripada LHDN."
+      },
+      {
+       "ms": "Boleh minta bayar secara ansuran.",
+       "eg": "Cukai RM30,000 dibahagi beberapa bulan jika LHDN bersetuju."
+      },
+      {
+       "ms": "Merayu tidak menangguhkan bayaran.",
+       "eg": "Tidak setuju? Bayar dahulu, rayu kemudian."
+      }
      ]
     },
     {
@@ -1304,6 +1778,28 @@
         "Denda sehingga RM5,000, penjara sehingga 12 bulan, atau kedua-duanya"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Lewat bayar.",
+       "eg": "Cukai RM20,000: tambah RM2,000."
+      },
+      {
+       "ms": "Tidak melapor langsung, paling berat.",
+       "eg": "Cukai RM20,000: penalti sehingga RM60,000."
+      },
+      {
+       "ms": "Melapor tetapi salah.",
+       "eg": "Terkurang lapor cukai RM5,000: penalti RM5,000."
+      },
+      {
+       "ms": "Mendakwa \"tidak dicukai\" sedangkan dicukai.",
+       "eg": "Mengaku hadiah keluarga, tetapi sebenarnya kepada kawan: tambah 10%."
+      },
+      {
+       "ms": "Boleh juga didakwa di mahkamah.",
+       "eg": "Denda, penjara, atau kedua-duanya."
+      }
      ]
     }
    ]
@@ -1333,6 +1829,20 @@
       "Sebab: perjanjian jual beli dibatalkan, pelupusan dikecualikan, pelupusan tidak kena cukai, cukai terlebih bayar, atau kenaikan dihapuskan",
       "Dibayar kepada **pelupus**. Kepada pemeroleh hanya dengan surat akuan persetujuan pelupus",
       "Tuntut dalam 5 tahun selepas akhir tahun taksiran berkaitan"
+     ],
+     "x": [
+      {
+       "ms": "Lima sebab untuk menuntut semula wang.",
+       "eg": "Jualan dibatalkan selepas cukai dibayar."
+      },
+      {
+       "ms": "Wang kembali kepada PENJUAL walaupun pembeli yang menghantarnya.",
+       "eg": "3% yang ditahan pembeli ialah wang penjual."
+      },
+      {
+       "ms": "Ada had 5 tahun.",
+       "eg": "YA2026: sebelum akhir 2031."
+      }
      ]
     },
     {
@@ -1355,6 +1865,28 @@
       "Untuk keuntungan terkurang lapor, kos terlebih tuntut, atau perubahan tarikh yang mengubah kadar",
       "Tidak dibenarkan jika KPHDN telah membuat taksiran",
       "Cukai atau cukai tambahan dikenakan kenaikan **10%** (s13A(4)) dan kena dibayar pada hari borang dihantar"
+     ],
+     "x": [
+      {
+       "ms": "Hanya orang yang menepati masa mendapat peluang membetulkan.",
+       "eg": "Borang asal lewat: tidak boleh."
+      },
+      {
+       "ms": "Enam bulan, sekali sahaja.",
+       "eg": "Tarikh akhir asal 30 April: pinda sebelum 30 Oktober."
+      },
+      {
+       "ms": "Untuk membetulkan kesilapan yang mengurangkan cukai.",
+       "eg": "Terlebih menuntut kos ubah suai RM20,000."
+      },
+      {
+       "ms": "Terlambat jika LHDN sudah bertindak.",
+       "eg": "LHDN telah mengeluarkan taksiran: gunakan rayuan."
+      },
+      {
+       "ms": "Mengaku sendiri tetap ada tambahan 10%.",
+       "eg": "Cukai tambahan RM3,000 + RM300, dibayar pada hari itu juga."
+      }
      ]
     },
     {
@@ -1425,12 +1957,34 @@
         "Borang nyata dihantar dan semua cukai ditaksir telah dibayar"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "s19: kesilapan ANDA. s19A: undang-undang berubah KEMUDIAN.",
+       "eg": "Terlupa menolak komisen: s19. Pengecualian diwartakan selepas borang dihantar: s19A."
+      },
+      {
+       "ms": "Borang berbeza.",
+       "eg": "s19: 15H. s19A: 15J."
+      },
+      {
+       "ms": "Kedua-duanya 5 tahun, tetapi titik mula berbeza.",
+       "eg": "s19A boleh bermula dari tahun warta."
+      },
+      {
+       "ms": "Cukai mesti sudah dibayar dahulu.",
+       "eg": "Masih berhutang: tuntutan tidak diterima."
+      }
      ]
     },
     {
      "k": "p",
      "en": "If the taxpayer disagrees with the DGIR’s decision, they may ask (Form RF/CKHT 15K) for the claim to be sent to the Special Commissioners (PKCP) within 6 months of the decision letter.",
-     "ms": "Jika tidak bersetuju dengan keputusan KPHDN, pembayar cukai boleh meminta (Borang RF/CKHT 15K) supaya permohonan dihantar kepada Pesuruhjaya Khas Cukai Pendapatan (PKCP) dalam 6 bulan dari surat keputusan."
+     "ms": "Jika tidak bersetuju dengan keputusan KPHDN, pembayar cukai boleh meminta (Borang RF/CKHT 15K) supaya permohonan dihantar kepada Pesuruhjaya Khas Cukai Pendapatan (PKCP) dalam 6 bulan dari surat keputusan.",
+     "x": {
+      "ms": "Jika permohonan pelepasan ditolak, ada pihak bebas yang boleh memutuskan.",
+      "eg": "Surat penolakan 1 Mac: hantar borang sebelum 1 September."
+     }
     }
    ]
   },
@@ -3995,7 +4549,11 @@
     {
      "k": "p",
      "en": "Supardi is **not a citizen**, so the spouse-gift rule does not protect him. The gift is a disposal at market value of RM2,100,000. As a non-citizen he uses Part III: 30% in the 4th year.",
-     "ms": "Supardi **bukan warganegara**, jadi peraturan hadiah antara pasangan tidak melindunginya. Hadiah itu ialah pelupusan pada nilai pasaran RM2,100,000. Sebagai bukan warganegara dia guna Bahagian III: 30% dalam tahun ke-4."
+     "ms": "Supardi **bukan warganegara**, jadi peraturan hadiah antara pasangan tidak melindunginya. Hadiah itu ialah pelupusan pada nilai pasaran RM2,100,000. Sebagai bukan warganegara dia guna Bahagian III: 30% dalam tahun ke-4.",
+     "x": {
+      "ms": "Semak kewarganegaraan PENDERMA dahulu. Bukan warganegara, jadi hadiah kepada pasangan dianggap jualan pada harga pasaran.",
+      "eg": "Jika Supardi warganegara, jawapannya terus Nil."
+     }
     },
     {
      "k": "fmt",
@@ -4632,7 +5190,11 @@
     {
      "k": "p",
      "en": "The gift was at market value, so Seha’s acquisition price starts at RM2,100,000 on 16 September 2025. The sale on 7 December 2025 is less than 3 months later: 1st year.",
-     "ms": "Hadiah dibuat pada nilai pasaran, jadi harga pemerolehan Seha bermula pada RM2,100,000 pada 16 September 2025. Jualan pada 7 Disember 2025 kurang 3 bulan kemudian: tahun ke-1."
+     "ms": "Hadiah dibuat pada nilai pasaran, jadi harga pemerolehan Seha bermula pada RM2,100,000 pada 16 September 2025. Jualan pada 7 Disember 2025 kurang 3 bulan kemudian: tahun ke-1.",
+     "x": {
+      "ms": "Bagi Seha, tarikh hadiah ialah tarikh mula, dan harga pasaran ialah kosnya.",
+      "eg": "16.9.2025 hingga 7.12.2025 = kurang 3 bulan, jadi tahun ke-1."
+     }
     },
     {
      "k": "fmt",
@@ -5237,7 +5799,11 @@
     {
      "k": "p",
      "en": "Consideration = 18,000 + 242,000 + 440,000 = RM700,000. Disposal date = agreement date, 2 July 2026.",
-     "ms": "Balasan = 18,000 + 242,000 + 440,000 = RM700,000. Tarikh pelupusan = tarikh perjanjian, 2 Julai 2026."
+     "ms": "Balasan = 18,000 + 242,000 + 440,000 = RM700,000. Tarikh pelupusan = tarikh perjanjian, 2 Julai 2026.",
+     "x": {
+      "ms": "Consideration ialah semua yang diterima, walaupun dibayar berperingkat.",
+      "eg": "Deposit 18,000 + bayaran 242,000 + baki 440,000."
+     }
     },
     {
      "k": "fmt",
@@ -6805,7 +7371,11 @@
     {
      "k": "p",
      "en": "**RPGT: Nil.** It is a gift from parent to child by a citizen donor, so no gain, no loss. For the daughter’s figure we still need the donor’s cost. Inherited land: acquired on 4 April 2018 at the market value on transfer, not the RM900,000 at death.",
-     "ms": "**RPGT: Nil.** Ini hadiah daripada ibu bapa kepada anak oleh pemberi warganegara, jadi tiada untung, tiada rugi. Untuk angka anak, kita masih perlu kos pemberi. Tanah pusaka: diperoleh pada 4 April 2018 pada nilai pasaran semasa pindah milik, bukan RM900,000 semasa kematian."
+     "ms": "**RPGT: Nil.** Ini hadiah daripada ibu bapa kepada anak oleh pemberi warganegara, jadi tiada untung, tiada rugi. Untuk angka anak, kita masih perlu kos pemberi. Tanah pusaka: diperoleh pada 4 April 2018 pada nilai pasaran semasa pindah milik, bukan RM900,000 semasa kematian.",
+     "x": {
+      "ms": "Dua peraturan digabung: Aila memperoleh melalui WARISAN (harga pasaran semasa pindah), kemudian memberi sebagai HADIAH (tiada untung, tiada rugi).",
+      "eg": "Tolak pampasan 500,000 dahulu, kemudian tambah kos rumah 800,000."
+     }
     },
     {
      "k": "fmt",
@@ -6950,7 +7520,11 @@
     {
      "k": "p",
      "en": "4 April 2018 to 30 March 2023 is just **under 5 years** (5 days short), so Azzahra takes the donor’s acquisition price plus permitted expenses: RM1,300,000. Market value of RM1,800,000 is not used. From 30 March 2023 to 14 March 2026 is the 3rd year: 30%.",
-     "ms": "4 April 2018 hingga 30 Mac 2023 ialah **kurang 5 tahun** (kurang 5 hari), jadi Azzahra mengambil harga pemerolehan pemberi campur perbelanjaan dibenarkan: RM1,300,000. Nilai pasaran RM1,800,000 tidak diguna. Dari 30 Mac 2023 hingga 14 Mac 2026 ialah tahun ke-3: 30%."
+     "ms": "4 April 2018 hingga 30 Mac 2023 ialah **kurang 5 tahun** (kurang 5 hari), jadi Azzahra mengambil harga pemerolehan pemberi campur perbelanjaan dibenarkan: RM1,300,000. Nilai pasaran RM1,800,000 tidak diguna. Dari 30 Mac 2023 hingga 14 Mac 2026 ialah tahun ke-3: 30%.",
+     "x": {
+      "ms": "Ujian 5 tahun menentukan AP Azzahra. Di sini hanya kurang 5 hari!",
+      "eg": "Jika hadiah dibuat pada 5 April 2023, AP menjadi harga pasaran 1,800,000 dan untungnya jauh lebih kecil."
+     }
     },
     {
      "k": "fmt",

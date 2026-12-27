@@ -44,7 +44,11 @@
      "k": "p",
      "en": "**Withholding tax (WHT)** is an amount **kept back by the payer** when paying a **non-resident**, and paid to LHDN. It lets Malaysia tax a person who is not here to file a return.",
      "ms": "**Cukai pegangan (WHT)** ialah amaun yang **ditahan oleh pembayar** semasa membayar **bukan pemastautin**, lalu dibayar kepada LHDN. Dengan cara ini Malaysia dapat mencukai orang yang tiada di sini untuk menghantar penyata.",
-     "s": "2"
+     "s": "2",
+     "x": {
+      "ms": "Orang luar negara tidak menghantar borang cukai di sini, jadi Malaysia meminta PEMBAYAR menahan cukai sebelum wang keluar.",
+      "eg": "Anda berhutang RM100,000 kepada perunding Jepun. Bayar RM90,000 kepadanya dan RM10,000 kepada LHDN."
+     }
     },
     {
      "k": "table",
@@ -98,7 +102,21 @@
        ]
       }
      ],
-     "s": "2"
+     "s": "2",
+     "x": [
+      {
+       "ms": "Payer di Malaysia, payee di luar.",
+       "eg": "Syarikat Kuantan (payer) membayar firma London (payee)."
+      },
+      {
+       "ms": "Tanggungjawab penuh terletak pada payer.",
+       "eg": "Dibayar 10 Mac: hantar kepada LHDN dalam sebulan."
+      },
+      {
+       "ms": "Jika terlupa menahan, payer yang dikejar LHDN, bukan payee.",
+       "eg": "Terlanjur membayar penuh RM100,000: anda tetap berhutang RM10,000 dengan LHDN."
+      }
+     ]
     },
     {
      "k": "h",
@@ -230,7 +248,45 @@
        ]
       }
      ],
-     "s": "4"
+     "s": "4",
+     "x": [
+      {
+       "ms": "10% ini cukai kontraktor sendiri, dibayar dahulu.",
+       "eg": "Khidmat RM500,000: RM50,000."
+      },
+      {
+       "ms": "3% ini untuk cukai pekerja kontraktor.",
+       "eg": "Khidmat RM500,000: RM15,000. Jumlah 13% = RM65,000."
+      },
+      {
+       "ms": "Faedah kepada pemberi pinjaman asing.",
+       "eg": "Faedah RM20,000: RM3,000."
+      },
+      {
+       "ms": "Bayaran untuk menggunakan hak, perisian atau jenama.",
+       "eg": "Lesen jenama RM50,000: RM5,000."
+      },
+      {
+       "ms": "Artis atau penghibur asing.",
+       "eg": "Penyanyi dibayar RM40,000: RM6,000."
+      },
+      {
+       "ms": "Khidmat teknikal, nasihat atau sewa barang alih.",
+       "eg": "Perunding RM30,000: RM3,000."
+      },
+      {
+       "ms": "Faedah yang dibayar oleh institusi kewangan yang diluluskan, kadar lebih rendah.",
+       "eg": "Bank membayar faedah RM10,000 kepada pendeposit asing: RM500."
+      },
+      {
+       "ms": "Pengagihan pendapatan REIT.",
+       "eg": "Agihan RM5,000: RM500."
+      },
+      {
+       "ms": "Pendapatan sekali-sekala yang tidak masuk kelas lain.",
+       "eg": "Komisen memperkenalkan pembeli RM8,000: RM800."
+      }
+     ]
     },
     {
      "k": "tip",
@@ -251,7 +307,11 @@
     {
      "k": "p",
      "en": "I checked the slides and the lecturer’s answers against the Public Rulings and the POB guideline you uploaded. These need care.",
-     "ms": "Saya semak slaid dan jawapan pensyarah dengan Ketetapan Umum dan garis panduan POB yang anda muat naik. Yang ini perlu berhati-hati."
+     "ms": "Saya semak slaid dan jawapan pensyarah dengan Ketetapan Umum dan garis panduan POB yang anda muat naik. Yang ini perlu berhati-hati.",
+     "x": {
+      "ms": "Jadual ini menyenaraikan tempat slaid atau jawapan berbeza daripada ruling. Baca sebelum menghafal slaid.",
+      "eg": "Jika jawapan anda berbeza daripada helaian, cari sebabnya di sini dahulu."
+     }
     },
     {
      "k": "h",
@@ -320,6 +380,24 @@
         "Jadual tiada s109F",
         "s109F: **10%**, Borang **CP37F** (PR 1/2010)"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Dua ujian berbeza: treaty (biasanya 6 bulan) dan undang-undang Malaysia (5 bulan).",
+       "eg": "Projek 5 bulan setengah: gagal ujian treaty, lulus ujian domestik."
+      },
+      {
+       "ms": "Skop tax credit kini lebih luas.",
+       "eg": "Syarikat perundingan biasa yang membawa masuk pendapatan asing pun boleh menuntut."
+      },
+      {
+       "ms": "Salah taip dalam slaid: ia mentakrif PENDAPATAN asing, bukan cukai asing.",
+       "eg": "Pendapatan asing RM80,000, cukai asing RM8,000: dua angka berbeza."
+      },
+      {
+       "ms": "Tambah satu seksyen yang tertinggal.",
+       "eg": "Fi jaminan kepada bukan pemastautin: s109F, borang CP37F."
       }
      ]
     },
@@ -475,6 +553,52 @@
         "Kerja **tepat 5 bulan** dan perjanjian China perlu **lebih enam**. Tiada PE: **s109B, 10%**"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Jawapan akhir betul, tetapi sebabnya perlu dibetulkan.",
+       "eg": "Tulis \"melebihi 6 bulan di bawah treaty Singapura\"."
+      },
+      {
+       "ms": "Ada PE bermakna kontrak s107A. s109B ialah cukai muktamad, jadi tidak boleh ditolak daripada cukai akhir.",
+       "eg": "Pemasangan RM100,000 dengan PE: 10,000 + 3,000."
+      },
+      {
+       "ms": "Perisian dikira royalti dalam bahagian lain nota, jadi mesti konsisten.",
+       "eg": "Perisian khas RM60,000: WHT RM6,000."
+      },
+      {
+       "ms": "Silap kira satu sifar.",
+       "eg": "40 juta × 10% = 4 juta, tambah 3% = 1.2 juta, jumlah 5.2 juta."
+      },
+      {
+       "ms": "Sewa barang alih ada seksyennya sendiri. Kadar sama, seksyen berbeza.",
+       "eg": "Menyewa jentera: s109B(1)(c)."
+      },
+      {
+       "ms": "Know-how = menyerahkan ilmu, jadi royalti.",
+       "eg": "Membeli formula rahsia: s109."
+      },
+      {
+       "ms": "Hanya hotel dikecualikan. Tiket dan makan tetap dikenakan.",
+       "eg": "Tiket RM3,000 + hotel RM2,000: WHT atas RM3,000 sahaja."
+      },
+      {
+       "ms": "Salin tarikh daripada soalan, kerana tarikh akhir bergantung padanya.",
+       "eg": "9 Januari: tarikh akhir 8 Februari."
+      },
+      {
+       "ms": "Oktober ada 31 hari. Sehari sebelum 1 November ialah 31 Oktober.",
+       "eg": "Dibayar 1 Oktober: akhir 31 Oktober."
+      },
+      {
+       "ms": "Sehari sebelum 25 Mac ialah 24 Mac.",
+       "eg": "Dibayar 25 Februari: akhir 24 Mac."
+      },
+      {
+       "ms": "\"Tepat 5 bulan\" tidak \"lebih daripada 6 bulan\", jadi tiada PE.",
+       "eg": "Kadar turun daripada 13% kepada 10%."
+      }
      ]
     },
     {
@@ -506,6 +630,24 @@
       "Bayaran apa? Pilih **seksyen**",
       "Adakah ia perkhidmatan? Hanya bahagian **dilakukan di Malaysia** dikira",
       "Amaun × kadar, kemudian **tarikh akhir**, kemudian penalti jika lewat"
+     ],
+     "x": [
+      {
+       "ms": "Langkah pertama paling cepat menyingkirkan soalan perangkap.",
+       "eg": "Dibayar kepada syarikat di Johor Bahru: berhenti, tiada WHT."
+      },
+      {
+       "ms": "Jenis bayaran menentukan seksyen, dan seksyen menentukan kadar.",
+       "eg": "Faedah → s109 → 15%."
+      },
+      {
+       "ms": "Hanya kerja yang dibuat di dalam Malaysia dikira.",
+       "eg": "10 hari kerja, 4 di KL: 4/10 daripada fi."
+      },
+      {
+       "ms": "Akhir sekali kira tiga perkara: cukai, tarikh, penalti.",
+       "eg": "RM30,000 × 10% = 3,000; tarikh akhir; lewat + 10% = 300."
+      }
      ]
     },
     {
@@ -530,6 +672,32 @@
       "Sewa **tanah atau bangunan**: hanya harta *alih* dikira",
       "**Penginapan hotel** untuk pemberi perkhidmatan",
       "Deposit yang **boleh dipulangkan**"
+     ],
+     "x": [
+      {
+       "ms": "Membeli barang bukan membeli khidmat.",
+       "eg": "Mesin RM1 juta dari Jerman: tiada WHT. Pemasangannya: ada."
+      },
+      {
+       "ms": "Kerja di luar negara dikecualikan.",
+       "eg": "Pereka di London menyiapkan logo dari London: tiada WHT."
+      },
+      {
+       "ms": "WHT hanya untuk bukan pemastautin.",
+       "eg": "Perunding asing yang bermastautin di Malaysia: tiada WHT."
+      },
+      {
+       "ms": "Tanah dan bangunan tidak boleh dialih, jadi bukan s4A(iii).",
+       "eg": "Sewa pejabat: tiada WHT ini. Sewa kren: ada."
+      },
+      {
+       "ms": "Penginapan pakar dikecualikan daripada jumlah s109B.",
+       "eg": "Fi 20,000 + hotel 4,000: WHT atas 20,000."
+      },
+      {
+       "ms": "Deposit yang akan dipulangkan belum menjadi pendapatan.",
+       "eg": "Deposit kren RM10,000 dipulangkan selepas projek: tiada WHT."
+      }
      ]
     },
     {
@@ -542,7 +710,11 @@
      "k": "p",
      "en": "Pay **within one month after paying or crediting** the non-resident. Your lecturer counts to **one day before the same date** next month.",
      "ms": "Bayar **dalam sebulan selepas membayar atau mengkredit** bukan pemastautin. Pensyarah anda mengira hingga **sehari sebelum tarikh sama** bulan berikutnya.",
-     "s": "3"
+     "s": "3",
+     "x": {
+      "ms": "Kira dari tarikh BAYAR atau KREDIT, yang mana lebih awal berlaku.",
+      "eg": "Dikreditkan dalam akaun 5 Mei: akhir 4 Jun, walaupun wang keluar pada Julai."
+     }
     },
     {
      "k": "table",
@@ -586,6 +758,20 @@
         "7 September 2025",
         "6 Oktober 2025"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Bulan berikutnya, tolak sehari.",
+       "eg": "15 Mac tolak sehari = 14 Mac."
+      },
+      {
+       "ms": "Jika 1 hari bulan, hasilnya hari terakhir bulan yang sama.",
+       "eg": "1 Mei tolak sehari = 30 April."
+      },
+      {
+       "ms": "Cara yang sama.",
+       "eg": "7 Oktober tolak sehari = 6 Oktober."
       }
      ]
     },
@@ -676,7 +862,29 @@
        ]
       }
      ],
-     "s": "15"
+     "s": "15",
+     "x": [
+      {
+       "ms": "Setiap jenis bayaran ada borang sendiri.",
+       "eg": "Bayar kontraktor asing: CP37A."
+      },
+      {
+       "ms": "Borang asas untuk faedah dan royalti.",
+       "eg": "Lesen perisian: CP37."
+      },
+      {
+       "ms": "Untuk artis, LHDN mengira cukai dahulu sebelum permit.",
+       "eg": "Penganjur konsert menghantar CP154."
+      },
+      {
+       "ms": "D untuk khidmat khas.",
+       "eg": "Perunding asing: CP37D."
+      },
+      {
+       "ms": "F untuk s109F. Mudah diingat.",
+       "eg": "Komisen sekali: CP37F."
+      }
+     ]
     }
    ]
   },
@@ -693,7 +901,11 @@
      "k": "p",
      "en": "**Services under a contract**: any work or professional service performed **in Malaysia** in connection with a project or scheme carried on in Malaysia.",
      "ms": "**Perkhidmatan di bawah kontrak**: apa-apa kerja atau perkhidmatan profesional dilakukan **di Malaysia** berkaitan projek atau skim yang dijalankan di Malaysia.",
-     "s": "7"
+     "s": "7",
+     "x": {
+      "ms": "Tiga syarat: khidmat, dibuat di Malaysia, dan berkaitan projek di Malaysia.",
+      "eg": "Syarikat Korea membina jambatan di Pulau Pinang."
+     }
     },
     {
      "k": "table",
@@ -747,7 +959,21 @@
        ]
       }
      ],
-     "s": "6"
+     "s": "6",
+     "x": [
+      {
+       "ms": "Bahagian kontraktor.",
+       "eg": "Khidmat RM2 juta: RM200,000."
+      },
+      {
+       "ms": "Bahagian pekerja. Tulis berasingan untuk markah.",
+       "eg": "Khidmat RM2 juta: RM60,000."
+      },
+      {
+       "ms": "Jumlah kedua-duanya.",
+       "eg": "RM260,000."
+      }
+     ]
     },
     {
      "k": "h",
@@ -793,6 +1019,16 @@
         "**s109B: 10%**"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Lama di sini = ada tempat berniaga = s107A.",
+       "eg": "Pembinaan 9 bulan: 13%."
+      },
+      {
+       "ms": "Sekejap sahaja = tiada tempat berniaga = s109B.",
+       "eg": "Pemasangan 2 bulan: 10%."
+      }
      ]
     },
     {
@@ -806,6 +1042,20 @@
       "Bagi pemastautin negara **perjanjian**, guna tempoh dalam perjanjian. Ia mengatasi",
       "s107A **bukan** cukai muktamad: kontraktor hantar penyata dan menolaknya",
       "Hanya **bahagian perkhidmatan**: keluarkan loji dan bahan dahulu"
+     ],
+     "x": [
+      {
+       "ms": "Jika negaranya ada treaty dengan Malaysia, guna tempoh dalam treaty dahulu.",
+       "eg": "Negara treaty 6 bulan, kerja 5.5 bulan: tiada PE."
+      },
+      {
+       "ms": "Potongan 13% hanyalah bayaran awal. Kontraktor masih menghantar borang dan menolaknya.",
+       "eg": "Cukai akhir RM180,000, sudah dipotong 10% RM200,000: ada lebihan RM20,000."
+      },
+      {
+       "ms": "Asingkan bahan dan mesin sebelum mendarab.",
+       "eg": "Kontrak RM5 juta, bahan RM3 juta: WHT atas RM2 juta."
+      }
      ]
     },
     {
@@ -834,7 +1084,11 @@
      "k": "p",
      "en": "Interest is **deemed derived from Malaysia** when any one of these is true:",
      "ms": "Faedah **dianggap diperoleh dari Malaysia** apabila salah satu ini benar:",
-     "s": "8"
+     "s": "8",
+     "x": {
+      "ms": "Tiga pintu. Satu terbuka sudah cukup untuk dikira berasal dari Malaysia.",
+      "eg": "Syarikat KL meminjam daripada bank Tokyo: pembayarnya pemastautin, jadi ya."
+     }
     },
     {
      "k": "ul",
@@ -848,7 +1102,21 @@
       "**Pemastautin Malaysia** bertanggungjawab membayar",
       "Ia **dicaj sebagai belanja** terhadap pendapatan dari Malaysia"
      ],
-     "s": "8"
+     "s": "8",
+     "x": [
+      {
+       "ms": "Kerajaan yang membayar.",
+       "eg": "Kerajaan negeri membayar faedah kepada bank asing."
+      },
+      {
+       "ms": "Pemastautin yang membayar.",
+       "eg": "Syarikat Ipoh membayar faedah kepada syarikat induk di Jerman."
+      },
+      {
+       "ms": "Ditolak sebagai belanja terhadap pendapatan Malaysia, walaupun pembayar bukan pemastautin.",
+       "eg": "Cawangan KL syarikat asing menanggung faedah itu dalam akaunnya."
+      }
+     ]
     },
     {
      "k": "h",
@@ -965,7 +1233,21 @@
        ]
       }
      ],
-     "s": "10"
+     "s": "10",
+     "x": [
+      {
+       "ms": "Menurut pensyarah, menggunakan platform untuk menjalankan iklan sendiri dianggap menggunakan perisian, jadi royalti.",
+       "eg": "Iklan RM12,000 kepada platform asing: WHT RM1,200."
+      },
+      {
+       "ms": "Membeli hak menggunakan perisian = royalti.",
+       "eg": "70,000 × 10% = 7,000."
+      },
+      {
+       "ms": "Yuran lesen tahunan pun royalti, dan dikira setiap kali dibayar.",
+       "eg": "Setiap tahun RM300."
+      }
+     ]
     },
     {
      "k": "note",
@@ -992,7 +1274,11 @@
      "k": "p",
      "en": "A **non-resident individual** taxed at **15% of gross**. The purpose does not matter: cultural, educational, religious or entertainment.",
      "ms": "**Individu bukan pemastautin** dicukai **15% atas kasar**. Tujuan tidak penting: budaya, pendidikan, agama atau hiburan.",
-     "s": "11"
+     "s": "11",
+     "x": {
+      "ms": "Kategori ini untuk penghibur individu asing. Tujuan acara tidak mengubah cukainya.",
+      "eg": "Penceramah agama atau penari budaya asing pun boleh termasuk."
+     }
     },
     {
      "k": "info",
@@ -1049,6 +1335,16 @@
      "ms": [
       "Yuran, wang hadiah, elaun, endorsement dan hak imej",
       "Faedah dibayar penganjur: tambang, makan **dan penginapan hotel**"
+     ],
+     "x": [
+      {
+       "ms": "Semua ganjaran dikira, bukan fi persembahan sahaja.",
+       "eg": "Fi 30,000 + hak imej 5,000 = 35,000."
+      },
+      {
+       "ms": "Kos yang ditanggung penganjur dikira sebagai manfaat.",
+       "eg": "Tiket RM2,000 dan hotel RM3,000 ditambah."
+      }
      ]
     },
     {
@@ -1124,6 +1420,28 @@
         "4,050"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Mula dengan fi.",
+       "eg": "Angka dalam kontrak."
+      },
+      {
+       "ms": "Hotel DIKIRA untuk penghibur. Berbeza daripada s109B.",
+       "eg": "250 × 14 malam = 3,500."
+      },
+      {
+       "ms": "Tiket juga dikira.",
+       "eg": "Dibayar oleh penganjur."
+      },
+      {
+       "ms": "Jumlahkan semuanya dahulu.",
+       "eg": "20,000 + 3,500 + 3,500."
+      },
+      {
+       "ms": "Kemudian darab 15%.",
+       "eg": "Jika terlupa hotel dan tiket: 3,000 sahaja, dan itu salah."
+      }
      ]
     },
     {
@@ -1142,6 +1460,20 @@
       "Wang hadiah **ahli sukan profesional** dalam kejohanan",
       "Pelumba dalam perlumbaan antarabangsa di Malaysia",
       "Kru dan pelakon filem asing yang diluluskan"
+     ],
+     "x": [
+      {
+       "ms": "Hadiah wang atlet profesional dalam kejohanan.",
+       "eg": "Pemenang badminton terbuka."
+      },
+      {
+       "ms": "Pelumba dalam perlumbaan antarabangsa di sini.",
+       "eg": "Pelumba di litar Sepang."
+      },
+      {
+       "ms": "Krew dan pelakon filem asing yang diluluskan.",
+       "eg": "Penggambaran filem asing di Langkawi."
+      }
      ]
     }
    ]
@@ -1159,7 +1491,11 @@
      "k": "p",
      "en": "Rate **10%** of gross, a final tax. The income is in **s4A**; the deduction is in **s109B**. Quote both.",
      "ms": "Kadar **10%** atas kasar, cukai muktamad. Pendapatannya dalam **s4A**; potongannya dalam **s109B**. Sebut kedua-duanya.",
-     "s": "12"
+     "s": "12",
+     "x": {
+      "ms": "Final tax = urusan selesai di situ. Payee tidak perlu menghantar borang atau menuntut belanja. Dua seksyen: s4A menerangkan jenis, s109B menyuruh memotong.",
+      "eg": "Tulis \"s4A(ii), s109B(1)(b), 10%\"."
+     }
     },
     {
      "k": "table",
@@ -1213,7 +1549,21 @@
        ]
       }
      ],
-     "s": "12"
+     "s": "12",
+     "x": [
+      {
+       "ms": "Khidmat yang melekat pada harta atau mesin yang dibeli daripada payee.",
+       "eg": "Beli mesin dari Jerman, dan jurutera Jerman memasangnya di Shah Alam."
+      },
+      {
+       "ms": "Nasihat atau bantuan pengurusan.",
+       "eg": "Perunding Singapura melatih staf di KL."
+      },
+      {
+       "ms": "Sewa barang alih.",
+       "eg": "Menyewa tongkang Indonesia RM80,000: RM8,000."
+      }
+     ]
     },
     {
      "k": "tip",
@@ -1244,7 +1594,21 @@
       "Dibayar oleh **pemastautin Malaysia**",
       "Dicaj sebagai belanja dalam akaun perniagaan di Malaysia"
      ],
-     "s": "13"
+     "s": "13",
+     "x": [
+      {
+       "ms": "Kerajaan atau PBT yang membayar.",
+       "eg": "Majlis perbandaran membayar perunding asing."
+      },
+      {
+       "ms": "Pembayar bermastautin di Malaysia.",
+       "eg": "Syarikat Melaka membayar firma Thailand."
+      },
+      {
+       "ms": "Belanja itu ditolak dalam akaun perniagaan di Malaysia.",
+       "eg": "Cawangan Malaysia menanggung kos khidmat."
+      }
+     ]
     },
     {
      "k": "h",
@@ -1324,12 +1688,42 @@
         "**Tidak**: menghantar barang bukan menyewa kapal"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "WHT bermula apabila WANG dibayar, bukan apabila kerja siap.",
+       "eg": "Pendahuluan RM20,000 pada Mac, kerja Jun: potong pada Mac."
+      },
+      {
+       "ms": "Tidak akan dipulangkan, jadi sudah menjadi pendapatan.",
+       "eg": "Deposit hangus RM5,000: RM500."
+      },
+      {
+       "ms": "Akan dipulangkan, jadi belum menjadi pendapatan.",
+       "eg": "Deposit keselamatan RM5,000: nil."
+      },
+      {
+       "ms": "Belanja yang dibayar balik kepada payee turut dikira.",
+       "eg": "Tiket RM2,000 + makan RM500: WHT RM250."
+      },
+      {
+       "ms": "Pengecualian khas untuk hotel.",
+       "eg": "Hotel RM1,800: tidak dimasukkan."
+      },
+      {
+       "ms": "Membayar untuk menghantar barang bukan menyewa kapal.",
+       "eg": "Kos penghantaran kontena: nil."
+      }
      ]
     },
     {
      "k": "p",
      "en": "**Reimbursement**: the payee paid first and you repay. **Disbursement**: you pay a third party on the payee’s behalf. The tax result is the same.",
-     "ms": "**Reimbursement**: penerima bayar dahulu, anda bayar balik. **Disbursement**: anda bayar pihak ketiga bagi pihak penerima. Kesan cukai sama."
+     "ms": "**Reimbursement**: penerima bayar dahulu, anda bayar balik. **Disbursement**: anda bayar pihak ketiga bagi pihak penerima. Kesan cukai sama.",
+     "x": {
+      "ms": "Bezanya siapa membayar dahulu, tetapi cukainya sama.",
+      "eg": "Perunding membeli tiket dan menuntut daripada anda = reimbursement. Anda membayar syarikat penerbangan terus = disbursement."
+     }
     },
     {
      "k": "h",
@@ -1379,6 +1773,20 @@
         "285.71"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Cari bahagian masa di Malaysia.",
+       "eg": "6 daripada 42 hari = 1/7."
+      },
+      {
+       "ms": "Hanya bahagian Malaysia dikenakan.",
+       "eg": "20,000 ÷ 7 = 2,857.14."
+      },
+      {
+       "ms": "Kemudian darab kadar.",
+       "eg": "Jika silap mengenakan semuanya: 2,000. Bezanya besar."
+      }
      ]
     }
    ]
@@ -1396,7 +1804,11 @@
      "k": "p",
      "en": "**Casual** income of a non-resident that fits no other class. Rate **10%** of gross, Form CP37F, a final tax. The slide gives **commissions** and **guarantee fees**.",
      "ms": "Pendapatan **sampingan** bukan pemastautin yang tidak masuk kelas lain. Kadar **10%** atas kasar, Borang CP37F, cukai muktamad. Slaid beri **komisen** dan **yuran jaminan**.",
-     "s": "14"
+     "s": "14",
+     "x": {
+      "ms": "s109F ialah \"bakul terakhir\" bagi pendapatan yang tidak masuk mana-mana kelas lain.",
+      "eg": "Orang di Australia mendapat RM10,000 kerana sekali memperkenalkan pembeli."
+     }
     },
     {
      "k": "h",
@@ -1416,6 +1828,24 @@
       "Bukan di bawah s4(a) hingga (e) atau s4A",
       "**Sampingan**: di luar perniagaan biasa penerima",
       "Terpencil: tidak berulang seperti perniagaan"
+     ],
+     "x": [
+      {
+       "ms": "Mesti pendapatan, bukan hasil menjual aset.",
+       "eg": "Hasil menjual saham peribadi (modal): bukan."
+      },
+      {
+       "ms": "Semak kelas lain dahulu.",
+       "eg": "Jika ia faedah, guna s109, bukan s109F."
+      },
+      {
+       "ms": "Bukan kerja biasa payee.",
+       "eg": "Doktor menerima komisen hartanah."
+      },
+      {
+       "ms": "Sekali-sekala, bukan berulang.",
+       "eg": "Setiap bulan menerima komisen: itu sudah menjadi perniagaan."
+      }
      ]
     },
     {
@@ -1460,6 +1890,20 @@
         "Ejen komisen di luar negara terima komisen sebagai perniagaan biasa",
         "**Tidak**: pendapatan perniagaan"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Sekali, bukan kerjanya, dan tidak masuk kelas lain.",
+       "eg": "41,000 × 10% = 4,100."
+      },
+      {
+       "ms": "Fi jaminan peribadi, bukan perniagaannya.",
+       "eg": "5,000,000 × 10% = 500,000."
+      },
+      {
+       "ms": "Komisen ialah perniagaannya, jadi pendapatan 4(a).",
+       "eg": "Tiada s109F. Semak pula sama ada ia mempunyai PE di sini."
       }
      ]
     },
@@ -1587,6 +2031,24 @@
         "s39(1)(q)"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Jika WHT tidak dibayar, belanja itu hilang tolakan cukainya. Setiap seksyen WHT ada pasangan s39.",
+       "eg": "Faedah RM20,000 tanpa WHT: tambah balik RM20,000, s39(1)(f)."
+      },
+      {
+       "ms": "Pasangan untuk kontrak.",
+       "eg": "s107A ↔ s39(1)(i)."
+      },
+      {
+       "ms": "Pasangan untuk khidmat khas dan pendapatan lain.",
+       "eg": "s109B dan s109F ↔ s39(1)(j)."
+      },
+      {
+       "ms": "Pasangan untuk penghibur.",
+       "eg": "s109A ↔ s39(1)(q)."
+      }
      ]
     },
     {
@@ -1647,6 +2109,24 @@
         "12,000"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Cukai yang sepatutnya dipotong.",
+       "eg": "50,000 × 10%."
+      },
+      {
+       "ms": "Penalti 10% dikira atas CUKAI, bukan atas fi.",
+       "eg": "10% × 5,000 = 500, bukan 10% × 50,000."
+      },
+      {
+       "ms": "Jumlah hutang.",
+       "eg": "5,000 + 500."
+      },
+      {
+       "ms": "Fi RM50,000 tidak boleh ditolak, jadi cukai syarikat bertambah.",
+       "eg": "Lupa RM5,000 boleh memakan kos RM17,500 buat sementara."
+      }
      ]
     },
     {
@@ -1660,6 +2140,20 @@
       "Bayar 5,500 kemudian: RM50,000 boleh ditolak semula, tetapi penalti s113(2) **kekal**",
       "Jika pembayar **menanggung** WHT, cukai itu tidak boleh ditolak",
       "Pembayar tidak setuju? Bayar dahulu, kemudian rayu kepada Pesuruhjaya Khas dalam **30 hari** (s109H)"
+     ],
+     "x": [
+      {
+       "ms": "Bayar lewat memulihkan tolakan, tetapi penalti borang salah tetap ada.",
+       "eg": "Bayar RM5,500: fi RM50,000 boleh ditolak semula."
+      },
+      {
+       "ms": "Jika anda menanggung cukai itu bagi pihak payee, kos tambahan itu tidak boleh ditolak.",
+       "eg": "Bayar penuh RM100,000 dan RM10,000 daripada poket sendiri: 10,000 tidak ditolak."
+      },
+      {
+       "ms": "Tidak setuju pun, bayar dahulu.",
+       "eg": "Bayar, kemudian rayu dalam 30 hari."
+      }
      ]
     }
    ]
@@ -1677,7 +2171,11 @@
      "k": "p",
      "en": "A **permanent establishment (PE)** is a **fixed place** where a business is wholly or partly carried on. If a non-resident has one here, its business profit from it is taxed in Malaysia.",
      "ms": "**Pertubuhan tetap (PE)** ialah **tempat tetap** di mana perniagaan dijalankan sepenuhnya atau sebahagian. Jika bukan pemastautin memilikinya di sini, keuntungan perniagaannya dicukai di Malaysia.",
-     "s": "19"
+     "s": "19",
+     "x": {
+      "ms": "PE ialah \"kaki\" syarikat asing di Malaysia. Ada kaki, untungnya dicukai di sini. Tiada kaki, biasanya tidak.",
+      "eg": "Syarikat Jepun membuka pejabat di KL: PE. Hanya menjual dari Tokyo: tiada PE."
+     }
     },
     {
      "k": "table",
@@ -1729,6 +2227,20 @@
         "Biasanya **lebih 6 bulan**; Korea: tapak binaan **12 bulan**",
         "**Lebih 5 bulan** dalam mana-mana 12"
        ]
+      }
+     ],
+     "x": [
+      {
+       "ms": "Dua sumber berbeza: treaty dan akta Malaysia.",
+       "eg": "Semak dahulu: adakah negaranya mempunyai DTA?"
+      },
+      {
+       "ms": "Ada treaty, guna PE. Tiada treaty, guna POB.",
+       "eg": "Syarikat Singapura: PE. Syarikat dari negara tanpa DTA: POB."
+      },
+      {
+       "ms": "Tempoh projek berbeza.",
+       "eg": "Projek 8 bulan: Singapura (6 bulan) ada PE; Korea, tapak bangunan (12 bulan), tiada."
       }
      ]
     },
@@ -1801,6 +2313,16 @@
      "ms": [
       "**Tempoh**: ada tahap kekal",
       "**Lokasi**: satu titik geografi. Lombong besar atau pasar jalanan tetap satu tempat"
+     ],
+     "x": [
+      {
+       "ms": "Mesti kekal sekurang-kurangnya buat satu tempoh.",
+       "eg": "Gerai pameran 3 hari: tidak cukup."
+      },
+      {
+       "ms": "Mesti ada satu lokasi tertentu.",
+       "eg": "Lombong besar tetap satu tempat walaupun kerja berpindah di dalamnya."
+      }
      ]
     },
     {
@@ -1817,6 +2339,16 @@
      "ms": [
       "Aktiviti **persediaan atau sokongan** semata-mata: pameran, simpanan, kumpul maklumat",
       "Ejen **bebas** yang bertindak dalam perniagaan biasa"
+     ],
+     "x": [
+      {
+       "ms": "Kerja sokongan sahaja belum menjadi perniagaan.",
+       "eg": "Gudang untuk mempamerkan contoh barang."
+      },
+      {
+       "ms": "Ejen bebas yang melayan ramai pelanggan bukan wakil tetap anda.",
+       "eg": "Broker yang menjual untuk 20 syarikat berbeza."
+      }
      ]
     },
     {
@@ -1839,7 +2371,11 @@
      "k": "p",
      "en": "**Double taxation**: two countries tax the **same income**. Malaysia signs **DTAs** to avoid it.",
      "ms": "**Cukai dua kali**: dua negara mencukai **pendapatan yang sama**. Malaysia menandatangani **DTA** untuk mengelakkannya.",
-     "s": "16"
+     "s": "16",
+     "x": {
+      "ms": "Tanpa perjanjian, pendapatan yang sama boleh dicukai dua kali.",
+      "eg": "Untung RM100 di Thailand dicukai Thailand, kemudian dicukai lagi di Malaysia."
+     }
     },
     {
      "k": "table",
@@ -1875,7 +2411,17 @@
        ]
       }
      ],
-     "s": "17"
+     "s": "17",
+     "x": [
+      {
+       "ms": "Negara tempat wang DIPEROLEH mencukai dahulu.",
+       "eg": "Untung di Thailand: Thailand dahulu."
+      },
+      {
+       "ms": "Negara tempat pemilik BERMASTAUTIN memberi pelepasan.",
+       "eg": "Malaysia menolak cukai Thailand daripada cukai anda."
+      }
+     ]
     },
     {
      "k": "ul",
@@ -1885,7 +2431,13 @@
      "ms": [
       "**Keuntungan perniagaan** pemastautin negara perjanjian tidak dicukai di sini melainkan ada **PE** di sini"
      ],
-     "s": "18"
+     "s": "18",
+     "x": [
+      {
+       "ms": "Tiada PE, tiada cukai atas untung perniagaan.",
+       "eg": "Syarikat UK menjual mesin dari London kepada pembeli di KL: untungnya tidak dicukai di sini."
+      }
+     ]
     },
     {
      "k": "ul",
@@ -1895,7 +2447,13 @@
      "ms": [
       "**Faedah, royalti dan kelas khas**: guna kadar perjanjian jika lebih rendah"
      ],
-     "s": "22"
+     "s": "22",
+     "x": [
+      {
+       "ms": "Bandingkan kadar treaty dengan kadar ITA, dan pilih yang rendah.",
+       "eg": "ITA 10%, treaty 5%: guna 5%."
+      }
+     ]
     },
     {
      "k": "h",
@@ -1953,6 +2511,20 @@
         "10%"
        ]
       }
+     ],
+     "x": [
+      {
+       "ms": "Contoh kadar treaty yang lebih rendah.",
+       "eg": "Fi teknikal RM50,000 kepada firma UK: RM4,000, bukan RM5,000."
+      },
+      {
+       "ms": "Separuh daripada kadar biasa.",
+       "eg": "Fi RM50,000 kepada firma Singapura: RM2,500."
+      },
+      {
+       "ms": "Pengecualian bergantung pada tempoh khidmat.",
+       "eg": "Pakar Australia di sini 2 bulan: tiada WHT."
+      }
      ]
     },
     {
@@ -1975,7 +2547,11 @@
      "k": "p",
      "en": "A Malaysian **resident** taxed abroad **and** here on the same income deducts a **tax credit**. From **1.1.2022**, foreign income received in Malaysia by residents is taxable, so this now matters to every resident.",
      "ms": "**Pemastautin** Malaysia yang dicukai di luar negara **dan** di sini atas pendapatan sama menolak **kredit cukai**. Mulai **1.1.2022**, pendapatan asing diterima di Malaysia oleh pemastautin boleh dicukai, jadi ini kini penting kepada semua pemastautin.",
-     "s": "24"
+     "s": "24",
+     "x": {
+      "ms": "Tax credit = tolak cukai yang sudah dibayar di luar negara supaya tidak membayar dua kali.",
+      "eg": "Cukai Malaysia RM24,000, cukai asing boleh ditolak RM6,000: bayar RM18,000."
+     }
     },
     {
      "k": "table",
@@ -2029,7 +2605,21 @@
        ]
       }
      ],
-     "s": "25"
+     "s": "25",
+     "x": [
+      {
+       "ms": "Bi = dua negara ada perjanjian. Uni = sebelah pihak sahaja.",
+       "eg": "Ada DTA: s132. Tiada: s133."
+      },
+      {
+       "ms": "Tiada DTA, bahagi dua dahulu.",
+       "eg": "Cukai asing RM10,000: bilateral 10,000; unilateral 5,000."
+      },
+      {
+       "ms": "Unilateral lebih sempit: hanya pendapatan dari luar.",
+       "eg": "Pendapatan Malaysia yang turut dicukai di luar: hanya bilateral."
+      }
+     ]
     },
     {
      "k": "h",
@@ -2053,7 +2643,29 @@
       "Kredit = yang **lebih rendah**",
       "Tolak daripada cukai perlu dibayar"
      ],
-     "s": "26"
+     "s": "26",
+     "x": [
+      {
+       "ms": "Langkah 1: kira cukai atas SEMUA pendapatan.",
+       "eg": "RM1,000,000 × 24% = 240,000."
+      },
+      {
+       "ms": "Langkah 2: cari bahagian cukai untuk pendapatan asing.",
+       "eg": "240,000 × 200,000 ÷ 1,000,000 = 48,000."
+      },
+      {
+       "ms": "Langkah 3: cari cukai asing yang dikira.",
+       "eg": "Bayar 60,000 di luar. Ada DTA: 60,000. Tiada: 30,000."
+      },
+      {
+       "ms": "Langkah 4: pilih yang RENDAH.",
+       "eg": "DTA: antara 48,000 dan 60,000, pilih 48,000. Tiada DTA: 30,000."
+      },
+      {
+       "ms": "Langkah 5: tolak.",
+       "eg": "240,000 − 48,000 = 192,000."
+      }
+     ]
     },
     {
      "k": "h",
@@ -2073,6 +2685,24 @@
       "Kredit tidak diguna **tidak boleh** dibawa ke hadapan",
       "Bukti: notis taksiran asing atau resit cukai",
       "Guna pendapatan **berkanun** (selepas belanja), bukan kasar"
+     ],
+     "x": [
+      {
+       "ms": "Ada had masa untuk menuntut.",
+       "eg": "YA2026: tuntut sebelum akhir 2028."
+      },
+      {
+       "ms": "Lebihan hilang.",
+       "eg": "Contoh di atas: 60,000 − 48,000 = 12,000 tidak boleh dibawa ke tahun depan."
+      },
+      {
+       "ms": "Simpan bukti cukai asing.",
+       "eg": "Resit daripada pihak cukai negara itu."
+      },
+      {
+       "ms": "Guna pendapatan SELEPAS tolak belanja.",
+       "eg": "Sewa asing 100,000 − belanja 30,000 = 70,000."
+      }
      ]
     },
     {

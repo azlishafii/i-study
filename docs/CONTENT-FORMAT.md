@@ -30,6 +30,15 @@ The authoritative, AI-ready description (with an example) is [`content/ai-prompt
 
 `p`, `h` (small heading), `h2` (large heading), `tip`, `note`, `ex`, `calc` (bilingual string) · `ul`, `flow` (bilingual string arrays of equal length) · `info` (visual "at a glance" summary: `en`, `ms` title, `groups: [{en, ms, n?, items:{en[], ms[]}}]`; `n:1` numbers the chips; renders coloured chip cards) · `je` (`title`, `lines: [["Dr"|"Cr","Account","Amount"]]`) · `table` (`head`, `rows`; every row has as many cells as `head`, cells may be empty).
 
+### Explanations: `x`
+
+Slides are only summaries, so each point of the notes can carry its own explanation, shown as a tap-to-open "💡 Penerangan" (all at once with the button at the top of the full notes). Malay only, simple words, technical terms in English: `ms` = what the point means or why, `eg` = a concrete situation or number (optional).
+
+- `p`, `tip`, `note`, `h`, `ex`, `calc`: `"x": {"ms": "...", "eg": "..."}`
+- `ul`, `flow`, `table`: `"x": [...]` with one object (or `null`) per item / row, in the same order.
+
+`tip` and `note` normally need none (they already explain), nor do worked questions (they have `coach`).
+
 ### Worked questions: yellow clues and `coach`
 
 In the question text (or a table cell) write a clue as `==1|first set of accounts to 30 June 2023==`: it shows in yellow with its number. After the question, before the answer, add a `coach` block that explains the clues in the same order:
